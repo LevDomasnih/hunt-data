@@ -16,6 +16,9 @@ belgrade:
     - [arena, Арена, 20.4211, 44.8143]
 novi_sad:
   country: serbia
-  rivers: [[Дунай, Danube, 19.858, 45.243, -20]]
+  clip: [[19.74, 45.218, 19.885, 45.30]]       # Petrovaradin without the Fruška Gora forest and the fields east of it
+  names: {ns_stari_grad: Центр}
+  names_en: {ns_stari_grad: Centre}
+  rivers: [[Дунай, Danube, 19.8572, 45.2565, -76]]
   landmarks:
     - [fortress, Петроварадин, 19.8636, 45.2525]

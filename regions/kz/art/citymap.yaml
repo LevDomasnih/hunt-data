@@ -1,5 +1,18 @@
 # The 3D city map (skills/hunt-art/scripts/citymap.py). Coordinates are lon, lat. Landmark kinds: skills/hunt-art/scripts/citymap/houses.js.
 almaty:
   country: kazakhstan
+  trim: 900                                   # the edge where the town ends
+  clip: [[76.74, 43.168, 77.035, 43.40]]      # the town; Medeu and Bostandyk run far into the mountains
+  landmarks:
+    - [church, Вознесенский собор, 76.9532, 43.2588]
+    - [tower, Казахстан, 76.9566, 43.2448]
+    - [tower, Есентай, 76.9293, 43.2193]
+    - [tvtower, Кок-Тобе, 76.9763, 43.2287]
 astana:
   country: kazakhstan
+  trim: 900                                   # the edge where the town ends
+  clip: [[71.325, 51.066, 71.57, 51.222]]      # the town; the districts run far into the steppe
+  landmarks:
+    - [baiterek, Байтерек, 71.4305, 51.1283]
+    - [khanshatyr, Хан Шатыр, 71.4039, 51.1325]
+    - [mosque, Хазрет Султан, 71.4721, 51.1254]
