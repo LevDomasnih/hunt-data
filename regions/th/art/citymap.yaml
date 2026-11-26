@@ -28,6 +28,7 @@ pattaya:
     - [tower, Pattaya Park Tower, 100.8632, 12.9063]
 chiang_mai:
   country: thailand
+  trimb: 30                                   # the edge where the buildings end (Hang Dong is mostly fields)
   names: {riverside_night_bazaar: Найт-базар}
   names_en: {nimman_suthep: Nimman, santitham: Santitham, riverside_night_bazaar: Night Bazaar, chiang_mai_land_wualai: Wualai}
   rivers: [[Пинг, Ping, 99.0035, 18.785, 80]]
@@ -36,4 +37,6 @@ chiang_mai:
     - [chedi, Ват Чеди Луанг, 98.9868, 18.7871]
 koh_phangan:
   country: thailand
+  wild: true                                  # the jungle hills inside the island
   names_en: {phangan_west: Thong Sala, phangan_east: Ban Tai}
+  pins: {phangan_west: [99.999, 9.718], phangan_east: [100.034, 9.712]}

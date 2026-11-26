@@ -1,7 +1,20 @@
 # The 3D city map (skills/hunt-art/scripts/citymap.py). Coordinates are lon, lat. Landmark kinds: skills/hunt-art/scripts/citymap/houses.js.
 istanbul:
-  country: turkey
+  country: turkiye
+  skip: [beylikduzu, bakirkoy]                # 15-30 km west: off the map (as in v1), so the centre reads
+  clip: [[28.59, 40.90, 29.22, 41.17]]        # the Belgrade forest north of Sarıyer off
+  names: {beyoglu: Бейоглу, bagdat_caddesi: Багдат}
+  pins: {fatih: [28.957, 41.009]}
+  names_en: {kadikoy_moda: Kadıköy, beyoglu: Beyoğlu, bebek_etiler: Bebek, sisli: Şişli, fatih: Fatih, sariyer: Sarıyer, bakirkoy: Bakırköy, bagdat_caddesi: Bağdat}
+  rivers: [[Босфор, Bosphorus, 29.032, 41.060, -62], [Золотой Рог, Golden Horn, 28.9405, 41.0445, -38]]
   landmarks:
-    - [church, Айя-София, 28.9800, 41.0086]
+    - [mosque, Айя-София, 28.9800, 41.0085]
+    - [galata, Галатская башня, 28.9742, 41.0256]
 antalya:
-  country: turkey
+  country: turkiye
+  trim: 900                                   # the edge where the town ends
+  skip: [alanya_center, alanya_oba, alanya_mahmutlar]   # Alanya is 130 km away: no map
+  names: {kaleici_center: Калеичи}
+  names_en: {kaleici_center: Kaleiçi, altintas: Altıntaş}
+  landmarks:
+    - [minaret, Йивли-минаре, 30.7047, 36.8865]
