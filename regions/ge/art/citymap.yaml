@@ -11,6 +11,8 @@ tbilisi:
     - [tvtower, Телебашня, 44.7850, 41.6958]
 batumi:
   country: georgia
+  skip: [makhinjauri, gonio_kvariati]         # 8-10 km up and down the coast: off the map, as in v1, so the centre reads
+  trim: 700                                   # the edge where the town ends
   names: {new_boulevard: Новый бульвар, airport_adlia: Адлия}
   names_en: {new_boulevard: New Boulevard, airport_adlia: Adlia}
   landmarks:

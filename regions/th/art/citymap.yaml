@@ -14,7 +14,26 @@ bangkok:
     - [prang, Ват Арун, 100.4889, 13.7437]
 phuket:
   country: thailand
+  names_en: {kata_karon: Kata, rawai: Rawai, bang_tao: Bang Tao}
+  landmarks:
+    - [buddha, Большой Будда, 98.3128, 7.8277]
+    - [wat, Ват Чалонг, 98.3375, 7.8463]
 pattaya:
   country: thailand
+  trimb: 5                                    # the edge where the buildings end (Kontur sees people in the empty east)
+  names: {central_pattaya: Центр}
+  names_en: {wongamat_naklua: Naklua, central_pattaya: Central, east_pattaya: East Pattaya}
+  landmarks:
+    - [wat, Святилище истины, 100.8892, 12.9728]
+    - [tower, Pattaya Park Tower, 100.8632, 12.9063]
 chiang_mai:
   country: thailand
+  names: {riverside_night_bazaar: Найт-базар}
+  names_en: {nimman_suthep: Nimman, santitham: Santitham, riverside_night_bazaar: Night Bazaar, chiang_mai_land_wualai: Wualai}
+  rivers: [[Пинг, Ping, 99.0035, 18.785, 80]]
+  landmarks:
+    - [wat, Ват Пхра Сингх, 98.9814, 18.7882]
+    - [chedi, Ват Чеди Луанг, 98.9868, 18.7871]
+koh_phangan:
+  country: thailand
+  names_en: {phangan_west: Thong Sala, phangan_east: Ban Tai}
