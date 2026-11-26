@@ -1,8 +1,18 @@
 # The 3D city map (skills/hunt-art/scripts/citymap.py). Coordinates are lon, lat. Landmark kinds: skills/hunt-art/scripts/citymap/houses.js.
 tbilisi:
   country: georgia
+  clip: [[44.65, 41.645, 44.91, 41.83]]       # Tskneti forest and the far north of Gldani off
+  trim: 900                                   # the edge where the town ends
+  pins: {vazha_nutsubidze: [44.7235, 41.7285], mtatsminda_sololaki: [44.7905, 41.6865]}
+  rivers: [[Кура, Kura, 44.7925, 41.7365, -68]]
   landmarks:
     - [church, Самеба, 44.8083, 41.6976]
     - [fortress, Нарикала, 44.8085, 41.6875]
+    - [tvtower, Телебашня, 44.7850, 41.6958]
 batumi:
   country: georgia
+  names: {new_boulevard: Новый бульвар, airport_adlia: Адлия}
+  names_en: {new_boulevard: New Boulevard, airport_adlia: Adlia}
+  landmarks:
+    - [alphabet, Алфавитная башня, 41.6394, 41.6560]
+    - [tower, Batumi Tower, 41.6341, 41.6519]
