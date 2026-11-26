@@ -1,6 +1,6 @@
 # Hunt data
 
-Region packs for [Hunt](https://github.com/LevDomasnih/hunt-app): rules, market notes, districts, places, checklists, message templates and art. Plain files, one folder per country in `regions/`. Format: `core/PACK_FORMAT.md` in the Hunt repository.
+Region packs for [Hunt](https://github.com/LevDomasnih/hunt): rules, market notes, districts, places, checklists, message templates and art. Plain files, one folder per country in `regions/`. Format: `core/PACK_FORMAT.md` in the Hunt repository.
 
 Install: the agent's `packs_update`, or `HUNT_REGIONS=<this folder>/regions` for a server.
 
