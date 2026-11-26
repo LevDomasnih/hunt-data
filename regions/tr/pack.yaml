@@ -1,0 +1,125 @@
+id: tr
+name: {en: Turkey, ru: Турция, tr: Türkiye}
+currency: TRY
+drive: car                  # how people get around: scooter (default) | car; in central Istanbul metro and ferry win
+currency_note: "Lira (₺). About 50.3 TRY per USD and 55.3 TRY per EUR on 18 Nov 2026 (endeks24, foreks.com). Inflation is high (29.77% a year in Oct 2026), so lira prices older than two or three months are stale. Furnished flats for foreigners are often quoted in EUR or USD"
+languages:
+  - {code: tr, note: "default for owners and local agents on sahibinden, hepsiemlak and WhatsApp; short polite Turkish gets faster replies. Templates are gender neutral"}
+  - {code: en, note: "expat agents, furnished and mid-term rentals, Nişantaşı, Cihangir, Kadıköy, Bebek; many owners do not speak it"}
+  - {code: ru, note: "Antalya (Konyaaltı, Lara, Altıntaş), Alanya (Mahmutlar, Oba) agents and owners; part of Istanbul relocant agents"}
+timezone: Europe/Istanbul   # UTC+3 all year, no summer time change
+owner_docs: {en: "the title deed (tapu) or its e-Devlet printout, the owner's ID and a valid DASK earthquake policy", ru: "тапу или выписку с e-Devlet, удостоверение хозяина и действующий полис DASK"}
+units: {area: m2, price_period: month}
+
+listing_fields:
+  rooms_tr: {type: string, note: "Turkish count: 1+0 studio, 1+1 = one bedroom + living room, 2+1 = two bedrooms + living room, 3+1 = three bedrooms + living room"}
+  furnished: {type: enum, values: [full, partial, none], note: "eşyalı / yarı eşyalı / boş; most long-term flats are boş, often even without a fridge and a washing machine"}
+  building_year: {type: int, note: "bina yaşı; newer than 2000 is better, newer than 2019 is the current earthquake code (unverified per building)"}
+  floor_of_total: {type: string, note: "e.g. 3/7; bahçe katı, giriş, zemin and bodrum are ground and basement; yüksek giriş = raised ground floor"}
+  heating: {type: enum, values: [kombi_gas, central, ac, floor, stove], note: "doğalgaz kombi, merkezi (pay ölçer), klima, yerden ısıtma, soba; most Antalya and Alanya flats heat with AC"}
+  aidat_try: {type: number, note: "monthly building fee on top of rent; from a few hundred lira to more than 10,000 in complexes with pools (ask for the last receipt)"}
+  aidat_payer: {type: enum, values: [tenant, owner, included]}
+  dask_valid: {type: bool, note: "compulsory earthquake policy; the owner's cost, checked when you open electricity and water contracts"}
+  deposit: {type: string, note: "depozito, legal cap 3 months (Code of Obligations art 342)"}
+  agent_fee: {type: string, note: "legal cap one month of rent + VAT 20%"}
+  owner_or_agent: {type: enum, values: [owner, agent, tenant_transfer], note: "sahibinden / emlakçıdan / devren; EİDS check badge on the portal"}
+  min_term_days: {type: int, note: "under 101 days needs the owner's tourism permit (izin belgesi)"}
+  ikamet_ok: {type: bool, note: "owner agrees to a notarized or e-Devlet lease for one year and to address registration"}
+  mahalle: {type: string, note: "exact mahalle for the residence permit check (rules.md section 4.3)"}
+  currency_quoted: {type: enum, values: [TRY, USD, EUR]}
+  parking: {type: enum, values: [none, street, open, closed]}
+  pets: {type: enum, values: [allowed, ask, no]}
+
+brief_questions:
+  - id: ikamet_need
+    text:
+      en: "Will anyone apply for a residence permit (ikamet) on this address, or is everyone staying visa-free?"
+      ru: "Кто-то будет подавать на икамет по этому адресу, или все живут по безвизу?"
+    options: [yes, no, not_sure]
+  - id: passport_stay
+    text:
+      en: "Which passports, when do you enter and how many days do you plan in Turkey? (Russians: 60 days in a row, 90 in any 180)"
+      ru: "Какие паспорта, когда въезд и сколько дней в Турции? Для граждан РФ 60 дней подряд и 90 из 180"
+  - id: term
+    text:
+      en: "How many months exactly? Under 101 days is a tourist rental and the owner needs a permit; a normal lease is one year"
+      ru: "На сколько месяцев точно? До 100 дней это туристическая аренда с лицензией у хозяина, обычный договор на год"
+    options: ["under_3", "4-6", "7-11", "12"]
+  - id: furnished
+    text: {en: "Furnished, or will you furnish it yourselves?", ru: "С мебелью или обставите сами?"}
+    options: [full, partial, none]
+  - id: building
+    text:
+      en: "Newer building only (earthquake code), or is an older one in a good spot fine?"
+      ru: "Только новый дом (сейсмонормы) или старый в хорошем месте тоже ок?"
+    options: [new_only, after_2000, any]
+  - id: side
+    text: {en: "Istanbul: European or Asian side? Antalya: city, Lara, Konyaaltı or Alanya?", ru: "Стамбул: европейская сторона или азиатская? Анталья: город, Лара, Коньяалты или Аланья?"}
+  - id: aidat
+    text: {en: "Do you need a complex with a pool and a gym? The aidat can add a lot to the rent", ru: "Нужен комплекс с бассейном и залом? Айдат может сильно добавить к аренде"}
+    options: [need, nice, no]
+  - id: pets_kids
+    text: {en: "Pets or kids moving in with you?", ru: "Будут дети или животные?"}
+
+typical_terms:
+  min_term: "One year is the norm (belirli süreli, 12 ay). It renews by itself for a year unless the tenant gives 15 days' written notice (art 347). Rents of 100 days or less are tourist rentals that need the owner's permit (Law 7464). 4 to 11 months is possible with furnished flats at a higher price"
+  deposit: "1 month is common, 2 for furnished flats; never more than 3 months (art 342). The law wants it on a joint term account in a bank, in practice the owner keeps it (globalcitizensolutions.com and myturkeyadventure.com guides, 2026)"
+  advance: "First month at signing, then monthly. Owners ask foreigners for 3, 6 or 12 months upfront; it is negotiable and not a rule"
+  agent_fee: "Capped at one month of rent + 20% VAT (Real Estate Trade Regulation art 20). The regulation starts from a 50/50 split, in practice the tenant usually pays all of it (harbiyehukuk.com, 17.09.2026). Due when the lease is signed"
+  utilities: "Tenant pays electricity, water, gas, internet and the running part of the aidat. Contracts go to the tenant's name with a tax or foreigner number, a DASK policy and a refundable deposit. Owner pays property tax, DASK and capital works"
+  payment_methods: [bank_transfer, fast_eft, wise]
+  payment_note: "Rent must go through a bank or PTT (Income Tax Communiqué 328, 17.10.2024); cash is fined at 10% of the amount for both sides. Pay to the owner's own IBAN and write «kira» and the month"
+  rent_increase: "At renewal at most the 12-month average CPI: 31.23% for October 2026 data, so for leases renewing in November 2026 (TÜİK via alomaliye.com, 03.11.2026). The 25% cap ended in July 2024 (unverified here)"
+
+red_flags:
+  - {pattern: "kapora|ön ödeme|rezervasyon bedeli gönderin", why: "Deposit before viewing is the main rental scam; the police cyber unit warned again on 13.07.2026"}
+  - {pattern: "şehir dışındayım|yurt dışındayım|acele edin çok arayan var", why: "Remote owner plus pressure, the classic fake listing"}
+  - {pattern: "fiyat piyasanın çok altında", why: "Bait price with stolen photos of a real flat"}
+  - {pattern: "başkasının IBAN'ına gönderin", why: "IBAN name differs from the tapu: stop"}
+  - {pattern: "nakit ödeyelim|bankadan olmasın", why: "Cash rent breaks the bank payment rule, both sides are fined and you have no proof"}
+  - {pattern: "tahliye taahhütnamesi imzalayın", why: "Undated eviction undertaking signed with the lease lets the owner put you out on a date he fills in later"}
+  - {pattern: "adres kaydı yapılmaz|ikamet için kontrat vermem", why: "No address registration means no residence permit on this flat"}
+  - {pattern: "3 aylık kiralık|aylık kiralık|sezonluk", why: "Up to 100 days needs a tourism permit and the neighbours' unanimous consent; without it the stay can be cut short"}
+  - {pattern: "6 ay peşin|1 yıl peşin", why: "Big prepayment before documents; negotiate and never pay without tapu and a signed lease"}
+  - {pattern: "yabancıya verilmez", why: "Owner refuses foreigners; skip and do not argue"}
+  - {pattern: "DASK yok", why: "Without DASK you cannot open electricity and water, and the building may be old"}
+  - {pattern: "komisyon 2 kira|3 kira", why: "Above the legal cap of one month + VAT"}
+
+scams:
+  - name: "Kapora (booking deposit) before viewing"
+    how_to_avoid: "No money before a viewing and a check of the tapu and ID. A real owner waits a day"
+  - name: "Fake listing with photos of a real flat"
+    how_to_avoid: "Reverse image search, ask for the listing number and the EİDS authorisation, live video from the flat today. Check the street on the map"
+  - name: "Hijacked agent account"
+    how_to_avoid: "Scammers phish agents and post from their accounts (2026 press). Call the office on the number from its own site before paying"
+  - name: "Tenant posing as owner, double renting"
+    how_to_avoid: "Tapu or e-Devlet printout with the owner's name, owner's ID, IBAN in the same name. Sublet only with the owner's written consent (art 322)"
+  - name: "Fake payment or portal link"
+    how_to_avoid: "Never pay through a link from a chat. Type the portal or bank address yourself"
+  - name: "Deposit kept on move-out"
+    how_to_avoid: "Delivery protocol and video at move-in. Damage must be reported to you in writing right at the handover (art 335) or you are not liable"
+  - name: "Summer house fraud"
+    how_to_avoid: "June to August fake villas in Antalya. Ask for the tourism permit number (turizm amaçlı kiralama izin belgesi)"
+
+legal_flags:
+  - {id: ikamet_mahalle, text: "If anyone needs a residence permit, check the exact mahalle with e-ikamet or the provincial office before paying; Fatih and Esenyurt were reported still closed after June 2026, others reopened without an official list", when: "brief and before viewing"}
+  - {id: lease_100_days, text: "A rental of 100 days or less is a tourist rental: the owner needs a permit and unanimous consent of the building (Law 7464). Ask for the permit number or take 101 days and more", when: "before signing"}
+  - {id: ownership_check, text: "Tapu or e-Devlet title printout plus ID, names match, IBAN matches", when: "before paying"}
+  - {id: deposit_cap, text: "Deposit at most 3 months of rent (art 342)", when: "contract review"}
+  - {id: bank_payment, text: "Pay rent through a bank, not cash (Communiqué 328)", when: "before paying"}
+  - {id: rent_increase, text: "Renewal increase at most the 12-month CPI average, 31.23% on October 2026 data (art 344)", when: "contract review and renewal"}
+  - {id: eviction_undertaking, text: "Never sign a tahliye taahhütnamesi together with the lease; a signed dated one lets the owner evict (art 352)", when: "contract review"}
+  - {id: fx_rent, text: "Rent in foreign currency is allowed when the tenant has no Turkish citizenship tie (Decision 32 art 4/g exception); for Turkish residents it converts to lira", when: "contract review"}
+  - {id: dask, text: "Owner's DASK policy must be valid: it is checked when you open electricity and water", when: "before move-in"}
+  - {id: aidat, text: "Get the aidat amount in the contract; capital works are the owner's", when: "contract review"}
+  - {id: address_registration, text: "Residence permit holders report a new address to Migration and the Population office within 20 working days", when: "after move-in"}
+  - {id: earthquake, text: "Istanbul is high seismic risk: ask the build year and the risk report, prefer post-2000 or rebuilt", when: "viewing"}
+  - {id: sublet, text: "Subletting a home needs the owner's written consent (art 322); letting it to tourists in your own name is fined per contract (Law 7464 art 4)", when: "if renting from a tenant"}
+  - {id: mediation, text: "Rent disputes go to mandatory mediation first since 01.09.2023, except court enforcement evictions", when: "dispute"}
+
+season_months: {high: [6, 7, 8, 9], low: [11, 12, 1, 2]}   # demand: students and families move Aug-Sep (Istanbul, Antalya), Antalya and Alanya coast busiest Jun-Sep; winter is the calm and cheaper time (market.md). Antalya rain season is in calendar.yaml
+location: {rings: [10, 20, 40], weights: [1.0, 0.7, 0.3]}   # location score: free-flow travel-time rings (minutes) and their weights; rush hour is a note via travel.rush_factor
+verified: 2026-11
+housing_ads: {mode: friends_only, relet: plain_with_consent, note: {en: "Room offers only to people you know. Re-letting the whole flat needs the owner's written consent (art 322); post it as a normal rental and never offer it by the night or for under 101 days", ru: "Комнаты предлагайте только знакомым. Пересдать квартиру целиком можно с письменного согласия хозяина (ст. 322); объявление как обычная аренда, не посуточно и не меньше 101 дня"}}
+power: {prepaid: false, tokens: {en: "Monthly bill by meter: open the contract in your name (tax or foreigner number, lease, DASK), pay in your bank app, the supplier app or e-Devlet. Without a contract the owner pays and you reimburse", ru: "Счёт раз в месяц по счётчику: договор на своё имя (налоговый или иностранный номер, аренда, DASK), оплата в банке, приложении поставщика или e-Devlet. Без договора платит хозяин, а вы возмещаете"}, tariff_kwh: 3.3, currency: TRY, outage_phone: "186", note: {en: "About 3.3 TRY per kWh with taxes in the subsidised tier (a 250 kWh month is about 820 TRY, EPDK limit news 30.10.2026); from 01.01.2027 homes above 3,000 kWh a year pay the market tariff", ru: "Около 3,3 лиры за кВт·ч с налогами в льготной зоне (250 кВт·ч это примерно 820 лир, новости EPDK 30.10.2026); с 01.01.2027 дома больше 3000 кВт·ч в год платят рыночный тариф"}}
+visa: {extend_lead_days: 30, remind_days_before: 14, note: {en: "Visa-free days cannot be extended by a border run inside the 90 of 180; the only longer way is a residence permit applied for on e-ikamet before the last legal day. Russians: 60 days per stay. Overstay costs a double fee and can bring an entry ban of 3 months and more", ru: "Безвиз внутри 90 из 180 выездом не продлить; дольше только икамет, подать на e-ikamet до последнего законного дня. Россияне до 60 дней за въезд. Просрочка: двойной сбор и возможный запрет на въезд от 3 месяцев"}}

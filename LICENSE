@@ -1,0 +1,16 @@
+Hunt data (region packs)
+
+Text, data and art in this repository are licensed under the Creative Commons
+Attribution-ShareAlike 4.0 International licence (CC BY-SA 4.0):
+https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+Attribution: "Hunt data contributors, https://github.com/LevDomasnih/hunt-data".
+
+Exceptions, under their own licences:
+- District outlines (districts.geojson) and the city maps (art/island-*.webp and
+  art/island-*.json) are made from OpenStreetMap data: © OpenStreetMap
+  contributors, Open Database License (ODbL) 1.0, https://opendatacommons.org/licenses/odbl/1-0/
+- Population used to shape the city maps: Kontur Population, CC BY 4.0,
+  https://data.humdata.org/organization/kontur
+
+Region notes are general information with sources and dates, not legal advice.

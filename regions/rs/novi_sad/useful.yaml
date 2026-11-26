@@ -1,0 +1,8 @@
+# City "Полезное": shown on top of the country useful.yaml for searches in Novi Sad. Checked 2026-11-25 on the public t.me previews and sites.
+verified: 2026-11-25
+items:
+  - {id: tg-novisad-ru, name: "Novi Sad", url: "https://t.me/NoviSad_ru", kind: telegram, category: chats_rent, about: {ru: "главный чат: жильё, советы, специалисты", en: "the main chat: flats, advice, specialists"}, lang: ru, last_checked: "2026-11-25", activity: {members: 12492, at: "2026-11-25"}}
+  - {id: tg-novisad-events, name: "Novi Sad Events", url: "https://t.me/novisad_events", kind: telegram, category: news, about: {ru: "календарь событий", en: "events calendar"}, lang: multi, events: true, last_checked: "2026-11-25", activity: {members: 3281, at: "2026-11-25"}}
+  - {id: web-novisad-travel, name: "Novi Sad Travel", url: "https://novisad.travel/en/kalendar-dogadjaja/", kind: web, category: guides, icon: book-open, about: {ru: "афиша города от турорганизации", en: "city events by the tourist office"}, lang: multi, events: true, attribution: "Tourism Organisation of Novi Sad", last_checked: "2026-11-25"}
+  - {id: web-gspns, name: "GSP Novi Sad", url: "https://www.gspns.rs", kind: web, category: apps, icon: map, about: {ru: "автобусы города", en: "city buses"}, lang: sr, last_checked: "2026-11-25"}
+  - {id: web-021, name: "021.rs", url: "https://www.021.rs", kind: web, category: news, icon: book-open, about: {ru: "новости города по-сербски", en: "city news in Serbian"}, lang: sr, attribution: "021.rs", last_checked: "2026-11-25"}

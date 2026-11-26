@@ -1,0 +1,46 @@
+# Афиша (wave 7) for Indonesia without Bali: effect overrides and event sources that are not chats. Defaults: regions/_generic/events.yaml.
+# Links with attribution only: open a venue's own page one at a time, cite it, never bulk-copy a catalog.
+# Checked 2026-11-25: "site answered" = HTTP 200 the same day; ra.co, tiket.com, goethe.de and bookmyshow answer 403 to bots, so use
+# them as links people open. `recurring` only where a schedule was really seen. Strict YAML subset (crm/scripts/copy-art.mjs).
+effects:
+  car_free_day: none
+  jazz: bokeh
+  museum: none
+  gallery: none
+  theatre: grain
+  night_market: steam
+  lion_dance: confetti
+sources:
+  # Central and South Jakarta
+  - {id: car-free-day-sudirman, name: "Car Free Day, Sudirman and Thamrin", url: "https://en.wikipedia.org/wiki/Car-free_day", kind: place, city: jakarta, area: sudirman_thamrin, topics: [car_free_day, social_sport, food], recurring: "every Sunday morning on Sudirman and Thamrin; the northern half of Rasuna Said joined in 2026", name_ru: "День без машин на Судирмане", recurring_ru: "каждое воскресенье утром", lang: none, note: "schedule from Wikipedia (read 2026-11-25); hours and cancelled Sundays: check the city's own post (hours unverified, usually 06:00-10:00)"}
+  - {id: museum-macan, name: "Museum MACAN", url: "https://www.museummacan.org", kind: venue, city: jakarta, topics: [museum, culture, workshop], read: list, lang: multi, note: "site answered; open Tue-Sun 10:00-18:00, exhibitions 14.11.2026-04.04.2027 (Tromarama, Eko Nugroho, Iwan Effendi); West Jakarta, places.yaml trip-macan"}
+  - {id: salihara, name: "Salihara Arts Center", url: "https://salihara.org", kind: venue, city: jakarta, topics: [theatre, live_music, culture], read: list, lang: id, note: "site answered, calendar of performances and classes; Pasar Minggu, South Jakarta"}
+  - {id: taman-ismail-marzuki, name: "Taman Ismail Marzuki", url: "https://www.openstreetmap.org/search?query=Taman%20Ismail%20Marzuki%20Jakarta", kind: place, city: jakarta, area: menteng, topics: [theatre, cinema, culture], note: "(unverified programme) city arts centre; the old tamanismailmarzuki.com domain is parked, do not use it; find the programme on its own Instagram"}
+  - {id: gbk, name: "Gelora Bung Karno", url: "https://gbk.id", kind: venue, city: jakarta, area: sudirman_thamrin, topics: [festival, live_music, sport], read: list, note: "site answered; concerts and matches, read the ticket seller's own page for the date"}
+  - {id: dia-lo-gue, name: "dia.lo.gue Artspace", url: "https://dialogue-artspace.com", kind: venue, city: jakarta, area: kemang, topics: [gallery, culture], read: list, note: "site answered; gallery and cafe in Kemang"}
+  - {id: ifi-jakarta, name: "Institut français d'Indonésie", url: "https://www.ifi-id.com", kind: venue, city: jakarta, area: menteng, topics: [cinema, theatre, culture], read: list, note: "site answered; films and shows, Thamrin"}
+  - {id: jakarta-players, name: "Jakarta Players", url: "https://www.jakartaplayers.org", kind: web, city: jakarta, topics: [theatre], read: list, lang: en, note: "site answered; English-language community theatre, bimonthly play readings"}
+  - {id: jakarta-hash, name: "Jakarta Hash House Harriers", url: "https://jakartahash.com", kind: web, city: jakarta, topics: [social_sport, meetup], lang: en, note: "site answered; weekly runs per kennel, day and place unverified, open the kennel page"}
+  - {id: indonesian-heritage, name: "Indonesian Heritage Society", url: "https://heritagejkt.org", kind: web, city: jakarta, topics: [culture, museum], read: list, lang: en, note: "site answered; museum tours, evening lectures, explorers"}
+  - {id: ancol, name: "Ancol", url: "https://www.ancol.com", kind: venue, city: jakarta, topics: [festival, kids, live_music], read: list, note: "site answered; park events and concerts by the sea"}
+  - {id: taman-mini, name: "Taman Mini Indonesia Indah", url: "https://tamanmini.com/taman_jelajah_indonesia/", kind: venue, city: jakarta, topics: [culture, kids], read: list, note: "site answered; regional dances and fairs"}
+  # Suburbs, big halls
+  - {id: ice-bsd, name: "ICE BSD", url: "https://ice-indonesia.com", kind: venue, city: jakarta, area: bsd, topics: [festival, live_music], read: list, note: "site answered; concerts and fairs"}
+  - {id: jiexpo, name: "JIExpo Kemayoran", url: "https://www.jiexpo.com", kind: venue, city: jakarta, topics: [festival, live_music], read: list, note: "site answered; Jakarta Fair and festivals"}
+  # Festivals
+  - {id: dwp, name: "Djakarta Warehouse Project", url: "https://dwpfest.com", kind: web, city: jakarta, topics: [dj, festival], read: list, note: "site answered: 11-13 December 2026, Jakarta"}
+  - {id: java-jazz, name: "Jakarta International Java Jazz Festival", url: "https://www.javajazzfestival.com", kind: web, city: jakarta, topics: [jazz, festival], read: list, note: "site answered with the 2026 edition; 2027 dates unverified"}
+  - {id: jakarta-fair, name: "Jakarta Fair", url: "https://www.jakartafair.co.id", kind: web, city: jakarta, topics: [festival, food, kids], read: list, note: "site answered with the 2026 edition; June to July most years (unverified for 2027)"}
+  - {id: art-jakarta, name: "Art Jakarta", url: "https://artjakarta.com", kind: web, city: jakarta, topics: [gallery, culture], read: list, note: "site answered; 2027 dates unverified"}
+  # Ticket platforms
+  - {id: loket, name: "LOKET", url: "https://www.loket.com", kind: ticket, topics: [live_music, festival, workshop], read: list, note: "site answered; open event pages one by one"}
+  - {id: megatix-id, name: "Megatix Indonesia", url: "https://megatix.co.id", kind: ticket, topics: [club, festival], read: list, note: "site answered; open event pages one by one"}
+  - {id: goers, name: "GOERS", url: "https://goers.co", kind: ticket, topics: [museum, workshop, kids], read: list, note: "site answered; activities and museums"}
+  - {id: eventbrite-jakarta, name: "Eventbrite Jakarta", url: "https://www.eventbrite.com/d/indonesia--jakarta/events/", kind: ticket, topics: [meetup, workshop], read: list, note: "site answered; business events mixed in"}
+  - {id: ra-jakarta, name: "Resident Advisor · Jakarta", url: "https://ra.co/events/id/jakarta", kind: ticket, topics: [club, dj], read: list, note: "403 to bots on 2026-11-25: a link the humans open"}
+party:
+  quiet_after: "22:00"
+  hint_ru: "В башне тихо с 22:00, гостей записывают на посту и пускают по картам. Предупредите управляющую и соседей, большую компанию лучше собрать в ресторане или в зоне у бассейна по брони"
+  hint_en: "Towers go quiet at 22:00, guests sign in at security and need cards. Warn the management and neighbours, a big group is better in a restaurant or the pool area by booking"
+  notice_owner: true
+  notice_neighbours: true

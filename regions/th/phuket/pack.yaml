@@ -1,0 +1,98 @@
+id: phuket
+name: {en: Phuket, ru: Пхукет}
+center: [7.8804, 98.3923]  # Phuket Town
+travel: {mode: scooter_car, avg_kmh: 30, rush_factor: 1.3, note: "no usable public transport for daily life; scooter or car required (rent 3k-6k THB/month scooter). Hilly roads, heavy traffic at Chalong circle, Patong hill, Heroines monument. Thai driving licence needed legally."}
+utilities_provider: {electricity: PEA, water: "PWA or private/trucked"}
+
+districts:
+  rawai:
+    name: {en: Rawai, ru: Раваи}
+    aliases: [Rawai, Rawai Beach, Saiyuan, Soi Saiyuan, Sai Yuan, Wiset Road, Viset, ราไวย์]
+    center: [7.7790, 98.3250]
+    note: "largest Russian-speaking long-term community; houses and pool villas; schools, gyms, Muay Thai; beach is not for swimming"
+  nai_harn:
+    name: {en: Nai Harn, ru: Найхарн}
+    aliases: [Nai Harn, Naiharn, Nai Han, Nai Harn Lake, Promthep, ในหาน]
+    center: [7.7790, 98.3050]
+    note: "lake, best beach in the south; quiet, families; pricier than Rawai, few condos"
+  kata:
+    name: {en: Kata, ru: Ката}
+    aliases: [Kata, Kata Noi, Kata Beach, กะตะ]
+    center: [7.8200, 98.2990]
+    note: "touristy but family-friendly beach; condos; high-season prices spike"
+  karon:
+    name: {en: Karon, ru: Карон}
+    aliases: [Karon, Karon Beach, Karon View, กะรน]
+    center: [7.8450, 98.2950]
+    note: "big beach, many Russian-speaking tourists; condos and apartments; quiet in low season"
+  patong:
+    name: {en: Patong, ru: Патонг}
+    aliases: [Patong, Patong Beach, Bangla, Kalim, ป่าตอง]
+    center: [7.8960, 98.2960]
+    note: "nightlife hub, noisy; cheap rooms and condos; many hotels-turned-monthly"
+  kamala:
+    name: {en: Kamala, ru: Камала}
+    aliases: [Kamala, Kamala Beach, Kalim Bay, กมลา]
+    center: [7.9530, 98.2830]
+    note: "calmer west coast between Patong and Surin; condos and villas, Muslim village vibe"
+  surin:
+    name: {en: Surin / Cherng Talay, ru: Сурин}
+    aliases: [Surin, Surin Beach, Cherng Talay, Choeng Thale, Pansea, เชิงทะเล, สุรินทร์]
+    center: [7.9750, 98.2800]
+    note: "upscale; villas; close to Bang Tao"
+  bang_tao:
+    name: {en: "Bang Tao / Laguna", ru: "Бангтао / Лагуна"}
+    aliases: [Bang Tao, Bangtao, Laguna, Laguna Phuket, Boat Avenue, Porto de Phuket, Layan, Cherngtalay, บางเทา, ลากูน่า]
+    center: [7.9980, 98.2990]
+    note: "new condo boom 2022-2026, international schools (UWC, HeadStart nearby), Russian/European families; many units on PEA direct meters; construction noise common"
+  chalong:
+    name: {en: Chalong, ru: Чалонг}
+    aliases: [Chalong, Chalong Bay, Chalong Circle, Wat Chalong, ฉลอง]
+    center: [7.8460, 98.3380]
+    note: "practical, central-south; houses, cheaper than Rawai; Big C, hospitals nearby; marina (no swimming beach)"
+  phuket_town:
+    name: {en: Phuket Town, ru: Пхукет-таун}
+    aliases: [Phuket Town, Phuket City, Old Town, Mueang Phuket, Samkong, Wichit, Rassada, เมืองภูเก็ต]
+    center: [7.8804, 98.3923]
+    note: "Thai city life, cheapest, best hospitals and Central mall; 20-30 min to beaches"
+  kathu:
+    name: {en: Kathu, ru: Кату}
+    aliases: [Kathu, Loch Palm, Red Mountain, Kathu Waterfall, กะทู้]
+    center: [7.9100, 98.3330]
+    note: "between Patong and Town; golf, townhouses, value"
+  koh_kaew:
+    name: {en: "Koh Kaew / Boat Lagoon / Thalang", ru: "Ко Кео / Таланг"}
+    aliases: [Koh Kaew, Ko Kaeo, Boat Lagoon, Thalang, Pa Khlok, Bangkok Hospital area, เกาะแก้ว, ถลาง]
+    center: [7.9500, 98.3800]
+    note: "east side, near British International School; houses in moobaans; no beach"
+  north:
+    name: {en: "Nai Yang / Mai Khao (north)", ru: "Най Янг / Май Кхао"}
+    aliases: [Nai Yang, Mai Khao, Nai Thon, Sakhu, airport area, ไม้ขาว, ในยาง]
+    center: [8.0870, 98.3000]
+    note: "quiet, airport noise near runway; national park beaches; few services"
+
+price_ref:  # monthly, THB, long-term (6-12 months), 2025-2026
+  note: "Dot Property sample 2026-11-25 (start of high season, new condos and agents dominate): condos 1BR median 25k (n=90, middle half 18k-35k), 2BR median 62.5k (n=36), houses 3BR 49.5k (n=42), pool villas 3BR 120k (n=36). Yearly deals agreed in April-September sit lower, the ranges below are for those. By area in market.md"
+  studio: "8k-15k (Town, Chalong, older Patong); 12k-20k beach areas"
+  1br: "12k-25k most areas; 20k-35k new Bang Tao/Kata condos with pool"
+  2br: "25k-50k condo"
+  house_2_3br: "25k-50k (Chalong, Rawai, Town, Kathu); no pool"
+  pool_villa_2_3br: "45k-120k (Rawai/Nai Harn/Chalong), 80k-200k+ (Bang Tao/Surin/Layan)"
+  high_season_short_term_multiplier: "1.5-2x the long-term monthly rate for Nov-Apr stays of 1-3 months"
+  sources:
+    - https://phuketexpatguide.pages.dev/blog/phuket-rental-market-2026/
+    - https://www.phuket101.net/renting-long-term-in-phuket/
+    - https://www.superagent.co/en/blog/monthly-rental-costs-in-phuket-what-expats-pay-in-2026
+
+overrides:
+  typical_terms:
+    min_term: "Villas/houses: 6-12 months for good prices; high-season 1-3 month rentals priced as holiday rentals. Condos: 12 months or premium."
+    deposit: "1-2 months; villas sometimes 2-3 months plus utilities deposit."
+    agent_fee: "Usually owner pays; some Russian-speaking agents charge tenants 30-50% of one month on short rentals; clarify in writing."
+    utilities: "PEA; villas with owner meters often 6-8 THB/kWh; new condos often PEA direct. Pool villa electricity 4k-15k THB/month."
+seasons: {high: "Nov-Apr (peak Dec-Feb)", low: "May-Oct (SW monsoon, rough seas on west coast, red flags on beaches)", book_ahead: "for Dec-Feb, secure by Sep-Oct"}
+notes:
+  - "Telegram (ru) is a primary channel; many offers are from intermediaries and sublessors, check owner documents."
+  - "Check: road flooding in rain, mould in houses near hills, snakes/insects in gardens, generator for power cuts, water source (PWA vs well vs truck)."
+  - "Phuket Immigration (Phuket Town) handles TM30/90-day; historically strict on TM30 (unverified current practice)."
+verified: 2026-11

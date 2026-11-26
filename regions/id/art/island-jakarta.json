@@ -1,0 +1,51 @@
+{
+ "width": 817,
+ "height": 1200,
+ "west": 106.76415,
+ "north": -6.1531,
+ "px_per_lng": 6199.736,
+ "px_per_lat": 6236.625,
+ "pad": 90,
+ "areas": {
+  "blok_m": [
+   291,
+   698
+  ],
+  "cilandak": [
+   239,
+   968
+  ],
+  "kemang": [
+   420,
+   723
+  ],
+  "kuningan": [
+   525,
+   523
+  ],
+  "menteng": [
+   561,
+   348
+  ],
+  "pondok_indah": [
+   182,
+   701
+  ],
+  "senopati_scbd": [
+   381,
+   623
+  ],
+  "sudirman_thamrin": [
+   334,
+   439
+  ],
+  "tanjung_duren": [
+   262,
+   279
+  ],
+  "tebet_pancoran": [
+   605,
+   664
+  ]
+ }
+}

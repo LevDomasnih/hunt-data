@@ -1,0 +1,1355 @@
+# Indonesia without Bali, points of interest for location scoring (Hunt region pack): Jakarta and the BSD / Alam Sutera suburbs.
+#
+# Same schema as bali/places.yaml (see core/PACK_FORMAT.md). area = an id from districts.yaml, or `trip` (outside the living areas).
+# metro (MRT, LRT, commuter KRL), park, mall, sport and culture are local types: in Jakarta a station within walking distance
+# and a mall for groceries and cool air decide more than kilometres. Beaches in the city are for walks, not for swimming.
+# Coordinates come from OpenStreetMap objects (Overpass, 25.11.2026), the `osm` key names the object.
+# Data: (c) OpenStreetMap contributors, ODbL 1.0.
+version: 1
+types:
+  metro: {weight_default: 0.9, emoji: "🚇"}
+  park: {weight_default: 0.9, emoji: "🌳"}
+  mall: {weight_default: 0.7, emoji: "🛍"}
+  supermarket: {weight_default: 1.0, emoji: "🛒"}
+  market: {weight_default: 0.5, emoji: "🧺"}
+  coworking: {weight_default: 0.8, emoji: "💻"}
+  gym: {weight_default: 0.8, emoji: "🏋"}
+  sport: {weight_default: 0.6, emoji: "🎾"}
+  yoga: {weight_default: 0.6, emoji: "🧘"}
+  culture: {weight_default: 0.5, emoji: "🎭"}
+  hospital: {weight_default: 0.9, emoji: "🏥"}
+  coffee: {weight_default: 0.6, emoji: "☕"}
+  food: {weight_default: 0.6, emoji: "🍽"}
+  beach: {weight_default: 0.4, emoji: "🏖"}
+  daytrip: {emoji: "🗺", scored: false}
+places:
+  - id: mrt-bundaran-hi
+    name: "Bundaran HI (MRT)"
+    type: metro
+    tier: 1
+    area: menteng
+    lat: -6.19186
+    lon: 106.82301
+    note_ru: "Конечная MRT, рядом Grand Indonesia"
+    note_en: "MRT terminus next to Grand Indonesia"
+    osm: "node/6196107719"
+  - id: krl-cikini
+    name: "Cikini station (KRL)"
+    type: metro
+    tier: 2
+    area: menteng
+    lat: -6.19852
+    lon: 106.84124
+    note_ru: "Электричка в центр и Богор"
+    note_en: "Commuter line to the centre and Bogor"
+    osm: "node/4817686767"
+  - id: park-suropati
+    name: "Taman Suropati"
+    type: park
+    tier: 1
+    area: menteng
+    lat: -6.19928
+    lon: 106.83262
+    note_ru: "Тень, скрипки по выходным, прогулки"
+    note_en: "Shade, weekend violins, walks"
+    osm: "way/28193017"
+  - id: park-menteng
+    name: "Taman Menteng"
+    type: park
+    tier: 2
+    area: menteng
+    lat: -6.1963
+    lon: 106.82957
+    note_ru: "Площадки и оранжерея"
+    note_en: "Courts and a glasshouse"
+    osm: "way/28193134"
+  - id: mall-grand-indonesia
+    name: "Grand Indonesia"
+    type: mall
+    tier: 1
+    area: menteng
+    lat: -6.19576
+    lon: 106.82088
+    note_ru: "Главный ТЦ центра"
+    note_en: "The main mall of the centre"
+    osm: "way/974882100"
+  - id: market-surabaya
+    name: "Jalan Surabaya antique market"
+    type: market
+    tier: 2
+    area: menteng
+    lat: -6.19753
+    lon: 106.83932
+    note_ru: "Антиквариат и чемоданы, торгуйтесь"
+    note_en: "Antiques and suitcases, haggle"
+    osm: "way/484850437"
+  - id: sm-papaya-menteng
+    name: "Papaya Menteng"
+    type: supermarket
+    tier: 2
+    area: menteng
+    lat: -6.18575
+    lon: 106.82549
+    note_ru: "Японский супермаркет"
+    note_en: "Japanese supermarket"
+    osm: "way/483591551"
+  - id: art-tim
+    name: "Taman Ismail Marzuki"
+    type: culture
+    tier: 1
+    area: menteng
+    lat: -6.18919
+    lon: 106.83984
+    note_ru: "Театры, кино и библиотека"
+    note_en: "Theatres, cinema and a library"
+    osm: "way/28971307"
+  - id: yoga-colour
+    name: "Colour Yoga"
+    type: yoga
+    tier: 2
+    area: menteng
+    lat: -6.19653
+    lon: 106.82831
+    note_ru: "Йога-студия в Ментенге"
+    note_en: "Yoga studio in Menteng"
+    osm: "node/11580467946"
+  - id: hosp-rscm
+    name: "RSCM Cipto Mangunkusumo"
+    type: hospital
+    tier: 1
+    area: trip
+    lat: -6.19715
+    lon: 106.84713
+    note_ru: "Главная госбольница страны"
+    note_en: "The main national public hospital"
+    osm: "way/491244198"
+  - id: mrt-dukuh-atas
+    name: "Dukuh Atas BNI (MRT)"
+    type: metro
+    tier: 1
+    area: sudirman_thamrin
+    lat: -6.2008
+    lon: 106.82279
+    note_ru: "Пересадка: MRT, LRT, поезд в аэропорт"
+    note_en: "MRT, LRT and airport train hub"
+    osm: "node/6196107720"
+  - id: krl-bni-city
+    name: "BNI City (airport train)"
+    type: metro
+    tier: 2
+    area: sudirman_thamrin
+    lat: -6.20159
+    lon: 106.81972
+    note_ru: "Поезд в аэропорт"
+    note_en: "Train to the airport"
+    osm: "node/4908440160"
+  - id: park-gbk
+    name: "Hutan Kota GBK"
+    type: park
+    tier: 1
+    area: sudirman_thamrin
+    lat: -6.22226
+    lon: 106.8071
+    note_ru: "Городской лес и газон с видом на башни"
+    note_en: "City forest with a skyline view"
+    osm: "way/28191844"
+  - id: sport-gbk
+    name: "Gelora Bung Karno"
+    type: sport
+    tier: 1
+    area: sudirman_thamrin
+    lat: -6.21858
+    lon: 106.80261
+    note_ru: "Бег по кругу, бассейн, корты"
+    note_en: "Running loop, pool, courts"
+    osm: "way/682984153"
+  - id: market-benhil
+    name: "Pasar Benhil"
+    type: market
+    tier: 2
+    area: sudirman_thamrin
+    lat: -6.21541
+    lon: 106.81497
+    note_ru: "Рынок и еда у станции"
+    note_en: "Market and food by the station"
+    osm: "way/484874671"
+  - id: mall-senayan-city
+    name: "Senayan City"
+    type: mall
+    tier: 1
+    area: sudirman_thamrin
+    lat: -6.22732
+    lon: 106.79711
+    note_ru: "ТЦ, кино, фудхолл"
+    note_en: "Mall, cinema, food hall"
+    osm: "way/48036723"
+  - id: mall-plaza-senayan
+    name: "Plaza Senayan"
+    type: mall
+    tier: 2
+    area: sudirman_thamrin
+    lat: -6.22557
+    lon: 106.7996
+    note_ru: "ТЦ с японскими магазинами"
+    note_en: "Mall with Japanese shops"
+    osm: "way/119772912"
+  - id: sm-lotte-ratu
+    name: "Lotte Mart Sudirman"
+    type: supermarket
+    tier: 2
+    area: sudirman_thamrin
+    lat: -6.22683
+    lon: 106.80136
+    note_ru: "Гипермаркет"
+    note_en: "Hypermarket"
+    osm: "node/1345742929"
+  - id: gym-fitnessfirst-senayan
+    name: "Fitness First Platinum"
+    type: gym
+    tier: 2
+    area: sudirman_thamrin
+    lat: -6.227
+    lon: 106.79692
+    note_ru: "Большой зал у Senayan City"
+    note_en: "Big gym by Senayan City"
+    osm: "node/6071138186"
+  - id: padel-agora
+    name: "Agora Padel"
+    type: sport
+    tier: 2
+    area: sudirman_thamrin
+    lat: -6.19863
+    lon: 106.82111
+    note_ru: "Падел в центре"
+    note_en: "Padel in the centre"
+    osm: "node/12998688721"
+  - id: cowork-flow
+    name: "Flow Coworking"
+    type: coworking
+    tier: 2
+    area: sudirman_thamrin
+    lat: -6.20929
+    lon: 106.82104
+    note_ru: "Коворкинг в деловом центре"
+    note_en: "Coworking in the business centre"
+    osm: "node/12098063111"
+  - id: coffee-tanamera-thamrin
+    name: "Tanamera Coffee"
+    type: coffee
+    tier: 1
+    area: sudirman_thamrin
+    lat: -6.19557
+    lon: 106.81681
+    note_ru: "Индонезийский спешелти"
+    note_en: "Indonesian specialty coffee"
+    osm: "node/4001897804"
+  - id: mrt-setiabudi
+    name: "Setiabudi Astra (MRT)"
+    type: metro
+    tier: 2
+    area: kuningan
+    lat: -6.20906
+    lon: 106.82169
+    note_ru: "MRT на Судирмане"
+    note_en: "MRT on Sudirman"
+    osm: "node/6196107721"
+  - id: lrt-rasuna
+    name: "Rasuna Said (LRT)"
+    type: metro
+    tier: 2
+    area: kuningan
+    lat: -6.22161
+    lon: 106.83224
+    note_ru: "LRT вдоль Расуна Саид"
+    note_en: "LRT along Rasuna Said"
+    osm: "node/6720467136"
+  - id: mall-lotte-avenue
+    name: "Lotte Mall Jakarta"
+    type: mall
+    tier: 1
+    area: kuningan
+    lat: -6.22434
+    lon: 106.8234
+    note_ru: "ТЦ и арт-аллея на Сатрио"
+    note_en: "Mall and art alley on Satrio"
+    osm: "way/512873522"
+  - id: sm-ranch-kuningan
+    name: "Ranch Market Kuningan"
+    type: supermarket
+    tier: 2
+    area: kuningan
+    lat: -6.22422
+    lon: 106.82294
+    note_ru: "Импорт и свежее"
+    note_en: "Imports and fresh food"
+    osm: "node/4683365743"
+  - id: gym-kyzn
+    name: "KYZN Kuningan"
+    type: gym
+    tier: 1
+    area: kuningan
+    lat: -6.22111
+    lon: 106.81814
+    note_ru: "Большой клуб с детской зоной"
+    note_en: "Big club with a kids area"
+    osm: "way/755301233"
+  - id: cowork-dplusa
+    name: "d+a coworking"
+    type: coworking
+    tier: 2
+    area: kuningan
+    lat: -6.22677
+    lon: 106.81935
+    note_ru: "Тихий коворкинг в Кунингане"
+    note_en: "Calm coworking in Kuningan"
+    osm: "node/11259005450"
+  - id: padel-satrio
+    name: "Padel Pro Satrio"
+    type: sport
+    tier: 2
+    area: kuningan
+    lat: -6.21999
+    lon: 106.81855
+    note_ru: "Корты с 6 утра до полуночи"
+    note_en: "Courts from 6 am to midnight"
+    osm: "way/484647437"
+  - id: market-rumput
+    name: "Pasar Rumput"
+    type: market
+    tier: 3
+    area: kuningan
+    lat: -6.20785
+    lon: 106.83949
+    note_ru: "Рынок и велосипеды"
+    note_en: "Market and bicycles"
+    osm: "way/488371648"
+  - id: hosp-medistra
+    name: "RS Medistra"
+    type: hospital
+    tier: 1
+    area: kuningan
+    lat: -6.23986
+    lon: 106.83367
+    note_ru: "Частная больница на Гатот Суброто"
+    note_en: "Private hospital on Gatot Subroto"
+    osm: "relation/17478768"
+  - id: hosp-mmc
+    name: "RS MMC"
+    type: hospital
+    tier: 1
+    area: kuningan
+    lat: -6.21992
+    lon: 106.83241
+    note_ru: "Частная больница в Кунингане"
+    note_en: "Private hospital in Kuningan"
+    osm: "way/121129268"
+  - id: mrt-istora
+    name: "Istora Mandiri (MRT)"
+    type: metro
+    tier: 1
+    area: senopati_scbd
+    lat: -6.22239
+    lon: 106.80862
+    note_ru: "MRT у SCBD"
+    note_en: "MRT by SCBD"
+    osm: "node/6196107723"
+  - id: mall-pacific-place
+    name: "Pacific Place"
+    type: mall
+    tier: 1
+    area: senopati_scbd
+    lat: -6.22478
+    lon: 106.80985
+    note_ru: "Главный ТЦ SCBD"
+    note_en: "The SCBD mall"
+    osm: "way/125583159"
+  - id: mall-ashta
+    name: "ASHTA District 8"
+    type: mall
+    tier: 1
+    area: senopati_scbd
+    lat: -6.22906
+    lon: 106.80685
+    note_ru: "Рестораны и терраса"
+    note_en: "Restaurants and a terrace"
+    osm: "node/9755222519"
+  - id: sm-grand-lucky
+    name: "Grand Lucky SCBD"
+    type: supermarket
+    tier: 1
+    area: senopati_scbd
+    lat: -6.22685
+    lon: 106.80579
+    note_ru: "Лучший импорт в городе"
+    note_en: "The best imports in town"
+    osm: "way/122159954"
+  - id: market-santa
+    name: "Pasar Santa"
+    type: market
+    tier: 1
+    area: senopati_scbd
+    lat: -6.23991
+    lon: 106.81211
+    note_ru: "Кофе, винил и еда на третьем этаже"
+    note_en: "Coffee, vinyl and food upstairs"
+    osm: "way/157347071"
+  - id: park-scbd
+    name: "SCBD Park"
+    type: park
+    tier: 2
+    area: senopati_scbd
+    lat: -6.2277
+    lon: 106.80977
+    note_ru: "Газон среди башен"
+    note_en: "Lawn among the towers"
+    osm: "way/528667327"
+  - id: coffee-anomali-senopati
+    name: "Anomali Coffee Senopati"
+    type: coffee
+    tier: 1
+    area: senopati_scbd
+    lat: -6.23054
+    lon: 106.80805
+    note_ru: "Кофейня и обжарка"
+    note_en: "Coffee shop and roastery"
+    osm: "way/124080192"
+  - id: mrt-blok-m
+    name: "Blok M BCA (MRT)"
+    type: metro
+    tier: 1
+    area: blok_m
+    lat: -6.24446
+    lon: 106.79813
+    note_ru: "MRT и большой автобусный узел"
+    note_en: "MRT and a big bus hub"
+    osm: "node/6196107726"
+  - id: mrt-blok-a
+    name: "Blok A (MRT)"
+    type: metro
+    tier: 2
+    area: blok_m
+    lat: -6.25578
+    lon: 106.79714
+    note_ru: "MRT у рынка Blok A"
+    note_en: "MRT by the Blok A market"
+    osm: "node/6196107727"
+  - id: park-literasi
+    name: "Taman Literasi"
+    type: park
+    tier: 1
+    area: blok_m
+    lat: -6.2435
+    lon: 106.79887
+    note_ru: "Парк с библиотекой и кафе"
+    note_en: "Park with a library and cafes"
+    osm: "node/10277068519"
+  - id: spot-mbloc
+    name: "M Bloc Space"
+    type: culture
+    tier: 1
+    area: blok_m
+    lat: -6.2414
+    lon: 106.79859
+    note_ru: "Бывшая типография: концерты, еда"
+    note_en: "Former mint: gigs and food"
+    osm: "relation/17218718"
+  - id: market-mayestik
+    name: "Pasar Mayestik"
+    type: market
+    tier: 1
+    area: blok_m
+    lat: -6.24087
+    lon: 106.79094
+    note_ru: "Ткани, специи, портные"
+    note_en: "Fabrics, spices, tailors"
+    osm: "way/498519045"
+  - id: sm-ranch-blokm
+    name: "Ranch Market"
+    type: supermarket
+    tier: 2
+    area: blok_m
+    lat: -6.24643
+    lon: 106.79436
+    note_ru: "Супермаркет у Дхармавангсы"
+    note_en: "Supermarket near Dharmawangsa"
+    osm: "node/5050808366"
+  - id: mall-dharmawangsa
+    name: "Dharmawangsa Square"
+    type: mall
+    tier: 3
+    area: blok_m
+    lat: -6.25327
+    lon: 106.80161
+    note_ru: "Тихий ТЦ и книжный"
+    note_en: "Quiet mall with a bookshop"
+    osm: "way/391402193"
+  - id: park-bendera-pusaka
+    name: "Taman Bendera Pusaka"
+    type: park
+    tier: 2
+    area: blok_m
+    lat: -6.24061
+    lon: 106.79232
+    note_ru: "Беговой круг у Barito"
+    note_en: "Running loop near Barito"
+    osm: "way/28275316"
+  - id: hosp-rspp
+    name: "RS Pusat Pertamina"
+    type: hospital
+    tier: 1
+    area: blok_m
+    lat: -6.2405
+    lon: 106.79364
+    note_ru: "Большая больница у Blok M"
+    note_en: "Big hospital by Blok M"
+    osm: "way/933179109"
+  - id: mall-lippo-kemang
+    name: "Lippo Mall Kemang"
+    type: mall
+    tier: 1
+    area: kemang
+    lat: -6.26126
+    lon: 106.81273
+    note_ru: "ТЦ Kemang Village, кино, музыка"
+    note_en: "Kemang Village mall, cinema, music"
+    osm: "way/1219363049"
+  - id: sm-ranch-kemang
+    name: "Ranch Market Kemang"
+    type: supermarket
+    tier: 1
+    area: kemang
+    lat: -6.26399
+    lon: 106.81567
+    note_ru: "Продукты и импорт"
+    note_en: "Groceries and imports"
+    osm: "way/482367903"
+  - id: coffee-anomali-kemang
+    name: "Anomali Coffee Kemang"
+    type: coffee
+    tier: 2
+    area: kemang
+    lat: -6.26523
+    lon: 106.82049
+    note_ru: "Кофейня с террасой"
+    note_en: "Coffee with a terrace"
+    osm: "node/2695698338"
+  - id: market-bangka
+    name: "Pasar Bangka"
+    type: market
+    tier: 3
+    area: kemang
+    lat: -6.24575
+    lon: 106.81532
+    note_ru: "Местный рынок у Кеманга"
+    note_en: "Local market near Kemang"
+    osm: "way/489537666"
+  - id: museum-tengah-kebun
+    name: "Museum di Tengah Kebun"
+    type: culture
+    tier: 2
+    area: kemang
+    lat: -6.26765
+    lon: 106.82468
+    note_ru: "Дом-музей в саду, по записи"
+    note_en: "House museum in a garden, book ahead"
+    osm: "way/482179964"
+  - id: mrt-cipete
+    name: "Cipete Raya (MRT)"
+    type: metro
+    tier: 1
+    area: cilandak
+    lat: -6.27836
+    lon: 106.79732
+    note_ru: "MRT и кофейни Чипете"
+    note_en: "MRT and Cipete cafes"
+    osm: "node/6196107729"
+  - id: mrt-fatmawati
+    name: "Fatmawati (MRT)"
+    type: metro
+    tier: 1
+    area: cilandak
+    lat: -6.29245
+    lon: 106.79246
+    note_ru: "MRT у TB Simatupang"
+    note_en: "MRT by TB Simatupang"
+    osm: "node/6577753462"
+  - id: mrt-lebak-bulus
+    name: "Lebak Bulus (MRT)"
+    type: metro
+    tier: 1
+    area: cilandak
+    lat: -6.28927
+    lon: 106.77494
+    note_ru: "Южная конечная MRT"
+    note_en: "South MRT terminus"
+    osm: "node/6577753463"
+  - id: mall-citos
+    name: "Cilandak Town Square"
+    type: mall
+    tier: 1
+    area: cilandak
+    lat: -6.29146
+    lon: 106.79992
+    note_ru: "Кафе, кино, вечера"
+    note_en: "Cafes, cinema, evenings"
+    osm: "way/121261411"
+  - id: market-cipete
+    name: "Pasar Cipete"
+    type: market
+    tier: 2
+    area: cilandak
+    lat: -6.2787
+    lon: 106.80813
+    note_ru: "Овощи, рыба, завтраки"
+    note_en: "Vegetables, fish, breakfasts"
+    osm: "way/500869962"
+  - id: sm-lotte-fatmawati
+    name: "Lotte Mart Fatmawati"
+    type: supermarket
+    tier: 2
+    area: cilandak
+    lat: -6.27668
+    lon: 106.79686
+    note_ru: "Гипермаркет"
+    note_en: "Hypermarket"
+    osm: "way/157354562"
+  - id: park-sangga-buana
+    name: "Hutan Kota Sangga Buana"
+    type: park
+    tier: 2
+    area: cilandak
+    lat: -6.31361
+    lon: 106.77755
+    note_ru: "Лес у реки Песанграхан"
+    note_en: "Forest by the Pesanggrahan river"
+    osm: "way/157363151"
+  - id: cowork-gowork-fatmawati
+    name: "GoWork Fatmawati"
+    type: coworking
+    tier: 1
+    area: cilandak
+    lat: -6.27161
+    lon: 106.79728
+    note_ru: "Сетевой коворкинг"
+    note_en: "Chain coworking"
+    osm: "node/9747684787"
+  - id: hosp-fatmawati
+    name: "RSUP Fatmawati"
+    type: hospital
+    tier: 1
+    area: cilandak
+    lat: -6.29525
+    lon: 106.79627
+    note_ru: "Большая госбольница юга"
+    note_en: "Big public hospital of the south"
+    osm: "way/513565284"
+  - id: mall-pim
+    name: "Pondok Indah Mall"
+    type: mall
+    tier: 1
+    area: pondok_indah
+    lat: -6.26579
+    lon: 106.78278
+    note_ru: "Три корпуса, всё для семьи"
+    note_en: "Three wings, everything for a family"
+    osm: "way/83489722"
+  - id: mall-gandaria
+    name: "Gandaria City"
+    type: mall
+    tier: 1
+    area: pondok_indah
+    lat: -6.24422
+    lon: 106.78348
+    note_ru: "ТЦ с катком и концертным залом"
+    note_en: "Mall with a rink and a concert hall"
+    osm: "way/119540859"
+  - id: sm-99ranch-ph
+    name: "99 Ranch Market"
+    type: supermarket
+    tier: 1
+    area: pondok_indah
+    lat: -6.26261
+    lon: 106.78414
+    note_ru: "Азиатский супермаркет"
+    note_en: "Asian supermarket"
+    osm: "way/170993537"
+  - id: market-pondok-indah
+    name: "Pasar Pondok Indah"
+    type: market
+    tier: 2
+    area: pondok_indah
+    lat: -6.26188
+    lon: 106.77613
+    note_ru: "Чистый рынок района"
+    note_en: "Tidy local market"
+    osm: "way/521454898"
+  - id: water-pondok-indah
+    name: "Pondok Indah Waterpark"
+    type: sport
+    tier: 2
+    area: pondok_indah
+    lat: -6.26709
+    lon: 106.78486
+    note_ru: "Бассейны для жары"
+    note_en: "Pools for hot days"
+    osm: "way/83489986"
+  - id: krl-kebayoran
+    name: "Kebayoran (KRL)"
+    type: metro
+    tier: 2
+    area: pondok_indah
+    lat: -6.23723
+    lon: 106.78253
+    note_ru: "Электричка в центр и Серпонг"
+    note_en: "Commuter line to centre and Serpong"
+    osm: "node/5070781613"
+  - id: hosp-rspi
+    name: "RS Pondok Indah"
+    type: hospital
+    tier: 1
+    area: pondok_indah
+    lat: -6.28373
+    lon: 106.78166
+    note_ru: "Частная, говорят по-английски"
+    note_en: "Private, English spoken"
+    osm: "way/913499828"
+  - id: park-tebet
+    name: "Tebet Eco Park"
+    type: park
+    tier: 1
+    area: tebet_pancoran
+    lat: -6.23717
+    lon: 106.85286
+    note_ru: "Лучший парк юга, мост и бег"
+    note_en: "The best park of the south"
+    osm: "way/28259160"
+  - id: mall-kokas
+    name: "Kota Kasablanka"
+    type: mall
+    tier: 1
+    area: tebet_pancoran
+    lat: -6.22324
+    lon: 106.84269
+    note_ru: "Огромный ТЦ, концерты"
+    note_en: "Huge mall, concerts"
+    osm: "way/176433009"
+  - id: krl-tebet
+    name: "Tebet station (KRL)"
+    type: metro
+    tier: 1
+    area: tebet_pancoran
+    lat: -6.2264
+    lon: 106.85844
+    note_ru: "Электричка каждые несколько минут"
+    note_en: "Commuter trains every few minutes"
+    osm: "node/3056674105"
+  - id: krl-manggarai
+    name: "Manggarai (KRL, LRT)"
+    type: metro
+    tier: 1
+    area: tebet_pancoran
+    lat: -6.21017
+    lon: 106.84994
+    note_ru: "Главная пересадка электричек"
+    note_en: "The main commuter rail hub"
+    osm: "node/4815286700"
+  - id: lrt-cikoko
+    name: "Cikoko (LRT)"
+    type: metro
+    tier: 2
+    area: tebet_pancoran
+    lat: -6.24347
+    lon: 106.85707
+    note_ru: "LRT, рядом KRL Cawang"
+    note_en: "LRT next to Cawang KRL"
+    osm: "node/6720467131"
+  - id: krl-kalibata
+    name: "Duren Kalibata (KRL)"
+    type: metro
+    tier: 2
+    area: tebet_pancoran
+    lat: -6.2552
+    lon: 106.85517
+    note_ru: "У Kalibata City"
+    note_en: "By Kalibata City"
+    osm: "node/318840303"
+  - id: market-tebet
+    name: "Pasar Tebet Timur"
+    type: market
+    tier: 2
+    area: tebet_pancoran
+    lat: -6.23478
+    lon: 106.85662
+    note_ru: "Рынок и уличная еда"
+    note_en: "Market and street food"
+    osm: "way/157362094"
+  - id: sm-superindo-tebet
+    name: "Super Indo Tebet"
+    type: supermarket
+    tier: 2
+    area: tebet_pancoran
+    lat: -6.26083
+    lon: 106.82943
+    note_ru: "Обычный супермаркет"
+    note_en: "Everyday supermarket"
+    osm: "way/487668293"
+  - id: padel-tebet
+    name: "Dome Padel Tebet"
+    type: sport
+    tier: 2
+    area: tebet_pancoran
+    lat: -6.24024
+    lon: 106.84786
+    note_ru: "Крытые корты"
+    note_en: "Covered courts"
+    osm: "node/14357813902"
+  - id: cowork-sudut
+    name: "Sudut Kerja"
+    type: coworking
+    tier: 3
+    area: tebet_pancoran
+    lat: -6.22865
+    lon: 106.85441
+    note_ru: "Небольшой коворкинг"
+    note_en: "Small coworking"
+    osm: "node/14007926566"
+  - id: mall-central-park
+    name: "Central Park Mall"
+    type: mall
+    tier: 1
+    area: tanjung_duren
+    lat: -6.17736
+    lon: 106.79054
+    note_ru: "ТЦ и парк Tribeca"
+    note_en: "Mall and Tribeca Park"
+    osm: "way/277664694"
+  - id: park-tribeca
+    name: "Tribeca Park"
+    type: park
+    tier: 1
+    area: tanjung_duren
+    lat: -6.17726
+    lon: 106.79039
+    note_ru: "Сад у пруда, вечером свет"
+    note_en: "Garden by a pond, lights at dusk"
+    osm: "way/277749225"
+  - id: market-grogol
+    name: "Pasar Grogol"
+    type: market
+    tier: 3
+    area: tanjung_duren
+    lat: -6.16274
+    lon: 106.79725
+    note_ru: "Местный рынок"
+    note_en: "Local market"
+    osm: "way/515492395"
+  - id: sm-superindo-td
+    name: "Super Indo"
+    type: supermarket
+    tier: 2
+    area: tanjung_duren
+    lat: -6.16541
+    lon: 106.78207
+    note_ru: "Обычный супермаркет"
+    note_en: "Everyday supermarket"
+    osm: "node/412686079"
+  - id: gym-celebrity-cp
+    name: "Celebrity Fitness"
+    type: gym
+    tier: 2
+    area: tanjung_duren
+    lat: -6.17642
+    lon: 106.79127
+    note_ru: "Зал в Central Park"
+    note_en: "Gym at Central Park"
+    osm: "node/5896082685"
+  - id: ikea-jgc-td
+    name: "IKEA (Taman Anggrek)"
+    type: mall
+    tier: 3
+    area: tanjung_duren
+    lat: -6.17752
+    lon: 106.79283
+    note_ru: "Маленькая IKEA в ТЦ"
+    note_en: "Small IKEA in the mall"
+    osm: "node/9938494552"
+  - id: hosp-royal-taruma
+    name: "RS Royal Taruma"
+    type: hospital
+    tier: 2
+    area: tanjung_duren
+    lat: -6.16666
+    lon: 106.78542
+    note_ru: "Больница у Grogol"
+    note_en: "Hospital in Grogol"
+    osm: "way/517115182"
+  - id: mall-mkg
+    name: "Summarecon Mall Kelapa Gading"
+    type: mall
+    tier: 1
+    area: kelapa_gading
+    lat: -6.15748
+    lon: 106.90873
+    note_ru: "Центр района, еда до ночи"
+    note_en: "Heart of the area, food till late"
+    osm: "way/391510441"
+  - id: mall-moi
+    name: "Mall of Indonesia"
+    type: mall
+    tier: 1
+    area: kelapa_gading
+    lat: -6.15094
+    lon: 106.89205
+    note_ru: "Большой ТЦ, каток"
+    note_en: "Big mall, ice rink"
+    osm: "way/121919489"
+  - id: lrt-boulevard
+    name: "Boulevard Utara (LRT)"
+    type: metro
+    tier: 1
+    area: kelapa_gading
+    lat: -6.15941
+    lon: 106.90602
+    note_ru: "LRT до Манггарай с сентября 2026"
+    note_en: "LRT to Manggarai since Sept 2026"
+    osm: "node/5984702926"
+  - id: market-mandiri
+    name: "Pasar Mandiri"
+    type: market
+    tier: 1
+    area: kelapa_gading
+    lat: -6.17124
+    lon: 106.90224
+    note_ru: "Рынок с морепродуктами"
+    note_en: "Market with seafood"
+    osm: "way/522338709"
+  - id: sm-farmers-kg
+    name: "Farmers Market Kelapa Gading"
+    type: supermarket
+    tier: 2
+    area: kelapa_gading
+    lat: -6.15868
+    lon: 106.90729
+    note_ru: "Супермаркет в ТЦ"
+    note_en: "Supermarket in the mall"
+    osm: "node/13973983502"
+  - id: gym-paradigm
+    name: "Paradigm Fitness"
+    type: gym
+    tier: 3
+    area: kelapa_gading
+    lat: -6.15972
+    lon: 106.90622
+    note_ru: "Зал района"
+    note_en: "Local gym"
+    osm: "node/13973983601"
+  - id: padel-costa
+    name: "Costa Padel"
+    type: sport
+    tier: 2
+    area: kelapa_gading
+    lat: -6.17719
+    lon: 106.91274
+    note_ru: "Падел и кафе"
+    note_en: "Padel and a cafe"
+    osm: "node/14357813901"
+  - id: hosp-mitra-kg
+    name: "Mitra Keluarga Kelapa Gading"
+    type: hospital
+    tier: 1
+    area: kelapa_gading
+    lat: -6.15188
+    lon: 106.89715
+    note_ru: "Больница с приёмным покоем"
+    note_en: "Hospital with an ER"
+    osm: "way/1151600428"
+  - id: mall-pik-avenue
+    name: "PIK Avenue"
+    type: mall
+    tier: 1
+    area: pik
+    lat: -6.10913
+    lon: 106.74048
+    note_ru: "Главный ТЦ PIK"
+    note_en: "The main PIK mall"
+    osm: "way/524571822"
+  - id: park-angke
+    name: "Angke Kapuk mangrove park"
+    type: park
+    tier: 1
+    area: pik
+    lat: -6.10339
+    lon: 106.73273
+    note_ru: "Мангры, мостки и птицы"
+    note_en: "Mangroves, boardwalks and birds"
+    osm: "way/544073852"
+  - id: market-pik
+    name: "Pasar PIK"
+    type: market
+    tier: 2
+    area: pik
+    lat: -6.12836
+    lon: 106.75388
+    note_ru: "Чистый рынок, китайская еда"
+    note_en: "Tidy market, Chinese food"
+    osm: "way/524830105"
+  - id: sm-allfresh-pik
+    name: "All Fresh PIK"
+    type: supermarket
+    tier: 2
+    area: pik
+    lat: -6.11668
+    lon: 106.75638
+    note_ru: "Фрукты и продукты"
+    note_en: "Fruit and groceries"
+    osm: "node/4253817260"
+  - id: gym-pik-fit
+    name: "PIK Fit"
+    type: gym
+    tier: 3
+    area: pik
+    lat: -6.10787
+    lon: 106.75042
+    note_ru: "Зал района"
+    note_en: "Local gym"
+    osm: "node/5174025555"
+  - id: food-pantjoran
+    name: "Pantjoran PIK"
+    type: food
+    tier: 1
+    area: pik
+    lat: -6.09032
+    lon: 106.74441
+    note_ru: "Чайна-таун с едой и пагодой"
+    note_en: "Chinatown food street"
+    osm: "way/880497133"
+  - id: beach-aloha
+    name: "Aloha PIK 2"
+    type: beach
+    tier: 2
+    area: pik
+    lat: -6.07163
+    lon: 106.71504
+    note_ru: "Песок и закат, купаться нельзя"
+    note_en: "Sand and sunset, not for swimming"
+    osm: "way/1245001509"
+  - id: hosp-pik
+    name: "PIK Hospital"
+    type: hospital
+    tier: 1
+    area: pik
+    lat: -6.11185
+    lon: 106.75309
+    note_ru: "Больница с приёмным покоем"
+    note_en: "Hospital with an ER"
+    osm: "way/933304329"
+  - id: mall-aeon-bsd
+    name: "AEON Mall BSD City"
+    type: mall
+    tier: 1
+    area: bsd
+    lat: -6.3044
+    lon: 106.6435
+    note_ru: "Японский ТЦ и фудкорт"
+    note_en: "Japanese mall and food court"
+    osm: "way/562554943"
+  - id: mall-breeze
+    name: "The Breeze BSD"
+    type: mall
+    tier: 1
+    area: bsd
+    lat: -6.30135
+    lon: 106.65345
+    note_ru: "Открытые кафе у озера"
+    note_en: "Open-air cafes by a lake"
+    osm: "way/398041329"
+  - id: krl-rawa-buntu
+    name: "Rawa Buntu (KRL)"
+    type: metro
+    tier: 1
+    area: bsd
+    lat: -6.31488
+    lon: 106.67615
+    note_ru: "Электричка до Танах Абанг"
+    note_en: "Commuter line to Tanah Abang"
+    osm: "node/5459945761"
+  - id: krl-cisauk
+    name: "Cisauk (KRL)"
+    type: metro
+    tier: 2
+    area: bsd
+    lat: -6.32444
+    lon: 106.64163
+    note_ru: "Станция с рынком Intermoda"
+    note_en: "Station with Intermoda market"
+    osm: "node/7249140957"
+  - id: market-bsd-modern
+    name: "Pasar Modern BSD"
+    type: market
+    tier: 1
+    area: bsd
+    lat: -6.30445
+    lon: 106.6848
+    note_ru: "Рынок утром, еда вечером"
+    note_en: "Market by day, food at night"
+    osm: "way/160290310"
+  - id: sm-grandlucky-bsd
+    name: "GrandLucky BSD"
+    type: supermarket
+    tier: 1
+    area: bsd
+    lat: -6.28575
+    lon: 106.62356
+    note_ru: "Большой выбор импорта"
+    note_en: "Big choice of imports"
+    osm: "way/1176268517"
+  - id: park-kota-1
+    name: "Taman Kota 1 BSD"
+    type: park
+    tier: 1
+    area: bsd
+    lat: -6.28828
+    lon: 106.67606
+    note_ru: "Деревья и беговые дорожки"
+    note_en: "Trees and running paths"
+    osm: "way/369457388"
+  - id: gym-golds-bsd
+    name: "Gold's Gym BSD"
+    type: gym
+    tier: 2
+    area: bsd
+    lat: -6.3012
+    lon: 106.65489
+    note_ru: "Зал в Teraskota"
+    note_en: "Gym at Teraskota"
+    osm: "node/9132831411"
+  - id: water-ocean-park
+    name: "Ocean Park BSD"
+    type: sport
+    tier: 3
+    area: bsd
+    lat: -6.29206
+    lon: 106.66955
+    note_ru: "Аквапарк"
+    note_en: "Water park"
+    osm: "way/363002281"
+  - id: padel-haus
+    name: "Padel Haus BSD"
+    type: sport
+    tier: 2
+    area: bsd
+    lat: -6.29024
+    lon: 106.63718
+    note_ru: "Падел у озера"
+    note_en: "Padel by the lake"
+    osm: "way/1426554166"
+  - id: ice-bsd
+    name: "ICE BSD"
+    type: culture
+    tier: 2
+    area: bsd
+    lat: -6.30068
+    lon: 106.63692
+    note_ru: "Концерты и выставки"
+    note_en: "Concerts and expos"
+    osm: "way/398041323"
+  - id: cowork-two-spaces
+    name: "Two Spaces"
+    type: coworking
+    tier: 2
+    area: bsd
+    lat: -6.30028
+    lon: 106.68732
+    note_ru: "Коворкинг в BSD"
+    note_en: "Coworking in BSD"
+    osm: "node/7757051657"
+  - id: hosp-eka
+    name: "Eka Hospital BSD"
+    type: hospital
+    tier: 1
+    area: bsd
+    lat: -6.29805
+    lon: 106.66969
+    note_ru: "Сильная частная больница"
+    note_en: "Strong private hospital"
+    osm: "way/46546065"
+  - id: mall-alam-sutera
+    name: "Mall @ Alam Sutera"
+    type: mall
+    tier: 1
+    area: alam_sutera
+    lat: -6.22201
+    lon: 106.65328
+    note_ru: "ТЦ и выезд на шоссе"
+    note_en: "Mall by the toll road"
+    osm: "way/231180253"
+  - id: mall-sms
+    name: "Summarecon Mall Serpong"
+    type: mall
+    tier: 1
+    area: alam_sutera
+    lat: -6.24064
+    lon: 106.62836
+    note_ru: "Центр Гадинг Серпонга"
+    note_en: "Heart of Gading Serpong"
+    osm: "way/158551420"
+  - id: park-scientia
+    name: "Scientia Square Park"
+    type: park
+    tier: 1
+    area: alam_sutera
+    lat: -6.25761
+    lon: 106.61537
+    note_ru: "Газоны, скейт и маркеты"
+    note_en: "Lawns, skating and fairs"
+    osm: "way/292337567"
+  - id: ikea-alam-sutera
+    name: "IKEA Alam Sutera"
+    type: mall
+    tier: 2
+    area: alam_sutera
+    lat: -6.2197
+    lon: 106.66317
+    note_ru: "Мебель в пустую квартиру"
+    note_en: "Furniture for an empty flat"
+    osm: "way/353873631"
+  - id: market-paramount
+    name: "Pasar Modern Paramount"
+    type: market
+    tier: 1
+    area: alam_sutera
+    lat: -6.2489
+    lon: 106.62283
+    note_ru: "Рынок с едой до вечера"
+    note_en: "Market with food till evening"
+    osm: "way/480116069"
+  - id: sm-farmers-sms
+    name: "Farmers Market Serpong"
+    type: supermarket
+    tier: 2
+    area: alam_sutera
+    lat: -6.23981
+    lon: 106.67618
+    note_ru: "Супермаркет в ТЦ"
+    note_en: "Supermarket in the mall"
+    osm: "way/571065205"
+  - id: gym-anytime-as
+    name: "Anytime Fitness"
+    type: gym
+    tier: 2
+    area: alam_sutera
+    lat: -6.23755
+    lon: 106.65869
+    note_ru: "Круглосуточный зал сети"
+    note_en: "24-hour gym chain"
+    osm: "node/12337071435"
+  - id: padel-good
+    name: "The Good Padel Club"
+    type: sport
+    tier: 2
+    area: alam_sutera
+    lat: -6.22957
+    lon: 106.65507
+    note_ru: "Падел в Алам Сутере"
+    note_en: "Padel in Alam Sutera"
+    osm: "way/632416632"
+  - id: hosp-emc-as
+    name: "RS EMC Alam Sutera"
+    type: hospital
+    tier: 1
+    area: alam_sutera
+    lat: -6.24495
+    lon: 106.65112
+    note_ru: "Больница с приёмным покоем"
+    note_en: "Hospital with an ER"
+    osm: "way/1153265226"
+  - id: trip-kota-tua
+    name: "Kota Tua"
+    type: daytrip
+    tier: 1
+    area: trip
+    lat: -6.13114
+    lon: 106.81073
+    note_ru: "Старая Батавия, музеи и велосипеды"
+    note_en: "Old Batavia, museums and bicycles"
+    osm: "way/1088175359"
+  - id: trip-monas
+    name: "Monas"
+    type: daytrip
+    tier: 1
+    area: trip
+    lat: -6.17541
+    lon: 106.82717
+    note_ru: "Монумент и парк, вид сверху"
+    note_en: "Monument and park, view on top"
+    osm: "way/1159084257"
+  - id: trip-museum-nasional
+    name: "National Museum"
+    type: daytrip
+    tier: 1
+    area: trip
+    lat: -6.17614
+    lon: 106.8216
+    note_ru: "Главный музей, вт-вс"
+    note_en: "The main museum, Tue-Sun"
+    osm: "relation/9123397"
+  - id: trip-macan
+    name: "Museum MACAN"
+    type: daytrip
+    tier: 1
+    area: trip
+    lat: -6.19116
+    lon: 106.76767
+    note_ru: "Современное искусство, вт-вс 10-18"
+    note_en: "Contemporary art, Tue-Sun 10-18"
+    osm: "way/510896714"
+  - id: trip-ragunan
+    name: "Ragunan Zoo"
+    type: daytrip
+    tier: 2
+    area: trip
+    lat: -6.31143
+    lon: 106.82139
+    note_ru: "Зоопарк и зелень"
+    note_en: "Zoo and greenery"
+    osm: "way/29416354"
+  - id: trip-ancol
+    name: "Ancol"
+    type: daytrip
+    tier: 2
+    area: trip
+    lat: -6.1216
+    lon: 106.84528
+    note_ru: "Набережная, парк аттракционов"
+    note_en: "Waterfront and amusement park"
+    osm: "way/28845528"
+  - id: trip-tmii
+    name: "Taman Mini"
+    type: daytrip
+    tier: 2
+    area: trip
+    lat: -6.30263
+    lon: 106.89465
+    note_ru: "Вся Индонезия в одном парке"
+    note_en: "All of Indonesia in one park"
+    osm: "way/28834489"
+  - id: trip-bogor
+    name: "Bogor Botanic Garden"
+    type: daytrip
+    tier: 1
+    area: trip
+    lat: -6.59825
+    lon: 106.79945
+    note_ru: "Час на электричке, прохлада"
+    note_en: "An hour by train, cooler"
+    osm: "way/142680266"
+  - id: trip-pari
+    name: "Pari Island"
+    type: daytrip
+    tier: 2
+    area: trip
+    lat: -5.859
+    lon: 106.62021
+    note_ru: "Море в дне пути, снорклинг"
+    note_en: "Sea within a day, snorkelling"
+    osm: "relation/12682856"

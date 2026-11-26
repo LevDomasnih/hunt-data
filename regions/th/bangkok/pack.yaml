@@ -1,0 +1,99 @@
+id: bangkok
+name: {en: Bangkok, ru: Бангкок}
+center: [13.7563, 100.5018]
+travel: {mode: bts_mrt_taxi, avg_kmh: 15, rush_factor: 1.8, note: "rush hour traffic is extreme; 'near BTS/MRT' (walk <10 min) matters more than km distance. Grab/Bolt for taxis."}
+utilities_provider: {electricity: MEA, water: MWA}
+
+districts:
+  asok:
+    name: {en: "Asok / Nana (Sukhumvit 11-23)", ru: "Асок / Нана"}
+    aliases: [Asoke, Asok, Nana, Sukhumvit 21, Terminal 21, Sukhumvit 11, Ploenchit, Phloen Chit, Chit Lom, อโศก, นานา]
+    center: [13.7370, 100.5603]
+    note: "BTS Asok + MRT Sukhumvit interchange; central, busy; nightlife around Nana/Soi 11; many short-stay serviced apartments"
+  phrom_phong:
+    name: {en: "Phrom Phong (Sukhumvit 24-39)", ru: "Пхромпонг"}
+    aliases: [Phrom Phong, Prompong, EmQuartier, Emporium, Benjasiri, Sukhumvit 24, Sukhumvit 39, พร้อมพงษ์]
+    center: [13.7305, 100.5697]
+    note: "Japanese and family expats, malls, Benjakitti park nearby; premium"
+  thong_lo:
+    name: {en: "Thong Lo (Sukhumvit 55)", ru: "Тонглор"}
+    aliases: [Thonglor, Thong Lor, Sukhumvit 55, ทองหล่อ]
+    center: [13.7243, 100.5784]
+    note: "upscale, restaurants and bars; sois deep, need shuttles/motorbike taxis"
+  ekkamai:
+    name: {en: "Ekkamai (Sukhumvit 63)", ru: "Эккамай"}
+    aliases: [Ekamai, Ekkamai, Sukhumvit 63, Eastern Bus Terminal, เอกมัย]
+    center: [13.7196, 100.5852]
+    note: "trendy, a bit cheaper than Thong Lo"
+  phra_khanong_on_nut:
+    name: {en: "Phra Khanong / On Nut", ru: "Пхра Кханонг / Оннут"}
+    aliases: [Phra Khanong, On Nut, Onnut, Bang Chak, Punnawithi, Udom Suk, Sukhumvit 71, Sukhumvit 77, Sukhumvit 101, พระโขนง, อ่อนนุช]
+    center: [13.7040, 100.6040]
+    note: "best value on BTS Sukhumvit line; many new condos; 15-25 min to Asok"
+  bang_na:
+    name: {en: "Bang Na / Bearing", ru: "Бангна"}
+    aliases: [Bangna, Bang Na, Bearing, Samrong, Mega Bangna, BITEC, บางนา]
+    center: [13.6680, 100.6045]
+    note: "cheaper, international schools, near Suvarnabhumi via expressway"
+  silom:
+    name: {en: Silom / Sala Daeng, ru: "Силом"}
+    aliases: [Silom, Sala Daeng, Saladaeng, Surawong, Lumpini, Lumphini, Chong Nonsi, Bang Rak, สีลม, ศาลาแดง]
+    center: [13.7286, 100.5343]
+    note: "CBD, Lumphini park, BTS+MRT; nightlife on Patpong side"
+  sathorn:
+    name: {en: Sathorn, ru: "Саторн"}
+    aliases: [Sathon, Sathorn, Narathiwat, Chong Nonsi, Surasak, St. Louis, Saint Louis, Yan Nawa, สาทร]
+    center: [13.7200, 100.5290]
+    note: "offices, embassies, quieter than Sukhumvit; BTS Silom line"
+  lang_suan_ploenchit:
+    name: {en: "Lang Suan / Ratchadamri / Ploenchit", ru: "Лангсуан / Ратчадамри"}
+    aliases: [Lang Suan, Langsuan, Ratchadamri, Wireless Road, Witthayu, Chidlom, Siam, ชิดลม, หลังสวน]
+    center: [13.7400, 100.5450]
+    note: "luxury core near Central Embassy and Lumphini; highest rents"
+  ari:
+    name: {en: "Ari / Phahon Yothin", ru: "Ари"}
+    aliases: [Ari, Aree, Sanam Pao, Saphan Khwai, Phaya Thai, Victory Monument, Phahonyothin, อารีย์]
+    center: [13.7797, 100.5446]
+    note: "leafy, cafes, Thai-hip; government offices; BTS Sukhumvit line north"
+  chatuchak:
+    name: {en: "Chatuchak / Mo Chit / Lat Phrao", ru: "Чатучак / Мочит"}
+    aliases: [Chatuchak, Jatujak, Mo Chit, Mochit, Lat Phrao, Ladprao, Bang Sue, Kaset, จตุจักร, ลาดพร้าว]
+    center: [13.8026, 100.5537]
+    note: "big park, weekend market, good value; MRT+BTS"
+  ratchada:
+    name: {en: "Ratchada / Rama 9 / Huai Khwang", ru: "Ратчада / Рама 9"}
+    aliases: [Ratchadaphisek, Ratchada, Rama 9, Rama IX, Huai Khwang, Huay Kwang, Thailand Cultural Centre, Sutthisan, Phra Ram 9, รัชดา, พระราม 9, ห้วยขวาง]
+    center: [13.7660, 100.5708]
+    note: "MRT Blue line; good value 1-beds; Chinese community; night markets"
+  riverside:
+    name: {en: "Riverside (Charoen Krung / Charoen Nakhon)", ru: "Риверсайд"}
+    aliases: [Riverside, Charoen Krung, Charoennakorn, Charoen Nakhon, Saphan Taksin, Krung Thon Buri, Khlong San, ICONSIAM, Sathorn Pier, เจริญกรุง, เจริญนคร]
+    center: [13.7230, 100.5120]
+    note: "river views, luxury towers and older value condos; boats + BTS Gold/Silom line; traffic on bridges"
+  thonburi_wongwian_yai:
+    name: {en: "Thonburi / Wongwian Yai", ru: "Тонбури"}
+    aliases: [Thonburi, Wongwian Yai, Pho Nimit, Talat Phlu, ธนบุรี, วงเวียนใหญ่]
+    center: [13.7210, 100.4950]
+    note: "cheaper side across the river, BTS Silom line"
+
+price_ref:  # monthly, THB, furnished, foreigner asking rents 2025-2026
+  note: "Dot Property sample 2026-11-25, 16 khets, n=738 condos: studio median 13.5k (n=26), 1BR median 19k (n=535, middle half 15k-27k), 2BR median 32k (n=161, middle half 25k-50k), 3BR median 95k (n=16). By khet in market.md"
+  studio: "10k-18k (On Nut/Ratchada), 15k-25k (Sukhumvit core)"
+  1br: "14k-22k mid areas; 20k-40k Sukhumvit Nana-Ekkamai, Silom/Sathorn; 40k+ Lang Suan/luxury"
+  2br: "25k-45k mid; 35k-80k prime; 90k+ luxury"
+  3br: "60k-150k prime condo; townhouses in Bang Na/Lat Phrao 35k-70k"
+  house: "60k-200k+ (detached houses in Sukhumvit sois or compounds)"
+  serviced_apartment_1br_monthly: "30k-70k incl. some utilities and cleaning"
+  sources:
+    - https://www.superagent.co/en/blog/bangkok-1-bedroom-condo-rental-price-data-2026-all-districts
+    - https://www.superagent.co/en/blog/average-bangkok-condo-rental-prices-real-data-by-district-2026
+
+overrides:
+  typical_terms:
+    min_term: "12 months standard; 6 months negotiable in most buildings; 1-3 months via serviced apartments (legal under 30 days only if hotel-licensed)."
+    agent_fee: "Owner pays (Bangkok norm). Tenant fee is a red flag on 12-month leases."
+notes:
+  - "Telegram is a secondary channel in Bangkok; agents via LINE and portals are primary."
+  - "Flooding: parts of Bangkok flood in heavy rains (Sep-Oct); avoid ground-floor units in low sois."
+  - "Many buildings in Sukhumvit have pet-friendly options only in specific projects; ask the juristic office."
+verified: 2026-11

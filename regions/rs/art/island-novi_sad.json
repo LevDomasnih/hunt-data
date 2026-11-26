@@ -1,0 +1,43 @@
+{
+ "width": 1058,
+ "height": 1200,
+ "west": 19.7641,
+ "north": 45.27838,
+ "px_per_lng": 5585.304,
+ "px_per_lat": 7928.488,
+ "pad": 90,
+ "areas": {
+  "ns_detelinara": [
+   402,
+   231
+  ],
+  "ns_grbavica": [
+   436,
+   341
+  ],
+  "ns_liman": [
+   524,
+   405
+  ],
+  "ns_novo_naselje": [
+   268,
+   266
+  ],
+  "ns_petrovaradin": [
+   586,
+   771
+  ],
+  "ns_podbara": [
+   545,
+   204
+  ],
+  "ns_stari_grad": [
+   539,
+   262
+  ],
+  "ns_telep": [
+   304,
+   421
+  ]
+ }
+}

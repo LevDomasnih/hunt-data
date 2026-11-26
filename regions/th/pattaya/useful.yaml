@@ -1,0 +1,10 @@
+# City "Полезное" (wave 6): shown on top of the country useful.yaml for searches in this city. Checked 2026-11-20 on the public
+# t.me preview pages (title, member count; read-only, nothing joined). Same strict YAML subset as the country file.
+verified: 2026-11-25
+items:
+  - {id: tg-pattayarental, name: "Паттайя недвижимость №1", url: "https://t.me/pattayarental", kind: telegram, category: chats_rent, about: {ru: "аренда и продажа", en: "rent and sale"}, lang: ru, last_checked: "2026-11-20", activity: {members: 24863, at: "2026-11-20"}}
+  # Added 2026-11-25: public t.me pages and a site that answered that day.
+  - {id: tg-arenda-pattaya, name: "Недвижимость Паттайя SEA Group", url: "https://t.me/arenda_pattaya", kind: telegram, category: chats_rent, about: {ru: "аренда и продажа, чат агентства", en: "rent and sale, an agency's chat"}, lang: ru, last_checked: "2026-11-25", activity: {members: 10225, at: "2026-11-25"}}
+  - {id: tg-cosy-pattaya, name: "Паттайя Таиланд Чат", url: "https://t.me/cosy_pattaya", kind: telegram, category: news, about: {ru: "общий чат города", en: "the city's general chat"}, lang: ru, last_checked: "2026-11-25", activity: {members: 15937, at: "2026-11-25"}}
+  - {id: tg-pattaya-online, name: "Паттайя чат Online", url: "https://t.me/pattayachatonline", kind: telegram, category: news, about: {ru: "самый большой чат, много рекламы", en: "the biggest chat, many ads"}, lang: ru, last_checked: "2026-11-25", activity: {members: 32880, at: "2026-11-25"}}
+  - {id: web-pattaya-mail, name: "Pattaya Mail", url: "https://www.pattayamail.com", kind: web, category: guides, icon: book-open, about: {ru: "городская газета: дороги, вода, праздники", en: "local paper: roads, floods, festivals"}, lang: en, attribution: "Pattaya Mail (pattayamail.com)", last_checked: "2026-11-25", events: true}

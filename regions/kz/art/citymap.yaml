@@ -1,0 +1,5 @@
+# The 3D city map (skills/hunt-art/scripts/citymap.py). Coordinates are lon, lat. Landmark kinds: skills/hunt-art/scripts/citymap/houses.js.
+almaty:
+  country: kazakhstan
+astana:
+  country: kazakhstan

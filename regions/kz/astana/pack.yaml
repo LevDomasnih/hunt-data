@@ -1,0 +1,56 @@
+id: astana
+name: {en: Astana, ru: Астана, kk: Астана}
+center: [51.1282, 71.4304]   # Baiterek
+travel: {mode: car_taxi_bus, avg_kmh: 22, rush_factor: 1.3, note: "Yandex Go taxi is the default; buses; LRT (Tarlan) runs since 2026-05-16, 18 stations from the airport via Nura, Baiterek and National Museum to the Nurly Zhol railway station, fare 200 ₸ (Wikipedia, read 2026-11-26; hours unverified, see cts.gov.kz); river Esil divides left bank (new city) and right bank (old city); harsh winter, walking distances feel longer"}
+
+# 6 administrative districts. Sarayshyk created in 2024 (akimat of Astana, gov.kz 2026-07-01).
+# Centers are approximate (unverified, for distance estimates only).
+districts:
+  yesil:
+    name: {en: Yesil, ru: Есиль, kk: Есіл}
+    aliases: ["левый берег", "Left bank", "ЭКСПО", "EXPO", "Байтерек", "Хан Шатыр", "Khan Shatyr", "Mega Silk Way", "Нурлы Жол (бульвар)", "Назарбаев Университет", "Кабанбай батыра", "Мангилик Ел"]
+    center: [51.095, 71.420]
+    note: "new administrative and business city, most expensive per m² (median sale 732k ₸/m², kursiv.media 2026-08-04); ministries, embassies, expats; old cheaper blocks near Baiterek give high yields"
+  nura:
+    name: {en: Nura, ru: Нура, kk: Нұра}
+    aliases: ["левый берег (юго-запад)", "Туран", "Улы Дала", "Ильинка", "Коргалжинское шоссе"]
+    center: [51.075, 71.375]
+    note: "south-west left bank, many new ЖК, slightly cheaper than Yesil (sale 672k ₸/m²); fast-growing, car useful"
+  sarayshyk:
+    name: {en: Sarayshyk, ru: Сарайшык, kk: Сарайшық}
+    aliases: ["Хайвилл", "Highvill", "Президентский парк", "Нурлы Жол (вокзал)", "Grand Astana", "Промышленный", "Интернациональный", "Достык (жилой массив)"]
+    center: [51.112, 71.465]
+    note: "youngest district (formed 2024) on the left bank east side; Highvill area, Presidential Park, Nurly Zhol station; sale median 605k ₸/m² (kursiv 2026); exact boundaries: check the akimat map"
+  almaty_district:
+    name: {en: Almaty district, ru: район Алматы, kk: Алматы ауданы}
+    aliases: ["правый берег (восток)", "Right bank east"]
+    center: [51.150, 71.480]
+    note: "right bank east; cheaper (sale 534k ₸/m²), rent yields ~11.6% (kursiv 2026); do not confuse with the city of Almaty when searching"
+  baikonur:
+    name: {en: Baikonur, ru: Байконур, kk: Байқоңыр}
+    aliases: ["правый берег", "старый центр", "Right bank", "Целиноград", "проспект Республики", "Абая (правый берег)"]
+    center: [51.165, 71.445]
+    note: "old centre on the right bank, Soviet and 2000s stock, cheaper (sale 482k ₸/m²); walkable old town (aliases partly unverified)"
+  saryarka:
+    name: {en: Saryarka, ru: Сарыарка, kk: Сарыарқа}
+    aliases: ["правый берег (северо-запад)", "старый вокзал", "Астана-1", "экомечеть (район)"]
+    center: [51.180, 71.400]
+    note: "right bank north-west, cheapest per m² (489k), highest yields (11.8%); near the old railway station; some ЖК moved here from Nura after boundary changes (unverified)"
+
+price_ref:   # monthly KZT, decent furnished flat, Nov 2026; estimate from krisha.kz medians (28.10.2026: 1k 240k, 2k 320k, 3k 470k)
+  note: "flats are larger than in Almaty; left bank (Yesil, Nura, Sarayshyk) costs more than right bank"
+  studio: "170k–250k"
+  1k: "200k–300k (left bank new ЖК up to ~350k)"
+  2k: "280k–450k"
+  3k: "400k–700k"
+  daily: "15k–20k per night"
+
+overrides:
+  typical_terms:
+    min_term: "11 months standard; government and business demand keeps the left bank tight in Aug–Oct"
+
+local_notes:
+  - "Winters to −30 °C and below with strong wind: check windows, radiators, corner and top floors"
+  - "Heating season 2026–27 started 2 Oct 2026 (bes.media; check the akimat decision)"
+  - "A city norm of at least 15 m² per registered person was reported (маслихат decision No. 368/48-VIII of 26.12.2025), which can block registering many people in a small flat (unverified)"
+  - "Underground parking matters in winter; often extra"

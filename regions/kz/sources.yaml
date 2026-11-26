@@ -1,0 +1,30 @@
+# Listing sources: portals, agencies, official sites, forums and guides. Chats and groups are yours to add.
+portals:
+  - {name: Krisha.kz, url: "https://krisha.kz", cities: [almaty, astana], type: portal}
+  - {name: OLX.kz, url: "https://www.olx.kz", cities: [almaty, astana], type: portal}
+  - {name: kn.kz (Казнедвижимость), url: "https://www.kn.kz", cities: [almaty, astana], type: portal}
+  - {name: Airbnb, url: "https://www.airbnb.com", cities: [almaty, astana], type: short_term}
+
+agencies:
+  - {name: "Этажи (Etagi) Алматы", url: "https://almaty.etagi.com", cities: [almaty]}
+  - {name: "Этажи (Etagi) Астана", url: "https://astana.etagi.com", cities: [astana]}
+  - {name: "Krisha agents", url: "https://krisha.kz/agents/buy", cities: [almaty, astana]}
+
+official:
+  - {name: eGov.kz, url: "https://egov.kz"}
+  - {name: Visa and migration portal, url: "https://vmp.gov.kz"}
+  - {name: Adilet (laws), url: "https://adilet.zan.kz"}
+
+guides:
+
+  - {name: "WE Project: everything expats need to know about living in Kazakhstan", url: "https://weproject.media/en/articles/detail/everything-expats-need-to-know-about-living-in-kazakhstan-from-housing-to-essential-apps/", kind: guide, lang: en, cities: [almaty, astana]}
+  - {name: "Cyril Jarnias: finding housing in Kazakhstan", url: "https://www.jarniascyril.com/expatriation/moving-to-kazakhstan-expat-complete-guide/find-housing-kazakhstan-practical-guide/", kind: guide, lang: en, cities: [almaty, astana]}
+  - {name: "eGov: how to rent an apartment (life situation)", url: "https://www.gov.kz/situations/237/intro?lang=en", kind: guide, lang: en, cities: [almaty, astana]}
+  - {name: "Expat.com Kazakhstan forum", url: "https://www.expat.com/en/forum/asia/kazakhstan/", kind: forum, lang: en, cities: [almaty, astana]}
+  - {name: "eGov: как арендовать квартиру", url: "https://www.gov.kz/situations/237/intro?lang=ru", kind: guide, lang: ru, cities: [almaty, astana]}
+  - {name: "NUR.KZ: сезон аренды, как искать квартиры и не потерять деньги", url: "https://www.nur.kz/nurfin/personal/2245227-sezon-arendy-kak-iskat-kvartiry-i-ne-poteryat-dengi-iz-za-moshennikov-v-kazahstane/", kind: guide, lang: ru, cities: [almaty, astana]}
+  - {name: "Krisha.kz: аренда 2022, как не попасть на мошенников", url: "https://krisha.kz/content/articles/2022/arenda-2022-kak-ne-popast-na-moshennikov", kind: guide, lang: ru, cities: [almaty, astana]}
+  - {name: "Tengrinews: снять квартиру в Алматы в разгар сезона и не стать жертвой", url: "https://tengrinews.kz/kazakhstan_news/snyat-arendu-kvartiru-almatyi-razgar-sezona-ne-stat-jertvoy-476091/", kind: guide, lang: ru, cities: [almaty]}
+  - {name: "Krisha.kz: жалға алу, жиі кездесетін 8 мәселе", url: "https://krisha.kz/content/articles/2023/zhalga-alu-zhii-kezdesetin-8-nbsp-masele-zhane-olardy-sheshu-zholdary", kind: guide, lang: kk, cities: [almaty, astana]}
+  - {name: "eGov: пәтерді қалай жалға алуға болады", url: "https://www.gov.kz/situations/237/intro?lang=kk", kind: guide, lang: kk, cities: [almaty, astana]}
+

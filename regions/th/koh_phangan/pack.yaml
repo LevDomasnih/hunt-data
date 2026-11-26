@@ -1,0 +1,21 @@
+id: koh_phangan
+name: {en: Koh Phangan, ru: Панган}
+center: [9.7106, 99.9870]  # Thong Sala (OSM)
+travel: {mode: scooter, avg_kmh: 25, rush_factor: 1.1, note: "scooter essential; steep dirt roads to some beaches (Haad Yuan, Bottle Beach); ferries to Samui/Surat Thani"}
+utilities_provider: {electricity: PEA, water: "private wells/trucked in many houses"}
+districts:
+  thong_sala: {name: {en: Thong Sala, ru: Тонгсала}, aliases: [Thong Sala, Thongsala, Ban Tai pier, Makro], center: [9.7106, 99.9870], note: "main town, pier, supermarkets, hospital"}
+  sri_thanu: {name: {en: Sri Thanu, ru: Шритану}, aliases: [Sri Thanu, Srithanu, Zen Beach, Haad Yao, Hin Kong], center: [9.7560, 99.9750], note: "yoga/wellness hub, Russian-speaking community, sunset west coast"}
+  ban_tai_ban_kai: {name: {en: "Ban Tai / Ban Kai", ru: "Бантай / Банкай"}, aliases: [Ban Tai, Baan Tai, Ban Kai, Baan Kai, Half Moon], center: [9.7050, 100.0400], note: "south coast, parties, practical location"}
+  haad_rin: {name: {en: Haad Rin, ru: Хадрин}, aliases: [Haad Rin, Hat Rin, Full Moon Party, Leela], center: [9.6780, 100.0640], note: "Full Moon party area, noisy around party dates"}
+  chaloklum: {name: {en: Chaloklum, ru: Чалоклум}, aliases: [Chaloklum, Chalok Lam, Mae Haad, Haad Salad, Bottle Beach], center: [9.7900, 100.0200], note: "north, fishing village, quiet"}
+  thong_nai_pan: {name: {en: Thong Nai Pan, ru: "Тонг Най Пан"}, aliases: [Thong Nai Pan, Thong Nai Pan Noi, Thong Nai Pan Yai], center: [9.7690, 100.0575], note: "remote north-east bays, upscale, far from town"}
+price_ref:
+  bungalow_house_1br: "10k-25k long-term low season (unverified)"
+  house_2br: "20k-45k (unverified)"
+  pool_villa: "40k-120k+ (unverified)"
+seasons: {high: "Dec-Apr and Jul-Aug", low: "Oct-Nov (NE monsoon, heavy rain on Gulf islands)"}
+notes:
+  - "Minimal pack: prices rough (unverified). Telegram @kohphangan, @pangansales are main ru channels."
+  - "Gulf islands season differs from Phuket: rainiest Oct-Dec."
+verified: 2026-11

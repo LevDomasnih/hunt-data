@@ -1,0 +1,36 @@
+# Афиша (wave 7) for Georgia: effect overrides and event sources that are not chats. Defaults: regions/_generic/events.yaml.
+# Links with attribution only: open a venue's own page one at a time, cite it, never bulk-copy a catalog.
+# Checked 2026-11-25: "site answered" = HTTP 200 the same day; tkt.ge and ra.co answer 403 to bots, so use them as links people open.
+# `recurring` only where a schedule was really seen. Strict YAML subset (crm/scripts/copy-art.mjs).
+effects:
+  opera: bokeh
+  puppet_theatre: confetti
+  sulphur_bath: steam
+  wine: none
+  flea_market: none
+  fountains: droplets
+sources:
+  # Tbilisi
+  - {id: tbilisi-opera, name: "Tbilisi Opera and Ballet Theatre", url: "https://opera.ge", kind: venue, city: tbilisi, area: mtatsminda_sololaki, topics: [opera, dance, music], events_url: "https://opera.ge/geo/playbill", read: list, lang: none, note: "site answered 2026-11-25 and showed December 2026 dates; the playbill path is inferred from the menu (unverified); performances get postponed, recheck the day before"}
+  - {id: khidi, name: "KHIDI", url: "https://khidi.ge", kind: venue, city: tbilisi, area: saburtalo, topics: [club, dj], read: list, note: "site listed nights on Fri 27.11, Sat 28.11, Fri 4.12 and Fri 11.12.2026; weekend club, face control; no fixed weekly night recorded"}
+  - {id: bassiani, name: "Bassiani", url: "https://bassiani.com", kind: venue, city: tbilisi, area: didube, topics: [club, dj], note: "(unverified programme) under Dinamo stadium; the site loads by script, read the dates on ra.co or Instagram"}
+  - {id: gabriadze-theatre, name: "Gabriadze Puppet Theatre", url: "https://gabriadze.com", kind: venue, city: tbilisi, area: old_town_ortachala, topics: [puppet_theatre, culture, kids], read: list, lang: none, note: "site answered 2026-11-25 with November dates; the clock tower mini-show at 12:00 and 19:00 is reported by guides (unverified)"}
+  - {id: fabrika-tbilisi, name: "Fabrika", url: "https://fabrikatbilisi.com", kind: venue, city: tbilisi, area: chugureti, topics: [market, live_music, workshop, food], read: list, note: "(unverified weekly nights) courtyard with bars, markets and concerts; site answered 2026-11-25"}
+  - {id: dry-bridge-market, name: "Dry Bridge flea market", url: "https://www.openstreetmap.org/way/125429892", kind: place, city: tbilisi, area: mtatsminda_sololaki, topics: [flea_market, market], lang: none, note: "(unverified hours) guides say daily about 10:00-17:00; closed on 1 January and Easter; one guide says no Mondays"}
+  - {id: abanotubani-baths, name: "Sulphur baths, Abanotubani", url: "https://www.openstreetmap.org/way/503326365", kind: place, city: tbilisi, area: old_town_ortachala, topics: [sulphur_bath, wellness], lang: none, note: "book a private room by phone, evenings fill up in winter; hours per bath (unverified)"}
+  # Batumi
+  - {id: batumi-fountains, name: "Dancing Fountains, Batumi Boulevard", url: "https://boulevard.gov.ge", kind: place, city: batumi, area: rustaveli, topics: [fountains, kids], lang: none, note: "(unverified schedule) guides say evenings in season, about 21:00-02:00, winter hours differ"}
+  - {id: ali-and-nino, name: "Ali and Nino moving statue", url: "https://www.openstreetmap.org/node/3583075496", kind: place, city: batumi, area: old_batumi, topics: [culture], lang: none, note: "figures pass through each other in the evening light; start time not verified"}
+  - {id: batumi-summer-theatre, name: "Batumi Summer Theatre", url: "https://www.openstreetmap.org/way/423943880", kind: venue, city: batumi, area: rustaveli, topics: [live_music, festival], note: "(unverified programme) open-air stage on the boulevard, season May to September"}
+  # Ticket platforms
+  - {id: tkt-ge, name: "TKT.GE", url: "https://tkt.ge", kind: ticket, topics: [live_music, opera, culture, kids], read: list, note: "the main ticket site; 403 to bots on 2026-11-25, so a link for people"}
+  - {id: biletebi-ge, name: "Biletebi.ge", url: "https://biletebi.ge", kind: ticket, topics: [live_music, culture], read: list, note: "tickets, buses and trains; 403 to bots on 2026-11-25"}
+  - {id: ra-tbilisi, name: "Resident Advisor · Tbilisi", url: "https://ra.co/events/ge/tbilisi", kind: ticket, topics: [club, dj], read: list, note: "403 to bots on 2026-11-25: use it as a link the humans open"}
+party:
+  quiet_after: "23:00"
+  hint_ru: "По закону ночь в Грузии с 23:00 до 8:00, шум в это время могут оштрафовать. Соседи обычно терпеливы, если предупредить, а в старых тбилисских дворах слышно всё. Позовите их на бокал или перенесите музыку в дом"
+  hint_en: "By law the night in Georgia runs from 23:00 to 08:00 and noise then can be fined. Neighbours are patient if warned, but in old Tbilisi yards everything is heard. Invite them for a glass or move the music inside"
+  notice_owner: true
+  notice_neighbours: true
+  fines_ru: "Шум выше нормы в жилом доме: 150 лари для человека, повторно 500 и 1000 (Кодекс об административных правонарушениях, статья 77-1, редакция 2026 года), полицию вызывают по 112"
+  fines_en: "Noise above the norm in a residential building: 150 GEL for a person, 500 and 1,000 when repeated (Administrative Offences Code, article 77-1, 2026 text); neighbours call 112"

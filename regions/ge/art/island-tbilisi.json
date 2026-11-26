@@ -1,0 +1,63 @@
+{
+ "width": 1149,
+ "height": 1200,
+ "west": 44.65963,
+ "north": 41.84388,
+ "px_per_lng": 3952.051,
+ "px_per_lat": 5297.05,
+ "pad": 90,
+ "areas": {
+  "avlabari": [
+   770,
+   879
+  ],
+  "chugureti": [
+   734,
+   757
+  ],
+  "didube": [
+   584,
+   667
+  ],
+  "dighomi": [
+   321,
+   371
+  ],
+  "gldani": [
+   789,
+   323
+  ],
+  "isani_varketili": [
+   889,
+   869
+  ],
+  "mtatsminda_sololaki": [
+   556,
+   930
+  ],
+  "nadzaladevi": [
+   769,
+   564
+  ],
+  "old_town_ortachala": [
+   684,
+   984
+  ],
+  "saburtalo": [
+   491,
+   726
+  ],
+  "vake": [
+   404,
+   825
+  ],
+  "vazha_nutsubidze": [
+   290,
+   680
+  ],
+  "vera": [
+   518,
+   863
+  ]
+ }
+}

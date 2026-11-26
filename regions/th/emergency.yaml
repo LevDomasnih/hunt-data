@@ -1,0 +1,50 @@
+# Emergency numbers and 24/7 places for the Mini App "Important" screen (nearest to the home).
+# Sources: coordinates from OpenStreetMap (Overpass + Nominatim, Nov 2026); hospital phones from hospital sites, the Australian Embassy
+# hospital list (Aug 2025) and Bangkok Hospital branch pages; pharmacy hours from OSM opening_hours. Phones omitted where unverified.
+# 24-hour pharmacies are rare in Thailand: at night use the pharmacy of a private hospital ER; 7-Eleven sells basic painkillers 24/7.
+verified: 2026-11
+numbers:
+  - {id: ambulance, phone: "1669", label: {en: "Ambulance and rescue", ru: "Скорая и спасатели"}}
+  - {id: police, phone: "191", label: {en: "Police", ru: "Полиция"}}
+  - {id: tourist_police, phone: "1155", label: {en: "Tourist police (English)", ru: "Туристическая полиция (английский)"}}
+  - {id: fire, phone: "199", label: {en: "Fire", ru: "Пожарные"}}
+  - {id: bangkok_hospital_ems, phone: "1719", label: {en: "Bangkok Hospital group ambulance", ru: "Скорая сети Bangkok Hospital"}}
+power: {name: "PEA (MEA in Bangkok)", phone: "1129", label: {en: "Power cut", ru: "Отключили свет"}, note: {en: "PEA 1129 outside Bangkok; MEA 1130 in Bangkok, Nonthaburi, Samut Prakan. In a condo call the juristic office first", ru: "PEA 1129 вне Бангкока; MEA 1130 в Бангкоке, Нонтхабури, Самутпракане. В кондо сначала звоните в юристик-офис"}}
+places:
+  # bangkok
+  - {id: bumrungrad, kind: hospital, name: "Bumrungrad International Hospital", city: bangkok, lat: 13.7464, lng: 100.5524, phone: "+66 2 066 8888", hours: "24/7", note: {en: "International, ER, Sukhumvit Soi 3", ru: "Международная, приёмный покой, Сукхумвит сой 3"}}
+  - {id: samitivej_sukhumvit, kind: hospital, name: "Samitivej Sukhumvit Hospital", city: bangkok, lat: 13.7349, lng: 100.5765, phone: "+66 2 022 2222", hours: "24/7", note: {en: "International, ER, Sukhumvit Soi 49", ru: "Международная, приёмный покой, Сукхумвит сой 49"}}
+  - {id: bangkok_hospital_hq, kind: hospital, name: "Bangkok Hospital (Petchaburi)", city: bangkok, lat: 13.7492, lng: 100.5833, phone: "+66 2 310 3000", hours: "24/7", note: {en: "International, ER, trauma", ru: "Международная, приёмный покой, травма"}}
+  - {id: bnh_hospital, kind: hospital, name: "BNH Hospital", city: bangkok, lat: 13.7248, lng: 100.5350, phone: "+66 2 022 0700", hours: "24/7", note: {en: "International, ER, Silom/Sathorn", ru: "Международная, приёмный покой, Силом/Саторн"}}
+  - {id: samitivej_er_pharmacy, kind: pharmacy, name: "Samitivej Sukhumvit ER pharmacy", city: bangkok, lat: 13.7349, lng: 100.5765, hours: "24/7", note: {en: "Pharmacy at the emergency room", ru: "Аптека при приёмном покое"}}
+  - {id: for_u_pharma_silom, kind: pharmacy, name: "For U Pharma (Silom Rd)", city: bangkok, lat: 13.7296, lng: 100.5358, hours: "24/7"}
+  - {id: chemist_sukhumvit3, kind: pharmacy, name: "Chemist pharmacy (Sukhumvit Soi 3)", city: bangkok, lat: 13.7423, lng: 100.5532, hours: "09:00-24:00"}
+  # phuket
+  - {id: bangkok_hospital_phuket, kind: hospital, name: "Bangkok Hospital Phuket", city: phuket, lat: 7.9039, lng: 98.3758, phone: "+66 76 254 425", hours: "24/7", note: {en: "International, ER, Phuket Town", ru: "Международная, приёмный покой, Пхукет-таун"}}
+  - {id: bangkok_hospital_siriroj, kind: hospital, name: "Bangkok Hospital Siriroj", city: phuket, lat: 7.8979, lng: 98.3673, phone: "+66 76 361 888", hours: "24/7", note: {en: "International, ER", ru: "Международная, приёмный покой"}}
+  - {id: vachira_phuket, kind: hospital, name: "Vachira Phuket Hospital", city: phuket, lat: 7.8974, lng: 98.3832, phone: "+66 76 361 234", hours: "24/7", note: {en: "Main public hospital, cheaper, long queues", ru: "Главная госбольница, дешевле, очереди"}}
+  - {id: patong_hospital, kind: hospital, name: "Patong Hospital", city: phuket, lat: 7.8957, lng: 98.3013, phone: "+66 76 342 633", hours: "24/7", note: {en: "Public, ER, west coast", ru: "Государственная, приёмный покой, западное побережье"}}
+  - {id: chalong_hospital, kind: hospital, name: "Chalong Hospital", city: phuket, lat: 7.8242, lng: 98.3412, note: {en: "Public, south (Chalong, Rawai)", ru: "Государственная, юг (Чалонг, Раваи)"}}
+  - {id: rx_pharmacy_patong, kind: pharmacy, name: "RX pharmacy (Patong, 200 Pi Rd)", city: phuket, lat: 7.8900, lng: 98.2961, hours: "09:00-24:00"}
+  - {id: wit_pharmacy_kata, kind: pharmacy, name: "Wit Pharmacy (Kata, Thai Na Rd)", city: phuket, lat: 7.8264, lng: 98.2968, hours: "08:00-24:00"}
+  - {id: healthway_phuket_town, kind: pharmacy, name: "Healthway Pharmacy (Phuket Town, Dibuk Rd)", city: phuket, lat: 7.8864, lng: 98.3921, phone: "+66 76 685 348", hours: "10:00-22:00"}
+  # chiang_mai
+  - {id: chiang_mai_ram, kind: hospital, name: "Chiang Mai Ram Hospital", city: chiang_mai, lat: 18.7951, lng: 98.9777, phone: "+66 53 920 300", hours: "24/7", note: {en: "Private, ER, near the Old City", ru: "Частная, приёмный покой, у Старого города"}}
+  - {id: bangkok_hospital_chiang_mai, kind: hospital, name: "Bangkok Hospital Chiang Mai", city: chiang_mai, lat: 18.7887, lng: 99.0265, phone: "+66 52 089 888", hours: "24/7", note: {en: "International, ER, east of the river", ru: "Международная, приёмный покой, за рекой на востоке"}}
+  - {id: maharaj_nakorn, kind: hospital, name: "Maharaj Nakorn Chiang Mai Hospital", city: chiang_mai, lat: 18.7918, lng: 98.9743, phone: "+66 53 936 150", hours: "24/7", note: {en: "University public hospital, trauma", ru: "Университетская госбольница, травма"}}
+  - {id: lanna_hospital, kind: hospital, name: "Lanna Hospital", city: chiang_mai, lat: 18.8128, lng: 98.9909, note: {en: "Private, north of the Old City", ru: "Частная, к северу от Старого города"}}
+  - {id: a_plus_pharmacy_nimman, kind: pharmacy, name: "A+ Pharmacy (Nimman / canal road)", city: chiang_mai, lat: 18.7994, lng: 98.9610, hours: "24/7"}
+  - {id: boots_tha_phae, kind: pharmacy, name: "Boots (Tha Phae Rd)", city: chiang_mai, lat: 18.7880, lng: 98.9940, hours: "09:00-22:00"}
+  - {id: super_drug_kawila, kind: pharmacy, name: "Super Drug (near Bangkok Hospital)", city: chiang_mai, lat: 18.7895, lng: 99.0254, hours: "09:00-24:00"}
+  # pattaya
+  - {id: bangkok_hospital_pattaya, kind: hospital, name: "Bangkok Hospital Pattaya", city: pattaya, lat: 12.9538, lng: 100.9055, phone: "+66 38 259 999", hours: "24/7", note: {en: "International, ER, trauma", ru: "Международная, приёмный покой, травма"}}
+  - {id: pattaya_international, kind: hospital, name: "Pattaya International Hospital", city: pattaya, lat: 12.9441, lng: 100.8877, phone: "+66 38 428 374", note: {en: "Private, ER, Soi 4 / Second Rd", ru: "Частная, приёмный покой, Второй роуд"}}
+  - {id: pattaya_memorial, kind: hospital, name: "Pattaya Memorial Hospital", city: pattaya, lat: 12.9356, lng: 100.8866, note: {en: "Private, ER, Central Pattaya", ru: "Частная, приёмный покой, центр"}}
+  - {id: jomtien_hospital, kind: hospital, name: "Jomtien Hospital", city: pattaya, lat: 12.9126, lng: 100.8977, note: {en: "Private, ER, closest to Jomtien and Pratumnak", ru: "Частная, приёмный покой, ближе всего к Джомтьену и Пратамнаку"}}
+  - {id: fascino_pattaya_klang, kind: pharmacy, name: "Fascino (Pattaya Klang)", city: pattaya, lat: 12.9359, lng: 100.8891, hours: "08:00-22:00"}
+  - {id: buakhao_pharmacy, kind: pharmacy, name: "Buakhao Pharmacy (Soi Buakhao)", city: pattaya, lat: 12.9274, lng: 100.8835, hours: "09:00-01:00"}
+  - {id: fascino_naklua, kind: pharmacy, name: "Fascino (Sukhumvit, Naklua)", city: pattaya, lat: 12.9534, lng: 100.9067, hours: "08:00-22:00"}
+  # koh_phangan
+  - {id: phangan_international, kind: hospital, name: "Phangan International Hospital (Bangkok Hospital)", city: koh_phangan, lat: 9.7061, lng: 100.0086, phone: "+66 77 429 559", hours: "24/7", note: {en: "Private, ER, Ban Tai; serious cases go to Samui by boat", ru: "Частная, приёмный покой, Бантай; тяжёлых везут на Самуи"}}
+  - {id: koh_phangan_hospital, kind: hospital, name: "Koh Phangan Hospital", city: koh_phangan, lat: 9.7365, lng: 99.9907, phone: "+66 77 377 034", note: {en: "Public, north of Thong Sala", ru: "Государственная, к северу от Тонгсалы"}}
+  - {id: thai_international_phangan, kind: hospital, name: "Thai International Hospital Koh Phangan", city: koh_phangan, lat: 9.7084, lng: 99.9975, note: {en: "Private, Thong Sala", ru: "Частная, Тонгсала"}}

@@ -1,0 +1,8 @@
+# The 3D city map (skills/hunt-art/scripts/citymap.py). Coordinates are lon, lat. Landmark kinds: skills/hunt-art/scripts/citymap/houses.js.
+tbilisi:
+  country: georgia
+  landmarks:
+    - [church, Самеба, 44.8083, 41.6976]
+    - [fortress, Нарикала, 44.8085, 41.6875]
+batumi:
+  country: georgia

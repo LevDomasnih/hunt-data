@@ -1,0 +1,16 @@
+# Kazakhstan days off and seasons that change daily life for tenants (Hunt region pack).
+# Sources (checked 20.11.2026): Labour Code holiday list; Law No. 306-VIII of 11.06.2026 moved Constitution Day to 15 March (30 Aug is no longer a day off);
+# 2027 day transfers (4 Jan, 24 Mar, 3 May, 10 May) follow the "weekend holiday moves to the next working day" rule, pending the official 2027 calendar;
+# Kurban Ait 2027: ДУМК, 16 May (may shift by a day). Almaty heating: akimat, switched on 9-10 Oct 2026; switch-off after 5 days above +8 °C (3 Apr 2026, 10 Apr 2025).
+verified: 2026-11
+events:
+  - {id: independence_2026, date: "2026-12-16", kind: holiday, impact: low, title: {en: "Independence Day", ru: "День Независимости"}, note: {en: "Day off, offices closed", ru: "Выходной, госорганы не работают"}}
+  - {id: new_year_2027, date: "2027-01-01", to: "2027-01-04", kind: holiday, impact: medium, title: {en: "New Year days off", ru: "Новогодние выходные"}, note: {en: "1-2 January plus Monday 4 January; agencies and owners answer slowly", ru: "1–2 января и понедельник 4-го; агенты и хозяева отвечают медленно"}, remind: [{days: 3, title: {en: "Long weekend ahead", ru: "Впереди длинные выходные"}, note: {en: "Pay the rent and utilities before, owners may be away", ru: "Оплатить аренду и коммуналку заранее, хозяева могут уехать"}}]}
+  - {id: constitution_2027, date: "2027-03-15", kind: holiday, impact: low, title: {en: "Constitution Day", ru: "День Конституции"}, note: {en: "New date since 2026: day off", ru: "Новая дата с 2026 года, выходной"}}
+  - {id: nauryz_2027, date: "2027-03-21", to: "2027-03-24", kind: holiday, impact: medium, title: {en: "Nauryz", ru: "Наурыз"}, note: {en: "Four days off, city festivities, busy roads", ru: "Четыре выходных, гуляния в городе, пробки"}}
+  - {id: may_2027, date: "2027-05-01", to: "2027-05-03", kind: holiday, impact: low, title: {en: "Unity Day weekend", ru: "Выходные на 1 мая"}, note: {en: "Monday 3 May is a day off", ru: "Понедельник 3 мая — выходной"}}
+  - {id: victory_2027, date: "2027-05-07", to: "2027-05-10", kind: holiday, impact: low, title: {en: "Defender and Victory days", ru: "7 и 9 мая"}, note: {en: "7 May and 9 May plus Monday 10 May off", ru: "7 и 9 мая и понедельник 10-го — выходные"}}
+  - {id: kurban_2027, date: "2027-05-16", kind: holiday, impact: low, title: {en: "Kurban Ait", ru: "Курбан айт"}, note: {en: "Day off (no transfer)", ru: "Выходной (без переноса)"}}
+  - {id: capital_2027, date: "2027-07-06", kind: holiday, impact: low, title: {en: "Capital Day", ru: "День столицы"}, note: {en: "Day off; Astana celebrates", ru: "Выходной; в Астане праздник"}}
+seasons:
+  - {id: heating, from: "10-08", to: "04-10", title: {en: "Heating season", ru: "Отопительный сезон"}, note: {en: "Central heating from early October to early April; check the radiators and the bills", ru: "Отопление с начала октября до начала апреля; проверить батареи и счета"}}

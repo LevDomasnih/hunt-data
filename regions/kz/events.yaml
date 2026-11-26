@@ -1,0 +1,49 @@
+# Афиша (wave 7) for Kazakhstan: effect overrides and event sources that are not chats. Defaults: regions/_generic/events.yaml.
+# Telegram event sources are the useful.yaml / sources.yaml items flagged `events: true`.
+# Links with attribution only: open a venue's own page one at a time, cite it, never bulk-copy a catalog.
+# Checked 2026-11-25 with one request per site, UA "HuntBot/1.0 (+read-only)": "site answered" = HTTP 200 that day,
+#   "403 to bots" = a link for people only.
+# `recurring` only where a schedule was really seen; none of the venues below publishes a fixed weekly night.
+# Strict YAML subset (crm/scripts/copy-art.mjs): one-line flow items, free text in double quotes.
+effects:
+  opera: bokeh
+  ballet: bokeh
+  standup: none
+  ski: none
+  hockey: floodlight
+  football: floodlight
+  running: none
+  banya: steam
+  nauryz: confetti
+sources:
+  # Almaty
+  - {id: sxodim-almaty, name: "Давай Сходим! Алматы", url: "https://sxodim.com/almaty", kind: web, city: almaty, topics: [standup, quiz, live_music, kids, culture], read: list, lang: ru, note: "site answered 2026-11-25, robots.txt allows; the city guide with dates and prices, filters for today, week and weekend; prefer the organizer's page when it has one"}
+  - {id: abay-opera, name: "Театр оперы и балета имени Абая", url: "https://abaykazntob.kz", kind: venue, city: almaty, area: almaly, topics: [opera, ballet, music], read: list, lang: none, note: "site answered 2026-11-25 with performances on 25, 26, 27 and 28 November 2026; weekdays 19:00, Saturday 18:00; gatob.kz redirects here"}
+  - {id: tselinny, name: "Целинный, центр современной культуры", url: "https://www.tselinny.org/en", kind: venue, city: almaty, area: almaly, topics: [culture, live_music, workshop], read: list, note: "(unverified programme) site answered 2026-11-25 but loads by script; /en/events gave 404 on 2026-11-26"}
+  - {id: artishok, name: "Театр ARTиШОК", url: "https://artishok.kz", kind: venue, city: almaty, area: medeu, topics: [culture], lang: ru, note: "(unverified) independent theatre; the site did not answer on 2026-11-25, check its Instagram"}
+  - {id: everjazz, name: "Джаз-клуб EverJazz", url: "https://sxodim.com/almaty", kind: venue, city: almaty, topics: [live_music, standup, bar], lang: ru, note: "ул. Жандосова, 1/1; evenings on 25 and 29 November 2026 were listed on sxodim.com; no weekly night recorded"}
+  - {id: shymbulak, name: "Shymbulak Mountain Resort", url: "https://shymbulak.com", kind: venue, city: almaty, area: medeu, topics: [ski, festival, nature], note: "(unverified calendar) ski resort above Medeu; site answered 2026-11-25, dates and night skiing only from its own posts"}
+  - {id: almaty-marathon, name: "Almaty Marathon", url: "https://almaty-marathon.kz/ru/", kind: web, city: almaty, topics: [running, social_sport], read: list, lang: ru, note: "site answered 2026-11-25 (City Run was on 15.11.2026); race calendar and training groups"}
+  - {id: kz-museum-arts, name: "Государственный музей искусств имени Кастеева", url: "https://nmirk.kz", kind: venue, city: almaty, area: bostandyk, topics: [culture, workshop], note: "(unverified programme) gmirk.kz redirects here, site answered 2026-11-25"}
+  # Astana
+  - {id: sxodim-astana, name: "Давай Сходим! Астана", url: "https://sxodim.com/astana", kind: web, city: astana, topics: [standup, quiz, live_music, kids, culture], read: list, lang: ru, note: "site answered 2026-11-25; the city guide with dates and prices, prefer the organizer's page when it has one"}
+  - {id: astana-opera, name: "Astana Opera", url: "https://astanaopera.kz", kind: venue, city: astana, area: nura, topics: [opera, ballet, music], read: list, lang: none, note: "site answered 2026-11-25, the playbill loads by script; take dates from the event pages"}
+  - {id: astana-ballet, name: "Astana Ballet", url: "https://astanaballet.com/ru", kind: venue, city: astana, topics: [ballet, music, kids], read: list, lang: none, note: "site answered 2026-11-25: symphony concert 28.11, premiere «Қыз Жібек» 11 and 12.12, «Щелкунчик» 19-31.12.2026"}
+  - {id: hc-barys, name: "ХК «Барыс», Барыс Арена", url: "https://hcbarys.kz", kind: venue, city: astana, area: nura, topics: [hockey, sport], read: list, lang: none, note: "site answered 2026-11-25; home games and tickets on the club's site"}
+  - {id: positiv-standup, name: "Stand Up Bar «Pozitiv»", url: "https://sxodim.com/astana", kind: venue, city: astana, topics: [standup, bar], lang: ru, note: "ул. Габдуллина, 18; shows on 25 November and 2 December 2026 were listed on sxodim.com; no weekly night recorded"}
+  # Ticket platforms
+  - {id: ticketon, name: "Ticketon", url: "https://ticketon.kz", kind: ticket, topics: [live_music, culture, sport, standup], note: "the main ticket site, 403 to bots on 2026-11-25: a link for people (ticketon.kz/almaty, ticketon.kz/astana)"}
+  - {id: zakazbiletov, name: "ZakazBiletov.kz", url: "https://zakazbiletov.kz/ru", kind: ticket, topics: [live_music, kids, festival], read: list, lang: ru, note: "site answered 2026-11-25 with dated concerts in Almaty and Astana; open event pages one by one"}
+  - {id: ra-kz, name: "Resident Advisor · Kazakhstan", url: "https://ra.co/events/kz", kind: ticket, topics: [club, dj], read: list, note: "403 to bots on 2026-11-25: a link the humans open"}
+# Party at home ("Своя тусовка", wave 9). Administrative Offences Code, article 437 (kodeksy-kz.com, read 2026-11-25): quiet
+# 22:00-09:00 for homes; 23:00-10:00 on weekends and holidays is only for entertainment venues in residential blocks
+# (full text re-read on zakon.uchet.kz, 2026-11-26); a person pays 5 MRP, 10 MRP again within a year.
+# MRP 2026 = 4,325 KZT (visa.md), so 21,625 and 43,250 KZT.
+party:
+  quiet_after: "22:00"
+  hint_ru: "По закону в Казахстане дома тихо с 22:00 до 9:00, в выходные тоже (с 23:00 до 10:00 только для заведений). В панельках слышно всё, предупредите соседей и хозяина, оставьте номер для звонка. После 22 музыку тише, а разговоры на балконе в комнату"
+  hint_en: "By law homes in Kazakhstan are quiet from 22:00 to 9:00, weekends too (23:00 to 10:00 is for venues only). Panel blocks carry every sound, so warn the neighbours and the owner and leave a number to call. After 22 turn the music down and move balcony talks inside"
+  notice_owner: true
+  notice_neighbours: true
+  fines_ru: "За нарушение тишины 5 МРП, это 21 625 ₸ в 2026 году, повторно за год 10 МРП (КоАП, статья 437). Соседи звонят 102"
+  fines_en: "Breaking the quiet costs 5 MRP, 21,625 KZT in 2026, and 10 MRP the second time within a year (Administrative Code, article 437). Neighbours call 102"

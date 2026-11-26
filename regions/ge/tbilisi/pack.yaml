@@ -1,0 +1,96 @@
+id: tbilisi
+name: {en: Tbilisi, ru: Тбилиси, ka: თბილისი}
+center: [41.6960, 44.8000]   # Liberty Square area
+travel: {mode: car_taxi_metro, avg_kmh: 22, rush_factor: 1.6, note: "Bolt and Yandex taxis are cheap and the default; two metro lines (red through the centre, blue to Saburtalo) on one MetroMoney card; heavy jams 09:00-10:30 and 18:00-20:00 on Chavchavadze, the embankments and Tsereteli; the old town is steep, check the climb, not only the distance"}
+
+# 14 areas = OSM city quarters (some joined); ids equal the country districts.yaml areas.
+districts:
+  vake:
+    name: {en: Vake, ru: Ваке, ka: ვაკე}
+    aliases: ["Чавчавадзе", "Палиашвили", "Абашидзе", "Мосашвили", "Арагвишвили", "Вакис парк", "Багеби", "Axis Towers", "Domus", "Bagebi", "Chavchavadze"]
+    center: [41.7095, 44.7560]
+    note: "prestige, parks, schools; 16.1 USD/m2 (Galt & Taggart, Sept 2026); no metro"
+  vera:
+    name: {en: Vera, ru: Вера, ka: ვერა}
+    aliases: ["Барнова", "Белинского", "Петриашвили", "Мелик-Азарянц", "Пикрис гора", "Варазисхеви", "Melikishvili", "Barnovi"]
+    center: [41.7058, 44.7828]
+    note: "central, bars and cafes, walkable, old houses plus a few new ones"
+  saburtalo:
+    name: {en: Saburtalo, ru: Сабуртало, ka: საბურთალო}
+    aliases: ["Пекина", "Казбеги", "Бахтриони", "Костава верхняя", "Ведзиси", "Цинцадзе", "Медуниверситет", "Делиси", "Технический университет", "White Square", "King David", "M2 Gelovani", "Archi Kazbegi"]
+    center: [41.7255, 44.7600]
+    note: "the largest supply, blue metro line, new blocks; 13.2 USD/m2"
+  vazha_nutsubidze:
+    name: {en: Vazha-Pshavela and Nutsubidze, ru: Важа-Пшавела и Нуцубидзе, ka: ვაჟა-ფშაველა და ნუცუბიძე}
+    aliases: ["Важа-Пшавела кварталы", "Нуцубидзе плато", "Нуцубидзе 1-5 мкр", "City Mall", "Государственный университет (метро)", "Лиси", "Lisi", "Nutsubidze plateau", "M2 Nutsubidze"]
+    center: [41.7270, 44.7290]
+    note: "calmer and cheaper end of Saburtalo; three metro stations, Lisi Lake"
+  mtatsminda_sololaki:
+    name: {en: Sololaki and Mtatsminda, ru: Сололаки и Мтацминда, ka: სოლოლაკი და მთაწმინდა}
+    aliases: ["Сололаки", "Мтацминда", "Руставели проспект", "площадь Свободы", "Окрокана", "Ладо Асатиани", "Мачабели", "Garetubani", "Rustaveli"]
+    center: [41.6920, 44.7950]
+    note: "old houses, views, steep; 14.4 USD/m2; heating and damp first"
+  old_town_ortachala:
+    name: {en: Old Town and Ortachala, ru: Старый город и Ортачала, ka: ძველი თბილისი და ორთაჭალა}
+    aliases: ["Кала", "Абанотубани", "Мейдан", "Ортачала", "Крцаниси", "Горгасали", "Krtsanisi", "Tbilisi Gardens"]
+    center: [41.6890, 44.8090]
+    note: "baths and tourists in Kala, new towers in Ortachala; Krtsanisi 12.9 USD/m2"
+  avlabari:
+    name: {en: Avlabari, ru: Авлабари, ka: ავლაბარი}
+    aliases: ["Авлабар", "Метехи", "Рике", "Самеба", "300 Арагвели", "Метромшени", "Moedani"]
+    center: [41.6930, 44.8200]
+    note: "opposite the old town, metro, uneven streets, some new complexes"
+  chugureti:
+    name: {en: Chugureti and Marjanishvili, ru: Чугурети и Марджанишвили, ka: ჩუღურეთი და მარჯანიშვილი}
+    aliases: ["Марджанишвили", "Плехановка", "Агмашенебели", "Фабрика", "Кукия", "Вокзальная", "Plekhanovi", "Chughureti", "Fabrika"]
+    center: [41.7110, 44.7990]
+    note: "Aghmashenebeli avenue and Fabrika, flat and lively; 10.4 USD/m2 on average"
+  didube:
+    name: {en: Didube, ru: Дидубе, ka: დიდუბე}
+    aliases: ["Церетели", "Динамо стадион", "Дезертирский рынок", "Элиава", "Tsereteli", "Gotsiridze"]
+    center: [41.7350, 44.7840]
+    note: "practical, two metro stations, dusty avenue; 10.6 USD/m2"
+  dighomi:
+    name: {en: Dighomi and Didi Dighomi, ru: Дигоми и Диди-Дигоми, ka: დიღომი და დიდი დიღომი}
+    aliases: ["Диди Дигоми", "Дигоми массив", "Дигомский массив", "Вашлиджвари", "Патара Дигоми", "Мирианашвили", "Gelovani", "Tbilisi Mall", "Vashlijvari", "Green Diamond"]
+    center: [41.7890, 44.7550]
+    note: "new complexes with yards and parking, no metro; Didi Dighomi 9.6 USD/m2"
+  nadzaladevi:
+    name: {en: Nadzaladevi and Temka, ru: Надзаладеви и Темка, ka: ნაძალადევი და თემქა}
+    aliases: ["Надзаладеви", "Темка", "Санзона", "Лоткини", "Грмагеле", "Цотне Дадиани", "Sanzona", "Lotkini"]
+    center: [41.7370, 44.8150]
+    note: "budget, Soviet blocks, metro; 10.1 USD/m2"
+  gldani:
+    name: {en: Gldani and Mukhiani, ru: Глдани и Мухиани, ka: გლდანი და მუხიანი}
+    aliases: ["Глдани", "Мухиани", "Авчала", "Ахметели театр", "City Mall Gldani", "Gldanula"]
+    center: [41.7980, 44.8230]
+    note: "the cheapest, metro terminus, large microdistricts; 9.3 USD/m2"
+  isani_varketili:
+    name: {en: Isani and Varketili, ru: Исани и Варкетили, ka: ისანი და ვარკეთილი}
+    aliases: ["Исани", "Самгори", "Варкетили", "Вазисубани", "Навтлуги", "Третий массив", "Восьмой легион", "Tbilisi Sea New City", "Hualing", "Monolit Green City", "Archi Isani", "East Point"]
+    center: [41.6980, 44.8730]
+    note: "metro to the airport side, many new complexes; Isani 11.8, Samgori 9.4 USD/m2"
+  tskneti:
+    name: {en: Tskneti, ru: Цкнети, ka: წყნეთი}
+    aliases: ["Цхнети", "Бетания", "Ахалдаба", "Tskhneti", "Tsqneti"]
+    center: [41.6940, 44.6970]
+    note: "houses with gardens, cooler, car needed, winter heating cost"
+
+price_ref:   # monthly USD, furnished; @rent_tbilisi_ge channel 10-25.11.2026, 175 unique ads, middle half of the sample
+  note: "Agency channel sample Nov 2026, n=175: 1BR median 750 (n=57), 2BR median 1200 (n=66), 3BR median 1500 (n=25); leans to Saburtalo, Vake and Vera, ss.ge and myhome.ge have cheaper stock in Gldani, Varketili and Nadzaladevi"
+  studio: "450–800 (few in the sample, unverified)"
+  1br: "600–1000 (Vake 800–1300, Gldani and Nadzaladevi 300–600)"
+  2br: "890–1310 (Vake 1100–1800, outskirts 400–900)"
+  3br: "1250–2000 (Vake and Vera up to 2500)"
+  house: "Tskneti 3 bedrooms 900–2000, n=5"
+
+overrides:
+  typical_terms:
+    min_term: "12 months is the usual ask, 6 months is fine with most agencies; 1-3 months is mid-term at a higher price"
+
+local_notes:
+  - "Heating decides the winter: in the sample 159 of 175 flats had the flat's own gas boiler ('central heating'), 8 room gas heaters, 3 electric; outside the agency channels karma is much more common"
+  - "Chavchavadze, Pekini and the embankments stand still at rush hour; a metro within 10 minutes on foot is worth a smaller flat"
+  - "Air: Tsereteli Avenue had the most PM10 exceedances in January-May 2026, half of them desert dust (dfwatch, 2026-06-16)"
+  - "Vere valley (Heroes' Square, Mziuri): ground floors were flooded in June 2015"
+  - "Old town houses: ask about the roof, pipes, floor loads and who the neighbours of the yard are"

@@ -1,0 +1,31 @@
+{
+ "width": 1200,
+ "height": 791,
+ "west": 30.54445,
+ "north": 36.99,
+ "px_per_lng": 2572.509,
+ "px_per_lat": 3216.694,
+ "pad": 90,
+ "areas": {
+  "altintas": [
+   921,
+   410
+  ],
+  "kaleici_center": [
+   596,
+   438
+  ],
+  "kepez": [
+   484,
+   256
+  ],
+  "konyaalti": [
+   235,
+   572
+  ],
+  "lara": [
+   731,
+   502
+  ]
+ }
+}

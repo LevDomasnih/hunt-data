@@ -1,0 +1,1 @@
+Halo semua! Kami cari villa untuk {who}, sewa bulanan. Area: {area}. {bedrooms} kamar tidur, ruang tamu tertutup dengan AC. Kolam renang pribadi jadi nilai plus. Budget sekitar {budget_said} per bulan, bayar bulanan + deposit. Masuk {move_in}, untuk {term}. Pemilik maupun agen silakan DM foto, lokasi, dan apa saja yang sudah termasuk. Terima kasih!

@@ -1,0 +1,331 @@
+# Areas for the Mini App "Districts" map mode and for the agent. Boundaries: districts.geojson (properties.id = area id), OSM ilçe and mahalle polygons (Nominatim and Overpass, Nov 2026), unioned and simplified. Data (c) OpenStreetMap contributors, ODbL 1.0.
+# Istanbul areas are whole ilçe, except Kadıköy (Moda side / Bağdat Caddesi side) and Beşiktaş (centre / Bebek-Etiler-Levent), which are unions of mahalle. Antalya: Muratpaşa is split into Lara and the rest; Kepez and Konyaaltı are clipped to the lowland;
+# Altıntaş = 4 mahalle of Aksu; Alanya centre and Oba are unions of mahalle; OSM has no mahalle polygons east of Tosmur, so Mahmutlar = the coastal strip of the Alanya ilçe polygon from Kestel to Kargıcak.
+# price: monthly TRY, asking price of a decent flat; keys = bedrooms ("1" = 1+1, "2" = 2+1, "3" = 3+1). Base: century21.com.tr sample 25.11.2026 (Istanbul, n=106) and emlakjet.com page statistics Oct-Nov 2026 (n per district in market.md), adjusted per area by hand. Furnished and short terms cost more.
+# airport_min: off-peak by car to IST (Istanbul) or AYT (Antalya and Alanya). ocean_min = to the nearest decent beach, omitted where there is none. surf: no surfing, 1 everywhere except Black Sea Sarıyer (2). airport_min and ocean_min are estimates (unverified).
+# Residence permits: "closed" mahalle notes come from rules.md section 4.3; always check the exact mahalle before signing.
+verified: 2026-11
+areas:
+  kadikoy_moda:
+    name: {en: "Kadıköy & Moda", ru: "Кадыкёй и Мода"}
+    group: {en: "Istanbul · Asian side, centre", ru: "Стамбул · азиатская сторона, центр"}
+    city: istanbul
+    districts: [caferaga_moda, rasimpasa_yeldegirmeni, acibadem_kosuyolu, hasanpasa_fikirtepe]
+    center: [40.988, 29.028]
+    tags: {en: ["cafes", "ferry", "young crowd"], ru: ["кофейни", "паром", "молодёжь"]}
+    vibe: {en: "The most liveable part of the Asian side: Moda seafront, third-wave coffee, bars on Kadife street, a big market and ferries to Europe every few minutes. Flats are often in old buildings without a lift, so ask the build year. Prices have caught up with the European side.", ru: "Самая живая часть азиатской стороны: набережная Моды, кофейни, бары на Кадифе, большой рынок и паромы в Европу каждые несколько минут. Дома часто старые и без лифта, спрашивайте год постройки. По ценам уже догнали европейскую сторону."}
+    scores: {surf: 1, quiet: 2, no_traffic: 2, food: 5, coworking: 5, nightlife: 5}
+    airport_min: 55
+    ocean_min: 15
+    price: {"1": [35000, 60000], "2": [55000, 85000], "3": [70000, 110000]}
+    pros: {en: ["Walkable", "Ferry and metro", "Best cafes"], ru: ["Всё пешком", "Паром и метро", "Лучшие кофейни"]}
+    cons: {en: ["Pricey", "Noisy at night", "Old buildings"], ru: ["Дорого", "Шумно вечером", "Старые дома"]}
+    osm: ["Rasimpaşa R9286639", "Osmanağa R9426227", "Caferağa R9441032", "Koşuyolu R9441078", "Hasanpaşa R9441339", "Acıbadem R9443987", "Zühtüpaşa R9444034", "Eğitim R9444099", "Fikirtepe R9444116", "Dumlupınar R9444876"]
+  bagdat_caddesi:
+    name: {en: "Bağdat Caddesi", ru: "Багдат-джаддеси"}
+    group: {en: "Istanbul · Asian side, seafront", ru: "Стамбул · азиатская сторона, у моря"}
+    city: istanbul
+    districts: [caddebostan_suadiye, fenerbahce_feneryolu, goztepe_erenkoy, kozyatagi_bostanci]
+    center: [40.9725, 29.072]
+    tags: {en: ["seafront", "families", "boutiques"], ru: ["набережная", "семьи", "бутики"]}
+    vibe: {en: "A long tree-lined avenue with shops and cafes and a park along the Marmara for running and cycling. Many buildings were rebuilt after 2012, so new earthquake-code houses are common. Calm, green and expensive; nightlife is in Kadıköy, 15 minutes away.", ru: "Длинный зелёный проспект с магазинами и кафе, вдоль Мраморного моря парк для бега и велосипеда. Много домов перестроили после 2012 года, поэтому новые сейсмостойкие тут не редкость. Спокойно, зелено и дорого; за тусовкой 15 минут до Кадыкёя."}
+    scores: {surf: 1, quiet: 4, no_traffic: 2, food: 5, coworking: 4, nightlife: 3}
+    airport_min: 60
+    ocean_min: 10
+    price: {"1": [40000, 70000], "2": [60000, 110000], "3": [80000, 150000]}
+    pros: {en: ["Seafront park", "Newer buildings", "Safe and calm"], ru: ["Парк у моря", "Новые дома", "Спокойно"]}
+    cons: {en: ["Expensive", "Far from airport", "Avenue traffic"], ru: ["Дорого", "Далеко от аэропорта", "Пробки на проспекте"]}
+    osm: ["Fenerbahçe R9444841", "Feneryolu R9444828", "Göztepe R9444892", "Caddebostan R9444910", "Erenköy R9444950", "Suadiye R9286614", "Bostancı R9286607", "Kozyatağı R8852697", "Sahrayıcedit R9444927", "19 Mayıs R9444949", "Merdivenköy R9444902"]
+  uskudar:
+    name: {en: "Üsküdar", ru: "Ускюдар"}
+    group: {en: "Istanbul · Asian side, Bosphorus", ru: "Стамбул · азиатская сторона, Босфор"}
+    city: istanbul
+    districts: [uskudar_center, kuzguncuk_beylerbeyi, altunizade_camlica]
+    center: [41.0235, 29.02]
+    tags: {en: ["Bosphorus", "traditional", "Marmaray"], ru: ["Босфор", "традиционно", "Мармарай"]}
+    vibe: {en: "Old Asian-side district with mosques, tea gardens and the view of the Maiden's Tower. Kuzguncuk is a pretty village of wooden houses, Altunizade is modern and by the metro. Conservative and early to bed, but one Marmaray stop from the old city.", ru: "Старый азиатский район с мечетями, чайными садами и видом на Девичью башню. Кузгунджук похож на деревню с деревянными домами, Алтунизаде современный и у метро. Консервативно и рано ложатся, зато одна остановка Мармарая до старого города."}
+    scores: {surf: 1, quiet: 3, no_traffic: 2, food: 4, coworking: 3, nightlife: 1}
+    airport_min: 50
+    price: {"1": [28000, 45000], "2": [38000, 65000], "3": [50000, 95000]}
+    pros: {en: ["Bosphorus views", "Marmaray and ferry", "Fair prices"], ru: ["Виды на Босфор", "Мармарай и паром", "Цены мягче"]}
+    cons: {en: ["Few bars", "Hilly", "Conservative"], ru: ["Мало баров", "Холмы", "Консервативно"]}
+    osm: ["uskudar district R1276889"]
+  besiktas:
+    name: {en: "Beşiktaş", ru: "Бешикташ"}
+    group: {en: "Istanbul · European side, Bosphorus", ru: "Стамбул · европейская сторона, Босфор"}
+    city: istanbul
+    districts: [besiktas_center, ortakoy, gayrettepe_dikilitas]
+    center: [41.0475, 29.008]
+    tags: {en: ["students", "ferry", "breakfast street"], ru: ["студенты", "паром", "улица завтраков"]}
+    vibe: {en: "Lively, young and central: the breakfast street, the fish market, Yıldız park and ferries to Kadıköy. Lots of students and small flats in old apartment blocks on steep streets. Match days at the stadium are loud.", ru: "Живой, молодой и центральный район: улица завтраков, рыбный рынок, парк Йылдыз и паромы в Кадыкёй. Много студентов и маленьких квартир в старых домах на крутых улицах. В дни матчей у стадиона шумно."}
+    scores: {surf: 1, quiet: 2, no_traffic: 1, food: 5, coworking: 4, nightlife: 4}
+    airport_min: 40
+    price: {"1": [32000, 55000], "2": [45000, 80000], "3": [60000, 110000]}
+    pros: {en: ["Very central", "Ferry and metro", "Young crowd"], ru: ["Самый центр", "Паром и метро", "Молодёжно"]}
+    cons: {en: ["Steep streets", "Match-day noise", "Old buildings"], ru: ["Крутые улицы", "Шум матчей", "Старые дома"]}
+    osm: ["Vişnezade R9296001", "Muradiye R9327636", "Türkali R9327651", "Sinanpaşa R9327671", "Cihannüma R9327672", "Abbasağa R9327673", "Gayrettepe R9335346", "Balmumcu R9335348", "Dikilitaş R9335349", "Yıldız R9335350", "Mecidiye R9335638", "Ortaköy R9335689"]
+  bebek_etiler:
+    name: {en: "Bebek, Etiler & Levent", ru: "Бебек, Этилер и Левент"}
+    group: {en: "Istanbul · European side, premium", ru: "Стамбул · европейская сторона, премиум"}
+    city: istanbul
+    districts: [bebek_arnavutkoy, etiler_akatlar, levent_ulus]
+    center: [41.0775, 29.028]
+    tags: {en: ["Bosphorus", "expats", "business"], ru: ["Босфор", "экспаты", "бизнес"]}
+    vibe: {en: "The Bosphorus promenade in Bebek and Arnavutköy, restaurants in Etiler and office towers with malls in Levent. The most international and the most expensive area on the list. The shore road stands still at rush hour and there is no metro by the water.", ru: "Набережная Босфора в Бебеке и Арнавуткёе, рестораны Этилера, офисные башни и моллы Левента. Самый международный и самый дорогой район в списке. Прибрежная дорога в час пик стоит, у воды метро нет."}
+    scores: {surf: 1, quiet: 3, no_traffic: 1, food: 5, coworking: 5, nightlife: 4}
+    airport_min: 40
+    price: {"1": [45000, 80000], "2": [70000, 130000], "3": [100000, 220000]}
+    pros: {en: ["Bosphorus walks", "International crowd", "Malls and offices"], ru: ["Прогулки у Босфора", "Много экспатов", "Моллы и офисы"]}
+    cons: {en: ["Very expensive", "Shore traffic", "Dollar asking prices"], ru: ["Очень дорого", "Пробки у воды", "Цены в долларах"]}
+    osm: ["Bebek R9343684", "Arnavutköy R9338586", "Etiler R9343698", "Akat R9340899", "Kültür R9338584", "Levent R9340882", "Nisbetiye R9338583", "Konaklar R9340873", "Ulus R9338582", "Kuruçeşme R9340106", "Levazım R9338580"]
+  sisli:
+    name: {en: "Şişli & Nişantaşı", ru: "Шишли и Нишанташи"}
+    group: {en: "Istanbul · European side, centre", ru: "Стамбул · европейская сторона, центр"}
+    city: istanbul
+    districts: [nisantasi_tesvikiye, bomonti_ferikoy, mecidiyekoy]
+    center: [41.0575, 28.987]
+    tags: {en: ["metro", "shopping", "Bomonti"], ru: ["метро", "шопинг", "Бомонти"]}
+    vibe: {en: "Three moods in one district: elegant Nişantaşı, hip Bomonti with the old brewery and the weekend markets, and busy Mecidiyeköy at the metro and metrobus hub. Central and practical. Four mahalles here were on the 2022 closed list, so check the address if you need a residence permit.", ru: "Три настроения в одном районе: элегантный Нишанташи, модный Бомонти со старой пивоварней и рынками выходного дня, деловой Меджидиекёй у метро и метробуса. Удобно и в центре. Четыре махалле были в списке закрытых 2022 года, для ВНЖ проверяйте адрес."}
+    scores: {surf: 1, quiet: 2, no_traffic: 1, food: 5, coworking: 5, nightlife: 4}
+    airport_min: 40
+    price: {"1": [28000, 48000], "2": [36000, 70000], "3": [55000, 95000]}
+    pros: {en: ["Metro hub", "Shops and cafes", "Wide price range"], ru: ["Узел метро", "Магазины и кафе", "Разные цены"]}
+    cons: {en: ["Traffic", "Dense and noisy", "Some mahalles closed"], ru: ["Пробки", "Плотно и шумно", "Часть махалле закрыта"]}
+    osm: ["sisli district R1765896"]
+  beyoglu:
+    name: {en: "Beyoğlu: Cihangir & Galata", ru: "Бейоглу: Джихангир и Галата"}
+    group: {en: "Istanbul · European side, historic centre", ru: "Стамбул · европейская сторона, исторический центр"}
+    city: istanbul
+    districts: [cihangir, galata_karakoy, taksim_istiklal]
+    center: [41.0325, 28.9795]
+    tags: {en: ["bohemian", "nightlife", "views"], ru: ["богема", "ночная жизнь", "виды"]}
+    vibe: {en: "Cihangir cats and cafes, Galata rooftops, Karaköy galleries and Istiklal that never sleeps. Beautiful and loud, many flats are in century-old buildings and some blocks are full of daily rentals. The mahalles west of Istiklal were on the closed list; check before you sign.", ru: "Коты и кофейни Джихангира, крыши Галаты, галереи Каракёя и Истикляль, который не спит. Красиво и громко, много квартир в столетних домах, часть подъездов сдают посуточно. Махалле к западу от Истикляля были в списке закрытых, проверяйте до подписания."}
+    scores: {surf: 1, quiet: 1, no_traffic: 1, food: 5, coworking: 4, nightlife: 5}
+    airport_min: 45
+    price: {"1": [30000, 50000], "2": [42000, 80000], "3": [55000, 110000]}
+    pros: {en: ["Views and character", "Nightlife", "Walkable"], ru: ["Виды и характер", "Ночная жизнь", "Всё пешком"]}
+    cons: {en: ["Noise", "Old buildings", "Tourist prices"], ru: ["Шум", "Старые дома", "Цены для туристов"]}
+    osm: ["beyoglu district R1765892"]
+  fatih:
+    name: {en: "Fatih: Balat & old city", ru: "Фатих: Балат и старый город"}
+    group: {en: "Istanbul · European side, historic peninsula", ru: "Стамбул · европейская сторона, старый город"}
+    city: istanbul
+    districts: [balat_fener, sultanahmet_eminonu, aksaray_findikzade]
+    center: [41.0265, 28.944]
+    tags: {en: ["historic", "budget", "closed for permits"], ru: ["история", "недорого", "закрыт для ВНЖ"]}
+    vibe: {en: "Coloured houses of Balat, the bazaars and the great mosques. The cheapest central rents, and also the district where first residence permits have been closed since 2021 and reported still closed after June 2026. Fine for a visa-free stay, a bad idea if you need an ikamet.", ru: "Цветные дома Балата, базары и большие мечети. Самая дешёвая аренда в центре, но первичные ВНЖ тут закрыты с 2021 года и, по сообщениям, остались закрыты после июня 2026. Для безвиза подойдёт, для икамета нет."}
+    scores: {surf: 1, quiet: 2, no_traffic: 1, food: 4, coworking: 2, nightlife: 1}
+    airport_min: 40
+    price: {"1": [20000, 32000], "2": [25000, 45000], "3": [32000, 60000]}
+    pros: {en: ["Cheap and central", "History everywhere", "Tram and Marmaray"], ru: ["Дёшево и в центре", "История вокруг", "Трамвай и Мармарай"]}
+    cons: {en: ["Closed for permits", "Conservative", "Weak old buildings"], ru: ["Закрыт для ВНЖ", "Консервативно", "Ветхие дома"]}
+    osm: ["fatih district R1766104"]
+  sariyer:
+    name: {en: "Sarıyer: Maslak & north", ru: "Сарыер: Маслак и север"}
+    group: {en: "Istanbul · European side, north", ru: "Стамбул · европейская сторона, север"}
+    city: istanbul
+    districts: [maslak_ayazaga, istinye_tarabya, kilyos_north]
+    center: [41.112, 29.04]
+    tags: {en: ["forest", "Bosphorus villages", "offices"], ru: ["лес", "деревни Босфора", "офисы"]}
+    vibe: {en: "Maslak towers, quiet Bosphorus villages like Tarabya and Yeniköy, Belgrad forest and the Black Sea beaches of Kilyos. Green and spacious, good for families and for people who work in Maslak. You will want a car outside the metro line.", ru: "Башни Маслака, тихие деревни у Босфора вроде Тарабьи и Йеникёя, Белградский лес и пляжи Чёрного моря в Кильосе. Зелено и просторно, хорошо семьям и тем, кто работает в Маслаке. Вне линии метро нужна машина."}
+    scores: {surf: 2, quiet: 4, no_traffic: 2, food: 4, coworking: 3, nightlife: 2}
+    airport_min: 35
+    ocean_min: 30
+    price: {"1": [30000, 55000], "2": [45000, 90000], "3": [70000, 140000]}
+    pros: {en: ["Forest and sea air", "Quiet", "Metro in Maslak"], ru: ["Лес и воздух", "Тихо", "Метро в Маслаке"]}
+    cons: {en: ["Car needed", "Far from old city", "Pricey by the water"], ru: ["Нужна машина", "Далеко до центра", "У воды дорого"]}
+    osm: ["sariyer district R1765895"]
+  kagithane:
+    name: {en: "Kağıthane", ru: "Кягытхане"}
+    group: {en: "Istanbul · European side, value", ru: "Стамбул · европейская сторона, недорого"}
+    city: istanbul
+    districts: [caglayan_merkez, seyrantepe_cendere, celiktepe_gultepe]
+    center: [41.083, 28.975]
+    tags: {en: ["new buildings", "metro", "value"], ru: ["новостройки", "метро", "недорого"]}
+    vibe: {en: "A former industrial valley between Şişli and Levent full of new compounds, with the airport metro M11 and the M7 line. Practical and cheaper than the neighbours. Not pretty yet, with construction in many streets.", ru: "Бывшая промзона в долине между Шишли и Левентом: много новых комплексов, метро М11 до аэропорта и М7. Практично и дешевле соседей. Пока не очень красиво и много стройки."}
+    scores: {surf: 1, quiet: 2, no_traffic: 2, food: 3, coworking: 3, nightlife: 1}
+    airport_min: 35
+    price: {"1": [25000, 42000], "2": [28000, 50000], "3": [42000, 65000]}
+    pros: {en: ["Metro to airport", "Newer blocks", "Good value"], ru: ["Метро в аэропорт", "Новые дома", "Выгодно"]}
+    cons: {en: ["Construction", "Hilly", "Few nice cafes"], ru: ["Стройка", "Холмы", "Мало кафе"]}
+    osm: ["kagithane district R1765894"]
+  bakirkoy:
+    name: {en: "Bakırköy, Yeşilköy & Florya", ru: "Бакыркёй, Йешилькёй и Флорья"}
+    group: {en: "Istanbul · European side, Marmara coast", ru: "Стамбул · европейская сторона, Мраморное море"}
+    city: istanbul
+    districts: [bakirkoy_atakoy, yesilkoy_yesilyurt, florya]
+    center: [40.976, 28.846]
+    tags: {en: ["seafront", "Marmaray", "families"], ru: ["набережная", "Мармарай", "семьи"]}
+    vibe: {en: "The calm Marmara shore: old villas of Yeşilköy, Ataköy blocks among trees, Florya beach and big malls. Marmaray runs to the centre in about 30 minutes. The ground here is named among the riskier ones in a big quake, so choose new or strengthened buildings.", ru: "Спокойный берег Мраморного моря: виллы Йешилькёя, Атакёй среди деревьев, пляж Флорьи и большие моллы. На Мармарае до центра около 30 минут. Грунт тут называют рискованным при сильном землетрясении, берите новый или укреплённый дом."}
+    scores: {surf: 1, quiet: 4, no_traffic: 2, food: 4, coworking: 3, nightlife: 2}
+    airport_min: 40
+    ocean_min: 15
+    price: {"1": [35000, 55000], "2": [45000, 80000], "3": [65000, 120000]}
+    pros: {en: ["Seafront promenade", "Marmaray", "Green streets"], ru: ["Набережная", "Мармарай", "Зелёные улицы"]}
+    cons: {en: ["Quake-prone ground", "Expensive villas", "Far from nightlife"], ru: ["Сейсмориск", "Дорогие виллы", "Далеко до баров"]}
+    osm: ["bakirkoy district R1766096"]
+  beylikduzu:
+    name: {en: "Beylikdüzü", ru: "Бейликдюзю"}
+    group: {en: "Istanbul · European side, far west", ru: "Стамбул · европейская сторона, дальний запад"}
+    city: istanbul
+    districts: [beylikduzu_center, gurpinar_marina, yakuplu]
+    center: [40.991, 28.643]
+    tags: {en: ["compounds", "budget", "metrobus"], ru: ["комплексы", "недорого", "метробус"]}
+    vibe: {en: "Big new compounds with pools, the green Yaşam Vadisi park and a marina, popular with foreign families. Much more space for the money. The price is the distance: the metrobus to the centre takes over an hour. Neighbouring Esenyurt is the district reported still closed for first permits.", ru: "Большие новые комплексы с бассейнами, зелёная долина Яшам Вадиси и марина, любят иностранные семьи. Намного больше места за те же деньги. Плата за это расстояние: на метробусе до центра больше часа. Соседний Эсеньюрт, по сообщениям, остаётся закрыт для первых ВНЖ."}
+    scores: {surf: 1, quiet: 3, no_traffic: 2, food: 3, coworking: 2, nightlife: 1}
+    airport_min: 45
+    ocean_min: 15
+    price: {"1": [20000, 30000], "2": [26000, 40000], "3": [32000, 55000]}
+    pros: {en: ["Space for money", "Pools and parks", "Malls"], ru: ["Много места", "Бассейны и парки", "Моллы"]}
+    cons: {en: ["Very far", "Quake-prone coast", "Metrobus crowds"], ru: ["Очень далеко", "Сейсмориск", "Давка в метробусе"]}
+    osm: ["beylikduzu district R1766100"]
+  atasehir:
+    name: {en: "Ataşehir", ru: "Аташехир"}
+    group: {en: "Istanbul · Asian side, business", ru: "Стамбул · азиатская сторона, бизнес"}
+    city: istanbul
+    districts: [bati_atasehir, dogu_atasehir, kucukbakkalkoy_icerenkoy]
+    center: [40.991, 29.118]
+    tags: {en: ["towers", "finance centre", "malls"], ru: ["башни", "финцентр", "моллы"]}
+    vibe: {en: "Towers around the Istanbul Finance Centre, the Metropol and Watergarden malls and the M8 metro. Modern gated blocks with gyms and parking. Comfortable and a bit soulless; the sea and Kadıköy are 20 to 30 minutes away.", ru: "Башни вокруг Стамбульского финансового центра, моллы Метропол и Вотергарден, метро М8. Современные закрытые дома со спортзалом и парковкой. Удобно, но немного без души; до моря и Кадыкёя 20–30 минут."}
+    scores: {surf: 1, quiet: 3, no_traffic: 2, food: 4, coworking: 4, nightlife: 2}
+    airport_min: 55
+    price: {"1": [28000, 48000], "2": [36000, 62000], "3": [48000, 95000]}
+    pros: {en: ["New towers", "Gyms and parking", "Metro"], ru: ["Новые башни", "Зал и парковка", "Метро"]}
+    cons: {en: ["No old-town charm", "Wide roads", "High aidat"], ru: ["Без шарма", "Широкие дороги", "Высокий айдат"]}
+    osm: ["atasehir district R1276672"]
+  maltepe:
+    name: {en: "Maltepe", ru: "Мальтепе"}
+    group: {en: "Istanbul · Asian side, seafront", ru: "Стамбул · азиатская сторона, набережная"}
+    city: istanbul
+    districts: [maltepe_center, kucukyali_idealtepe, cevizli]
+    center: [40.9365, 29.131]
+    tags: {en: ["seafront", "families", "Marmaray"], ru: ["набережная", "семьи", "Мармарай"]}
+    vibe: {en: "A long filled-in seaside park, Marmaray and the M4 metro, ordinary Turkish life and good value next to Bağdat Caddesi. Mixed stock: new towers near the E5 and older blocks inland. The centre of the European side is an hour away.", ru: "Длинный насыпной парк у моря, Мармарай и метро М4, обычная турецкая жизнь и хорошие цены рядом с Багдат-джаддеси. Дома разные: новые башни у трассы Е5 и старые кварталы глубже. До европейского центра час."}
+    scores: {surf: 1, quiet: 3, no_traffic: 2, food: 3, coworking: 2, nightlife: 2}
+    airport_min: 60
+    ocean_min: 20
+    price: {"1": [28000, 45000], "2": [38000, 60000], "3": [48000, 80000]}
+    pros: {en: ["Seaside park", "Metro and Marmaray", "Fair prices"], ru: ["Парк у моря", "Метро и Мармарай", "Нормальные цены"]}
+    cons: {en: ["Far from centre", "Mixed buildings", "Few expats"], ru: ["Далеко до центра", "Разные дома", "Мало экспатов"]}
+    osm: ["maltepe district R1276407"]
+  kaleici_center:
+    name: {en: "Antalya centre & Kaleiçi", ru: "Центр Антальи и Калеичи"}
+    group: {en: "Antalya · Muratpaşa", ru: "Анталья · Муратпаша"}
+    city: antalya
+    districts: [kaleici, muratpasa_center, meltem_bahcelievler]
+    center: [36.886, 30.707]
+    tags: {en: ["old town", "tram", "walkable"], ru: ["старый город", "трамвай", "пешком"]}
+    vibe: {en: "The old harbour, Karaalioğlu park on the cliffs, the tram and ordinary city streets with markets and bakeries. The most walkable and year-round part of Antalya. Swimming is from platforms and tiny coves; long beaches are 15 to 20 minutes away.", ru: "Старая гавань, парк Караалиоглу на скалах, трамвай и обычные городские улицы с рынками и пекарнями. Самая пешеходная часть Антальи, живёт круглый год. Купаются с платформ и в бухточках, до длинных пляжей 15–20 минут."}
+    scores: {surf: 1, quiet: 2, no_traffic: 3, food: 4, coworking: 3, nightlife: 4}
+    airport_min: 20
+    ocean_min: 10
+    price: {"1": [20000, 32000], "2": [24000, 40000], "3": [28000, 50000]}
+    pros: {en: ["Walkable", "Tram", "Alive in winter"], ru: ["Всё пешком", "Трамвай", "Жизнь зимой"]}
+    cons: {en: ["Older blocks", "Noisy old town", "Parking"], ru: ["Старые дома", "Шум в Калеичи", "Парковка"]}
+    osm: ["Cumhuriyet R9207520", "Konuksever R9207811", "Dutlubahçe R9207909", "Sedir R9210211", "Güvenlik R9210212", "Memurevleri R9210295", "Altındağ R9210336", "Üçgen R9213343", "Muratpaşa R9213344", "Etiler R9213528", "Yenigün R9214082", "Kızılarık R9214149", "Yeşildere R9214832", "Gebizli R9214868", "Kızıltoprak R9216124", "Meydankavağı R9216159", "Demircikara R9216326", "Gençlik R9216356", "Kılınçarslan R9216417", "Barbaros R9217075", "Tuzcular R9217076", "Selçuk R9217077", "Elmalı R9217140", "Kışla R9217141", "Kızılsaray R9217296", "Tahılpazarı R9217467", "Balbey R9217468", "Yüksekalan R9217498", "Sinan R9219870", "Haşimişcan R9219871", "Çaybaşı R9220032", "Zerdalilik R9220033", "Deniz R9220120", "Bahçelievler R9220121", "Varlık R9220268", "Yıldız R9220354", "Soğuksu R9220379", "Meltem R9220380", "Bayındır R9220422", "Mehmetçik R14232211", "Doğuyaka R14232212", "Topçular R14232213", "Zümrütova R14232214", "Kırcami R14232215", "Tarım R14232216", "Yeşilova R14236800", "Güzeloluk R14236801", "Yenigöl R14236802", "Güzelbağ R14236803"]
+  konyaalti:
+    name: {en: "Konyaaltı", ru: "Коньяалты"}
+    group: {en: "Antalya · west, beach", ru: "Анталья · запад, пляж"}
+    city: antalya
+    districts: [liman, gursu_altinkum, hurma_sarisu, uncali_arapsuyu]
+    center: [36.862, 30.628]
+    tags: {en: ["long beach", "mountains", "expats"], ru: ["длинный пляж", "горы", "экспаты"]}
+    vibe: {en: "A seven-kilometre pebble beach under the mountains, a new promenade and the biggest Russian-speaking community in the city. Liman and Hurma are full of furnished complexes with pools. Liman, Hurma and Sarısu were on the closed list from 2022; reports say reopened in June 2026, with no official list.", ru: "Семикилометровый галечный пляж под горами, новая набережная и самая большая русскоязычная тусовка в городе. В Лимане и Хурме много меблированных комплексов с бассейном. Лиман, Хурма и Сарысу были закрыты с 2022 года; пишут, что в июне 2026 открыли, но официального списка нет."}
+    scores: {surf: 1, quiet: 3, no_traffic: 3, food: 4, coworking: 3, nightlife: 3}
+    airport_min: 30
+    ocean_min: 5
+    price: {"1": [24000, 38000], "2": [30000, 50000], "3": [36000, 65000]}
+    pros: {en: ["Beach on foot", "Furnished flats", "Expat life"], ru: ["Пляж пешком", "С мебелью", "Много своих"]}
+    cons: {en: ["Pricier", "Summer crowds", "Closed-list history"], ru: ["Дороже", "Людно летом", "Были закрыты"]}
+    osm: ["Akkuyu R9223763", "Altınkum R9223761", "Arapsuyu R9223088", "Gürsu R9223673", "Hurma R14251516", "Kuşkavağı R9223803", "Liman R14251515", "Molla Yusuf R9223512", "Pınarbaşı R9223089", "Sarısu R14251514", "Siteler R9223224", "Toros R9223764", "Uluç R9223639", "Uncalı R9223638", "Öğretmenevleri R9223762"]
+  lara:
+    name: {en: "Lara", ru: "Лара"}
+    group: {en: "Antalya · east, cliffs and sand", ru: "Анталья · восток, скалы и песок"}
+    city: antalya
+    districts: [guzeloba, fener_caglayan, sirinyali]
+    center: [36.859, 30.775]
+    tags: {en: ["cliffs", "sandy beach", "families"], ru: ["скалы", "песок", "семьи"]}
+    vibe: {en: "Wide streets on the cliffs, seafront cafes from Şirinyalı to Fener, then the long sandy Lara beach and resort hotels. Calm and well kept, close to the airport. Planes are heard in Güzeloba and you need a bus or a car for the sand.", ru: "Широкие улицы на скалах, кафе у моря от Ширинъялы до Фенера, дальше длинный песчаный пляж Лара и отели. Спокойно и ухоженно, близко аэропорт. В Гюзелобе слышны самолёты, до песка автобус или машина."}
+    scores: {surf: 1, quiet: 3, no_traffic: 3, food: 4, coworking: 2, nightlife: 3}
+    airport_min: 15
+    ocean_min: 10
+    price: {"1": [24000, 38000], "2": [30000, 52000], "3": [38000, 70000]}
+    pros: {en: ["Sandy beach", "Close to airport", "Good restaurants"], ru: ["Песчаный пляж", "Рядом аэропорт", "Хорошие рестораны"]}
+    cons: {en: ["Plane noise", "Car helps", "Pricey seafront"], ru: ["Шум самолётов", "Нужна машина", "Дорого у моря"]}
+    osm: ["Güzeloba R14236805", "Fener R9221063", "Çağlayan R14232210", "Şirinyalı R9221062", "Yeşilbahçe R9216327", "Ermenek R14236804"]
+  kepez:
+    name: {en: "Kepez", ru: "Кепез"}
+    group: {en: "Antalya · north, inland", ru: "Анталья · север, дальше от моря"}
+    city: antalya
+    districts: [kepez_center, varsak, sinan_mall]
+    center: [36.925, 30.705]
+    tags: {en: ["budget", "families", "tram"], ru: ["недорого", "семьи", "трамвай"]}
+    vibe: {en: "Where most Antalya families live: newer blocks, wide roads, the tram, malls and the city hospital, at the lowest rents in the city. The sea is 20 to 30 minutes away and July evenings are hotter than on the coast. Usually unfurnished.", ru: "Тут живёт большинство семей Антальи: новые дома, широкие дороги, трамвай, моллы и городская больница, а аренда самая низкая в городе. До моря 20–30 минут, июльские вечера жарче, чем у воды. Обычно без мебели."}
+    scores: {surf: 1, quiet: 3, no_traffic: 3, food: 3, coworking: 1, nightlife: 1}
+    airport_min: 25
+    ocean_min: 25
+    price: {"1": [15000, 23000], "2": [18000, 27000], "3": [20000, 34000]}
+    pros: {en: ["Cheapest", "Tram", "New blocks"], ru: ["Дешевле всего", "Трамвай", "Новые дома"]}
+    cons: {en: ["No sea nearby", "Summer heat", "Unfurnished"], ru: ["Море далеко", "Жара летом", "Без мебели"]}
+    osm: ["kepez district R1727470"]
+  altintas:
+    name: {en: "Altıntaş & Kundu", ru: "Алтынташ и Кунду"}
+    group: {en: "Antalya · Aksu, by the airport", ru: "Анталья · Аксу, у аэропорта"}
+    city: antalya
+    districts: [altintas_merkez, kundu_kemeragzi]
+    center: [36.889, 30.835]
+    tags: {en: ["new complexes", "pools", "airport"], ru: ["новые комплексы", "бассейны", "аэропорт"]}
+    vibe: {en: "A new district between the airport and the Kundu hotels: dozens of fresh complexes with pools and gyms, many owned by foreigners. Good value for a new furnished flat. Streets and shops are still catching up, and planes are part of the view.", ru: "Новый район между аэропортом и отелями Кунду: десятки свежих комплексов с бассейном и залом, много хозяев-иностранцев. Выгодно за новую квартиру с мебелью. Улицы и магазины ещё подтягиваются, самолёты входят в пейзаж."}
+    scores: {surf: 1, quiet: 3, no_traffic: 4, food: 2, coworking: 1, nightlife: 1}
+    airport_min: 10
+    ocean_min: 15
+    price: {"1": [18000, 28000], "2": [24000, 36000], "3": [28000, 45000]}
+    pros: {en: ["New buildings", "Pools and gyms", "Airport near"], ru: ["Новые дома", "Бассейн и зал", "Рядом аэропорт"]}
+    cons: {en: ["Planes", "Few shops yet", "Car needed"], ru: ["Самолёты", "Мало магазинов", "Нужна машина"]}
+    osm: ["Altıntaş R16739494", "Güzelyurt R16739495", "Kundu R14866824", "Kemerağzı R14866825"]
+    flood: {level: medium, note: {en: "Parts of the flat Aksu plain flood in heavy winter rain; ask about the street and the underground parking.", ru: "Низкие места равнины Аксу топит в сильный зимний дождь; спросите про улицу и подземную парковку."}}
+  alanya_center:
+    name: {en: "Alanya centre & Cleopatra", ru: "Центр Аланьи и Клеопатра"}
+    group: {en: "Alanya · centre", ru: "Аланья · центр"}
+    city: antalya
+    districts: [cleopatra_saray, alanya_carsi, kizlarpinari_gullerpinari]
+    center: [36.546, 31.997]
+    tags: {en: ["Cleopatra beach", "castle", "walkable"], ru: ["пляж Клеопатры", "крепость", "пешком"]}
+    vibe: {en: "Cleopatra beach, the castle hill, the harbour and a real town around them that lives in winter too. Everything is on foot and the Friday market is in the middle. Summer is crowded and loud, and the airport of Antalya is two hours away (Gazipaşa is 40 minutes).", ru: "Пляж Клеопатры, крепостной холм, гавань и настоящий город вокруг, который живёт и зимой. Всё пешком, пятничный рынок в центре. Летом людно и шумно, до аэропорта Антальи два часа (до Газипаши 40 минут)."}
+    scores: {surf: 1, quiet: 2, no_traffic: 3, food: 4, coworking: 2, nightlife: 4}
+    airport_min: 120
+    ocean_min: 5
+    price: {"1": [19000, 30000], "2": [24000, 38000], "3": [28000, 50000]}
+    pros: {en: ["Beach on foot", "Town in winter", "Cheaper than Antalya"], ru: ["Пляж пешком", "Город и зимой", "Дешевле Антальи"]}
+    cons: {en: ["Summer crowds", "Far from AYT", "Older blocks"], ru: ["Людно летом", "Далеко до AYT", "Старые дома"]}
+    osm: ["Saray R5996324", "Güller Pınarı R5997350", "Şekerhane R5996915", "Kızlar Pınarı R5996898", "Hacet R5996952", "Çarşı R5996345", "Hisariçi R5996421", "Tophane R5996350", "Kadıpaşa R5996909", "Sugözü R5996899", "Büyükhasbahçe R12967002", "Küçükhasbahçe R12967001", "Cumhuriyet R6002847"]
+  alanya_oba:
+    name: {en: "Alanya: Oba & Cikcilli", ru: "Аланья: Оба и Джикджилли"}
+    group: {en: "Alanya · east of centre", ru: "Аланья · восточнее центра"}
+    city: antalya
+    districts: [oba, cikcilli, tosmur]
+    center: [36.54, 32.045]
+    tags: {en: ["complexes", "families", "malls"], ru: ["комплексы", "семьи", "моллы"]}
+    vibe: {en: "The practical part of Alanya: new complexes, the Alanyum mall, big supermarkets, hospitals nearby and Keykubat beach. Calmer than the centre and lived in all year by locals and foreigners. Up the hill you need a car.", ru: "Практичная часть Аланьи: новые комплексы, молл Аланиум, большие супермаркеты, рядом больницы и пляж Кейкубат. Спокойнее центра, круглый год живут и местные, и иностранцы. Выше по склону нужна машина."}
+    scores: {surf: 1, quiet: 3, no_traffic: 4, food: 3, coworking: 2, nightlife: 2}
+    airport_min: 125
+    ocean_min: 5
+    price: {"1": [17000, 27000], "2": [22000, 34000], "3": [27000, 45000]}
+    pros: {en: ["New complexes", "Beach nearby", "Shops and schools"], ru: ["Новые комплексы", "Рядом пляж", "Магазины и школы"]}
+    cons: {en: ["Car on the hills", "Far from AYT", "Hot summers"], ru: ["На холмах машина", "Далеко до AYT", "Жаркое лето"]}
+    osm: ["Oba R6002883", "Tosmur R12967004", "Cikcilli R6002863"]
+  alanya_mahmutlar:
+    name: {en: "Alanya: Mahmutlar & Kestel", ru: "Аланья: Махмутлар и Кестель"}
+    group: {en: "Alanya · east, 10 to 15 km", ru: "Аланья · восток, 10–15 км"}
+    city: antalya
+    districts: [mahmutlar, kestel, kargicak]
+    center: [36.487, 32.1]
+    tags: {en: ["Russian-speaking", "pools", "budget sea"], ru: ["русскоязычно", "бассейны", "море недорого"]}
+    vibe: {en: "Rows of resort complexes with pools a few minutes from the sea, Russian shops and cafes, two weekly markets. Cheap winter sun and many furnished flats. Mahmutlar, Kestel and Kargıcak were closed for first permits in 2022 and reported open since June 2026, without an official list. Quiet to empty in winter.", ru: "Ряды курортных комплексов с бассейнами в паре минут от моря, русские магазины и кафе, два рынка в неделю. Недорогое зимнее солнце и много меблированных квартир. Махмутлар, Кестель и Каргыджак закрыли для первых ВНЖ в 2022, по сообщениям, с июня 2026 открыты, но официального списка нет. Зимой тихо до пустоты."}
+    scores: {surf: 1, quiet: 3, no_traffic: 4, food: 3, coworking: 1, nightlife: 2}
+    airport_min: 135
+    ocean_min: 5
+    price: {"1": [17000, 27000], "2": [22000, 34000], "3": [27000, 45000]}
+    pros: {en: ["Cheap sea life", "Pools everywhere", "Russian spoken"], ru: ["Море недорого", "Бассейны везде", "Говорят по-русски"]}
+    cons: {en: ["Empty in winter", "Far from AYT", "Closed-list history"], ru: ["Зимой пусто", "Далеко до AYT", "Были закрыты"]}
+    osm: ["Alanya district R1726977, coastal strip Kestel-Mahmutlar-Kargıcak (no mahalle polygons in OSM)"]

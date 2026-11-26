@@ -1,0 +1,100 @@
+id: th
+name: {en: Thailand, ru: Таиланд}
+currency: THB
+languages:
+  - {code: en, note: "agents, condo owners in Bangkok/Phuket/Chiang Mai, juristic offices; simple English works best"}
+  - {code: th, note: "Thai owners of houses, townhouses and apartment buildings; short polite Thai via LINE gets faster replies. Templates use ครับ/ค่ะ: keep the one matching the writer (male/female); switch to English for anything complex"}
+  - {code: ru, note: "Russian-speaking agents and owners in Phuket, Pattaya, Koh Phangan; rare in Bangkok/Chiang Mai"}
+timezone: Asia/Bangkok
+owner_docs: {en: "the title deed (Chanote / อ.ช.2) and the owner's ID", ru: "чанот (อ.ช.2) и ID-карту хозяина"}
+units: {area: m2, price_period: month}
+
+channels_note: >
+  LINE is the default messenger for Thai owners, agents and condo juristic offices (ask "Do you have LINE?").
+  WhatsApp is used by foreign owners and some agents. Telegram dominates Russian-speaking Phuket/Pattaya/Phangan.
+  Facebook groups and Marketplace are major for direct-owner listings.
+
+listing_fields:
+  property_type: {type: enum, values: [condo, apartment, house, townhouse, pool_villa, room, serviced_apartment]}
+  furnished: {type: enum, values: [full, partial, none]}
+  utilities_billing:
+    type: enum
+    values: [gov_rate, building_rate, owner_rate, included]
+    note: "gov_rate = billed by MEA/PEA directly or passed through at the official tariff (~4 THB/kWh in 2026); building_rate = condo juristic resale price; owner_rate = landlord markup (often 6-9 THB/kWh); included = flat in rent (check cap)."
+  electricity_rate_thb_kwh: {type: number, note: "ask explicitly; government tariff ~3.9-4.2 THB/kWh before VAT in 2026"}
+  water_rate: {type: string, note: "per m3 or flat per person/month"}
+  min_term_months: {type: number}
+  deposit_months: {type: number}
+  advance_months: {type: number}
+  landlord_type: {type: enum, values: [individual_owner, business_3plus_units, agent, developer_or_serviced], note: "business with 3+ units falls under the 2025 OCPB contract rules (rules.md §1)"}
+  foreigner_ok: {type: bool, note: "some apartment buildings and owners refuse foreigners or short terms"}
+  pets_allowed: {type: bool, note: "most condos ban pets by juristic rules; pet-friendly buildings are a minority"}
+  internet: {type: string, note: "fibre included or tenant contract (AIS/True/3BB), contracts often 12 months"}
+  common_fee_payer: {type: enum, values: [owner, tenant], note: "condo common fee is normally the owner's cost"}
+  tm30_by_landlord: {type: bool, note: "owner agrees to file TM30 and send the receipt"}
+  bts_mrt_walk_min: {type: number, note: "Bangkok only"}
+  beach_distance_km: {type: number, note: "Phuket, Pattaya, islands"}
+
+brief_questions:
+  - {id: property_type, text: {en: "Condo, house or pool villa?", ru: "Кондо, дом или вилла с бассейном?"}, options: [condo, house, townhouse, pool_villa, any]}
+  - {id: term, text: {en: "How many months exactly? 1-year leases are much cheaper than 1-6 months.", ru: "На сколько месяцев? Договор на год заметно дешевле, чем на 1–6 месяцев."}, options: ["1-2", "3-5", "6", "12+"]}
+  - {id: transport, text: {en: "Will you drive a scooter/car, or need BTS/MRT or walkable area?", ru: "Будете ездить на байке/машине или нужно жить у метро/пешком?"}, options: [scooter, car, bts_mrt, walk]}
+  - {id: utilities, text: {en: "Is government electricity rate a must? Air-con can double the bill at owner rates.", ru: "Важно ли электричество по госцене? При наценке владельца счёт за кондиционер легко удваивается."}, options: [must, prefer, dont_care]}
+  - {id: visa, text: {en: "Which visa will you be on (tourist, DTV, education, retirement, work)? Some extensions need a lease and TM30.", ru: "На какой визе будете (туристическая, DTV, учебная, пенсионная, рабочая)? Для некоторых продлений нужен договор и TM30."}, options: [tourist, dtv, education, retirement, work, other]}
+  - {id: pets, text: {en: "Any pets?", ru: "Есть животные?"}, options: [none, cat, dog, other]}
+  - {id: pool_gym, text: {en: "Need pool/gym in the building?", ru: "Нужен бассейн/зал в доме?"}, options: [must, nice, no]}
+
+typical_terms:
+  min_term: "Condos: usually 12 months; 6 months negotiable at +10-20%; 1-3 months mostly via serviced apartments, monthly-rental agents or at a premium. Never under 30 days in condos (Hotel Act)."
+  deposit: "2 months for a 12-month lease (market norm); 1 month for short leases or cheap apartments; 3 months for some luxury/furnished villas. Businesses with 3+ units: deposit + advance capped at 3 months' rent (OCPB 2025)."
+  advance: "1 month rent in advance, paid at signing together with the deposit."
+  booking_fee: "Common 5,000-20,000 THB or one month to reserve; credited to the deposit; usually non-refundable if the tenant backs out. Pay only after viewing and with a signed receipt naming the unit."
+  agent_fee: "Normally paid by the owner (1 month for a 12-month lease, 0.5 month for 6 months). Tenant pays nothing in most Bangkok/Chiang Mai deals; some Phuket/Pattaya agents ask the tenant for a fee on short terms. Always ask in writing."
+  utilities: "Tenant pays electricity, water, internet. Ask the rate per kWh. Common fee and land/building tax are the owner's."
+  payment_methods: [bank_transfer, cash, promptpay, wise]
+  rent_due: "Monthly in advance, usually by the same date as move-in; late fees of 100-500 THB/day are common and negotiable."
+  renewal: "Rent increases are agreed at renewal; mid-term increases are void for businesses covered by OCPB 2025."
+
+red_flags:
+  - {pattern: "Transfer the deposit/booking fee before viewing or video call", why: "classic fake-listing scam; real owners let you view or video-tour first"}
+  - {pattern: "Daily/weekly rental (รายวัน) in a condo", why: "breaches the Hotel Act and most condo rules; juristic office may block keycards, stay can end abruptly"}
+  - {pattern: "No contract, just a receipt", why: "no protection for deposit; insist on a written lease (CCC s.538)"}
+  - {pattern: "Electricity 7-10 THB/kWh", why: "markup over the ~4 THB official tariff; illegal for 3+ unit businesses since 4 Sep 2025, negotiable with individuals"}
+  - {pattern: "Deposit 'non-refundable' or forfeited for any early exit", why: "void clause for covered businesses; with individuals negotiate proportional forfeit or diplomatic clause"}
+  - {pattern: "Owner refuses TM30 or to show title deed/ID", why: "risk of illegal sublet or fake owner; TM30 is legally the owner's duty"}
+  - {pattern: "Lessor can enter any time / can raise rent during term", why: "void for covered businesses; unfair in any lease"}
+  - {pattern: "Agent asks the tenant for commission on a 12-month lease", why: "not standard; owner pays, ask for justification"}
+  - {pattern: "Pay rent to a third person's account / crypto / USDT", why: "pay only to the owner named on the title deed (or a company with POA)"}
+  - {pattern: "Rent much below the district median, photos look like a hotel", why: "bait listing, often re-used photos"}
+
+scams:
+  - {name: "Fake listing with stolen photos", how_to_avoid: "reverse-search photos, ask for a live video walkthrough with today's date, never pay before viewing; verify unit number in the building"}
+  - {name: "Fake owner / unauthorised sublet", how_to_avoid: "match the name on the condo title deed (อ.ช.2) or land chanote with the owner's ID; if an agent signs, require a power of attorney with owner ID copy; call the juristic office to confirm the owner"}
+  - {name: "Deposit not returned", how_to_avoid: "signed inventory with photos at move-in, meter photos, written deposit-return deadline in the lease; for covered businesses cite OCPB 2025 (7/14 days) and hotline 1166"}
+  - {name: "Utility overcharging", how_to_avoid: "agree the rate per kWh and per m3 in the lease, photograph meters monthly, ask for the original MEA/PEA bill"}
+  - {name: "Booking fee then the place is 'gone'", how_to_avoid: "pay booking only with a receipt that names the unit, rent, move-in date and refund condition"}
+  - {name: "Last-minute changed terms (bigger deposit, late fees)", how_to_avoid: "get all terms in writing (LINE/WhatsApp message counts as evidence) before transferring anything"}
+  - {name: "Telegram/FB impostor of a known agent", how_to_avoid: "contact agents via the number on their own website; check account age; never pay to personal accounts of 'managers'"}
+
+legal_flags:
+  - {id: written_lease, text: "Get a written lease signed by the owner (or POA holder). Oral leases of immovable property are unenforceable (CCC s.538).", when: "before paying"}
+  - {id: ownership_check, text: "Check the title deed name vs owner ID; agent needs POA.", when: "before paying"}
+  - {id: ocpb_2025, text: "If the landlord leases 3+ units as a business: deposit+advance max 3 months, utilities at government rate, deposit back in 7 days (14 if damage), tenant may exit after half the term with 30 days notice.", when: "contract review"}
+  - {id: tm30, text: "Owner/house master must file TM30 within 24h of move-in and after each re-entry in practice. Ask for the receipt; you need it for extensions, 90-day reports, certificates of residence.", when: "after move-in"}
+  - {id: ninety_day, text: "Foreigners staying 90+ days continuously must file a 90-day report (TM47), online or in person; needs the address to match TM30.", when: "every 90 days"}
+  - {id: under_30_days, text: "Condo and residential stays under 30 days need a hotel licence; don't book them as a 'lease'.", when: "search"}
+  - {id: juristic_registration, text: "Register with the condo juristic office (copy of lease + passport) for keycards and parcels; ask about move-in fees and rules.", when: "move-in"}
+  - {id: stamp_duty, text: "Stamp duty 1 THB per 1,000 THB of total rent; legally the lessor's duty, often ignored on small leases. Leases over 3 years must be registered at the Land Office to bind beyond 3 years.", when: "contract review"}
+  - {id: no_lockout, text: "Landlord may not lock out or seize belongings without lawful termination; disputes go to OCPB (1166) or court.", when: "dispute"}
+
+complaints:
+  ocpb_hotline: "1166"
+  ocpb_site: https://www.ocpb.go.th
+  damrongdham: "Provincial Damrongdharma centres (hotline 1567)"
+  tourist_police: "1155"
+
+season_months: {high: [11, 12, 1, 2, 3], low: [5, 6, 7, 8, 9, 10], wet: [5, 6, 7, 8, 9, 10]}   # Phuket/Pattaya/Chiang Mai (market.md); Bangkok barely seasonal; Koh Phangan differs (rains Oct-Dec, see its pack)
+location: {rings: [10, 20, 40], weights: [1.0, 0.7, 0.3]}   # location score: free-flow travel-time rings (minutes) and their weights; rush hour is a note via travel.rush_factor
+verified: 2026-11
+power: {prepaid: false, tokens: {en: "Monthly bill: own MEA (Bangkok) or PEA meter, paid in the MEA/PEA app, a bank app or at 7-Eleven; or the owner or condo bills you at a private rate", ru: "Ежемесячный счёт: свой счётчик MEA (Бангкок) или PEA, оплата в приложении MEA/PEA, банковском приложении или в 7-Eleven; или хозяин/кондо выставляет по своей цене"}, tariff_kwh: 4.5, currency: THB, outage_phone: "1129", note: {en: "Government rate about 4-4.7 THB/kWh all-in; owner or condo rates of 6-9 THB are common, agree the rate in the lease. PEA 1129 outside Bangkok, MEA 1130 in Bangkok, Nonthaburi, Samut Prakan", ru: "Госцена около 4-4,7 бат за кВт·ч со всем; у хозяев и кондо часто 6-9 бат, фиксируйте цену в договоре. PEA 1129 вне Бангкока, MEA 1130 в Бангкоке, Нонтхабури, Самутпракане"}}
+visa: {extend_lead_days: 7, remind_days_before: 14, note: {en: "Visa exemption is 30 days since 2026-09-15 (Russia and Kazakhstan 30 days bilateral; Belarus and Serbia only visa on arrival, 15 days; two exempt land entries a year), plus one 30-day extension at immigration: TM.7, 1,900 THB, TM30 receipt. File before the stay date; aim 7 days early. DTV 180 days per entry + 180. Overstay 500 THB per day, max 20,000, bans over 90 days", ru: "Безвиз с 15.09.2026 30 дней (Россия и Казахстан 30 дней по соглашениям; Беларусь и Сербия только виза по прилёте на 15 дней; по суше два безвизовых въезда в год) плюс одно продление на 30 дней в иммиграции: TM.7, 1 900 бат, квитанция TM30. Подавать до конца срока, лучше за 7 дней. DTV 180 дней за въезд + 180. Просрочка 500 бат в день, максимум 20 000, от 90 дней запрет въезда"}}

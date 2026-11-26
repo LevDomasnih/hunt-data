@@ -1,0 +1,39 @@
+# Афиша for Serbia: event sources that are not chats. Effects come from regions/_generic/events.yaml. Chats: useful.yaml / sources.yaml items flagged `events: true`.
+# LINKS WITH ATTRIBUTION ONLY: open the venue's own page one at a time, cite it, never copy a catalog. No recurring night is recorded: none was verified, so
+# every weekly schedule must be confirmed from the venue's own recent posts. "answered" = opened on 2026-11-25; "403 to bots" = open by hand.
+effects:
+  winter_market: steam
+  wine_fest: confetti
+sources:
+  # Belgrade
+  - {id: dom-omladine, name: "Dom omladine Beograda", url: "https://www.domomladine.org", kind: venue, city: belgrade, area: stari_grad, topics: [live_music, cinema, workshop], events_url: "https://domomladine.org/kalendar/", read: list, lang: sr, note: "calendar for a month ahead answered, e.g. Free Zone Film Festival 7-11 December 2026"}
+  - {id: kolarac, name: "Kolarac", url: "https://www.kolarac.rs", kind: venue, city: belgrade, area: stari_grad, topics: [music, live_music], events_url: "https://www.kolarac.rs/kalendar/", read: list, lang: sr, note: "classical and world music hall; answered"}
+  - {id: sava-centar, name: "Sava Centar", url: "https://savacentar.rs", kind: venue, city: belgrade, area: novi_beograd, topics: [live_music, festival], events_url: "https://savacentar.rs/dogadjaji-u-plavoj-dvorani/", read: jsonld, lang: sr, note: "Blue Hall programme; answered"}
+  - {id: mts-dvorana, name: "mts Dvorana", url: "https://mtsdvorana.rs", kind: venue, city: belgrade, area: stari_grad, topics: [live_music, cinema], read: list, lang: sr, note: "(unverified) programme page not checked; site answered"}
+  - {id: bitef-teatar, name: "BITEF teatar", url: "https://www.bitef.rs", kind: venue, city: belgrade, area: stari_grad, topics: [dance], read: list, lang: sr, note: "(unverified) contemporary theatre and dance; site answered"}
+  - {id: kc-grad, name: "KC Grad", url: "https://kcgrad.rs", kind: venue, city: belgrade, area: savamala_bw, topics: [live_music, dj, market], read: list, lang: multi, note: "(unverified) Savamala cultural centre; site answered"}
+  - {id: drugstore-beograd, name: "Drugstore Beograd", url: "https://www.drugstorebeograd.com", kind: venue, city: belgrade, area: palilula, topics: [club, dj], read: list, lang: multi, note: "(unverified) techno club, OSM hours Fri-Sat 23-07; site answered, programme page not checked"}
+  - {id: ra-belgrade, name: "Resident Advisor · Belgrade", url: "https://ra.co/events/rs/belgrade", kind: ticket, city: belgrade, topics: [club, dj], read: list, lang: en, note: "403 to bots: a link for humans, use the organizer's page"}
+  - {id: kinoteka, name: "Jugoslovenska kinoteka", url: "https://www.kinoteka.org.rs", kind: venue, city: belgrade, area: stari_grad, topics: [cinema], read: list, lang: sr, note: "(unverified) film archive screenings; site answered"}
+  - {id: tob-belgrade, name: "Tourist Organization of Belgrade", url: "https://www.tob.rs/en", kind: web, city: belgrade, topics: [festival], read: list, lang: multi, note: "(unverified) city events; site answered"}
+  - {id: belgrade-marathon, name: "Belgrade Marathon", url: "https://bgdmarathon.org", kind: web, city: belgrade, topics: [sport, festival], lang: multi, note: "spring; dates only from the site"}
+  - {id: kalenic-saturday, name: "Kalenić Market", url: "https://www.openstreetmap.org/way/39700723", kind: place, city: belgrade, area: vracar, topics: [market], lang: none, note: "daily 06-19 per OSM; places.yaml kalenic-market"}
+  # Novi Sad
+  - {id: novisad-travel, name: "Novi Sad calendar of events", url: "https://novisad.travel", kind: web, city: novi_sad, topics: [festival, market, live_music], events_url: "https://novisad.travel/en/kalendar-dogadjaja/", read: jsonld, lang: multi, note: "32 events listed on 2026-11-25, Zimzolend 3 December to 5 January; the ical export refuses bots"}
+  - {id: kcns, name: "Kulturni centar Novog Sada", url: "https://www.kcns.org.rs", kind: venue, city: novi_sad, area: ns_stari_grad, topics: [cinema, live_music], read: list, lang: sr, note: "film, music and talks; answered"}
+  - {id: skcns-fabrika, name: "SKCNS Fabrika", url: "https://www.skcns.org", kind: venue, city: novi_sad, area: ns_liman, topics: [live_music, club], read: list, lang: sr, note: "(unverified) student centre hall in the Creative District; site answered"}
+  - {id: snp-novi-sad, name: "Serbian National Theatre", url: "https://www.snp.org.rs", kind: venue, city: novi_sad, area: ns_stari_grad, topics: [dance, music], read: list, lang: sr, note: "opera, ballet, drama; answered"}
+  - {id: exit-festival, name: "EXIT Festival", url: "https://www.exitfest.org", kind: web, city: novi_sad, area: ns_petrovaradin, topics: [festival, dj, live_music], lang: en, note: "special edition announced for July 2027 at Petrovaradin Fortress, dates not announced as of 2026-11; only from the official site"}
+  - {id: spens, name: "SPENS", url: "https://www.spens.rs", kind: venue, city: novi_sad, area: ns_stari_grad, topics: [sport, live_music], read: list, lang: sr, note: "(unverified) sport and concert hall; site answered"}
+  # Tickets
+  - {id: gigstix, name: "GigsTix", url: "https://gigstix.com", kind: ticket, topics: [live_music, festival], events_url: "https://new.gigstix.com/dogadjaji/", read: list, lang: sr, note: "answered; open event pages one by one"}
+  - {id: tickets-rs, name: "Tickets.rs", url: "https://www.tickets.rs", kind: ticket, topics: [live_music], read: list, lang: sr, note: "answered; open event pages one by one"}
+  - {id: efinity, name: "eFinity", url: "https://efinity.rs", kind: ticket, topics: [live_music, sport], read: list, lang: sr, note: "(unverified) ticket shop; site answered"}
+party:
+  quiet_after: "22:00"
+  hint_ru: "В Белграде по правилам дома тишина в будни с 22 до 7 и днём с 16 до 18, в субботу с 22 до 8 и с 14 до 18, в воскресенье до 10. Соседи зовут коммунальную милицию. Предупредите хозяина и повесьте записку в подъезде заранее"
+  hint_en: "Belgrade house rules keep weekdays quiet 22-7 and 16-18, Saturday 22-8 and 14-18, Sunday until 10. Neighbours call the communal militia. Warn the owner and put a note in the entrance in advance"
+  notice_owner: true
+  notice_neighbours: true
+  fines_ru: "За шум в часы отдыха коммунальная милиция может выписать штраф; суммы зависят от города и случая"
+  fines_en: "The communal militia can fine noise in rest hours; the sum depends on the city and the case"

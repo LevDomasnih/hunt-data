@@ -1,0 +1,1123 @@
+# Georgia points of interest for location scoring (Hunt region pack): Tbilisi and Batumi.
+#
+# Same schema as bali/places.yaml (see core/PACK_FORMAT.md). area = an id from districts.yaml, or `trip`
+# (outside the living areas). metro and park are local types: in Tbilisi a metro station in walking distance decides a lot.
+# Coordinates come from OpenStreetMap objects (Nominatim / Overpass, 25.11.2026), the `osm` key names the object.
+# Beaches without their own name in OSM are named after the place they belong to.
+# Data: (c) OpenStreetMap contributors, ODbL 1.0.
+version: 1
+types:
+  beach: {weight_default: 1.0, emoji: "🏖"}
+  park: {weight_default: 0.9, emoji: "🌳"}
+  metro: {weight_default: 0.9, emoji: "🚇"}
+  coworking: {weight_default: 0.8, emoji: "💻"}
+  gym: {weight_default: 0.8, emoji: "🏋"}
+  yoga: {weight_default: 0.6, emoji: "🧘"}
+  supermarket: {weight_default: 1.0, emoji: "🛒"}
+  market: {weight_default: 0.5, emoji: "🧺"}
+  hospital: {weight_default: 0.9, emoji: "🏥"}
+  pharmacy: {weight_default: 0.4, emoji: "💊"}
+  coffee: {weight_default: 0.6, emoji: "☕"}
+  food: {weight_default: 0.6, emoji: "🍽"}
+  daytrip: {emoji: "🗺", scored: false}
+places:
+  - id: park-vake
+    name: "Vake Park"
+    type: park
+    tier: 1
+    area: vake
+    lat: 41.70854
+    lon: 44.74779
+    note_ru: "Аллеи, озеро и бег по утрам"
+    note_en: "Alleys, a lake and morning runs"
+    osm: "relation/17233994"
+  - id: park-mziuri
+    name: "Mziuri Park"
+    type: park
+    tier: 2
+    area: vake
+    lat: 41.71173
+    lon: 44.7719
+    note_ru: "Кафе и концерты в овраге Вере"
+    note_en: "Cafe and concerts in the Vere valley"
+    osm: "way/34747066"
+  - id: park-lisi
+    name: "Lisi Lake"
+    type: park
+    tier: 1
+    area: dighomi
+    lat: 41.7439
+    lon: 44.7346
+    note_ru: "Озеро, велодорожка, купание летом"
+    note_en: "Lake, bike loop, summer swimming"
+    osm: "way/20841667"
+  - id: park-turtle
+    name: "Turtle Lake"
+    type: park
+    tier: 2
+    area: vake
+    lat: 41.70039
+    lon: 44.75446
+    note_ru: "Канатка из Ваке, прохлада летом"
+    note_en: "Cable car from Vake, cool in summer"
+    osm: "way/28043570"
+  - id: park-dedaena
+    name: "Dedaena Park"
+    type: park
+    tier: 2
+    area: mtatsminda_sololaki
+    lat: 41.70064
+    lon: 44.80455
+    note_ru: "Скейтпарк, маркеты и бар у реки"
+    note_en: "Skatepark, markets and a bar by the river"
+    osm: "way/174304310"
+  - id: park-rike
+    name: "Rike Park"
+    type: park
+    tier: 2
+    area: avlabari
+    lat: 41.6932
+    lon: 44.80999
+    note_ru: "Канатка на Нарикалу"
+    note_en: "Cable car to Narikala"
+    osm: "relation/9868102"
+  - id: park-botanical
+    name: "National Botanical Garden"
+    type: park
+    tier: 1
+    area: old_town_ortachala
+    lat: 41.68507
+    lon: 44.80266
+    note_ru: "Лес и водопад под Нарикалой"
+    note_en: "Woods and a waterfall under Narikala"
+    osm: "relation/19630635"
+  - id: park-mtatsminda
+    name: "Mtatsminda Park"
+    type: park
+    tier: 2
+    area: mtatsminda_sololaki
+    lat: 41.69304
+    lon: 44.77948
+    note_ru: "Фуникулёр и вид на весь город"
+    note_en: "Funicular and a view of the whole city"
+    osm: "relation/13443464"
+  - id: metro-rustaveli
+    name: "Rustaveli metro"
+    type: metro
+    tier: 1
+    area: vera
+    lat: 41.7035
+    lon: 44.78965
+    note_ru: "Красная ветка, выход к Вере"
+    note_en: "Red line, the Vera exit"
+    osm: "node/289358478"
+  - id: metro-liberty
+    name: "Liberty Square metro"
+    type: metro
+    tier: 1
+    area: mtatsminda_sololaki
+    lat: 41.69452
+    lon: 44.80056
+    note_ru: "Красная ветка, старый центр"
+    note_en: "Red line, old centre"
+    osm: "node/289358479"
+  - id: metro-marjanishvili
+    name: "Marjanishvili metro"
+    type: metro
+    tier: 1
+    area: chugureti
+    lat: 41.70959
+    lon: 44.79687
+    note_ru: "Красная ветка, Агмашенебели"
+    note_en: "Red line, Aghmashenebeli avenue"
+    osm: "node/289384125"
+  - id: metro-avlabari
+    name: "Avlabari metro"
+    type: metro
+    tier: 1
+    area: avlabari
+    lat: 41.69226
+    lon: 44.81584
+    note_ru: "Красная ветка, десять минут до Рике"
+    note_en: "Red line, ten minutes to Rike"
+    osm: "node/5768595732"
+  - id: metro-station-square
+    name: "Station Square metro"
+    type: metro
+    tier: 1
+    area: chugureti
+    lat: 41.72254
+    lon: 44.79777
+    note_ru: "Пересадка и главный вокзал"
+    note_en: "Interchange and the main station"
+    osm: "node/7285245525"
+  - id: metro-medical
+    name: "Medical University metro"
+    type: metro
+    tier: 1
+    area: saburtalo
+    lat: 41.72728
+    lon: 44.76384
+    note_ru: "Синяя ветка, Пекина и Казбеги рядом"
+    note_en: "Blue line, next to Kazbegi"
+    osm: "node/729561142"
+  - id: metro-delisi
+    name: "Delisi metro"
+    type: metro
+    tier: 2
+    area: saburtalo
+    lat: 41.72549
+    lon: 44.74534
+    note_ru: "Синяя ветка, Важа-Пшавела"
+    note_en: "Blue line, Vazha-Pshavela avenue"
+    osm: "node/729562894"
+  - id: metro-vazha
+    name: "Vazha-Pshavela metro"
+    type: metro
+    tier: 1
+    area: vazha_nutsubidze
+    lat: 41.72403
+    lon: 44.73085
+    note_ru: "Синяя ветка, рядом City Mall"
+    note_en: "Blue line, next to City Mall"
+    osm: "node/729562896"
+  - id: metro-state-university
+    name: "State University metro"
+    type: metro
+    tier: 2
+    area: vazha_nutsubidze
+    lat: 41.72283
+    lon: 44.71851
+    note_ru: "Конечная синей ветки"
+    note_en: "End of the blue line"
+    osm: "node/358503996"
+  - id: metro-tsereteli
+    name: "Tsereteli metro"
+    type: metro
+    tier: 2
+    area: didube
+    lat: 41.72641
+    lon: 44.78766
+    note_ru: "Красная ветка, стадион рядом"
+    note_en: "Red line, stadium next door"
+    osm: "node/729578803"
+  - id: metro-didube
+    name: "Didube metro"
+    type: metro
+    tier: 2
+    area: didube
+    lat: 41.74945
+    lon: 44.77999
+    note_ru: "Автостанция: Мцхета, Казбеги"
+    note_en: "Bus hub: Mtskheta, Kazbegi"
+    osm: "node/4632061332"
+  - id: metro-nadzaladevi
+    name: "Nadzaladevi metro"
+    type: metro
+    tier: 2
+    area: nadzaladevi
+    lat: 41.7334
+    lon: 44.79643
+    note_ru: "Красная ветка"
+    note_en: "Red line"
+    osm: "node/289383777"
+  - id: metro-akhmeteli
+    name: "Akhmeteli Theatre metro"
+    type: metro
+    tier: 2
+    area: gldani
+    lat: 41.79106
+    lon: 44.815
+    note_ru: "Конечная красной ветки, City Mall"
+    note_en: "End of the red line, City Mall"
+    osm: "node/437955651"
+  - id: metro-isani
+    name: "Isani metro"
+    type: metro
+    tier: 2
+    area: isani_varketili
+    lat: 41.68663
+    lon: 44.83996
+    note_ru: "Красная ветка"
+    note_en: "Red line"
+    osm: "node/288584317"
+  - id: metro-varketili
+    name: "Varketili metro"
+    type: metro
+    tier: 2
+    area: isani_varketili
+    lat: 41.6919
+    lon: 44.87088
+    note_ru: "Конечная, автобус в аэропорт рядом"
+    note_en: "Terminus, close to the airport road"
+    osm: "node/7285245527"
+  - id: cw-terminal-aghmashenebeli
+    name: "Terminal Aghmashenebeli"
+    type: coworking
+    tier: 1
+    area: chugureti
+    lat: 41.70788
+    lon: 44.80086
+    note_ru: "Коворкинг сети Terminal"
+    note_en: "Terminal coworking chain"
+    osm: "node/9016328741"
+  - id: cw-terminal-khorava
+    name: "Terminal Khorava"
+    type: coworking
+    tier: 1
+    area: vera
+    lat: 41.70628
+    lon: 44.78369
+    note_ru: "Коворкинг сети Terminal, Вера"
+    note_en: "Terminal coworking, Vera"
+    osm: "node/10291451206"
+  - id: cw-terminal-abashidze
+    name: "Terminal Abashidze"
+    type: coworking
+    tier: 1
+    area: vake
+    lat: 41.70751
+    lon: 44.76582
+    note_ru: "Коворкинг сети Terminal, Ваке"
+    note_en: "Terminal coworking, Vake"
+    osm: "node/11536792502"
+  - id: sm-carrefour-nutsubidze
+    name: "Carrefour Nutsubidze"
+    type: supermarket
+    tier: 1
+    area: vazha_nutsubidze
+    lat: 41.72793
+    lon: 44.73249
+    note_ru: "Большой Carrefour"
+    note_en: "Big Carrefour"
+    osm: "node/6429846985"
+  - id: sm-goodwill-saburtalo
+    name: "Goodwill Saburtalo"
+    type: supermarket
+    tier: 1
+    area: vazha_nutsubidze
+    lat: 41.72331
+    lon: 44.73702
+    note_ru: "Гипермаркет у City Mall"
+    note_en: "Hypermarket by City Mall"
+    osm: "relation/17841604"
+  - id: sm-agrohub-vake
+    name: "Agrohub Vake"
+    type: supermarket
+    tier: 1
+    area: vake
+    lat: 41.71197
+    lon: 44.75679
+    note_ru: "Фермерские продукты и кафе"
+    note_en: "Farm food and a cafe"
+    osm: "node/6367113092"
+  - id: sm-carrefour-vake
+    name: "Carrefour Market Arakishvili"
+    type: supermarket
+    tier: 2
+    area: vake
+    lat: 41.70919
+    lon: 44.76724
+    note_ru: "На каждый день"
+    note_en: "Everyday shop"
+    osm: "node/7829898926"
+  - id: sm-agrohub-kazbegi
+    name: "Agrohub Saburtalo"
+    type: supermarket
+    tier: 1
+    area: saburtalo
+    lat: 41.72837
+    lon: 44.76164
+    note_ru: "Фермерские продукты"
+    note_en: "Farm food"
+    osm: "node/12827914288"
+  - id: sm-agrohub-vera
+    name: "Agrohub embankment"
+    type: supermarket
+    tier: 2
+    area: vera
+    lat: 41.70491
+    lon: 44.79359
+    note_ru: "У набережной под Верой"
+    note_en: "On the embankment under Vera"
+    osm: "node/11886633931"
+  - id: sm-carrefour-galleria
+    name: "Carrefour Market Old Town"
+    type: supermarket
+    tier: 2
+    area: old_town_ortachala
+    lat: 41.69765
+    lon: 44.80417
+    note_ru: "У Бараташвили, старый город"
+    note_en: "Near Baratashvili, old town"
+    osm: "node/460366987"
+  - id: sm-carrefour-ortachala
+    name: "Carrefour Ortachala"
+    type: supermarket
+    tier: 2
+    area: old_town_ortachala
+    lat: 41.67739
+    lon: 44.82428
+    note_ru: "Большой, район больницы"
+    note_en: "Big one, by the hospital"
+    osm: "node/10159776004"
+  - id: sm-carrefour-chugureti
+    name: "Carrefour Market Chugureti"
+    type: supermarket
+    tier: 2
+    area: chugureti
+    lat: 41.71924
+    lon: 44.80256
+    note_ru: "На каждый день"
+    note_en: "Everyday shop"
+    osm: "node/1551635746"
+  - id: sm-carrefour-didube
+    name: "Carrefour Market Didube"
+    type: supermarket
+    tier: 2
+    area: nadzaladevi
+    lat: 41.7502
+    lon: 44.78862
+    note_ru: "На каждый день"
+    note_en: "Everyday shop"
+    osm: "node/11184178136"
+  - id: sm-carrefour-station
+    name: "Carrefour Market Station Square"
+    type: supermarket
+    tier: 2
+    area: didube
+    lat: 41.7206
+    lon: 44.79655
+    note_ru: "У вокзала и базара"
+    note_en: "By the station and the bazaar"
+    osm: "node/9862805207"
+  - id: sm-carrefour-dighomi
+    name: "Carrefour Didi Dighomi"
+    type: supermarket
+    tier: 1
+    area: dighomi
+    lat: 41.79433
+    lon: 44.76533
+    note_ru: "Большой Carrefour"
+    note_en: "Big Carrefour"
+    osm: "node/10276033087"
+  - id: sm-carrefour-gldani
+    name: "Carrefour Gldani"
+    type: supermarket
+    tier: 1
+    area: gldani
+    lat: 41.80219
+    lon: 44.82738
+    note_ru: "Большой Carrefour"
+    note_en: "Big Carrefour"
+    osm: "node/12434418577"
+  - id: sm-carrefour-avlabari
+    name: "Carrefour City Avlabari"
+    type: supermarket
+    tier: 2
+    area: avlabari
+    lat: 41.693
+    lon: 44.81854
+    note_ru: "У метро Авлабари"
+    note_en: "By Avlabari metro"
+    osm: "node/12701587601"
+  - id: sm-carrefour-isani
+    name: "Carrefour Market Isani"
+    type: supermarket
+    tier: 2
+    area: isani_varketili
+    lat: 41.68291
+    lon: 44.84115
+    note_ru: "У метро Исани"
+    note_en: "Near Isani metro"
+    osm: "way/489806893"
+  - id: sm-carrefour-east-point
+    name: "Carrefour Market East Point"
+    type: supermarket
+    tier: 1
+    area: isani_varketili
+    lat: 41.69124
+    lon: 44.89643
+    note_ru: "В молле East Point"
+    note_en: "Inside East Point mall"
+    osm: "node/4128369454"
+  - id: sm-nikora-tskneti
+    name: "Nikora XL Tskneti"
+    type: supermarket
+    tier: 2
+    area: tskneti
+    lat: 41.69693
+    lon: 44.69988
+    note_ru: "Главный магазин посёлка"
+    note_en: "The main shop of the village"
+    osm: "node/8140522412"
+  - id: sm-magniti-temka
+    name: "Magniti Temka"
+    type: supermarket
+    tier: 3
+    area: nadzaladevi
+    lat: 41.77829
+    lon: 44.82429
+    note_ru: "Простой супермаркет"
+    note_en: "Simple supermarket"
+    osm: "node/13790252703"
+  - id: sm-tbilisi-mall
+    name: "Tbilisi Mall"
+    type: supermarket
+    tier: 2
+    area: dighomi
+    lat: 41.81653
+    lon: 44.77271
+    note_ru: "Молл с Carrefour на выезде"
+    note_en: "Mall with Carrefour, city exit"
+    osm: "way/167318119"
+  - id: mk-dezerter
+    name: "Dezerter Bazaar"
+    type: market
+    tier: 1
+    area: didube
+    lat: 41.7212
+    lon: 44.7942
+    note_ru: "Главный рынок: сыр, зелень, мясо"
+    note_en: "The main market: cheese, herbs, meat"
+    osm: "way/236526369"
+  - id: mk-dry-bridge
+    name: "Dry Bridge flea market"
+    type: market
+    tier: 1
+    area: mtatsminda_sololaki
+    lat: 41.70131
+    lon: 44.80322
+    note_ru: "Блошиный рынок у реки"
+    note_en: "Flea market by the river"
+    osm: "way/129425892"
+  - id: mk-navtlughi
+    name: "Navtlughi Bazaar"
+    type: market
+    tier: 2
+    area: isani_varketili
+    lat: 41.68404
+    lon: 44.85324
+    note_ru: "Дешёвые овощи и вещи"
+    note_en: "Cheap vegetables and household"
+    osm: "way/131995960"
+  - id: mk-eliava
+    name: "Eliava Market"
+    type: market
+    tier: 3
+    area: didube
+    lat: 41.73038
+    lon: 44.77948
+    note_ru: "Стройка, инструмент, запчасти"
+    note_en: "Hardware, tools, spare parts"
+    osm: "way/62646483"
+  - id: gym-aspria-vake
+    name: "Aspria Vake"
+    type: gym
+    tier: 1
+    area: vake
+    lat: 41.71154
+    lon: 44.75748
+    note_ru: "Зал на Чавчавадзе"
+    note_en: "Gym on Chavchavadze"
+    osm: "node/4275708290"
+  - id: gym-vake-pool
+    name: "Vake Swimming Pool"
+    type: gym
+    tier: 1
+    area: vake
+    lat: 41.71223
+    lon: 44.74361
+    note_ru: "Бассейн и зал"
+    note_en: "Swimming pool and gym"
+    osm: "node/3676089997"
+  - id: gym-snap-kazbegi
+    name: "Snap Fitness Kazbegi"
+    type: gym
+    tier: 2
+    area: saburtalo
+    lat: 41.72419
+    lon: 44.74792
+    note_ru: "Сетевой зал"
+    note_en: "Chain gym"
+    osm: "node/12353859801"
+  - id: gym-snap-tsintsadze
+    name: "Snap Fitness Tsintsadze"
+    type: gym
+    tier: 2
+    area: saburtalo
+    lat: 41.7222
+    lon: 44.7678
+    note_ru: "Сетевой зал"
+    note_en: "Chain gym"
+    osm: "node/6361891385"
+  - id: gym-golds-dighomi
+    name: "Gold's Gym Dighomi"
+    type: gym
+    tier: 2
+    area: dighomi
+    lat: 41.77551
+    lon: 44.78168
+    note_ru: "Сетевой зал на Белиашвили"
+    note_en: "Chain gym on Beliashvili"
+    osm: "node/13836404805"
+  - id: yoga-house
+    name: "Yoga House"
+    type: yoga
+    tier: 2
+    area: vake
+    lat: 41.71308
+    lon: 44.75954
+    note_ru: "Студия в Ваке"
+    note_en: "Studio in Vake"
+    osm: "node/4564104091"
+  - id: yoga-bliss
+    name: "Bliss Yoga"
+    type: yoga
+    tier: 2
+    area: vera
+    lat: 41.70638
+    lon: 44.77874
+    note_ru: "Студия на Барнова"
+    note_en: "Studio on Barnov street"
+    osm: "node/12138137411"
+  - id: hos-american
+    name: "American Hospital Tbilisi"
+    type: hospital
+    tier: 1
+    area: vera
+    lat: 41.70982
+    lon: 44.79266
+    note_ru: "Есть англоязычные врачи"
+    note_en: "English-speaking doctors"
+    tags: [multi_profile]
+    osm: "way/1041634704"
+  - id: hos-new
+    name: "PSP New Hospital"
+    type: hospital
+    tier: 1
+    area: old_town_ortachala
+    lat: 41.67498
+    lon: 44.82458
+    note_ru: "Многопрофильная, приёмное"
+    note_en: "Multi-profile, emergency"
+    tags: [multi_profile]
+    osm: "way/1206833057"
+  - id: hos-mediclub
+    name: "MediClub Georgia"
+    type: hospital
+    tier: 1
+    area: saburtalo
+    lat: 41.72841
+    lon: 44.76334
+    note_ru: "Англоязычные врачи"
+    note_en: "English-speaking doctors"
+    tags: [multi_profile]
+    osm: "way/349580454"
+  - id: hos-caucasus
+    name: "Caucasus Medical Centre"
+    type: hospital
+    tier: 2
+    area: vazha_nutsubidze
+    lat: 41.72207
+    lon: 44.73146
+    note_ru: "Многопрофильная, круглосуточно"
+    note_en: "Multi-profile, 24/7"
+    tags: [multi_profile]
+    osm: "way/1044428868"
+  - id: hos-gudushauri
+    name: "Gudushauri National Medical Center"
+    type: hospital
+    tier: 2
+    area: dighomi
+    lat: 41.77922
+    lon: 44.7728
+    note_ru: "Многопрофильная, север города"
+    note_en: "Multi-profile, north of the city"
+    tags: [multi_profile]
+    osm: "way/160444223"
+  - id: cf-stamba
+    name: "Stamba Hotel cafe"
+    type: coffee
+    tier: 1
+    area: vera
+    lat: 41.70568
+    lon: 44.78792
+    note_ru: "Двор, кофе, работа с ноутбуком"
+    note_en: "Courtyard, coffee, laptops"
+    osm: "node/5600371936"
+  - id: cf-coffeelab
+    name: "Coffee Lab Kazbegi"
+    type: coffee
+    tier: 1
+    area: saburtalo
+    lat: 41.7257
+    lon: 44.75496
+    note_ru: "Обжарка, хороший фильтр"
+    note_en: "Roastery, good filter"
+    osm: "way/1106269141"
+  - id: cf-entree-vake
+    name: "Entree Vake"
+    type: coffee
+    tier: 2
+    area: vake
+    lat: 41.70963
+    lon: 44.77216
+    note_ru: "Пекарня, завтраки"
+    note_en: "Bakery, breakfast"
+    osm: "node/6346578986"
+  - id: fd-fabrika
+    name: "Fabrika"
+    type: food
+    tier: 1
+    area: chugureti
+    lat: 41.70956
+    lon: 44.80278
+    note_ru: "Двор с барами и мастерскими"
+    note_en: "Courtyard with bars and studios"
+    osm: "way/548795814"
+  - id: fd-shavi-lomi
+    name: "Shavi Lomi"
+    type: food
+    tier: 1
+    area: chugureti
+    lat: 41.70854
+    lon: 44.80612
+    note_ru: "Грузинская кухня по-домашнему"
+    note_en: "Homely Georgian kitchen"
+    osm: "node/4715252489"
+  - id: fd-barbarestan
+    name: "Barbarestan"
+    type: food
+    tier: 1
+    area: chugureti
+    lat: 41.71319
+    lon: 44.79446
+    note_ru: "Старинные рецепты, дорого"
+    note_en: "Old recipes, pricey"
+    osm: "node/6403347686"
+  - id: trip-jvari
+    name: "Jvari Monastery"
+    type: daytrip
+    tier: 1
+    area: trip
+    lat: 41.83834
+    lon: 44.73353
+    note_ru: "Вид на слияние рек, 30 минут"
+    note_en: "View of two rivers, 30 minutes away"
+    osm: "relation/21668876"
+  - id: trip-svetitskhoveli
+    name: "Svetitskhoveli, Mtskheta"
+    type: daytrip
+    tier: 1
+    area: trip
+    lat: 41.84227
+    lon: 44.72099
+    note_ru: "Старая столица, полдня"
+    note_en: "The old capital, half a day"
+    osm: "way/20593299"
+  - id: trip-tbilisi-sea
+    name: "Tbilisi Sea"
+    type: daytrip
+    tier: 2
+    area: nadzaladevi
+    lat: 41.74206
+    lon: 44.85465
+    note_ru: "Водохранилище, купание летом"
+    note_en: "Reservoir, summer swimming"
+    osm: "relation/19423317"
+  - id: bch-old-batumi
+    name: "Old Boulevard beach"
+    type: beach
+    tier: 1
+    area: rustaveli
+    lat: 41.65326
+    lon: 41.63254
+    note_ru: "Галька у летнего театра"
+    note_en: "Pebbles by the summer theatre"
+    osm: "way/76559052"
+  - id: bch-new-boulevard
+    name: "New Boulevard beach"
+    type: beach
+    tier: 1
+    area: new_boulevard
+    lat: 41.63859
+    lon: 41.60849
+    note_ru: "Галька у башен, людно летом"
+    note_en: "Pebbles by the towers, busy in summer"
+    osm: "way/531336250"
+  - id: bch-airport
+    name: "Airport beach"
+    type: beach
+    tier: 2
+    area: airport_adlia
+    lat: 41.6243
+    lon: 41.59327
+    note_ru: "Тихий конец бульвара"
+    note_en: "The quiet end of the boulevard"
+    osm: "way/650763243"
+  - id: bch-makhinjauri
+    name: "Makhinjauri Beach"
+    type: beach
+    tier: 2
+    area: makhinjauri
+    lat: 41.6771
+    lon: 41.69506
+    note_ru: "Галька, спокойнее города"
+    note_en: "Pebbles, calmer than the city"
+    osm: "way/964941976"
+  - id: bch-green-cape
+    name: "Green Cape beach"
+    type: beach
+    tier: 1
+    area: makhinjauri
+    lat: 41.6944
+    lon: 41.70633
+    note_ru: "Под ботаническим садом"
+    note_en: "Below the botanical garden"
+    osm: "way/131017870"
+  - id: bch-gonio
+    name: "Gonio beach"
+    type: beach
+    tier: 1
+    area: gonio_kvariati
+    lat: 41.56358
+    lon: 41.56374
+    note_ru: "Самая чистая вода рядом"
+    note_en: "The clearest water nearby"
+    osm: "way/169081391"
+  - id: bch-sarpi
+    name: "Sarpi Beach"
+    type: beach
+    tier: 2
+    area: trip
+    lat: 41.52366
+    lon: 41.54829
+    note_ru: "У турецкой границы, прозрачно"
+    note_en: "By the Turkish border, clear water"
+    osm: "way/169081388"
+  - id: park-6may
+    name: "6 May Park"
+    type: park
+    tier: 1
+    area: rustaveli
+    lat: 41.64774
+    lon: 41.62919
+    note_ru: "Озеро Нури и бег по кругу"
+    note_en: "Nuri lake and a running loop"
+    osm: "relation/3164797"
+  - id: park-batumi-botanical
+    name: "Batumi Botanical Garden"
+    type: park
+    tier: 1
+    area: makhinjauri
+    lat: 41.70139
+    lon: 41.71988
+    note_ru: "Субтропики над морем"
+    note_en: "Subtropics above the sea"
+    osm: "relation/3338326"
+  - id: park-japanese
+    name: "Japanese Garden"
+    type: park
+    tier: 2
+    area: rustaveli
+    lat: 41.65078
+    lon: 41.62737
+    note_ru: "Тихий угол бульвара"
+    note_en: "A quiet corner of the boulevard"
+    osm: "node/13789665901"
+  - id: cw-terminal-batumi
+    name: "Terminal Batumi"
+    type: coworking
+    tier: 1
+    area: old_batumi
+    lat: 41.65218
+    lon: 41.63808
+    note_ru: "Коворкинг в старом городе"
+    note_en: "Coworking in the old town"
+    osm: "way/1069393217"
+  - id: cw-gorgasali
+    name: "Coworking Gorgasali 151"
+    type: coworking
+    tier: 2
+    area: rustaveli
+    lat: 41.64278
+    lon: 41.62389
+    note_ru: "Небольшой коворкинг"
+    note_en: "Small coworking"
+    osm: "node/10101804652"
+  - id: sm-carrefour-metro-city
+    name: "Carrefour Metro City"
+    type: supermarket
+    tier: 1
+    area: airport_adlia
+    lat: 41.62758
+    lon: 41.60199
+    note_ru: "Большой, в молле"
+    note_en: "Big, inside the mall"
+    osm: "node/9306324256"
+  - id: sm-carrefour-gorgasali
+    name: "Carrefour Gorgasali"
+    type: supermarket
+    tier: 1
+    area: rustaveli
+    lat: 41.64541
+    lon: 41.63243
+    note_ru: "Большой в центре"
+    note_en: "Big one in the centre"
+    osm: "node/14213958069"
+  - id: sm-carrefour-pushkin
+    name: "Carrefour Market Pushkin"
+    type: supermarket
+    tier: 2
+    area: bagrationi
+    lat: 41.64375
+    lon: 41.64098
+    note_ru: "На каждый день"
+    note_en: "Everyday shop"
+    osm: "way/543456093"
+  - id: sm-carrefour-black-sea-mall
+    name: "Carrefour Market Black Sea Mall"
+    type: supermarket
+    tier: 1
+    area: bagrationi
+    lat: 41.63719
+    lon: 41.62017
+    note_ru: "В молле у стадиона"
+    note_en: "In the mall by the stadium"
+    osm: "way/1292376807"
+  - id: sm-spar-old-batumi
+    name: "Spar Rustaveli 10"
+    type: supermarket
+    tier: 2
+    area: old_batumi
+    lat: 41.65279
+    lon: 41.63691
+    note_ru: "На каждый день"
+    note_en: "Everyday shop"
+    osm: "node/9788810519"
+  - id: sm-agrohub-batumi
+    name: "Agrohub Batumi"
+    type: supermarket
+    tier: 1
+    area: javakhishvili
+    lat: 41.63413
+    lon: 41.6268
+    note_ru: "Фермерские продукты"
+    note_en: "Farm food"
+    osm: "node/8712718014"
+  - id: sm-goodwill-batumi
+    name: "Goodwill Gorgiladze"
+    type: supermarket
+    tier: 2
+    area: rustaveli
+    lat: 41.64372
+    lon: 41.61942
+    note_ru: "Гипермаркет рядом с бульваром"
+    note_en: "Hypermarket near the boulevard"
+    osm: "node/8712733459"
+  - id: sm-grand-mall
+    name: "Grand Mall"
+    type: supermarket
+    tier: 2
+    area: new_boulevard
+    lat: 41.63549
+    lon: 41.60802
+    note_ru: "Молл у Нового бульвара"
+    note_en: "Mall by the New Boulevard"
+    osm: "way/1011060311"
+  - id: sm-nikora-gonio
+    name: "Nikora Gonio"
+    type: supermarket
+    tier: 2
+    area: gonio_kvariati
+    lat: 41.56476
+    lon: 41.569
+    note_ru: "Магазин у шоссе"
+    note_en: "Shop by the highway"
+    osm: "node/5159583222"
+  - id: sm-daily-green-cape
+    name: "Daily Green Cape"
+    type: supermarket
+    tier: 3
+    area: makhinjauri
+    lat: 41.68564
+    lon: 41.70442
+    note_ru: "Небольшой магазин"
+    note_en: "Small shop"
+    osm: "node/12590295392"
+  - id: mk-batumi-central
+    name: "Batumi Central Market"
+    type: market
+    tier: 1
+    area: bagrationi
+    lat: 41.64379
+    lon: 41.6554
+    note_ru: "Овощи, сыр, специи"
+    note_en: "Vegetables, cheese, spices"
+    osm: "way/410953436"
+  - id: mk-batumi-fish
+    name: "Batumi Fish Market"
+    type: market
+    tier: 1
+    area: trip
+    lat: 41.64916
+    lon: 41.66331
+    note_ru: "Рыба, рядом её и пожарят"
+    note_en: "Fish, fried next door"
+    osm: "way/1116922381"
+  - id: gym-oktopus-batumi
+    name: "Oktopus Fitness Club"
+    type: gym
+    tier: 1
+    area: new_boulevard
+    lat: 41.63541
+    lon: 41.60838
+    note_ru: "Большой зал"
+    note_en: "Big gym"
+    osm: "node/12013070658"
+  - id: gym-global-batumi
+    name: "Global Fitness"
+    type: gym
+    tier: 2
+    area: bagrationi
+    lat: 41.63993
+    lon: 41.62093
+    note_ru: "Зал в центре"
+    note_en: "Gym in the centre"
+    osm: "node/12108532333"
+  - id: gym-troy-batumi
+    name: "Troy Fitness"
+    type: gym
+    tier: 2
+    area: javakhishvili
+    lat: 41.63159
+    lon: 41.61266
+    note_ru: "Зал на Агмашенебели"
+    note_en: "Gym on Aghmashenebeli"
+    osm: "node/11929092162"
+  - id: hos-batumi-referral
+    name: "Batumi Referral Hospital"
+    type: hospital
+    tier: 1
+    area: javakhishvili
+    lat: 41.63379
+    lon: 41.62536
+    note_ru: "Многопрофильная"
+    note_en: "Multi-profile"
+    tags: [multi_profile]
+    osm: "way/409297905"
+  - id: hos-bau
+    name: "BAU International Hospital"
+    type: hospital
+    tier: 1
+    area: javakhishvili
+    lat: 41.63183
+    lon: 41.61826
+    note_ru: "Многопрофильная, приёмное"
+    note_en: "Multi-profile, emergency"
+    tags: [multi_profile]
+    osm: "way/944105967"
+  - id: hos-amc-batumi
+    name: "American Medical Centers Batumi"
+    type: hospital
+    tier: 2
+    area: rustaveli
+    lat: 41.64254
+    lon: 41.6175
+    note_ru: "Клиника, говорят по-английски"
+    note_en: "Clinic, English spoken"
+    tags: [multi_profile]
+    osm: "node/5905951974"
+  - id: ph-psp-batumi
+    name: "PSP Old Batumi 24/7"
+    type: pharmacy
+    tier: 2
+    area: old_batumi
+    lat: 41.64915
+    lon: 41.63705
+    note_ru: "Круглосуточно"
+    note_en: "Open 24/7"
+    tags: [24h]
+    osm: "node/10119701848"
+  - id: ph-aversi-batumi
+    name: "Aversi Gorgiladze 24/7"
+    type: pharmacy
+    tier: 2
+    area: rustaveli
+    lat: 41.64252
+    lon: 41.6237
+    note_ru: "Круглосуточно"
+    note_en: "Open 24/7"
+    tags: [24h]
+    osm: "node/10101804648"
+  - id: cf-coffeetopia
+    name: "Coffeetopia"
+    type: coffee
+    tier: 1
+    area: old_batumi
+    lat: 41.65233
+    lon: 41.63645
+    note_ru: "Кофейня в старом городе"
+    note_en: "Coffee shop in the old town"
+    osm: "node/4167251189"
+  - id: fd-adjarian-house
+    name: "Adjarian Khachapuri House"
+    type: food
+    tier: 1
+    area: rustaveli
+    lat: 41.64581
+    lon: 41.63356
+    note_ru: "Хачапури по-аджарски"
+    note_en: "Adjarian khachapuri"
+    osm: "node/4229796486"
+  - id: fd-retro-batumi
+    name: "Retro"
+    type: food
+    tier: 1
+    area: old_batumi
+    lat: 41.6507
+    lon: 41.64371
+    note_ru: "Хачапури и домашняя кухня"
+    note_en: "Khachapuri and home cooking"
+    osm: "node/8983100421"
+  - id: fd-heart-batumi
+    name: "Heart of Batumi"
+    type: food
+    tier: 2
+    area: old_batumi
+    lat: 41.65076
+    lon: 41.63959
+    note_ru: "Аджарская кухня"
+    note_en: "Adjarian kitchen"
+    osm: "node/4243316593"
+  - id: trip-gonio-fortress
+    name: "Gonio Fortress"
+    type: daytrip
+    tier: 1
+    area: gonio_kvariati
+    lat: 41.57326
+    lon: 41.57382
+    note_ru: "Римская крепость"
+    note_en: "Roman fortress"
+    osm: "way/89927781"
+  - id: trip-mirveti
+    name: "Mirveti Waterfall"
+    type: daytrip
+    tier: 2
+    area: trip
+    lat: 41.5305
+    lon: 41.7103
+    note_ru: "Водопад, полчаса от города"
+    note_en: "Waterfall, half an hour away"
+    osm: "node/5154082707"
+  - id: trip-mtirala
+    name: "Mtirala National Park office"
+    type: daytrip
+    tier: 2
+    area: trip
+    lat: 41.72385
+    lon: 41.73474
+    note_ru: "Вход в дождевой лес, Чакви"
+    note_en: "Gateway to the rainforest, Chakvi"
+    osm: "node/2544571611"

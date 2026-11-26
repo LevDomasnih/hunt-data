@@ -1,0 +1,18 @@
+# Bangkok: city specifics
+
+Checked 2026-11-25.
+
+- **How people choose:** by the station, not by the district name. A home within a 10 minute walk of BTS or MRT beats a nicer one 2 km away; a deep soi without a shuttle means a motorbike taxi every day. Ask for the building name and check it on the map before the viewing.
+- **Where newcomers usually live:** Sukhumvit from Asok to Ekkamai (central, pricey), Phra Khanong and On Nut (the same line, cheaper), Ari (leafy, cafes), Ratchada and Rama 9 (MRT, value one-bedrooms), Silom and Sathorn (offices, Lumphini), Riverside and Thonburi (views, quieter evenings).
+- **Price sample:** Dot Property, first two pages per khet, read on 25.11.2026, 738 condo asking rents, THB a month, mostly agent listings. All khets together: studio median 13,500 (n=26), 1BR 19,000 (n=535, middle half 15,000-27,000), 2BR 32,000 (n=161, middle half 25,000-50,000), 3BR 95,000 (n=16, mostly prime).
+- **1BR medians by khet (same sample):** Sathon 33,000 (n=35), Pathum Wan 30,000 (n=30), Bang Rak 28,500 (n=42), Watthana 26,500 (n=30), Khlong Toei 21,000 (n=27), Ratchathewi 21,000 (n=36), Phaya Thai 20,000 (n=37), Bang Kho Laem 18,500 (n=26), Khlong San 18,000 (n=37), Din Daeng 17,000 (n=41), Phra Khanong 16,750 (n=28), Huai Khwang 15,500 (n=30), Chatuchak 15,000 (n=33), Bang Na 14,000 (n=38), Suan Luang 14,000 (n=37), Thon Buri 14,000 (n=28).
+- **2BR medians by khet (n ≥ 8):** Pathum Wan 60,000 (n=10), Watthana 51,500 (n=10), Sathon 50,000 (n=18), Bang Rak 42,000 (n=11), Bang Kho Laem 35,000 (n=26), Ratchathewi 32,000 (n=11), Chatuchak 31,000 (n=8), Khlong San 28,000 (n=9), Phra Khanong 25,500 (n=12), Bang Na 23,500 (n=9), Thon Buri 22,000 (n=9).
+- **Trend:** Superagent's Q3 2026 outlook says central rents are levelling off, 3-5% a year instead of 10-15%, with more new stock at 35,000-80,000 THB; Q1 is the busiest season, July to September the calmest. A platform that rents flats wrote it, so treat it as a mood, not a statistic. [Superagent, 2026](https://www.superagent.co/en/blog/bangkok-rental-market-q3-2026-what-to-expect-july-september)
+- **Bargaining:** a unit standing empty for 60-90 days gives you an argument (same source). Ask for a lower rent, a free month or the owner paying for internet; Bangkok owners rarely move on the two month deposit.
+- **Electricity:** MEA's energy charge since the September 2026 bills: 3.00 THB for units 1-200, 4.1584 for 201-400, 4.3583 above that, before service fee, Ft and VAT. A building or owner rate of 6-9 THB is a markup, ask for the unit's own MEA meter. [Nation Thailand, 2026-09](https://www.nationthailand.com/news/general/40071023)
+- **Trains in 2026:** BTS Sukhumvit, Silom and Gold, MRT Blue, Purple, Yellow and Pink, plus the Airport Rail Link. The Orange line was still under construction when checked, so "near the future MRT" is not a station yet. Fares and passes change often, check the operator (unverified here).
+- **Water:** September and October rains put low sois under water for hours. Ask the guard how deep it gets, avoid ground floors in old sois, look at the pump and the parking ramp.
+- **Air:** December to March has PM2.5 days. Ask about window seals and an air purifier; the city's monitor is airbkk.com.
+- **Juristic office:** the condo office holds the real rules (pets, moving hours, guests, parcels, gym). Ask the agent for the house rules and who files TM30 before paying.
+- **Short terms:** 1-3 months is the market of serviced apartments and monthly condos at a premium; under 30 days in a condo is illegal (rules.md, section 9).
+- **Groups and houses:** 3-bedroom condos in the centre start high; for a group look at townhouses in Bang Na, Lat Phrao and Phra Khanong or two flats in one building.

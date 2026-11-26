@@ -1,0 +1,62 @@
+# Афиша (wave 7) for Thailand: effect overrides and event sources that are not chats. Defaults: regions/_generic/events.yaml.
+# Telegram event sources are the useful.yaml / sources.yaml items flagged `events: true`.
+# Links with attribution only: open a venue's own page one at a time, cite it, never bulk-copy a catalog.
+# Checked 2026-11-25 with one request per site, UA "HuntBot/1.0 (+read-only)": "site answered" = HTTP 200 that day,
+#   "403 to bots" = a link for people only, event_source_read will be refused there.
+# `recurring` only where the venue's own page showed the schedule that day; everything else is (unverified) in note.
+# Strict YAML subset (crm/scripts/copy-art.mjs): one-line flow items, free text in double quotes.
+effects:
+  muay_thai: floodlight
+  cabaret: bokeh
+  opera: bokeh
+  night_market: steam
+  songkran: droplets
+  loy_krathong: embers
+  bookshop: none
+sources:
+  # Bangkok
+  - {id: rajadamnern-stadium, name: "Rajadamnern Stadium", url: "https://rajadamnern.com", kind: venue, city: bangkok, topics: [muay_thai, sport], read: list, recurring: "Muay Thai every night: Mon, Tue and Fri Knockout, Wed New Power, Thu Petchyindee, Sun Kiatpetch (doors 17:00), Sat Rajadamnern World Series (doors 18:00)", name_ru: "Муай-тай на стадионе Раджадамнерн", recurring_ru: "каждый вечер, двери в 17:00, в субботу в 18:00", starts: "18:00", lang: en, note: "schedule read on the venue's own home page 2026-11-25; robots.txt asks for a 10 s crawl delay"}
+  - {id: lumpinee-stadium, name: "Lumpinee Muay Thai Stadium", url: "https://www.lumpineemuaythai.com", kind: venue, city: bangkok, topics: [muay_thai, sport], read: list, note: "(unverified nights) site answered 2026-11-25 but showed no fight calendar; confirm the night before sending"}
+  - {id: neilson-hays-library, name: "Neilson Hays Library", url: "https://www.neilsonhayslibrary.org", kind: venue, city: bangkok, area: silom_sathorn, topics: [bookshop, workshop, live_music, kids], events_url: "https://www.neilsonhayslibrary.org/events", read: list, lang: en, note: "site answered 2026-11-25 and listed a Christmas concert on 2 December 2026 at 19:30; English-language library, talks and concerts"}
+  - {id: jim-thompson-house, name: "Jim Thompson House Museum", url: "https://jimthompsonhouse.org", kind: place, city: bangkok, area: lang_suan_ploenchit, topics: [culture, workshop], lang: en, note: "site answered 2026-11-25: open daily 10:00-17:00, last tour 17:00; exhibitions and workshops on separate pages (unverified)"}
+  - {id: bacc, name: "Bangkok Art and Culture Centre (BACC)", url: "https://www.bacc.or.th", kind: venue, city: bangkok, area: lang_suan_ploenchit, topics: [culture, workshop, festival], events_url: "https://www.bacc.or.th/events", note: "free exhibitions and talks by the National Stadium BTS; 403 to bots on 2026-11-25, so a link for people"}
+  - {id: museum-siam, name: "Museum Siam", url: "https://www.museumsiam.org", kind: venue, city: bangkok, topics: [culture, festival, kids], note: "(unverified programme) site answered 2026-11-25; night events and exhibitions in the old city"}
+  - {id: house-samyan, name: "House Samyan", url: "https://www.housecinema.com", kind: venue, city: bangkok, area: lang_suan_ploenchit, topics: [cinema], note: "(unverified showtimes) art-house cinema at Samyan Mitrtown; site answered 2026-11-25 but loads by script"}
+  - {id: chatuchak-weekend-market, name: "Chatuchak Weekend Market", url: "https://www.openstreetmap.org/way/37911198", kind: place, city: bangkok, area: chatuchak, topics: [market, food], lang: none, note: "(unverified hours) guides say Saturday and Sunday 9:00-18:00, plants midweek; places.yaml mkt-chatuchak"}
+  - {id: timeout-bangkok, name: "Time Out Bangkok", url: "https://www.timeout.com/bangkok/en", kind: web, city: bangkok, topics: [culture, food, festival, live_music], read: list, lang: en, note: "site answered 2026-11-25; a guide, so cite it and prefer the organizer's page"}
+  - {id: bk-magazine, name: "BK Magazine", url: "https://www.bkmagazine.com", kind: web, city: bangkok, topics: [food, live_music, culture], read: list, lang: en, note: "site answered 2026-11-25; city magazine, prefer the organizer's page"}
+  - {id: ra-bangkok, name: "Resident Advisor · Bangkok", url: "https://ra.co/events/th/bangkok", kind: ticket, city: bangkok, topics: [club, dj], read: list, note: "403 to bots on 2026-11-25: a link the humans open"}
+  - {id: tcdc, name: "Thailand Creative & Design Center", url: "https://www.tcdc.or.th", kind: venue, city: bangkok, area: silom_sathorn, topics: [culture, workshop, festival], read: list, note: "(unverified programme) site answered 2026-11-25; talks, exhibitions, Bangkok Design Week venue"}
+  # Phuket
+  - {id: illuzion-phuket, name: "Illuzion Phuket", url: "https://www.illuzionphuket.com", kind: venue, city: phuket, area: patong, topics: [club, dj], events_url: "https://www.illuzionphuket.com/events/", read: list, lang: none, note: "dated nights with prices on its own calendar (27.11, 4.12, 11.12, 18.12, 19.12, 20.12.2026 seen on 2026-11-25), doors 21:00; no fixed weekly night"}
+  - {id: catch-beach-club, name: "Catch Beach Club", url: "https://www.catchbeachclub.com", kind: venue, city: phuket, area: bang_tao, topics: [beach_club, food, dj], read: list, recurring: "Friday BBQ buffet 19:00-22:00 and Sunday brunch 12:00-15:00", name_ru: "Catch Beach Club · воскресный бранч", recurring_ru: "по воскресеньям 12:00-15:00, по пятницам барбекю 19:00-22:00", starts: "12:00", lang: en, note: "hours read on the venue's own home page 2026-11-25 and again 2026-11-26 (/whats-on/ gives 404); Bang Tao beach, prices not checked"}
+  - {id: yona-beach-club, name: "YONA floating beach club", url: "https://yonabeach.com", kind: venue, city: phuket, area: patong, topics: [beach_club, sea, dj], events_url: "https://yonabeach.com/events", read: list, lang: en, note: "open daily 9:30-21:30, boat from Patong pier; site answered 2026-11-25, no weekly night recorded"}
+  - {id: thanyapura, name: "Thanyapura Sports & Health", url: "https://thanyapura.com", kind: venue, city: phuket, topics: [social_sport, wellness, yoga], read: list, note: "(unverified schedule) sport resort in Thalang: swimming, tennis, triathlon camps; site answered 2026-11-25"}
+  - {id: lard-yai, name: "Lard Yai Sunday Walking Street", url: "https://www.google.com/maps/search/?api=1&query=Phuket+Sunday+Walking+Street+Lard+Yai", kind: place, city: phuket, area: phuket_town, topics: [night_market, market, food, live_music], lang: none, note: "(unverified hours) guides say every Sunday about 16:00-22:00 on Thalang Road in the Old Town"}
+  - {id: naka-market, name: "Naka Weekend Market", url: "https://www.google.com/maps/search/?api=1&query=Naka+Weekend+Market+Phuket", kind: place, city: phuket, topics: [night_market, market, food], lang: none, note: "(unverified hours) guides say Saturday and Sunday about 16:00-21:00; places.yaml mkt-naka"}
+  - {id: phuket-fantasea, name: "Phuket FantaSea", url: "https://www.phuket-fantasea.com", kind: venue, city: phuket, area: kamala, topics: [cabaret, kids], note: "(unverified show days) Kamala theme show; the site answered 2026-11-25 with a script-only page"}
+  - {id: carnival-magic, name: "Carnival Magic", url: "https://www.carnivalmagic.fun", kind: venue, city: phuket, area: kamala, topics: [cabaret, kids], note: "(unverified show days) light carnival next to FantaSea; script-only page on 2026-11-25"}
+  - {id: phuket-vegetarian-festival, name: "Phuket Vegetarian Festival", url: "https://www.tourismthailand.org/Events-and-Festivals", kind: web, city: phuket, area: phuket_town, topics: [festival, ceremony, food], lang: none, note: "(unverified for 2027) nine days around October by the Chinese calendar; TAT site answers 403 to bots, take dates from it by hand"}
+  - {id: phuket-news-events, name: "The Phuket News · events", url: "https://www.thephuketnews.com/events.php", kind: web, city: phuket, topics: [festival, food, live_music, meetup], lang: en, note: "403 to bots on 2026-11-25: a link for people"}
+  # Pattaya
+  - {id: max-muay-thai, name: "MAX Muay Thai Stadium Pattaya", url: "https://maxmuaythaistadium.com", kind: venue, city: pattaya, area: central_pattaya, topics: [muay_thai, sport], read: list, recurring: "fights seven nights a week: Mon-Fri 19:00-20:45, Sat and Sun 19:45-20:45", name_ru: "Муай-тай · стадион MAX", recurring_ru: "каждый вечер, будни с 19:00, выходные с 19:45", starts: "19:00", lang: en, note: "schedule read on maxmuaythaistadium.com 2026-11-25; the site sells tickets and may not be the stadium's own (unverified), confirm before going"}
+  - {id: tiffanys-show, name: "Tiffany's Show Pattaya", url: "https://www.tiffany-show.co.th", kind: venue, city: pattaya, area: wongamat_naklua, topics: [cabaret], read: list, lang: none, note: "site answered 2026-11-25 with online booking; daily show times are in the booking form, not checked"}
+  - {id: alcazar-show, name: "Alcazar Cabaret Show", url: "https://www.alcazarthailand.com", kind: venue, city: pattaya, area: wongamat_naklua, topics: [cabaret], read: list, lang: none, note: "site answered 2026-11-25, VVIP seats 1,800 THB on the page; show times are in the booking form, not checked"}
+  - {id: sanctuary-of-truth, name: "Sanctuary of Truth", url: "https://sanctuaryoftruthmuseum.com", kind: place, city: pattaya, area: wongamat_naklua, topics: [temple, culture], recurring: "open daily 8:00-18:00, night tour 18:20-20:30", name_ru: "Храм Истины, вечерний тур", recurring_ru: "каждый день, вечерний тур 18:20-20:30", starts: "18:20", lang: en, note: "hours read on the museum's own site 2026-11-25"}
+  - {id: columbia-aquaverse, name: "Columbia Pictures Aquaverse", url: "https://columbiapicturesaquaverse.com", kind: venue, city: pattaya, area: bang_saray, topics: [kids, party], read: list, note: "(unverified calendar) water park with themed nights; site answered 2026-11-25"}
+  - {id: thepprasit-night-market, name: "Thepprasit Night Market", url: "https://www.openstreetmap.org/way/305417056", kind: place, city: pattaya, area: pattaya_jomtien, topics: [night_market, market, food], lang: none, note: "(unverified days) guides say Friday to Sunday evenings; places.yaml mkt-thepprasit"}
+  - {id: pattaya-mail, name: "Pattaya Mail", url: "https://www.pattayamail.com", kind: web, city: pattaya, topics: [festival, live_music, meetup], read: list, lang: en, note: "site answered 2026-11-25; local paper that announces the city's festivals, cite the organizer when it has a page"}
+  # Ticket platforms
+  - {id: thaiticketmajor, name: "ThaiTicketMajor", url: "https://www.thaiticketmajor.com", kind: ticket, topics: [live_music, festival, sport], read: list, note: "(unverified markup) the main concert tickets; site answered 2026-11-25, open event pages one by one"}
+  - {id: eventpop, name: "Eventpop", url: "https://www.eventpop.me", kind: ticket, topics: [festival, live_music, workshop], read: list, note: "(unverified markup) tickets for festivals and meetups; site answered 2026-11-25"}
+# Party at home ("Своя тусовка", wave 9). Most people rent condos: the building's house rules and the juristic office decide
+# quiet hours and guests (contract.md item 16). Noise in public is an offence under Penal Code s.370; translations online
+# still show the old amount, so no figure here.
+party:
+  quiet_after: "22:00"
+  hint_ru: "В кондо гости и музыка живут по правилам дома: бассейн и общие зоны обычно закрывают около 22:00, охрана может попросить тише. Скажите хозяину заранее, зарегистрируйте гостей на стойке, к 22 перенесите музыку внутрь. На вилле предупредите соседей по сои"
+  hint_en: "In a condo the house rules decide: the pool and shared areas usually close around 22:00 and the guard may ask you to keep it down. Tell the owner in advance, register the guests at the desk, move the music inside by 22. In a villa warn the neighbours on the soi"
+  notice_owner: true
+  notice_neighbours: true
+  fines_ru: "Управляющая компания дома может выписать штраф по своим правилам, а за шум, который беспокоит людей, предусмотрен штраф и по закону (Уголовный кодекс, статья 370). Суммы уточните в правилах дома"
+  fines_en: "The condo's juristic office can fine you under its own rules, and noise that disturbs people is also an offence (Penal Code, section 370). Check the amounts in the house rules"

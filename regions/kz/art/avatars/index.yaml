@@ -1,0 +1,35 @@
+# Animal avatars for this search region. One is picked at random per member,
+# unique within a search. bg_* is the soft circle drawn behind the SVG.
+avatars:
+  - slug: snow_leopard
+    name: {en: Snow leopard, ru: Снежный барс}
+    bg_light: "#D3E1EA"
+    bg_dark: "#1E3140"
+  - slug: golden_eagle
+    name: {en: Golden eagle, ru: Беркут}
+    bg_light: "#F3E2BD"
+    bg_dark: "#3A2C17"
+  - slug: horse
+    name: {en: Horse, ru: Лошадь}
+    bg_light: "#F1DCC6"
+    bg_dark: "#3B2819"
+  - slug: saiga
+    name: {en: Saiga, ru: Сайгак}
+    bg_light: "#E8EFD9"
+    bg_dark: "#2E3524"
+  - slug: camel
+    name: {en: Bactrian camel, ru: Двугорбый верблюд}
+    bg_light: "#F6E6C8"
+    bg_dark: "#3A2D1A"
+  - slug: marmot
+    name: {en: Marmot, ru: Сурок}
+    bg_light: "#EEE0C8"
+    bg_dark: "#352A1C"
+  - slug: corsac
+    name: {en: Steppe fox (corsac), ru: Корсак}
+    bg_light: "#E4E7EE"
+    bg_dark: "#272C38"
+  - slug: hedgehog
+    name: {en: Long-eared hedgehog, ru: Ушастый ёж}
+    bg_light: "#EFE4D6"
+    bg_dark: "#33291F"

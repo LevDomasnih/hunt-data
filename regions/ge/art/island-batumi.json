@@ -1,0 +1,35 @@
+{
+ "width": 1043,
+ "height": 1200,
+ "west": 41.57442,
+ "north": 41.65762,
+ "px_per_lng": 10980.463,
+ "px_per_lat": 14688.94,
+ "pad": 90,
+ "areas": {
+  "airport_adlia": [
+   423,
+   782
+  ],
+  "bagrationi": [
+   778,
+   342
+  ],
+  "javakhishvili": [
+   660,
+   520
+  ],
+  "new_boulevard": [
+   475,
+   417
+  ],
+  "old_batumi": [
+   816,
+   173
+  ],
+  "rustaveli": [
+   655,
+   267
+  ]
+ }
+}

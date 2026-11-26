@@ -1,0 +1,67 @@
+id: batumi
+name: {en: Batumi, ru: Батуми, ka: ბათუმი}
+center: [41.6450, 41.6330]   # between the old town and the boulevard
+travel: {mode: car_taxi_bus, avg_kmh: 22, rush_factor: 1.4, note: "Bolt and Yandex taxis are cheap, city buses run along Chavchavadze and Khimshiashvili; flat city, the boulevard has a long cycle path; in July and August everything is slower"}
+
+# 8 areas = OSM city districts (some joined); ids equal the country districts.yaml areas.
+districts:
+  old_batumi:
+    name: {en: Old Batumi, ru: Старый Батуми, ka: ძველი ბათუმი}
+    aliases: ["старый город", "Пьяцца", "порт", "площадь Европы", "Гамсахурдия", "Мемеда Абашидзе", "Piazza", "Europe Square"]
+    center: [41.6500, 41.6390]
+    note: "walkable, lives all year, damp old houses, many nightly lets"
+  rustaveli:
+    name: {en: Rustaveli and Old Boulevard, ru: Руставели и старый бульвар, ka: რუსთაველი}
+    aliases: ["парк 6 мая", "Горгиладзе", "Ниношвили", "Лермонтова", "Nuri Lake", "Gorgiladze"]
+    center: [41.6460, 41.6260]
+    note: "park and boulevard, works in winter, some streets flood"
+  new_boulevard:
+    name: {en: New Boulevard (Khimshiashvili), ru: Новый бульвар (Химшиашвили), ka: ახალი ბულვარი}
+    aliases: ["Химшиашвили", "Орби", "Orbi City", "Orbi Beach", "Alliance", "Sunrise", "Вокс", "Аллея Героев", "Grand Mall", "Новый бульвар"]
+    center: [41.6360, 41.6110]
+    note: "towers and studios on the beach; season price jump"
+  bagrationi:
+    name: {en: Bagrationi and centre, ru: Багратиони и центр, ka: ბაგრატიონი}
+    aliases: ["Пушкина", "Багратиони", "Чавчавадзе", "Black Sea Mall", "Горгасали", "центр"]
+    center: [41.6405, 41.6365]
+    note: "everyday city, fair prices, 10-15 minutes to the sea"
+  javakhishvili:
+    name: {en: Javakhishvili and Aghmashenebeli, ru: Джавахишвили и Агмашенебели, ka: ჯავახიშვილი და აღმაშენებელი}
+    aliases: ["Джавахишвили", "Агмашенебели", "Agrohub", "стадион", "Adjarabet Arena", "Леонидзе", "BAU"]
+    center: [41.6290, 41.6270]
+    note: "residential, best value, about 20 minutes on foot to the sea"
+  airport_adlia:
+    name: {en: Airport and Adlia, ru: Аэропорт и Адлия, ka: აეროპორტი და ადლია}
+    aliases: ["Адлиа", "Адлия", "аэропорт", "Ангиса", "Angisa", "Aqua", "Metro City"]
+    center: [41.6200, 41.5945]
+    note: "cheap new blocks near a quiet beach, planes, unfinished streets"
+  makhinjauri:
+    name: {en: Makhinjauri and Green Cape, ru: Махинджаури и Зелёный мыс, ka: მახინჯაური და მწვანე კონცხი}
+    aliases: ["Махинджаури", "Зелёный мыс", "Ботанический сад", "Мцване Концхи", "Green Cape", "Mtsvane Kontskhi"]
+    center: [41.6880, 41.7110]
+    note: "green and wet, beaches and the botanical garden, car useful"
+  gonio_kvariati:
+    name: {en: Gonio and Kvariati, ru: Гонио и Квариати, ka: გონიო და კვარიათი}
+    aliases: ["Гонио", "Квариати", "Сарпи", "Gonio", "Kvariati", "Sarpi"]
+    center: [41.5650, 41.5720]
+    note: "clean sea and houses, half asleep in winter"
+
+price_ref:   # monthly USD, furnished; realting.com, asking prices read 25.11.2026, 90 of 176 ads, no ad dates
+  note: "Portal sample Nov 2026, realting.com, n=87: studio median 400 (n=49), 1BR median 550 (n=22), 2BR median 800 (n=16); includes winter-only offers, summer asks are 1.5-2 times higher"
+  studio: "300–450 (with sea view up to 600)"
+  1br: "400–700 (Old Batumi 550–850)"
+  2br: "625–900 (seafront up to 1200)"
+  3br: "800–1400 (thin, unverified)"
+  daily: "40–80 per night, high season; average 58 over Aug 2025–Jul 2026 (AirROI via International Investment, 2026)"
+
+overrides:
+  typical_terms:
+    min_term: "Ask at once: full year or winter only. Winter leases October-May are the cheapest; a full year costs more, and some owners will not promise summer at all"
+    deposit: "One month or first + last; in studios also a utilities advance (unverified)"
+
+local_notes:
+  - "Season: from June to September long-term rent is 50-100% up and many owners switch to nightly lets (georgiaexpats, 2026-02). Sign in October-November for 12 months with one price"
+  - "Humidity: summer 80-90%, winter rain. First rule: no ground floor, no north-only windows, look for cross ventilation. A dehumidifier is normal furniture here"
+  - "Heating: most studios heat with the AC, some with electric convectors; gas boilers are in older blocks and in part of the new ones. Ask what it cost in January"
+  - "Record rain 273 mm in 24 hours on 19-20 September 2026 flooded central streets (Caliber, 2026-09-20)"
+  - "Orbi and similar towers: 24/7 lobby, pool and noise; check the owner's management contract and the building fee"

@@ -1,0 +1,40 @@
+# Listing sources: portals, agencies, official sites, forums and guides. Chats and groups are yours to add.
+portals:
+  - {name: ss.ge, url: "https://home.ss.ge", cities: [tbilisi, batumi], type: portal}
+  - {name: myhome.ge, url: "https://www.myhome.ge", cities: [tbilisi, batumi], type: portal}
+  - {name: Korter.ge, url: "https://korter.ge", cities: [tbilisi, batumi], type: portal}
+  - {name: Livo.ge, url: "https://www.livo.ge", cities: [tbilisi, batumi], type: portal}
+  - {name: Rentor.ge, url: "https://rentor.ge", cities: [tbilisi], type: portal}
+  - {name: Realting, url: "https://realting.com/georgia/property-to-rent", cities: [tbilisi, batumi], type: portal}
+  - {name: place.ge, url: "https://place.ge", cities: [tbilisi, batumi], type: portal}
+  - {name: binebi.ge, url: "https://binebi.ge", cities: [tbilisi, batumi], type: portal}
+  - {name: Airbnb, url: "https://www.airbnb.com", cities: [tbilisi, batumi], type: short_term}
+  - {name: Flatio, url: "https://www.flatio.com", cities: [tbilisi, batumi], type: mid_term}
+
+agencies:
+  - {name: "Rentor", url: "https://rentor.ge", cities: [tbilisi]}
+  - {name: "Expat Hub", url: "https://expathub.ge", cities: [tbilisi]}
+  - {name: "Etagi Tbilisi", url: "https://tbilisi.etagi.com", cities: [tbilisi]}
+
+official:
+  - {name: NAPR, url: "https://napr.gov.ge"}
+  - {name: Matsne, url: "https://matsne.gov.ge"}
+  - {name: SDA, url: "https://sda.gov.ge"}
+  - {name: Geoconsul, url: "https://www.geoconsul.gov.ge"}
+  - {name: GNERC, url: "https://gnerc.org"}
+  - {name: Telasi, url: "https://www.telasi.ge"}
+
+guides:
+
+  - {name: "Madloba: where and how to find housing in Georgia", url: "https://madloba.info/en/blog/real-estate-in-georgia/where-and-how-to-find-housing-in-georgia-useful-guide/", kind: guide, lang: en, cities: [tbilisi, batumi]}
+  - {name: "PB Services: Tbilisi on a budget", url: "https://pbservices.ge/blog/guide-tbilisi-on-a-budget/", kind: guide, lang: en, cities: [tbilisi]}
+  - {name: "Georgia Expats: living in Batumi", url: "https://georgiaexpats.pages.dev/guides/living-in-batumi", kind: guide, lang: en, cities: [batumi]}
+  - {name: "CBW: how to rent an apartment in Tbilisi without knowing the city and language", url: "https://cbw.ge/real-estate/guide-for-foreigners-how-to-rent-an-apartment-in-tbilisi-without-knowing-the-city-and-language", kind: guide, lang: en, cities: [tbilisi]}
+  - {name: "Expat.com Georgia forum", url: "https://www.expat.com/en/forum/asia/georgia/", kind: forum, lang: en, cities: [tbilisi, batumi]}
+  - {name: "Сарафан: форум про Грузию, аренда жилья", url: "https://sarafan.ge", kind: forum, lang: ru, cities: [tbilisi, batumi]}
+  - {name: "Madloba FAQ: жильё, аренда, покупка, коммуналка", url: "https://madloba.info/faq/housing/", kind: qa, lang: ru, cities: [tbilisi, batumi]}
+  - {name: "Madloba: как правильно снять жильё в Грузии", url: "https://madloba.info/blog/real-estate-in-georgia/kak-pravilno-snyat-zhilye-v-gruzii-i-sekonomit-na-arende-doma/", kind: guide, lang: ru, cities: [tbilisi, batumi]}
+  - {name: "iPhones.ru: что нужно знать, чтобы снять квартиру в Тбилиси", url: "https://www.iphones.ru/iNotes/chto-nuzhno-znat-chtoby-snyat-kvartiru-v-tbilisi-s-menya-hoteli-sodrat-100-000-rubley-za-publichnyy-dom", kind: guide, lang: ru, cities: [tbilisi]}
+  - {name: "Tbilisi Forum (forum.ge): უძრავი ქონება", url: "https://forum.ge/?showforum=92", kind: forum, lang: ka, cities: [tbilisi, batumi]}
+  - {name: "Madloba (ka): which site replaces Avito in Georgia", url: "https://madloba.info/ka/faq/post-and-parcels/georgian-classifieds-like-avito/", kind: qa, lang: ka, cities: [tbilisi, batumi]}
+

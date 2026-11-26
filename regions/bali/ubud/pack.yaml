@@ -1,0 +1,33 @@
+# Ubud (Gianyar regency). Minimal pack: no first-hand search yet, prices unverified.
+id: ubud
+name: {en: Ubud, ru: Убуд, id: Ubud}
+center: [-8.5069, 115.2625]
+travel: {mode: scooter, avg_kmh: 18, rush_factor: 1.4, note: "narrow roads, jams on Jl. Raya Ubud and Monkey Forest Rd; centre partly walkable; ~1-1.5h to the airport and to Canggu"}
+admin: {regency: Gianyar, district: Ubud, dukcapil: Gianyar}
+
+districts:
+  ubud_center:  {name: {en: Ubud centre, ru: Центр Убуда}, aliases: [Убуд, Ubud center, Monkey Forest, Jl. Hanoman, Jl. Goutama], center: [-8.507, 115.263], note: "walkable, busy, tourist traffic"}
+  penestanan:   {name: {en: Penestanan, ru: Пенестанан}, aliases: [Пенестанан], center: [-8.505, 115.250], note: "expat village on rice terraces, many lanes walk/scooter only"}
+  sayan:        {name: {en: Sayan, ru: Саян}, aliases: [Саян, Ayung river, Sayan ridge], center: [-8.505, 115.240], note: "jungle/river views, quieter"}
+  nyuh_kuning:  {name: {en: Nyuh Kuning, ru: Нюх Кунинг}, aliases: [Нюх Кунинг], center: [-8.519, 115.262], note: "quiet village south of Monkey Forest"}
+  pengosekan:   {name: {en: Pengosekan, ru: Пенгосекан}, aliases: [Пенгосекан, Jl. Raya Pengosekan], center: [-8.523, 115.265], note: "yoga studios, cafes"}
+  peliatan:     {name: {en: Peliatan, ru: Пелиатан}, aliases: [Пелиатан], center: [-8.515, 115.275], note: "more local, cheaper"}
+  mas_lodtunduh: {name: {en: Mas / Lodtunduh, ru: Мас / Лодтундух}, aliases: [Мас, Lodtunduh, Singakerta], center: [-8.540, 115.262], note: "south of Ubud, cheaper, need a scooter"}
+  tegallalang:  {name: {en: Tegallalang, ru: Тегаллаланг}, aliases: [Тегаллаланг, Kenderan, Keliki], center: [-8.433, 115.280], note: "north, rice terraces, far from centre"}
+
+price_ref:                 # monthly IDR (unverified)
+  1br: "7M-15M"
+  2br: "12M-25M"
+  3br: "20M-35M"
+  note: "(unverified) Ubud is usually cheaper than Canggu; more traditional and open-air houses; humid and rainy, check mould."
+
+overrides:
+  red_flags:
+    - {pattern: "jungle|river view", why: "humidity and mould, insects; check closed bedrooms and dehumidifier"}
+
+sources:
+  telegram: ["@ubudfindahome"]
+  whatsapp: ["Ubud Rentals (housinggroupsbali)"]
+  note: "Bali-wide TG chats and 'Bali Long Term Villa Rentals' FB group also carry Ubud listings; see ../sources.yaml"
+
+verified: 2026-11

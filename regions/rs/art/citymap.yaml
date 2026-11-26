@@ -1,0 +1,21 @@
+# The 3D city map (skills/hunt-art/scripts/citymap.py). Coordinates are lon, lat. Landmark kinds: skills/hunt-art/scripts/citymap/houses.js.
+belgrade:
+  country: serbia
+  extend: [[20.40, 44.82, 20.53, 44.875]]    # the left bank of the Danube: Borča, Krnjača, Kotež
+  names: {borca: Борча, novi_beograd_blokovi: Блоки, novi_beograd: Новый Белград, savamala_bw: Савамала, dedinje_senjak: Дединье, stari_grad: Дорчол, bezanija: Бежания, banovo_brdo: Баново Брдо, vozdovac: Вождовац}
+  names_en: {borca: Borča, novi_beograd_blokovi: Blocks, novi_beograd: New Belgrade, savamala_bw: Savamala, dedinje_senjak: Dedinje, stari_grad: Dorćol}
+  pins: {palilula: [20.4835, 44.8128]}
+  labels: [[borca, Борча, Borča, 20.465, 44.858]]
+  rivers: [[Дунай, Danube, 20.468, 44.838, -24], [Сава, Sava, 20.428, 44.789, 48]]
+  landmarks:
+    - [church, Храм Святого Саввы, 20.4689, 44.7981]
+    - [fortress, Калемегдан, 20.4505, 44.8227]
+    - [genex, Генекс, 20.4048, 44.8202]
+    - [bw, Белград на воде, 20.4497, 44.8063]
+    - [usce, Ушће, 20.4376, 44.8160]
+    - [arena, Арена, 20.4211, 44.8143]
+novi_sad:
+  country: serbia
+  rivers: [[Дунай, Danube, 19.858, 45.243, -20]]
+  landmarks:
+    - [fortress, Петроварадин, 19.8636, 45.2525]

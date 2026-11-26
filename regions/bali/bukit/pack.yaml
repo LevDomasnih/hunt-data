@@ -1,0 +1,47 @@
+# Bukit peninsula (South Kuta district, Badung regency). First-hand: search 16-19 Nov 2026.
+id: bukit
+name: {en: Bukit, ru: Букит, id: Bukit}
+center: [-8.815, 115.160]
+travel: {mode: scooter, avg_kmh: 25, rush_factor: 1.3, note: "hilly, long distances between beaches; Uluwatu to Nusa Dua 30-40 min; Jl. Raya Uluwatu jams near GWK/Jimbaran at rush hours; a car is useful for families, many lanes are scooter-only"}
+admin: {regency: Badung, district: Kuta Selatan, dukcapil: Badung}
+
+districts:
+  uluwatu:     {name: {en: Uluwatu, ru: Улувату}, aliases: [Улувату, Suluban, Labuan Sait, Labuansait, Nyang Nyang, Uluwatu temple], center: [-8.815, 115.093], note: "surf, cliffs, cafes on Jl. Labuansait; most expensive with ocean view; heavy construction"}
+  padang_padang: {name: {en: Padang Padang, ru: Паданг-Паданг}, aliases: [Паданг Паданг, Padang-Padang, Labuan Sait], center: [-8.811, 115.103], note: "between Uluwatu and Bingin, walkable cafes"}
+  bingin:      {name: {en: Bingin, ru: Бингин}, aliases: [Бингин, Bingin beach], center: [-8.806, 115.113], note: "surf village on the cliff; illegal beach structures demolished 2025; lanes narrow"}
+  pecatu:      {name: {en: Pecatu, ru: Пекату}, aliases: [Пекату, Pekatu, Pecatu village, Jl. Raya Pecatu, Pecatu Indah, Pecatu Graha], center: [-8.825, 115.120], note: "village/desa covering much of the west Bukit incl. Uluwatu/Bingin/Dreamland; 'Pekatu' is a common misspelling; water outages reported"}
+  dreamland:   {name: {en: Dreamland, ru: Дримленд}, aliases: [Дримленд, New Kuta, Pecatu Indah Resort, Dreamland beach], center: [-8.801, 115.118], note: "gated resort area with golf, quieter, some apartments"}
+  balangan:    {name: {en: Balangan, ru: Баланган}, aliases: [Баланган, Balangan beach, Cenggiling], center: [-8.792, 115.124], note: "beach village, villa complexes; residential side behind the beach"}
+  ungasan:     {name: {en: Ungasan, ru: Унгасан}, aliases: [Унгасан, Jl. Raya Uluwatu Ungasan, Ithon, GWK, Jl. Ratna, Melasti road], center: [-8.826, 115.165], note: "largest supply in Nov 2026 (12 of 53 portal hits); central for the Bukit; rotating water schedule"}
+  kutuh:       {name: {en: Kutuh, ru: Кутух}, aliases: [Кутух, Pandawa, Pepito Kutuh, Jl. Goa Gong, Pandawa Garden], center: [-8.818, 115.195], note: "behind GWK toward Pandawa; cheaper; weeks-long water outages reported"}
+  melasti_pandawa: {name: {en: Melasti / Pandawa, ru: Меласти / Пандава}, aliases: [Меласти, Пандава, Melasti beach, Pandawa beach, Tanjung], center: [-8.846, 115.175], note: "south coast beaches; villas on Jl. Melasti/Ungasan slopes"}
+  nusa_dua:    {name: {en: Nusa Dua, ru: Нуса Дуа}, aliases: [Нуса Дуа, Bualu, Mumbul, Taman Giri, Peminge, BTDC, ITDC], center: [-8.800, 115.230], note: "resort enclave + residential Mumbul/Bualu; flatter, calmer, families, better infrastructure"}
+  sawangan:    {name: {en: Sawangan, ru: Саванган}, aliases: [Саванган, Sawangan Nusa Dua, Peminge], center: [-8.820, 115.226], note: "south of Nusa Dua, quiet, big resorts on the coast"}
+  jimbaran:    {name: {en: Jimbaran, ru: Джимбаран}, aliases: [Джимбаран, Jimbaran hill, Taman Griya, Damara, Bukit Jimbaran, Kedonganan], center: [-8.780, 115.165], note: "bay with seafood, close to airport; hill clusters with ocean views; university traffic"}
+  benoa:       {name: {en: Tanjung Benoa, ru: Танжунг Беноа}, aliases: [Беноа, Benoa, Tanjung Benoa], center: [-8.760, 115.222], note: "peninsula north of Nusa Dua, water sports, resorts; few monthly villas"}
+
+price_ref:                 # monthly IDR, decent whole villa; first-hand Nov 2026
+  1br: "10M-18M"
+  2br: "18M-28M"
+  3br: "22M-35M"
+  note: "Portal sample Nov 2026: 2BR median 22M (15-30M, n=32), 3BR median 24M (15.5-30M, n=21). Ocean view adds a premium; Kutuh/Nusa Dua cheaper than Uluwatu/Bingin. Electricity mostly extra (~1.5-2M)."
+
+overrides:
+  typical_terms:
+    utilities: "Electricity via PLN token extra (1.5-2M for 2BR with pool). Water: PDAM outages, tanker trucks 200-350k per 5,000 L, ask who pays. Agency cards list extras: banjar+security 50-250k, pool 500-700k, garbage 50-150k, internet 300-700k."
+    deposit: "Usually 1 month; seen 3M-18M in Nov 2026."
+  red_flags:               # appended to country red_flags
+    - {pattern: "no ocean view|без вида", why: "skip if the brief requires a view"}
+    - {pattern: "water (truck|tanker)|air tangki|нет воды", why: "ask how often and who pays"}
+    - {pattern: "steep|tanjakan|крутой подъём", why: "dangerous on a scooter in rain"}
+  brief_questions:         # appended to country brief_questions
+    - {id: ocean_view, text: {en: "Is an ocean view required?", ru: "Вид на океан обязателен?"}, options: [required, nice_to_have, not_needed]}
+    - {id: beach_side, text: {en: "West (surf: Uluwatu, Bingin, Balangan) or east (calm: Nusa Dua, Sawangan) or central (Ungasan)?", ru: "Запад (сёрф: Улувату, Бингин, Баланган), восток (спокойно: Нуса Дуа, Саванган) или центр (Унгасан)?"}, options: [west, east, central, any]}
+
+sources:
+  telegram: ["@uluwatu_bukit", "@uluwatufindahome", "@roundtriangle_rent", "@BalipropertyVillaForrent", "@nusaduavillahap", "@BukitTeam_Villas"]
+  facebook_groups: ["Uluwatu Bingin Ungasan Long Term Villa Rentals (1092991768912362)"]
+  portals_note: "Rumah123 had the most Bukit portal listings (Pecatu, Kutuh, Ungasan); Bali Home Immo Uluwatu office; balihousing.com Ungasan"
+  see: ../sources.yaml
+
+verified: 2026-11

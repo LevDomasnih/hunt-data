@@ -1,0 +1,40 @@
+# Listing sources: portals, agencies, official sites, forums and guides. Chats and groups are yours to add.
+portals:
+  - {name: sahibinden.com, url: "https://www.sahibinden.com", cities: [istanbul, antalya], type: portal}
+  - {name: Hepsiemlak, url: "https://www.hepsiemlak.com", cities: [istanbul, antalya], type: portal}
+  - {name: Emlakjet, url: "https://www.emlakjet.com", cities: [istanbul, antalya], type: portal}
+  - {name: Letgo, url: "https://www.letgo.com", cities: [istanbul, antalya], type: classifieds}
+  - {name: Flatio, url: "https://www.flatio.com", cities: [istanbul, antalya], type: mid_term}
+  - {name: Spotahome, url: "https://www.spotahome.com/s/istanbul", cities: [istanbul], type: mid_term}
+  - {name: Turk.Estate rent, url: "https://turk.estate/en/rent/", cities: [antalya, istanbul], type: portal}
+  - {name: Prian rent, url: "https://prian.ru/turkey/antalya-province/konyaalti/rent/", cities: [antalya], type: portal}
+  - {name: Airbnb, url: "https://www.airbnb.com", cities: [istanbul, antalya], type: short_term}
+
+agencies:
+  - {name: "RE/MAX Türkiye", url: "https://www.remax.com.tr", cities: [istanbul, antalya]}
+  - {name: "Century 21 Türkiye", url: "https://www.century21.com.tr/kiralik", cities: [istanbul]}
+  - {name: "Turyap", url: "https://www.turyap.com.tr", cities: [istanbul, antalya]}
+  - {name: "Tekce rentals", url: "https://tekce.com/rent-turkiye/antalya", cities: [antalya]}
+
+official:
+  - {name: e-ikamet, url: "https://e-ikamet.goc.gov.tr"}
+  - {name: Göç İdaresi, url: "https://www.goc.gov.tr"}
+  - {name: e-Devlet, url: "https://www.turkiye.gov.tr"}
+  - {name: TKGM parsel sorgu, url: "https://parselsorgu.tkgm.gov.tr"}
+  - {name: Mevzuat, url: "https://www.mevzuat.gov.tr"}
+  - {name: DASK, url: "https://dask.gov.tr"}
+  - {name: MFA visa table, url: "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa"}
+
+guides:
+
+  - {name: "Expat.com Türkiye forum", url: "https://www.expat.com/en/forum/middle-east/turkey/", kind: forum, lang: en, cities: [istanbul, antalya]}
+  - {name: "Türkiye Today: how to rent safely in Türkiye, a legal guide for expats", url: "https://www.turkiyetoday.com/lifestyle/how-to-rent-safely-in-turkiye-a-legal-guide-for-expats-143599", kind: guide, lang: en, cities: [istanbul, antalya]}
+  - {name: "Yabangee: renting a flat in Istanbul, a basic guide", url: "https://yabangee.com/?p=54893", kind: group_list, lang: en, cities: [istanbul]}
+  - {name: "My Turkey Adventure: Antalya long-term rentals, 2026 expat guide", url: "https://myturkeyadventure.com/blog/antalya-long-term-rentals-expat-guide", kind: guide, lang: en, cities: [antalya]}
+  - {name: "Global Citizen Solutions: renting property in Turkey, 2026 guide", url: "https://www.globalcitizensolutions.com/renting-property-in-turkey/", kind: guide, lang: en, cities: [istanbul, antalya]}
+  - {name: "Т-Ж: как снять квартиру в Турции", url: "https://t-j.ru/kak-snyat-kvartiru-v-turcii/", kind: group_list, lang: ru, cities: [istanbul, antalya]}
+  - {name: "Deal Real Estate: как арендовать квартиру в Турции, полный гид", url: "https://www.deal-tr.com/ru/blog/how-to-rent-an-apartment-in-turkey-a-complete-guide-for-expats-and-tourists", kind: guide, lang: ru, cities: [istanbul, antalya]}
+  - {name: "Sözcü: kiralık ev arayanlar dikkat, 1 saat içinde 40 kişi aynı tuzağa düştü", url: "https://www.sozcu.com.tr/kiralik-ev-arayanlar-dikkat-1-saat-icinde-40-kisi-ayni-tuzaga-dustu-p313415", kind: guide, lang: tr, cities: [istanbul, antalya]}
+  - {name: "Hesapkurdu: ev kiralarken nelere dikkat edilmeli", url: "https://www.hesapkurdu.com/konut-kredisi/rehber/ev-kiralarken-nelere-dikkat-edilmeli", kind: guide, lang: tr, cities: [istanbul, antalya]}
+  - {name: "Ekşi Sözlük: istanbul'da ev ararken dikkat edilecek hususlar", url: "https://eksisozluk.com/entry/42640771", kind: forum, lang: tr, cities: [istanbul]}
+

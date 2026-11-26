@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 160" fill="currentColor">
+  <circle cx="172" cy="38" r="12" opacity=".2"/>
+  <path opacity=".16" d="M0 104 C30 92 62 84 96 82 C132 80 158 92 188 98 C226 88 262 84 300 92 C324 96 344 100 360 102 V160 H0 Z"/>
+  <path opacity=".42" d="M82 96 L89 72 H88 V66 H89.500 L91 40 H93 L94.500 66 H96 V72 H95 L102 96 H99 L92 78 L85 96 Z"/>
+  <path opacity=".42" d="M0 118 C26 104 58 96 92 95 C122 95 146 108 170 122 L176 128 H0 Z M226 128 C238 116 254 112 270 112 H360 V128 Z"/>
+  <path opacity=".22" d="M0 128 H360 V160 H0 Z"/>
+  <path opacity=".3" d="M0 147 C40 142 70 151 110 146 C150 141 190 150 232 145 C280 140 320 148 360 144 V160 H0 Z"/>
+  <path d="M34 48 q7 -6 13 0 q6 -6 13 0 M140 60 q5 -4 9 0 q4 -4 9 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity=".55"/>
+  <path d="M252 138 L258 112 H360 V138 Z"/>
+  <path fill-rule="evenodd" d="M287 112 V62 H283 V57 H286 C287 48 291 43 298 41 V34 H302 V41 C309 43 313 48 314 57 H317 V62 H313 V112 Z M300 66 A10 10 0 0 0 300 86 A10 10 0 0 0 300 66 Z M297 94 V104 H303 V94 Z"/>
+  <path d="M299 70 H301 V76 L306 80 L304.500 81.500 L299 77 Z"/>
+  <path d="M322 110 V98 H319 L338 87 L357 98 H354 V110 Z"/>
+</svg>

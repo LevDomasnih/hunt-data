@@ -1,0 +1,157 @@
+# Bali region pack (country level for practical reasons; Indonesia-wide law lives in rules.md)
+# Sources of experience: two real searches in Oct 2026 (Canggu area) and Nov 2026 (Bukit).
+id: bali
+name: {en: Bali, ru: Бали, id: Bali}
+country: {code: ID, name: {en: Indonesia, ru: Индонезия}}
+currency: IDR
+homes: villas               # what people usually look at (the project line "3 villas")
+currency_notes:
+  - "Prices are quoted in millions: 23M = 23 jt = 23 juta = 23 mio = 23 000 000 IDR."
+  - "Listings sometimes quote USD/EUR; by law payment inside Indonesia must be in rupiah (see rules.md, currency)."
+  - "'++' after a price means taxes/service/utilities on top; 'nett' or 'all in' means included."
+languages:                 # languages to write to landlords/agents, in order of usefulness
+  - {code: en, note: "default for agents, villa managers and most owners; short casual WhatsApp English works"}
+  - {code: id, note: "local Balinese/Indonesian owners, caretakers, banjar, rumah123/99.co/OLX listings; keep it short and simple, 'Pak'/'Bu'"}
+  - {code: ru, note: "Russian-speaking agents and owners from Telegram chats (big share of listings)"}
+timezone: Asia/Makassar     # WITA, UTC+8, no DST
+owner_docs: {en: "land certificate (SHM/HGB) and the owner's KTP", ru: "фото сертификата на землю (SHM/HGB) и KTP хозяина"}
+units: {area: m2, price_period: month}
+price_period_aliases:
+  month: [bulanan, per bulan, /mo, monthly, в месяц]
+  year: [tahunan, per tahun, yearly, annual, в год]
+
+listing_fields:            # added to every listing card in Bali
+  living_room:
+    type: enum
+    values: [closed_ac, closed_no_ac, semi_open, open]
+    ask: true
+    note: "Main Bali filter. Half of villas have an open or semi-open living room (a roof by the pool, no walls). Ask or check photos: sliding glass doors + AC unit on the wall = closed_ac."
+  kitchen: {type: enum, values: [closed, open_air, kitchenette], note: "open_air kitchens attract ants and geckos"}
+  pool: {type: enum, values: [private, shared, none], note: "shared complex pool shows many loungers and neighbour villas around it"}
+  bedrooms_ensuite: {type: bool, note: "each bedroom with own bathroom and AC is the norm for villas"}
+  electricity:
+    type: enum
+    values: [included, included_capped, token_tenant, postpaid_tenant]
+    ask: true
+    note: "Usually tenant tops up a PLN prepaid token. Add ~1.5M/month (2BR with AC and pool) when comparing with budget. 'Capped' = included up to N IDR."
+  power_capacity_va: {type: int, note: "e.g. 3500, 5500, 7700, 11000 VA. Low VA + several ACs = tripping breaker."}
+  water: {type: enum, values: [pdam, well, tanker, mixed], note: "Bukit: PDAM outages, many villas buy tanker water; ask who pays for trucks"}
+  internet: {type: string, note: "provider and speed, e.g. Biznet 50 Mbps / Starlink / IndiHome; often included"}
+  cleaning: {type: string, note: "e.g. 2x/week included, or not included"}
+  pool_garden_service: {type: enum, values: [included, extra, n_a]}
+  banjar_security_garbage: {type: enum, values: [included, extra, unknown], note: "small monthly fees, usually 50k-300k each"}
+  payment_terms: {type: enum, values: [monthly, 2m_upfront, 3m_upfront, 6m_upfront, yearly_upfront]}
+  min_term: {type: string, note: "e.g. 1 month, 3 months, 6 months, yearly only"}
+  deposit: {type: string, note: "amount and conditions"}
+  available_from: {type: date}
+  sublease: {type: bool, note: "current tenant re-renting the remaining months; see rules.md section 8"}
+  furnished: {type: enum, values: [full, partial, none]}
+  style: {type: enum, values: [modern_light, boho, balinese_dark_wood, joglo, mixed]}
+  construction_nearby: {type: enum, values: ["no", "yes", unknown], ask: true}
+  road_access: {type: enum, values: [car, bike_only_gang, steep_hill], note: "gang = narrow lane, bike only"}
+  parking: {type: enum, values: [car, bikes_only, street]}
+  gated_complex: {type: bool}
+  ocean_view: {type: bool, note: "relevant on Bukit and Jimbaran hills"}
+  pets_allowed: {type: enum, values: ["yes", "no", ask]}
+
+brief_questions:           # extra questions for the search brief
+  - id: living_room
+    text: {en: "Must the living room be enclosed with AC, or is an open/semi-open living area by the pool OK?", ru: "Гостиная обязательно закрытая с кондиционером, или открытая/полуоткрытая у бассейна тоже ок?"}
+    options: [closed_ac_required, closed_ac_preferred, any]
+  - id: pool
+    text: {en: "Pool: private only, shared in a complex is OK, or not needed?", ru: "Бассейн: только свой, общий в комплексе ок, или не нужен?"}
+    options: [private, shared_ok, not_needed]
+  - id: budget_includes_electricity
+    text: {en: "Is your budget including electricity or without? (electricity is usually extra, 1-3M IDR a month)", ru: "Бюджет со светом или без? (свет обычно отдельно, 1-3 млн IDR в месяц)"}
+    options: [with_electricity, without_electricity]
+  - id: payment_upfront
+    text: {en: "Can you pay several months upfront (3/6/12) for a better price, or monthly only?", ru: "Готовы платить за несколько месяцев вперёд (3/6/12) ради цены, или только помесячно?"}
+    options: [monthly_only, 3m_ok, 6m_ok, yearly_ok]
+  - id: transport
+    text: {en: "How will you get around: scooter, car, or taxi apps only?", ru: "На чём будете передвигаться: байк, машина или только такси (Grab/Gojek)?"}
+    options: [scooter, car, taxi_only]
+    note: "taxi_only narrows the area (walkable to cafes/beach); car needs car access, many lanes are bike-only"
+  - id: construction_tolerance
+    text: {en: "Is construction nearby a dealbreaker?", ru: "Стройка рядом для вас стоп-фактор?"}
+    options: [dealbreaker, tolerable]
+  - id: style
+    text: {en: "Interior style: light modern, boho, traditional dark Balinese wood, no preference?", ru: "Стиль: светлый современный, бохо, тёмный балийский резной, неважно?"}
+    options: [modern_light, boho, balinese, any]
+  - id: work_internet
+    text: {en: "Do you work online? Minimum internet speed?", ru: "Работаете онлайн? Какая минимальная скорость интернета?"}
+    options: ["no", "30mbps", "100mbps", "starlink_backup"]
+  - id: cleaning
+    text: {en: "Want cleaning included (how often)?", ru: "Нужна уборка в цене (как часто)?"}
+    options: [not_needed, weekly, 2_3_per_week, daily]
+  - id: ocean_view
+    text: {en: "Bukit only: is an ocean view required?", ru: "Только Букит: вид на океан обязателен?"}
+    options: [required, nice_to_have, not_needed]
+    only_for: [bukit]
+
+typical_terms:
+  min_term: "Monthly listings: usually 1-3 months minimum. Agencies often min 6 months; many good villas are 'yearly only'. Sublets fit the remaining months of someone else's lease."
+  deposit: "Usually 1 month's rent (seen from 3M to 1 month; rarely 2 months). Returned after move-out inspection minus damage and unpaid utilities."
+  advance: "Deposit + first month on signing for monthly deals. Some ask 2 months upfront. 3/6/12 months upfront buys a discount (Nov 2026 example: 28M/month on 6 months vs 25M on a year)."
+  agent_fee: "Normally paid by the owner (commission is inside the price). Some Russian-speaking Telegram agents charge the tenant 10-15%; ask before viewing."
+  utilities: "Electricity separate via PLN prepaid token in most monthly villas (1-3M/month for 2-3BR with ACs and pool). Water, internet, pool service, garbage, banjar/security often included in monthly prices, not always in yearly ones. Cleaning sometimes included (2-3x/week), sometimes extra."
+  payment_methods: [cash_idr, bank_transfer_local, wise, card_rarely]
+  payment_notes: "Cash is common: always get a signed receipt (kwitansi) with date, amount, period and villa. Transfers go to BCA/Mandiri/BRI accounts; check the account holder name matches the owner or the agency."
+
+red_flags:                 # phrases or situations that mean "skip" or "careful"
+  - {pattern: "only yearly|yearly only|min(imum)? 1 year|tahunan saja|только на год", why: "skip if the brief is monthly; do not waste a message unless the price is far below market"}
+  - {pattern: "6 months upfront|12 months upfront|payment upfront|bayar di muka", why: "skip if the user pays monthly"}
+  - {pattern: "open living|semi[- ]open|open[- ]air living|joglo|гостиная (открытая|под навесом)", why: "skip or mark if the user needs an enclosed living room"}
+  - {pattern: "construction|под стройкой|стройка рядом|proyek", why: "noise 7:00-17:00 six days a week, dust; ask exact distance"}
+  - {pattern: "room|kamar|kost|kos-kosan|guesthouse|women only|shared house|комната", why: "a room in a shared house, not a whole place"}
+  - {pattern: "1BR in 2BR|share with|сосед", why: "you share the house with someone"}
+  - {pattern: "studio|loft|мезонин", why: "bed in the living space; confirm the user accepts it"}
+  - {pattern: "\\+\\+|excl(uding)? electricity|listrik (tidak termasuk|token)|свет отдельно", why: "add electricity and fees before comparing to budget"}
+  - {pattern: "sublease|subleasing|take over (my|our) lease|переуступка|пересдаю|оставшиеся месяцы", why: "sublet: check owner consent, master lease end date and who holds the deposit (rules.md section 8)"}
+  - {pattern: "western union|crypto|usdt|btc|pay to secure|booking fee before viewing", why: "classic scam pattern or illegal payment method"}
+  - {pattern: "price far below market|too good", why: "fake listing with stolen photos is likely; reverse-search photos"}
+  - {pattern: "daily|nightly|per night|harian", why: "short-stay villa; the monthly price may be much higher or availability patchy"}
+
+scams:                     # common scams with how to avoid
+  - name: "Fake owner with stolen photos"
+    how_to_avoid: "Reverse-search photos (Yandex/Google images) to find the real manager. Never pay before an in-person or live video viewing. Pay only to the person whose name matches the land certificate/lease deed or the agency's company account."
+  - name: "Booking fee / deposit to 'hold' a villa you have not seen"
+    how_to_avoid: "No money before viewing and a written agreement. If the user must hold remotely, use a known agency, get a written receipt and a refund clause."
+  - name: "Double renting (same villa promised to two tenants)"
+    how_to_avoid: "Signed agreement with dates before transfer, receipt, keys handed at payment. Ask to see the occupancy calendar if it is also on Airbnb."
+  - name: "Unauthorised sublet"
+    how_to_avoid: "Get the owner's contact and written consent, the master lease end date, and agree who returns the deposit. A sublet past the master lease end date is worthless."
+  - name: "Deposit not returned"
+    how_to_avoid: "Write deposit return deadline and allowed deductions into the agreement; do move-in video and inventory; take meter photo on both days; in a sublet, get the deposit returned by the person who received it."
+  - name: "Hidden extras after move-in (electricity markup, cleaning, pool, banjar, water trucks)"
+    how_to_avoid: "List every monthly cost in the agreement as included or extra with an amount. Electricity on your own PLN token, not via the owner's 'meter at hotel rate'."
+  - name: "Bait and switch (photos of a better unit in the complex)"
+    how_to_avoid: "Confirm the unit number at viewing and in the contract."
+  - name: "Fake platform 'manager' (bot → manager who disappears)"
+    how_to_avoid: "Check BVRMA verification code for managed villas (bvrma.org) and the company's real website/WhatsApp."
+
+legal_flags:               # things the agent must check or warn about; details in rules.md
+  - {id: written_agreement, text: "Get a written lease (bilingual EN/ID ideal) signed by both, Rp10,000 meterai stamp on it.", when: "before paying"}
+  - {id: right_to_rent, text: "Landlord ID (KTP/passport) matches land certificate (SHM/HGB) or the notarial lease deed if they are a leaseholder; agency company name matches the bank account.", when: "before paying"}
+  - {id: sublease_consent, text: "Sublet needs the owner's consent (KUHPerdata art. 1559). Check master lease end date and deposit holder.", when: "before paying"}
+  - {id: apoa_reporting, text: "Lodging owners must report foreign residents to Immigration (APOA app, within 24h by policy). Ask the landlord if they do it; KITAS holders also report address change to Immigration.", when: "after move-in"}
+  - {id: sktt, text: "KITAS/KITAP holders need SKTT (domicile certificate) from Dukcapil: needs lease or landlord letter + banjar/kelurahan domicile letter.", when: "after move-in"}
+  - {id: no_public_roommate_ads, text: "Never post public ads for a roommate/flatmate or a room (chats, Facebook groups, marketplaces): Indonesians monitor them, it brings the owner, banjar or immigration; only privately, to people the members know. The whole villa for the rest of the lease may be posted only after the owner agrees, as a normal rental, without the words re-let / sublet / пересдача / переуступка (housing_ads).", when: "always"}
+  - {id: no_income_on_visit_visa, text: "Visit visa holders (VoA B1, C1 ex-B211A) must not earn income in Indonesia, including subletting the villa on Airbnb.", when: "always"}
+  - {id: rupiah_only, text: "Payments inside Indonesia must be in IDR; crypto as payment is illegal. USD-priced listings are fine to negotiate but pay in IDR.", when: "before paying"}
+  - {id: landlord_pays_rental_tax, text: "Final rental income tax (PPh 4(2) 10%) is the landlord's; a private foreign tenant does not withhold it. Do not accept it as an extra on top.", when: "negotiation"}
+  - {id: tourist_license, text: "Villas run as nightly rentals need tourism licences (NIB/KBLI); unlicensed ones are being delisted from OTAs in 2026. Little risk for a monthly tenant, but confirm the owner will not cancel to go back to nightly.", when: "before signing"}
+  - {id: water_bukit, text: "Bukit has recurring PDAM water outages; agree who pays for water trucks.", when: "before signing", only_for: [bukit]}
+
+seasons:
+  high: ["Jul-Aug", "mid-Dec to early Jan"]
+  shoulder: ["Apr-Jun", "Sep"]
+  low: ["Feb-Mar", "Oct-Nov (before Christmas)"]
+  rain: "Nov-Mar (wet season): floods in low Canggu/Denpasar lanes, leaks, mould; check roof and drainage"
+  closures: "Nyepi (Day of Silence, March, date varies): 24h island-wide shutdown, airport closed, no viewings. Galungan/Kuningan (every 210 days): owners and staff busy with ceremonies, slow replies."
+season_months: {high: [7, 8, 12], low: [2, 3, 10, 11], wet: [11, 12, 1, 2, 3]}   # machine-readable `seasons` (shoulder Apr-Jun, Sep left out); CRM negotiation helper
+location: {rings: [10, 20, 40], weights: [1.0, 0.7, 0.3]}   # location score: free-flow travel-time rings (minutes) and their weights; rush hour is a note via travel.rush_factor
+
+verified: 2026-11
+housing_ads: {mode: friends_only, relet: plain_with_consent, note: {en: "No public posts looking for a roommate / flatmate or offering a room: Indonesians watch the chats and groups, and such posts bring the owner, the banjar or immigration. Only privately, to people the members know. Handing over the whole villa for the rest of the lease is fine once the owner agrees: post it as a normal villa for rent, never call it a re-let / sublet / lease takeover in chats", ru: "Никаких объявлений в чатах и группах вроде «ищу соседа/соседку» или «сдаю комнату»: индонезийцы их отслеживают, за ними приходят хозяин, банджар или иммиграция. Соседа только среди знакомых. Передать виллу целиком на остаток срока можно, если хозяин согласен: в чатах это обычная сдача виллы, без слов «пересдача», «переуступка» и «субаренда»"}}   # mode friends_only: roommate / room offers only privately; relet plain_with_consent: the whole place for the rest of the lease may be posted after the owner agrees, worded as a normal rental (no re-let / sublet words); relet friends_only: re-let only privately too
+power: {prepaid: true, tokens: {en: "PLN Mobile app, a bank app or any Indomaret/Alfamart near home; give the meter ID (11-12 digits on the meter)", ru: "Приложение PLN Mobile, банковское приложение или Indomaret/Alfamart у дома; нужен номер счётчика (11-12 цифр на счётчике)"}, tariff_kwh: 1700, currency: IDR, outage_phone: "123", note: {en: "PLN R-2/R-3 tariff Rp1,699.53/kWh, unchanged through Q4 2026; tokens do not expire; a beeping meter means low credit. Postpaid meter in the owner's name: ask for the real PLN bill, not a flat markup", ru: "Тариф PLN R-2/R-3 1 699,53 IDR за кВт·ч, без изменений до конца 2026; токены не сгорают; счётчик пищит, когда кредит кончается. Если счётчик постоплатный на хозяина, просите настоящий счёт PLN, а не свою цену"}}
+visa: {extend_lead_days: 14, remind_days_before: 7, note: {en: "VOA/e-VOA 30+30 days, C1 60 days + 2x60. Extensions: online request, then one visit to the immigration office of your address for biometrics; processing up to about 2 weeks, so file 14 days before expiry. Overstay IDR 1M per day, over 60 days deportation", ru: "VOA/e-VOA 30+30 дней, C1 60 дней + 2 раза по 60. Продление: заявка онлайн, потом один визит в иммиграционный офис по адресу дома на биометрию; оформление до 2 недель, подавать за 14 дней до конца. Просрочка 1 млн IDR в день, больше 60 дней депортация"}}

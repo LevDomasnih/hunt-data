@@ -1,0 +1,55 @@
+{
+ "width": 1200,
+ "height": 1092,
+ "west": 28.91988,
+ "north": 41.10671,
+ "px_per_lng": 3441.063,
+ "px_per_lat": 4559.917,
+ "pad": 90,
+ "areas": {
+  "atasehir": [
+   849,
+   657
+  ],
+  "bagdat_caddesi": [
+   568,
+   727
+  ],
+  "bebek_etiler": [
+   477,
+   224
+  ],
+  "besiktas": [
+   407,
+   339
+  ],
+  "beyoglu": [
+   261,
+   395
+  ],
+  "fatih": [
+   191,
+   528
+  ],
+  "kadikoy_moda": [
+   470,
+   605
+  ],
+  "kagithane": [
+   280,
+   193
+  ],
+  "maltepe": [
+   912,
+   820
+  ],
+  "sisli": [
+   335,
+   295
+  ],
+  "uskudar": [
+   531,
+   440
+  ]
+ }
+}

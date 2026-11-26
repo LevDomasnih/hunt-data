@@ -1,0 +1,32 @@
+# Emergency numbers and 24/7 places for the Mini App "Important" screen (nearest to the home).
+# Sources: city hospital addresses and admission phones from the Ministry of Health list on gov.kz/article/685 (updated 2026-03-27);
+# coordinates from OpenStreetMap (Overpass + Nominatim, Nov 2026); 24/7 pharmacies from OSM opening_hours (Europharma call centre 3303).
+# Ambulance 103 takes you to the on-duty city hospital; walk-in admission works at the multi-profile hospitals below.
+verified: 2026-11
+numbers:
+  - {id: emergency, phone: "112", label: {en: "Emergency (any)", ru: "Единая экстренная служба"}}
+  - {id: ambulance, phone: "103", label: {en: "Ambulance", ru: "Скорая"}}
+  - {id: police, phone: "102", label: {en: "Police", ru: "Полиция"}}
+  - {id: fire, phone: "101", label: {en: "Fire", ru: "Пожарные"}}
+  - {id: gas, phone: "104", label: {en: "Gas leak", ru: "Газовая служба"}}
+  - {id: city_line, phone: "109", label: {en: "City line: power, water, heating", ru: "Городская служба 109: свет, вода, отопление"}}
+power: {name: "109 city line", phone: "109", label: {en: "Power cut", ru: "Отключили свет"}, note: {en: "109 takes outage reports 24/7 in Almaty and Astana and tells you why and for how long", ru: "109 круглосуточно принимает заявки об аварии в Алматы и Астане, скажет причину и сроки"}}
+places:
+  # almaty
+  - {id: almaty_emergency_hospital, kind: hospital, name: "City Emergency Hospital (БСНП), Kazybek bi 96", city: almaty, lat: 43.2548, lng: 76.9287, phone: "+7 727 292 3918", hours: "24/7", note: {en: "Main emergency and trauma hospital", ru: "Больница скорой неотложной помощи, травма"}}
+  - {id: almaty_cgkb, kind: hospital, name: "Central City Clinical Hospital (ЦГКБ), Zhandosov 6", city: almaty, lat: 43.2346, lng: 76.9114, phone: "+7 727 275 5961", note: {en: "Multi-profile, admission department", ru: "Многопрофильная, приёмное отделение"}}
+  - {id: almaty_gkb5, kind: hospital, name: "City Clinical Hospital No. 5, Dostyk 220", city: almaty, lat: 43.2270, lng: 76.9626, phone: "+7 727 264 7554", note: {en: "Multi-profile, closest to Medeu and the upper city", ru: "Многопрофильная, ближе всего к Медеу и верхней части города"}}
+  - {id: almaty_gkb4, kind: hospital, name: "City Clinical Hospital No. 4, Papanin 220", city: almaty, lat: 43.3193, lng: 76.9628, phone: "+7 727 300 3601", note: {en: "Multi-profile, north of the city", ru: "Многопрофильная, север города"}}
+  - {id: almaty_gkb7, kind: hospital, name: "City Clinical Hospital No. 7, Kalkaman", city: almaty, lat: 43.2322, lng: 76.7999, phone: "+7 727 270 8616", note: {en: "Multi-profile, west of the city, neurosurgery 24/7", ru: "Многопрофильная, запад города, нейрохирургия круглосуточно"}}
+  - {id: almaty_europharma_abay, kind: pharmacy, name: "Europharma, Abay ave", city: almaty, lat: 43.2394, lng: 76.9078, phone: "3303", hours: "24/7"}
+  - {id: almaty_europharma_nazarbayev, kind: pharmacy, name: "Europharma, Nazarbayev ave", city: almaty, lat: 43.2606, lng: 76.9464, phone: "3303", hours: "24/7"}
+  - {id: almaty_biosfera_auezov, kind: pharmacy, name: "Biosfera, Auezov st", city: almaty, lat: 43.2411, lng: 76.9034, phone: "+7 727 375 4398", hours: "24/7"}
+  - {id: almaty_europharma_dostyk, kind: pharmacy, name: "Europharma, Dostyk ave", city: almaty, lat: 43.2227, lng: 76.9633, phone: "3303", hours: "24/7"}
+  # astana
+  - {id: astana_mgb1, kind: hospital, name: "Multi-profile City Hospital No. 1, Koshkarbaev 66", city: astana, lat: 51.1426, lng: 71.5295, phone: "+7 7172 36 6039", note: {en: "Admission and diagnostic department", ru: "Приёмно-диагностическое отделение"}}
+  - {id: astana_mgb2, kind: hospital, name: "Multi-profile City Hospital No. 2, Ryskulov 6", city: astana, lat: 51.0841, lng: 71.4092, phone: "+7 7172 57 7252", note: {en: "Left bank, south", ru: "Левый берег, юг"}}
+  - {id: astana_mgb3, kind: hospital, name: "Multi-profile City Hospital No. 3, Moldagulova 28", city: astana, lat: 51.1849, lng: 71.4116, phone: "+7 7172 39 3738", note: {en: "Right bank, north; trauma point +7 7172 39 4634", ru: "Правый берег, север; травмпункт +7 7172 39 4634"}}
+  - {id: astana_trauma_centre, kind: hospital, name: "National Research Centre of Traumatology (Batpenov)", city: astana, lat: 51.1594, lng: 71.4785, note: {en: "Trauma and orthopaedics", ru: "Травматология и ортопедия"}}
+  - {id: astana_europharma_konaev, kind: pharmacy, name: "Europharma, Konaev st", city: astana, lat: 51.1291, lng: 71.4376, phone: "3303", hours: "24/7"}
+  - {id: astana_europharma_kenesary, kind: pharmacy, name: "Europharma, Kenesary st", city: astana, lat: 51.1662, lng: 71.4304, phone: "3303", hours: "24/7"}
+  - {id: astana_fenix_respublika, kind: pharmacy, name: "Fenix, Respublika ave", city: astana, lat: 51.1580, lng: 71.4298, phone: "+7 7172 25 3055", hours: "24/7"}

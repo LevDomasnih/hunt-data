@@ -1,0 +1,9 @@
+avatars:
+  - {slug: orangutan, name: {en: Orangutan, ru: Орангутан}, bg_light: "#F8D3BC", bg_dark: "#451D0A"}
+  - {slug: komodo, name: {en: Komodo dragon, ru: Комодский варан}, bg_light: "#DDE3C2", bg_dark: "#272E14"}
+  - {slug: cassowary, name: {en: Cassowary, ru: Казуар}, bg_light: "#C5DDF6", bg_dark: "#0B2744"}
+  - {slug: bird_of_paradise, name: {en: Bird of paradise, ru: Райская птица}, bg_light: "#F0C9B6", bg_dark: "#401B0E"}
+  - {slug: tarsier, name: {en: Tarsier, ru: Долгопят}, bg_light: "#EEDBC6", bg_dark: "#36261A"}
+  - {slug: whale_shark, name: {en: Whale shark, ru: Китовая акула}, bg_light: "#C9DDF0", bg_dark: "#12293F"}
+  - {slug: rhino, name: {en: Javan rhino, ru: Яванский носорог}, bg_light: "#CBE3D3", bg_dark: "#1B2E25"}
+  - {slug: tapir, name: {en: Tapir, ru: Тапир}, bg_light: "#D0C5E6", bg_dark: "#2A2136"}

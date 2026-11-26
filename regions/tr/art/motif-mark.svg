@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="currentColor">
+  <mask id="tr-mark-m" maskUnits="userSpaceOnUse" x="0" y="0" width="64" height="64">
+    <rect width="64" height="64" fill="#fff"/>
+    <path d="M16 13 C26 15 38 15 48 13" fill="none" stroke="#000" stroke-width="2.600"/>
+    <path d="M25.500 32 C23.800 35.500 24 39 26 42" fill="none" stroke="#000" stroke-width="2.600" stroke-linecap="round"/>
+  </mask>
+  <path mask="url(#tr-mark-m)" d="M19 3 H45 C46.500 3 47 4 46.800 5.500 C46 13 42 18 41.500 23 C41.500 28 46 31 46 37.500 C46 43 43 47 39.500 49.500 H24.500 C21 47 18 43 18 37.500 C18 31 22.500 28 22.500 23 C22 18 18 13 17.200 5.500 C17 4 17.500 3 19 3 Z"/>
+  <path d="M4 52 H50 L58.500 47.500 C61 46.500 62.500 49.500 60 51 L57 52.500 C55.500 57 50 60.500 42 60.500 H22 C13 60.500 6 57 4 52 Z"/>
+</svg>

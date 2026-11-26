@@ -1,0 +1,10 @@
+# City "Полезное" (wave 6): shown on top of the country useful.yaml for searches in this city. Checked 2026-11-20 on the public
+# t.me preview pages (title, member count; read-only, nothing joined). Same strict YAML subset as the country file.
+verified: 2026-11-25
+items:
+  - {id: tg-phuketrents, name: "Пхукет недвижимость №1", url: "https://t.me/phuketrents", kind: telegram, category: chats_rent, about: {ru: "аренда и продажа, агенты и хозяева", en: "rent and sale, agents and owners"}, lang: ru, last_checked: "2026-11-20", activity: {members: 19415, at: "2026-11-20"}}
+  - {id: tg-info-phuket, name: "Пхукет Таиланд чат", url: "https://t.me/info_phuket", kind: telegram, category: news, about: {ru: "общий чат острова", en: "the island's general chat"}, lang: ru, last_checked: "2026-11-20", activity: {members: 15241, at: "2026-11-20"}}
+  - {id: tg-phukett01, name: "Пхукет барахолка", url: "https://t.me/phukett01", kind: telegram, category: flea, about: {ru: "объявления, вещи, иногда жильё", en: "classifieds, things, some rentals"}, lang: ru, last_checked: "2026-11-20", activity: {members: 15315, at: "2026-11-20"}}
+  # Added 2026-11-25: public t.me page (posts the same day) and a site that answered that day.
+  - {id: tg-afisha-phuket, name: "Афиша Пхукета", url: "https://t.me/afisha_phuket", kind: telegram, category: other, about: {ru: "мероприятия, мастер-классы, встречи", en: "events, workshops, meetups"}, lang: ru, last_checked: "2026-11-25", activity: {members: 2486, at: "2026-11-25"}, events: true}
+  - {id: web-phuket-smart-bus, name: "Phuket Smart Bus", url: "https://www.phuketsmartbus.com", kind: web, category: apps, icon: map, about: {ru: "автобус аэропорт, пляжи, Раваи", en: "bus from the airport along the beaches to Rawai"}, lang: multi, last_checked: "2026-11-25"}

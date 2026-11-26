@@ -1,0 +1,49 @@
+# Emergency numbers and big hospitals / pharmacies for the Mini App "Important" screen (nearest to the home).
+# Sources: coordinates from OpenStreetMap (Overpass, 25.11.2026); hospital phones from the hospitals' own sites read on 25.11.2026
+# (rspondokindah.co.id, abdiwaluyo.com, rscm.co.id, rspp.co.id, pikhospital.co.id, tzuchihospital.co.id, ekahospital.com, emc.id,
+# mitrakeluarga.com, bethsaidahospitals.com) or the OSM phone tag (MMC, Medistra, Fatmawati, Harapan Kita). Phones omitted where
+# unverified. hours 24/7 of a hospital = its emergency room (usual for hospitals with an ER, not checked one by one). Numbers: 112 Jakarta city line (DSDA and news, 2026), 119 national medical line (Bali pack), UK FCDO lists ambulance 118,
+# fire 112, police 110 (read 25.11.2026); 113 fire from the Bali pack.
+verified: 2026-11
+numbers:
+  - {id: emergency, phone: "112", label: {en: "Jakarta emergency, free, 24/7 (fire, flood, ambulance)", ru: "Экстренная служба Джакарты, бесплатно, круглосуточно"}}
+  - {id: ambulance, phone: "119", label: {en: "Ambulance (alt. 118)", ru: "Скорая (или 118)"}}
+  - {id: police, phone: "110", label: {en: "Police", ru: "Полиция"}}
+  - {id: fire, phone: "113", label: {en: "Fire (alt. 112)", ru: "Пожарные (или 112)"}}
+  - {id: sar, phone: "115", label: {en: "Search and rescue", ru: "Спасатели"}}
+power: {name: "PLN", phone: "123", label: {en: "Power cut", ru: "Отключили свет"}, note: {en: "PLN 123 or PLN Mobile. In a tower call the engineer on duty first; with a token meter check the balance", ru: "PLN 123 или PLN Mobile. В башне сначала дежурный инженер; если счётчик на токенах, проверьте остаток"}}
+places:
+  # Central Jakarta
+  - {id: rscm, kind: hospital, name: "RSCM Cipto Mangunkusumo", city: jakarta, lat: -6.19715, lng: 106.84713, phone: "1500135", hours: "24/7", note: {en: "National public referral hospital, ER, queues", ru: "Главная госбольница страны, приёмный покой, очереди"}}
+  - {id: abdi_waluyo, kind: hospital, name: "RS Abdi Waluyo", city: jakarta, lat: -6.18981, lng: 106.82936, phone: "+62 21 3144989", hours: "24/7", note: {en: "Private, ER in Menteng", ru: "Частная, приёмный покой в Ментенге"}}
+  - {id: kimia_farma_menteng, kind: pharmacy, name: "Kimia Farma Menteng (Cikini)", city: jakarta, lat: -6.19688, lng: 106.84057, hours: "24/7"}
+  - {id: kimia_farma_sudirman, kind: pharmacy, name: "Kimia Farma Bendungan Hilir", city: jakarta, lat: -6.21309, lng: 106.81289}
+  # Kuningan, SCBD, Blok M
+  - {id: mmc, kind: hospital, name: "RS MMC (Kuningan)", city: jakarta, lat: -6.21992, lng: 106.83241, phone: "+62 21 5203435", hours: "24/7", note: {en: "Private, ER, English spoken", ru: "Частная, приёмный покой, говорят по-английски"}}
+  - {id: medistra, kind: hospital, name: "RS Medistra", city: jakarta, lat: -6.23986, lng: 106.83367, phone: "+62 21 5210200", hours: "24/7", note: {en: "Private, ER on Gatot Subroto", ru: "Частная, приёмный покой на Гатот Суброто"}}
+  - {id: siloam_semanggi, kind: hospital, name: "Siloam Hospitals Semanggi", city: jakarta, lat: -6.21909, lng: 106.81719, note: {en: "Private, next to Plaza Semanggi", ru: "Частная, у Plaza Semanggi"}}
+  - {id: rspp, kind: hospital, name: "RS Pusat Pertamina", city: jakarta, lat: -6.2405, lng: 106.79364, phone: "+62 21 7219000", hours: "24/7", note: {en: "Big private hospital by Blok M, ER", ru: "Большая больница у Блок М, приёмный покой"}}
+  - {id: century_kuningan, kind: pharmacy, name: "Apotek Century (Kuningan)", city: jakarta, lat: -6.22401, lng: 106.82683}
+  # South Jakarta
+  - {id: rspi, kind: hospital, name: "RS Pondok Indah", city: jakarta, lat: -6.28373, lng: 106.78166, phone: "+62 21 7657525", hours: "24/7", note: {en: "Private, ER, English spoken", ru: "Частная, приёмный покой, говорят по-английски"}}
+  - {id: fatmawati, kind: hospital, name: "RSUP Fatmawati", city: jakarta, lat: -6.29525, lng: 106.79627, phone: "+62 21 7501524", hours: "24/7", note: {en: "Big public hospital of the south, ER", ru: "Большая госбольница юга, приёмный покой"}}
+  - {id: siloam_mampang, kind: hospital, name: "Siloam Hospitals Mampang", city: jakarta, lat: -6.25344, lng: 106.82649, note: {en: "Private, nearest to Kemang", ru: "Частная, ближе всего к Кемангу"}}
+  - {id: kimia_farma_tebet, kind: pharmacy, name: "Kimia Farma Tebet", city: jakarta, lat: -6.23946, lng: 106.84575, hours: "24/7"}
+  - {id: k24_tebet, kind: pharmacy, name: "Apotek K-24 Tebet", city: jakarta, lat: -6.23471, lng: 106.85711, hours: "24/7"}
+  - {id: karisma_kalibata, kind: pharmacy, name: "Apotek Karisma Utama (Kalibata)", city: jakarta, lat: -6.26247, lng: 106.8429, hours: "24/7"}
+  - {id: kimia_farma_fatmawati, kind: pharmacy, name: "Kimia Farma Fatmawati", city: jakarta, lat: -6.30157, lng: 106.79558}
+  # West and North Jakarta
+  - {id: royal_taruma, kind: hospital, name: "RS Royal Taruma", city: jakarta, lat: -6.16666, lng: 106.78543, note: {en: "Private, Grogol", ru: "Частная, Грогол"}}
+  - {id: harapan_kita_rsab, kind: hospital, name: "RSAB Harapan Kita", city: jakarta, lat: -6.18473, lng: 106.79906, phone: "+62 21 5684093", hours: "24/7", note: {en: "Women and children, national hospital", ru: "Женщины и дети, национальная больница"}}
+  - {id: k24_tanjung_duren, kind: pharmacy, name: "Apotek K-24 Tanjung Duren", city: jakarta, lat: -6.17711, lng: 106.7838, hours: "24/7"}
+  - {id: roxy_tanjung_duren, kind: pharmacy, name: "Apotek Roxy Tanjung Duren", city: jakarta, lat: -6.17566, lng: 106.78383, hours: "24/7"}
+  - {id: mitra_kg, kind: hospital, name: "Mitra Keluarga Kelapa Gading", city: jakarta, lat: -6.15188, lng: 106.89715, phone: "1500247", hours: "24/7", note: {en: "Private, ER", ru: "Частная, приёмный покой"}}
+  - {id: kimia_farma_kg, kind: pharmacy, name: "Kimia Farma Kelapa Gading", city: jakarta, lat: -6.17039, lng: 106.89949, hours: "09:00-20:00"}
+  - {id: pik_hospital, kind: hospital, name: "PIK Hospital", city: jakarta, lat: -6.11189, lng: 106.75274, phone: "+62 21 5885100", hours: "24/7", note: {en: "Private, ER; emergency line +62 21 5880911", ru: "Частная, приёмный покой; экстренная линия +62 21 5880911"}}
+  - {id: tzu_chi, kind: hospital, name: "Tzu Chi Hospital", city: jakarta, lat: -6.10614, lng: 106.73879, phone: "+62 21 50950800", hours: "24/7", note: {en: "Big private hospital in PIK", ru: "Большая частная больница в PIK"}}
+  # BSD, Alam Sutera, Gading Serpong
+  - {id: eka_bsd, kind: hospital, name: "Eka Hospital BSD", city: jakarta, lat: -6.29805, lng: 106.66969, phone: "1500129", hours: "24/7", note: {en: "Private, ER", ru: "Частная, приёмный покой"}}
+  - {id: emc_alam_sutera, kind: hospital, name: "RS EMC Alam Sutera", city: jakarta, lat: -6.24495, lng: 106.65112, phone: "150789", hours: "24/7", note: {en: "Private, ER", ru: "Частная, приёмный покой"}}
+  - {id: bethsaida, kind: hospital, name: "Bethsaida Hospital Gading Serpong", city: jakarta, lat: -6.25524, lng: 106.62283, phone: "1500990", hours: "24/7", note: {en: "Private, ER", ru: "Частная, приёмный покой"}}
+  - {id: k24_bsd, kind: pharmacy, name: "Apotek K-24 BSD", city: jakarta, lat: -6.30103, lng: 106.66856}
+  - {id: kimia_farma_gs, kind: pharmacy, name: "Kimia Farma Gading Serpong", city: jakarta, lat: -6.24555, lng: 106.62802}

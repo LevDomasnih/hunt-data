@@ -1,0 +1,493 @@
+# Areas for the Mini App "Districts" map mode and for the agent. Boundaries: districts.geojson (properties.id = area id), OSM khet/tambon/amphoe/municipality polygons via Nominatim, simplified.
+# Where OSM has no finer polygon, areas are coarser than the city-pack districts: Pattaya (split 2026-11-26): the city part south of Na Kluea is cut along Pattaya Tai and Thappraya roads into Central, Pratumnak and Jomtien (id pattaya_jomtien kept, now Jomtien only), the east and south are districts clipped by coordinates; Koh Phangan = its two tambons; Chiang Mai Suthep/Chang Phueak/Hang Dong are clipped to the lowland (mountain parts cut off).
+# price: monthly THB, long-term (6-12 months), condo or house; keys = bedrooms. Base = city pack price_ref and th/market.md, adjusted per area (Pattaya: Dot Property sample 25.11.2026, see pattaya/market.md, east, Na Jomtien and Bang Saray partly unverified; Koh Phangan unverified).
+# airport_min: off-peak taxi to the main airport (Bangkok and Pattaya: Suvarnabhumi BKK; Phuket: HKT; Chiang Mai: CNX; Koh Phangan: Samui USM incl. ferry). ocean_min is omitted for inland Bangkok and Chiang Mai.
+verified: 2026-11
+areas:
+  sukhumvit:
+    name: {en: "Sukhumvit", ru: "Сукхумвит"}
+    group: {en: "Bangkok · Watthana and Khlong Toei", ru: "Бангкок · Ваттана и Клонгтой"}
+    city: bangkok
+    districts: [asok, phrom_phong, thong_lo, ekkamai]
+    center: [13.730, 100.570]
+    tags: {en: ["expats", "BTS", "nightlife"], ru: ["экспаты", "BTS", "ночная жизнь"]}
+    vibe: {en: "The expat heart of Bangkok: Asok, Phrom Phong, Thong Lo and Ekkamai along the BTS line. Malls, restaurants of every cuisine, bars and Benjakitti park. Busy, noisy and not cheap, but everything is a short ride away.", ru: "Сердце экспатского Бангкока: Асок, Пхромпонг, Тонглор и Эккамай вдоль линии BTS. Моллы, рестораны любой кухни, бары и парк Бенчакитти. Людно, шумно и недёшево, зато всё в паре остановок."}
+    scores: {surf: 1, quiet: 2, no_traffic: 1, food: 5, coworking: 5, nightlife: 5}
+    airport_min: 30
+    price: {"1": [20000, 40000], "2": [40000, 80000], "3": [70000, 150000]}
+    pros: {en: ["BTS and MRT", "Food everywhere", "Many coworkings"], ru: ["BTS и MRT", "Еда на каждом шагу", "Много коворков"]}
+    cons: {en: ["Pricey", "Noisy and busy", "Heavy traffic"], ru: ["Дорого", "Шумно и людно", "Пробки"]}
+    osm: ["Khet Watthana R2938036", "Khet Khlong Toei R2938033"]
+  silom_sathorn:
+    name: {en: "Silom & Sathorn", ru: "Силом и Саторн"}
+    group: {en: "Bangkok · CBD", ru: "Бангкок · деловой центр"}
+    city: bangkok
+    districts: [silom, sathorn]
+    center: [13.722, 100.528]
+    tags: {en: ["business", "Lumphini", "embassies"], ru: ["бизнес", "Лумпини", "посольства"]}
+    vibe: {en: "The business centre: offices, embassies, Lumphini park and both BTS and MRT. Sathorn is calmer and greener, Silom livelier with the Patpong night market. Quiet at weekends, rooftop bars and street food in the evening.", ru: "Деловой центр: офисы, посольства, парк Лумпини, есть и BTS, и MRT. Саторн спокойнее и зеленее, Силом живее, с ночным рынком Патпонг. По выходным тихо, вечером руфтопы и уличная еда."}
+    scores: {surf: 1, quiet: 3, no_traffic: 2, food: 5, coworking: 4, nightlife: 4}
+    airport_min: 35
+    price: {"1": [18000, 35000], "2": [35000, 70000], "3": [60000, 130000]}
+    pros: {en: ["Lumphini park", "BTS and MRT", "Calmer than Sukhumvit"], ru: ["Парк Лумпини", "BTS и MRT", "Спокойнее Сукхумвита"]}
+    cons: {en: ["Office crowds", "Pricey", "Quiet weekends"], ru: ["Офисная толпа", "Дорого", "Пусто в выходные"]}
+    osm: ["Khet Bang Rak R92061", "Khet Sathon R3147425"]
+  lang_suan_ploenchit:
+    name: {en: "Lang Suan & Ploenchit", ru: "Лангсуан и Плоенчит"}
+    group: {en: "Bangkok · Pathum Wan", ru: "Бангкок · Патхумван"}
+    city: bangkok
+    districts: [lang_suan_ploenchit]
+    center: [13.740, 100.545]
+    tags: {en: ["luxury", "malls", "central"], ru: ["люкс", "моллы", "центр"]}
+    vibe: {en: "The luxury core: Siam and Chidlom malls, Central Embassy, Lang Suan and Ratchadamri next to Lumphini park. The highest rents in Bangkok and very convenient BTS. Little local life, and the main roads are always busy.", ru: "Люксовое ядро: моллы Сиама и Чидлома, Central Embassy, Лангсуан и Ратчадамри у парка Лумпини. Самые высокие цены в Бангкоке и очень удобный BTS. Местной жизни мало, главные дороги всегда забиты."}
+    scores: {surf: 1, quiet: 2, no_traffic: 1, food: 5, coworking: 4, nightlife: 4}
+    airport_min: 35
+    price: {"1": [35000, 70000], "2": [70000, 150000], "3": [120000, 250000]}
+    pros: {en: ["Top location", "Best malls", "Park nearby"], ru: ["Лучшее место", "Лучшие моллы", "Парк рядом"]}
+    cons: {en: ["Most expensive", "Busy roads", "Few local spots"], ru: ["Дороже всего", "Забитые дороги", "Мало местного"]}
+    osm: ["Khet Pathum Wan R92063"]
+  ari:
+    name: {en: "Ari", ru: "Ари"}
+    group: {en: "Bangkok · Phaya Thai", ru: "Бангкок · Пхаятхай"}
+    city: bangkok
+    districts: [ari]
+    center: [13.780, 100.545]
+    tags: {en: ["cafes", "leafy", "Thai hip"], ru: ["кофейни", "зелень", "тайский хипстер"]}
+    vibe: {en: "Leafy and relaxed: small cafes, local restaurants and a young Thai crowd along the northern BTS line. Feels like a neighbourhood, not a tourist zone. Fewer expat services, and the centre is 15–20 minutes by train.", ru: "Зелёный и расслабленный: маленькие кофейни, местные рестораны и молодые тайцы вдоль северной ветки BTS. Ощущается как район для жизни, а не туристическая зона. Меньше экспатских сервисов, до центра 15–20 минут на поезде."}
+    scores: {surf: 1, quiet: 4, no_traffic: 3, food: 4, coworking: 4, nightlife: 2}
+    airport_min: 40
+    price: {"1": [15000, 28000], "2": [28000, 50000], "3": [45000, 90000]}
+    pros: {en: ["Great cafes", "Calm streets", "Fair prices"], ru: ["Отличные кофейни", "Тихие улицы", "Разумные цены"]}
+    cons: {en: ["Few bars", "Older condos", "Far from centre"], ru: ["Мало баров", "Кондо постарше", "Далеко от центра"]}
+    osm: ["Khet Phaya Thai R92068"]
+  ratchada:
+    name: {en: "Ratchada", ru: "Ратчада"}
+    group: {en: "Bangkok · Huai Khwang", ru: "Бангкок · Хуайкхванг"}
+    city: bangkok
+    districts: [ratchada]
+    center: [13.764, 100.573]
+    tags: {en: ["value", "MRT", "night markets"], ru: ["недорого", "MRT", "ночные рынки"]}
+    vibe: {en: "Good value on the MRT Blue line: Ratchada, Rama 9 and Huai Khwang, with lots of 1-bedroom condos. Night markets, Chinese restaurants and new malls around Rama 9. Fewer Westerners, busy roads and less greenery.", ru: "Выгодно на синей ветке MRT: Ратчада, Рама 9 и Хуайкхванг, много однокомнатных кондо. Ночные рынки, китайские рестораны и новые моллы у Рамы 9. Меньше европейцев, загруженные дороги и мало зелени."}
+    scores: {surf: 1, quiet: 2, no_traffic: 2, food: 4, coworking: 3, nightlife: 3}
+    airport_min: 35
+    price: {"1": [13000, 22000], "2": [22000, 40000], "3": [35000, 70000]}
+    pros: {en: ["Good value", "MRT nearby", "Night markets"], ru: ["Выгодные цены", "MRT рядом", "Ночные рынки"]}
+    cons: {en: ["Little greenery", "Busy roads", "Fewer expats"], ru: ["Мало зелени", "Шумные дороги", "Мало экспатов"]}
+    osm: ["Khet Huai Khwang R2938032"]
+  chatuchak:
+    name: {en: "Chatuchak", ru: "Чатучак"}
+    group: {en: "Bangkok · north", ru: "Бангкок · север"}
+    city: bangkok
+    districts: [chatuchak]
+    center: [13.803, 100.554]
+    tags: {en: ["parks", "weekend market", "value"], ru: ["парки", "рынок выходного дня", "недорого"]}
+    vibe: {en: "Big parks and the famous weekend market, Mo Chit and Lat Phrao, both BTS and MRT. Good value and room to breathe compared to the centre. The commute to Sukhumvit takes 25–35 minutes.", ru: "Большие парки и знаменитый рынок выходного дня, Мочит и Лат Пхрао, есть BTS и MRT. Выгодно и просторнее, чем в центре. До Сукхумвита 25–35 минут."}
+    scores: {surf: 1, quiet: 3, no_traffic: 2, food: 4, coworking: 3, nightlife: 2}
+    airport_min: 40
+    price: {"1": [12000, 22000], "2": [22000, 40000], "3": [35000, 70000]}
+    pros: {en: ["Big parks", "Good value", "BTS and MRT"], ru: ["Большие парки", "Выгодно", "BTS и MRT"]}
+    cons: {en: ["Far from centre", "Weekend crowds", "Fewer expats"], ru: ["Далеко от центра", "Толпы в выходные", "Мало экспатов"]}
+    osm: ["Khet Chatuchak R1639286"]
+  phra_khanong_on_nut:
+    name: {en: "Phra Khanong & On Nut", ru: "Пхра Кханонг и Оннут"}
+    group: {en: "Bangkok · east Sukhumvit", ru: "Бангкок · восточный Сукхумвит"}
+    city: bangkok
+    districts: [phra_khanong_on_nut]
+    center: [13.702, 100.603]
+    tags: {en: ["value", "BTS", "new condos"], ru: ["недорого", "BTS", "новые кондо"]}
+    vibe: {en: "The best value on the Sukhumvit BTS line: lots of new condos, markets and local food. Asok is 15–25 minutes by train, the airport is close. Fewer fancy bars, and Suan Luang further from the BTS gets sleepy.", ru: "Лучшее соотношение цены на линии BTS Сукхумвит: много новых кондо, рынки и местная еда. До Асока 15–25 минут на поезде, аэропорт близко. Модных баров меньше, Суанлуанг подальше от BTS — сонный."}
+    scores: {surf: 1, quiet: 3, no_traffic: 2, food: 4, coworking: 3, nightlife: 3}
+    airport_min: 25
+    price: {"1": [13000, 22000], "2": [22000, 40000], "3": [35000, 70000]}
+    pros: {en: ["Cheaper than Asok", "New condos", "Near airport"], ru: ["Дешевле Асока", "Новые кондо", "Близко аэропорт"]}
+    cons: {en: ["Further from centre", "Fewer fancy bars", "Busy Sukhumvit Rd"], ru: ["Дальше от центра", "Мало модных баров", "Шумная трасса"]}
+    osm: ["Khet Phra Khanong R3146642", "Khet Suan Luang R3146643"]
+  bang_na:
+    name: {en: "Bang Na", ru: "Бангна"}
+    group: {en: "Bangkok · south-east", ru: "Бангкок · юго-восток"}
+    city: bangkok
+    districts: [bang_na]
+    center: [13.668, 100.605]
+    tags: {en: ["families", "schools", "airport"], ru: ["семьи", "школы", "аэропорт"]}
+    vibe: {en: "Practical and family-oriented: international schools, Mega Bangna, townhouses and cheaper condos. The airport is close via the expressway. Far from the city centre and nightlife, a car makes life easier.", ru: "Практичный семейный район: международные школы, Mega Bangna, таунхаусы и недорогие кондо. До аэропорта быстро по экспрессвею. Далеко от центра и ночной жизни, с машиной проще."}
+    scores: {surf: 1, quiet: 4, no_traffic: 3, food: 3, coworking: 2, nightlife: 1}
+    airport_min: 20
+    price: {"1": [11000, 18000], "2": [18000, 35000], "3": [30000, 60000]}
+    pros: {en: ["Schools nearby", "Near airport", "Cheaper"], ru: ["Школы рядом", "Близко аэропорт", "Дешевле"]}
+    cons: {en: ["Far from centre", "Car useful", "Little nightlife"], ru: ["Далеко от центра", "Нужна машина", "Мало вечерней жизни"]}
+    osm: ["Khet Bang Na R3146412"]
+  riverside:
+    name: {en: "Riverside", ru: "Риверсайд"}
+    group: {en: "Bangkok · Khlong San, west bank", ru: "Бангкок · Клонгсан, западный берег"}
+    city: bangkok
+    districts: [riverside]
+    center: [13.723, 100.512]
+    tags: {en: ["river views", "ICONSIAM", "boats"], ru: ["вид на реку", "ICONSIAM", "лодки"]}
+    vibe: {en: "Life by the Chao Phraya: towers with river views, ICONSIAM, boats to the old town and the Gold line. Calmer than Sukhumvit, sunsets over the water. Bridges jam at rush hour and the BTS is a walk or a shuttle away.", ru: "Жизнь у реки Чао Прайя: башни с видом на воду, ICONSIAM, лодки в старый город и Золотая ветка. Спокойнее Сукхумвита, закаты над рекой. Мосты стоят в час пик, до BTS пешком или шаттлом."}
+    scores: {surf: 1, quiet: 4, no_traffic: 2, food: 4, coworking: 2, nightlife: 2}
+    airport_min: 45
+    price: {"1": [15000, 35000], "2": [30000, 70000], "3": [60000, 140000]}
+    pros: {en: ["River views", "Calmer", "Boats to old town"], ru: ["Вид на реку", "Спокойнее", "Лодки в старый город"]}
+    cons: {en: ["Bridge traffic", "Far from BTS", "Few coworkings"], ru: ["Пробки на мостах", "Далеко до BTS", "Мало коворков"]}
+    osm: ["Khet Khlong San R3147280"]
+  patong:
+    name: {en: "Patong", ru: "Патонг"}
+    group: {en: "Phuket · west coast", ru: "Пхукет · западное побережье"}
+    city: phuket
+    districts: [patong]
+    center: [7.896, 98.296]
+    tags: {en: ["nightlife", "beach", "budget"], ru: ["ночная жизнь", "пляж", "бюджетно"]}
+    vibe: {en: "Phuket's party capital: Bangla Road, a long busy beach, endless bars, massages and shops. Cheap rooms and condos for monthly stays. Noisy and crowded in season, not great for families.", ru: "Тусовочная столица Пхукета: Бангла-роуд, длинный людный пляж, бесконечные бары, массажи и магазины. Дешёвые комнаты и кондо помесячно. В сезон шумно и людно, семьям не очень."}
+    scores: {surf: 2, quiet: 1, no_traffic: 1, food: 4, coworking: 3, nightlife: 5}
+    airport_min: 45
+    ocean_min: 5
+    price: {"1": [12000, 25000], "2": [25000, 45000], "3": [40000, 80000]}
+    pros: {en: ["Beach walkable", "Cheap monthly", "Everything open late"], ru: ["Пляж пешком", "Дёшево помесячно", "Всё работает допоздна"]}
+    cons: {en: ["Noisy", "Touristy", "Crowded season"], ru: ["Шумно", "Туристично", "Толпы в сезон"]}
+    osm: ["Tambon Patong R14018809"]
+  kata_karon:
+    name: {en: "Kata & Karon", ru: "Ката и Карон"}
+    group: {en: "Phuket · south-west coast", ru: "Пхукет · юго-запад"}
+    city: phuket
+    districts: [kata, karon]
+    center: [7.835, 98.300]
+    tags: {en: ["beaches", "families", "surf in season"], ru: ["пляжи", "семьи", "серф в сезон"]}
+    vibe: {en: "Two big beaches calmer than Patong: family hotels, cafes and many Russian-speaking tourists. Kata has surf in the monsoon season. Prices jump in high season, and the low season gets very quiet.", ru: "Два больших пляжа спокойнее Патонга: семейные отели, кафе и много русскоязычных туристов. На Кате в сезон дождей есть серф. В высокий сезон цены прыгают, в низкий становится очень тихо."}
+    scores: {surf: 3, quiet: 3, no_traffic: 3, food: 4, coworking: 2, nightlife: 3}
+    airport_min: 60
+    ocean_min: 5
+    price: {"1": [15000, 30000], "2": [28000, 55000], "3": [45000, 90000]}
+    pros: {en: ["Great beaches", "Family friendly", "Russian spoken"], ru: ["Отличные пляжи", "Для семей", "Говорят по-русски"]}
+    cons: {en: ["High-season prices", "Far from airport", "Hilly roads"], ru: ["Цены в сезон", "Далеко аэропорт", "Холмистые дороги"]}
+    osm: ["Tambon Karon R14029489"]
+  rawai:
+    name: {en: "Rawai & Nai Harn", ru: "Раваи и Найхарн"}
+    group: {en: "Phuket · south", ru: "Пхукет · юг"}
+    city: phuket
+    districts: [rawai, nai_harn]
+    center: [7.779, 98.315]
+    tags: {en: ["Russian community", "villas", "Muay Thai"], ru: ["русская община", "виллы", "тайский бокс"]}
+    vibe: {en: "The biggest Russian-speaking long-term community: pool villas, schools, gyms and Muay Thai camps. Nai Harn has the lake and the best beach in the south. Rawai beach itself is for boats, and you need a bike for everything.", ru: "Самая большая русскоязычная община на долгий срок: виллы с бассейнами, школы, спортзалы и лагеря тайского бокса. В Найхарне озеро и лучший пляж юга. Сам пляж Раваи для лодок, без байка никуда."}
+    scores: {surf: 3, quiet: 4, no_traffic: 3, food: 4, coworking: 3, nightlife: 2}
+    airport_min: 70
+    ocean_min: 5
+    price: {"1": [15000, 30000], "2": [30000, 60000], "3": [45000, 120000]}
+    pros: {en: ["Russian community", "Nai Harn beach", "Villas with pools"], ru: ["Русская община", "Пляж Найхарн", "Виллы с бассейном"]}
+    cons: {en: ["Far from airport", "Bike only", "Rawai beach meh"], ru: ["Далеко аэропорт", "Только на байке", "Пляж Раваи так себе"]}
+    osm: ["Tambon Rawai R17100962"]
+  chalong:
+    name: {en: "Chalong", ru: "Чалонг"}
+    group: {en: "Phuket · central south", ru: "Пхукет · центральный юг"}
+    city: phuket
+    districts: [chalong]
+    center: [7.846, 98.338]
+    tags: {en: ["practical", "houses", "value"], ru: ["практично", "дома", "недорого"]}
+    vibe: {en: "Practical middle of the south: houses cheaper than Rawai, supermarkets, hospitals and the Big Buddha nearby. Beaches are 10–15 minutes away. The bay is a marina, not a swimming beach, and the main roads are busy.", ru: "Практичная середина юга: дома дешевле Раваи, супермаркеты, больницы, рядом Большой Будда. До пляжей 10–15 минут. Бухта — это марина, не пляж для купания, главные дороги загружены."}
+    scores: {surf: 1, quiet: 3, no_traffic: 2, food: 3, coworking: 2, nightlife: 2}
+    airport_min: 55
+    ocean_min: 10
+    price: {"1": [12000, 22000], "2": [22000, 45000], "3": [35000, 80000]}
+    pros: {en: ["Cheaper houses", "Shops and hospitals", "Central location"], ru: ["Дома дешевле", "Магазины и больницы", "В центре юга"]}
+    cons: {en: ["No swimming beach", "Busy roads", "Less charm"], ru: ["Нет пляжа", "Шумные дороги", "Меньше атмосферы"]}
+    osm: ["Tambon Chalong R17100964"]
+  kamala:
+    name: {en: "Kamala", ru: "Камала"}
+    group: {en: "Phuket · west coast", ru: "Пхукет · западное побережье"}
+    city: phuket
+    districts: [kamala]
+    center: [7.953, 98.283]
+    tags: {en: ["calm", "beach", "villas"], ru: ["спокойно", "пляж", "виллы"]}
+    vibe: {en: "A calm bay between Patong and Surin: a long beach, condos and villas on the hills, a Muslim village feel. Patong's bars are 15 minutes away when you want them. Evenings are quiet, and there are few big shops.", ru: "Спокойная бухта между Патонгом и Сурином: длинный пляж, кондо и виллы на холмах, атмосфера мусульманской деревни. До баров Патонга 15 минут, если захочется. Вечером тихо, больших магазинов мало."}
+    scores: {surf: 2, quiet: 4, no_traffic: 3, food: 3, coworking: 2, nightlife: 2}
+    airport_min: 35
+    ocean_min: 5
+    price: {"1": [15000, 30000], "2": [30000, 60000], "3": [50000, 120000]}
+    pros: {en: ["Quiet beach", "Patong nearby", "Sea-view villas"], ru: ["Тихий пляж", "Патонг рядом", "Виллы с видом"]}
+    cons: {en: ["Quiet evenings", "Few shops", "Hilly roads"], ru: ["Скучно вечером", "Мало магазинов", "Холмистые дороги"]}
+    osm: ["Tambon Kamala R14031380"]
+  bang_tao:
+    name: {en: "Bang Tao & Cherng Talay", ru: "Бангтао и Чернгталай"}
+    group: {en: "Phuket · north-west coast", ru: "Пхукет · северо-запад"}
+    city: phuket
+    districts: [bang_tao, surin]
+    center: [7.998, 98.299]
+    tags: {en: ["new condos", "schools", "upscale"], ru: ["новые кондо", "школы", "дорого"]}
+    vibe: {en: "The new Phuket: a condo boom, Laguna, Boat Avenue, beach clubs and international schools nearby. Lots of Russian and European families, Surin is upscale. Constant construction, and good villas cost the most on the island.", ru: "Новый Пхукет: бум кондо, Лагуна, Boat Avenue, бич-клубы и международные школы рядом. Много русских и европейских семей, Сурин — дорогой. Постоянные стройки, хорошие виллы — самые дорогие на острове."}
+    scores: {surf: 2, quiet: 3, no_traffic: 3, food: 4, coworking: 4, nightlife: 3}
+    airport_min: 25
+    ocean_min: 5
+    price: {"1": [20000, 35000], "2": [35000, 80000], "3": [80000, 200000]}
+    pros: {en: ["Near airport", "Schools nearby", "Long beach"], ru: ["Близко аэропорт", "Школы рядом", "Длинный пляж"]}
+    cons: {en: ["Expensive villas", "Construction", "Car useful"], ru: ["Дорогие виллы", "Стройки", "Нужна машина"]}
+    osm: ["Tambon Choeng Thale R17100959"]
+  kathu:
+    name: {en: "Kathu", ru: "Кату"}
+    group: {en: "Phuket · between Patong and Town", ru: "Пхукет · между Патонгом и Таун"}
+    city: phuket
+    districts: [kathu]
+    center: [7.910, 98.333]
+    tags: {en: ["value", "golf", "townhouses"], ru: ["недорого", "гольф", "таунхаусы"]}
+    vibe: {en: "Inland between Patong and Phuket Town: townhouses, golf courses and the waterfall. Good value and a short drive over the hill to the beach. No sea of its own and the hill road to Patong is steep.", ru: "Внутри острова между Патонгом и Пхукет-тауном: таунхаусы, гольф-поля и водопад. Выгодно, до пляжа недолго через перевал. Своего моря нет, дорога на Патонг крутая."}
+    scores: {surf: 1, quiet: 4, no_traffic: 3, food: 3, coworking: 2, nightlife: 1}
+    airport_min: 40
+    ocean_min: 15
+    price: {"1": [10000, 18000], "2": [18000, 35000], "3": [28000, 55000]}
+    pros: {en: ["Good value", "Quiet", "Golf nearby"], ru: ["Выгодно", "Тихо", "Гольф рядом"]}
+    cons: {en: ["No beach", "Steep hill road", "Car useful"], ru: ["Нет пляжа", "Крутой перевал", "Нужен транспорт"]}
+    osm: ["Tambon Kathu R17100970"]
+  phuket_town:
+    name: {en: "Phuket Town", ru: "Пхукет-таун"}
+    group: {en: "Phuket · east, the city", ru: "Пхукет · восток, город"}
+    city: phuket
+    districts: [phuket_town]
+    center: [7.880, 98.392]
+    tags: {en: ["Thai city", "old town", "cheapest"], ru: ["тайский город", "старый город", "дешевле всего"]}
+    vibe: {en: "Real Thai city life: the colourful old town, markets, the best hospitals and Central mall. The cheapest rents on the island. Beaches are 20–30 minutes away, and it gets hot and busy in the streets.", ru: "Настоящая тайская городская жизнь: цветной старый город, рынки, лучшие больницы и молл Central. Самая дешёвая аренда на острове. До пляжей 20–30 минут, в городе жарко и людно."}
+    scores: {surf: 1, quiet: 2, no_traffic: 2, food: 5, coworking: 3, nightlife: 3}
+    airport_min: 40
+    ocean_min: 25
+    price: {"1": [9000, 16000], "2": [16000, 30000], "3": [25000, 45000]}
+    pros: {en: ["Cheapest rents", "Best hospitals", "Great food"], ru: ["Дешевле всего", "Лучшие больницы", "Вкусная еда"]}
+    cons: {en: ["Beach 25 min", "Hot and busy", "Few Russians"], ru: ["Пляж в 25 минутах", "Жарко и людно", "Мало русских"]}
+    osm: ["Phuket City Municipality (Thesaban Nakhon Phuket) R18271854"]
+  nimman_suthep:
+    name: {en: "Nimman & Suthep", ru: "Нимман и Сутеп"}
+    group: {en: "Chiang Mai · west, by the mountain", ru: "Чиангмай · запад, у горы"}
+    city: chiang_mai
+    districts: [nimman, suthep_cmu]
+    center: [18.799, 98.962]
+    tags: {en: ["nomads", "cafes", "coworking"], ru: ["номады", "кофейни", "коворкинги"]}
+    vibe: {en: "The nomad hub: coffee shops, coworkings, Maya mall and condos with pools, with Doi Suthep right behind. The university side is greener and cheaper. Traffic and noise on Nimman, and the highest rents in town.", ru: "Центр номадов: кофейни, коворкинги, молл Maya и кондо с бассейнами, сразу за ними гора Дой Сутеп. Сторона университета зеленее и дешевле. На Ниммане пробки и шум, аренда самая высокая в городе."}
+    scores: {surf: 1, quiet: 2, no_traffic: 2, food: 5, coworking: 5, nightlife: 4}
+    airport_min: 15
+    price: {"1": [9000, 18000], "2": [15000, 30000], "3": [25000, 45000]}
+    pros: {en: ["Best coworkings", "Cafes everywhere", "Mountain nearby"], ru: ["Лучшие коворки", "Кофейни везде", "Гора рядом"]}
+    cons: {en: ["Highest rents", "Traffic", "Smoky season"], ru: ["Дороже всего", "Пробки", "Дымный сезон"]}
+    osm: ["Tambon Suthep R21105498, clipped east of lon 98.94 (mountain cut off)"]
+  old_city:
+    name: {en: "Old City", ru: "Старый город"}
+    group: {en: "Chiang Mai · inside the moat", ru: "Чиангмай · внутри рва"}
+    city: chiang_mai
+    districts: [old_city]
+    center: [18.788, 98.993]
+    tags: {en: ["temples", "walkable", "guesthouses"], ru: ["храмы", "пешком", "гестхаусы"]}
+    vibe: {en: "Inside the old moat: temples on every corner, walking streets and markets. Everything is walkable, mostly guesthouses and small apartments, few condos. Tourist noise and few modern buildings.", ru: "Внутри старого рва: храмы на каждом углу, пешеходные улицы и рынки. Всё пешком, в основном гестхаусы и маленькие квартиры, кондо мало. Туристический шум и мало современного жилья."}
+    scores: {surf: 1, quiet: 2, no_traffic: 3, food: 4, coworking: 3, nightlife: 3}
+    airport_min: 15
+    price: {"1": [8000, 16000], "2": [15000, 28000], "3": [22000, 40000]}
+    pros: {en: ["Everything walkable", "Temples and markets", "Near airport"], ru: ["Всё пешком", "Храмы и рынки", "Близко аэропорт"]}
+    cons: {en: ["Few condos", "Tourist noise", "Older housing"], ru: ["Мало кондо", "Туристический шум", "Старое жильё"]}
+    osm: ["Tambon Si Phum R21269749", "Tambon Phra Sing R21269748"]
+  santitham:
+    name: {en: "Santitham & Chang Phueak", ru: "Сантитам и Чангпхыак"}
+    group: {en: "Chiang Mai · north of the Old City", ru: "Чиангмай · к северу от Старого города"}
+    city: chiang_mai
+    districts: [santitham]
+    center: [18.804, 98.980]
+    tags: {en: ["local", "cheap", "apartments"], ru: ["местные", "дёшево", "апартаменты"]}
+    vibe: {en: "A local, cheaper alternative 5–10 minutes from Nimman and the Old City: apartment buildings, street food and markets. Monthly contracts are easy here. Less pretty, and few pools or gyms.", ru: "Местная и более дешёвая альтернатива в 5–10 минутах от Ниммана и Старого города: апартаменты, уличная еда и рынки. Помесячный договор здесь найти легко. Не так красиво, бассейнов и спортзалов мало."}
+    scores: {surf: 1, quiet: 3, no_traffic: 3, food: 4, coworking: 3, nightlife: 2}
+    airport_min: 15
+    price: {"1": [7000, 12000], "2": [12000, 22000], "3": [18000, 30000]}
+    pros: {en: ["Cheap", "Monthly contracts", "Nimman nearby"], ru: ["Дёшево", "Помесячно", "Нимман рядом"]}
+    cons: {en: ["Few pools", "Plain buildings", "Busy roads"], ru: ["Мало бассейнов", "Простые дома", "Шумные дороги"]}
+    osm: ["Tambon Chang Phueak R21105496, clipped east of lon 98.955 (mountain cut off)"]
+  riverside_night_bazaar:
+    name: {en: "Night Bazaar & Chang Khlan", ru: "Найт-базар и Чангклан"}
+    group: {en: "Chiang Mai · east, towards the river", ru: "Чиангмай · восток, к реке"}
+    city: chiang_mai
+    districts: [riverside_night_bazaar]
+    center: [18.780, 99.000]
+    tags: {en: ["night market", "river", "condos"], ru: ["ночной рынок", "река", "кондо"]}
+    vibe: {en: "Between the Old City and the Ping river: the Night Bazaar, condos with views and hotels. Lively in the evening and close to everything. Touristy around the bazaar, and areas next to the river flooded in October 2024.", ru: "Между Старым городом и рекой Пинг: Найт-базар, кондо с видами и отели. Вечером оживлённо, всё близко. У базара туристично, места у реки подтапливало в октябре 2024."}
+    scores: {surf: 1, quiet: 2, no_traffic: 2, food: 4, coworking: 2, nightlife: 4}
+    airport_min: 15
+    price: {"1": [9000, 18000], "2": [15000, 30000], "3": [22000, 40000]}
+    pros: {en: ["Lively evenings", "River views", "Central"], ru: ["Живые вечера", "Вид на реку", "В центре"]}
+    cons: {en: ["Touristy", "Flood risk", "Traffic"], ru: ["Туристично", "Риск подтопления", "Пробки"]}
+    osm: ["Tambon Chang Khlan R21301142 (Wat Ket on the east bank has no OSM polygon)"]
+  chiang_mai_land_wualai:
+    name: {en: "Wualai & Chiang Mai Land", ru: "Вуалай и Чиангмай Ленд"}
+    group: {en: "Chiang Mai · south of the Old City", ru: "Чиангмай · к югу от Старого города"}
+    city: chiang_mai
+    districts: [chiang_mai_land_wualai]
+    center: [18.774, 98.985]
+    tags: {en: ["Saturday market", "local", "value"], ru: ["субботний рынок", "местные", "недорого"]}
+    vibe: {en: "Just south of the moat: the Saturday walking street on Wualai, silversmiths and local food. Mixed apartments at fair prices, Central Airport mall nearby. Fewer cafes and coworkings than Nimman.", ru: "Сразу к югу от рва: субботняя пешеходная улица на Вуалай, серебряных дел мастера и местная еда. Разные апартаменты по честным ценам, рядом молл Central Airport. Кофеен и коворков меньше, чем в Ниммане."}
+    scores: {surf: 1, quiet: 3, no_traffic: 3, food: 4, coworking: 2, nightlife: 2}
+    airport_min: 10
+    price: {"1": [7000, 12000], "2": [12000, 22000], "3": [18000, 30000]}
+    pros: {en: ["Fair prices", "Airport in 10 min", "Local food"], ru: ["Честные цены", "Аэропорт за 10 минут", "Местная еда"]}
+    cons: {en: ["Few coworkings", "Plain buildings", "Plane noise"], ru: ["Мало коворков", "Простые дома", "Шум самолётов"]}
+    osm: ["Tambon Hai Ya R21301141"]
+  hang_dong:
+    name: {en: "Hang Dong", ru: "Хангдонг"}
+    group: {en: "Chiang Mai · south suburbs", ru: "Чиангмай · южные пригороды"}
+    city: chiang_mai
+    districts: [hang_dong]
+    center: [18.688, 98.920]
+    tags: {en: ["houses", "schools", "gardens"], ru: ["дома", "школы", "сады"]}
+    vibe: {en: "Suburban family life: houses with gardens in gated moobaans, international schools and quiet roads. Lots of space for the money. You need a car or a bike, and the city centre is 20–30 minutes away.", ru: "Пригородная семейная жизнь: дома с садами в закрытых мубанах, международные школы и тихие дороги. Много места за свои деньги. Нужна машина или байк, до центра 20–30 минут."}
+    scores: {surf: 1, quiet: 5, no_traffic: 4, food: 2, coworking: 1, nightlife: 1}
+    airport_min: 20
+    price: {"1": [10000, 18000], "2": [12000, 25000], "3": [20000, 45000]}
+    pros: {en: ["Houses with gardens", "Schools nearby", "Quiet"], ru: ["Дома с садом", "Школы рядом", "Тихо"]}
+    cons: {en: ["Car needed", "Far from cafes", "Few condos"], ru: ["Нужна машина", "Далеко до кафе", "Мало кондо"]}
+    osm: ["Amphoe Hang Dong R18996921, clipped to lat 18.62-18.757, lon > 98.885 (tambon polygons missing in OSM)"]
+  pattaya_jomtien:
+    name: {en: "Jomtien", ru: "Джомтьен"}
+    group: {en: "Pattaya · south", ru: "Паттайя · юг"}
+    city: pattaya
+    districts: [jomtien]
+    center: [12.887, 100.882]
+    tags: {en: ["beach", "Russian speakers", "condos"], ru: ["пляж", "русскоязычные", "кондо"]}
+    vibe: {en: "A long beach town of its own: six kilometres of sand, condos of every age, a night market and half of the city's Russian speakers. Life is easy without a car, the evenings are calmer than in the centre. Construction never stops and the beach road is busy at weekends.", ru: "Отдельный пляжный городок: шесть километров песка, кондо на любой возраст и кошелёк, ночной рынок и половина русскоязычных города. Легко жить без машины, вечером спокойнее, чем в центре. Стройка не кончается, по выходным на набережной пробки."}
+    scores: {surf: 1, quiet: 3, no_traffic: 3, food: 4, coworking: 3, nightlife: 3}
+    airport_min: 95
+    ocean_min: 5
+    price: {"1": [12000, 25000], "2": [25000, 50000], "3": [45000, 90000]}
+    pros: {en: ["Huge choice", "Beach walkable", "Russian spoken"], ru: ["Огромный выбор", "Пляж пешком", "Говорят по-русски"]}
+    cons: {en: ["Construction everywhere", "Weekend traffic", "Older towers"], ru: ["Стройки вокруг", "Пробки в выходные", "Много старых домов"]}
+    osm: ["Pattaya City R12645794 minus Tambon Na Kluea R20284652 (islands dropped), south of Pattaya Tai Road and east of Thappraya Road"]
+    flood: {level: medium, note: {en: "Sukhumvit and the railway road flooded on 24.09.2026, low sois by Thepprasit fill after a downpour", ru: "24.09.2026 стояли Сукхумвит и дорога вдоль железки, низкие сои у Тхеппрасит заливает после ливня"}}
+  wongamat_naklua:
+    name: {en: "Naklua & Wongamat", ru: "Наклуа и Вонгамат"}
+    group: {en: "Pattaya · north", ru: "Паттайя · север"}
+    city: pattaya
+    districts: [wongamat_naklua]
+    center: [12.962, 100.889]
+    tags: {en: ["calmer", "sea views", "high-rises"], ru: ["спокойнее", "вид на море", "высотки"]}
+    vibe: {en: "The calmer north of Pattaya: Wongamat beach with high-rise condos, a fish market and the old Naklua village. Central Pattaya is 10 minutes away. Fewer cheap options and a thinner choice of cafes.", ru: "Спокойный север Паттайи: пляж Вонгамат с высотными кондо, рыбный рынок и старая деревня Наклуа. До центра 10 минут. Дешёвых вариантов меньше, кафе не так много."}
+    scores: {surf: 1, quiet: 4, no_traffic: 3, food: 3, coworking: 2, nightlife: 2}
+    airport_min: 90
+    ocean_min: 5
+    price: {"1": [15000, 35000], "2": [30000, 65000], "3": [60000, 115000]}
+    pros: {en: ["Calmer", "Sea-view condos", "Centre nearby"], ru: ["Спокойнее", "Кондо с видом", "Центр рядом"]}
+    cons: {en: ["Pricier", "Fewer cafes", "Far from BKK"], ru: ["Дороже", "Меньше кафе", "Далеко до BKK"]}
+    osm: ["Tambon Na Kluea R20284652"]
+  central_pattaya:
+    name: {en: "Central Pattaya", ru: "Центр Паттайи"}
+    group: {en: "Pattaya · centre", ru: "Паттайя · центр"}
+    city: pattaya
+    districts: [central_pattaya]
+    center: [12.932, 100.889]
+    tags: {en: ["nightlife", "malls", "walkable"], ru: ["ночная жизнь", "моллы", "всё пешком"]}
+    vibe: {en: "Everything at once: malls, hospitals, buses, street food and Walking Street at the end of the beach. Great for the first month and for people who never sleep. Bars play till morning, the beach is crowded, some sois fill with water after rain.", ru: "Всё сразу: моллы, больницы, автобусы, уличная еда и Уокинг-стрит в конце пляжа. Хорошо на первый месяц и тем, кто не спит. Бары шумят до утра, на пляже людно, после дождя часть сои стоит в воде."}
+    scores: {surf: 1, quiet: 1, no_traffic: 1, food: 5, coworking: 4, nightlife: 5}
+    airport_min: 90
+    ocean_min: 5
+    price: {"1": [15000, 26000], "2": [28000, 50000], "3": [50000, 90000]}
+    pros: {en: ["All on foot", "Malls and clinics", "Buses everywhere"], ru: ["Всё пешком", "Моллы и клиники", "Автобусы рядом"]}
+    cons: {en: ["Loud nights", "Crowded beach", "Streets flood"], ru: ["Шумные ночи", "Людный пляж", "Улицы заливает"]}
+    osm: ["Pattaya City R12645794 minus Tambon Na Kluea R20284652 (islands dropped), north of Pattaya Tai Road"]
+    flood: {level: high, note: {en: "On 24.09.2026 up to 50 cm, in places a metre: Third Road, South and Central Pattaya roads, Beach Road, Soi Buakhao", ru: "24.09.2026 до 50 см, местами метр: Третья улица, Южная и Центральная Паттайя, Бич-роуд, Сой Буакхао"}}
+  pratumnak:
+    name: {en: "Pratumnak", ru: "Пратамнак"}
+    group: {en: "Pattaya · the hill", ru: "Паттайя · холм"}
+    city: pattaya
+    districts: [pratumnak]
+    center: [12.915, 100.865]
+    tags: {en: ["green", "quiet", "two bays"], ru: ["зелено", "тихо", "две бухты"]}
+    vibe: {en: "The green hill between the centre and Jomtien: two small bays, a big Tops, gyms and cafes, ten minutes to both sides. Remote workers and couples like it. Prices are a bit higher and the slopes feel long in the heat.", ru: "Зелёный холм между центром и Джомтьеном: две бухты, большой Tops, залы и кофейни, до обеих сторон десять минут. Любят удалёнщики и пары. Чуть дороже среднего, в жару подъёмы чувствуются."}
+    scores: {surf: 1, quiet: 4, no_traffic: 3, food: 4, coworking: 3, nightlife: 2}
+    airport_min: 90
+    ocean_min: 5
+    price: {"1": [13000, 22000], "2": [26000, 40000], "3": [45000, 80000]}
+    pros: {en: ["Green and quiet", "Between everything", "Small bays"], ru: ["Зелено и тихо", "Близко ко всему", "Уютные бухты"]}
+    cons: {en: ["Pricier", "Steep streets", "Narrow sois"], ru: ["Дороже среднего", "Крутые улицы", "Узкие сои"]}
+    osm: ["Pattaya City R12645794 minus Tambon Na Kluea R20284652 (islands dropped), the hill west of Thappraya Road"]
+    flood: {level: low, note: {en: "High ground; only the foot near Thappraya Road and Dongtan collects water", ru: "Высоко; вода собирается только у подножия, на Тхаппрайя и у Донгтана"}}
+  east_pattaya:
+    name: {en: "East Pattaya & Mabprachan", ru: "Восточная Паттайя и Мабпрачан"}
+    group: {en: "Pattaya · east of Sukhumvit", ru: "Паттайя · восточнее Сукхумвита"}
+    city: pattaya
+    districts: [east_pattaya]
+    center: [12.925, 100.94]
+    tags: {en: ["houses", "pool villas", "families"], ru: ["дома", "виллы с бассейном", "семьи"]}
+    vibe: {en: "Gated villages, pool villas and international schools behind Sukhumvit, with Mabprachan lake for cycling. The most space for the money in town. Without a car or a bike you wait for taxis, and the sea is 15-25 minutes away.", ru: "Посёлки с домами, виллы с бассейном и международные школы за Сукхумвитом, велодорожка вокруг озера Мабпрачан. Больше всего места за эти деньги. Без машины или байка ждёшь такси, до моря 15-25 минут."}
+    scores: {surf: 1, quiet: 4, no_traffic: 3, food: 3, coworking: 2, nightlife: 1}
+    airport_min: 85
+    ocean_min: 20
+    price: {"1": [8000, 14000], "2": [20000, 35000], "3": [27000, 60000]}
+    pros: {en: ["Space for money", "Pools and gardens", "Schools nearby"], ru: ["Много места", "Бассейн и сад", "Школы рядом"]}
+    cons: {en: ["Car needed", "Far from sea", "Some low streets"], ru: ["Нужна машина", "Далеко до моря", "Есть низины"]}
+    osm: ["Bang Lamung district R19051992 minus Pattaya City, clipped to 12.885-12.985 N and west of 100.985 E (no tambon polygons in OSM)"]
+    flood: {level: medium, note: {en: "The railway road at Khao Noi and Khao Talo flooded on 24.09.2026; ask about the village's own drains", ru: "24.09.2026 залило дорогу вдоль железки у Кхао Ной и Кхао Тало; спросите про ливнёвку в посёлке"}}
+  huay_yai:
+    name: {en: "Huay Yai", ru: "Хуай Яй"}
+    group: {en: "Pattaya · south-east", ru: "Паттайя · юго-восток"}
+    city: pattaya
+    districts: [huay_yai]
+    center: [12.84, 100.945]
+    tags: {en: ["villas", "countryside", "quiet"], ru: ["виллы", "деревня", "тишина"]}
+    vibe: {en: "Countryside 15 minutes from Jomtien: big pool villas, pineapple fields, riding and golf. Quiet nights and starry sky. Shops are few, every errand is a drive, and new villages are still being built.", ru: "Деревня в 15 минутах от Джомтьена: большие виллы с бассейном, ананасовые поля, лошади и гольф. Тихие ночи и звёзды. Магазинов мало, за всем ехать, рядом достраивают новые посёлки."}
+    scores: {surf: 1, quiet: 5, no_traffic: 4, food: 2, coworking: 1, nightlife: 1}
+    airport_min: 95
+    ocean_min: 20
+    price: {"1": [9000, 15000], "2": [25000, 45000], "3": [40000, 85000]}
+    pros: {en: ["Big villas", "Very quiet", "Low prices"], ru: ["Большие виллы", "Очень тихо", "Цены ниже"]}
+    cons: {en: ["Car only", "Few shops", "Construction around"], ru: ["Только машина", "Мало магазинов", "Стройки рядом"]}
+    osm: ["Bang Lamung district R19051992 minus Pattaya City, clipped south of 12.885 N and west of 100.995 E (no tambon polygons in OSM)"]
+    flood: {level: low, note: {en: "Higher and open ground; check dips on the village road (unverified)", ru: "Место повыше и открытое; проверьте низины на подъезде (не проверено)"}}
+  na_jomtien:
+    name: {en: "Na Jomtien", ru: "На Джомтьен"}
+    group: {en: "Pattaya · south coast", ru: "Паттайя · южный берег"}
+    city: pattaya
+    districts: [na_jomtien]
+    center: [12.838, 100.912]
+    tags: {en: ["beach clubs", "new towers", "calm"], ru: ["пляжные клубы", "новые башни", "спокойно"]}
+    vibe: {en: "The coast south of Jomtien: beach clubs on the sand, resort towers and quiet stretches of sea. Pretty and calm, good for a long stay by the water. Buses do not come here, so plan a bike, and supermarkets are on Sukhumvit.", ru: "Берег южнее Джомтьена: пляжные клубы на песке, курортные башни и спокойное море. Красиво и тихо, хорошо для долгой жизни у воды. Автобусы сюда не ходят, нужен байк, супермаркеты на Сукхумвите."}
+    scores: {surf: 1, quiet: 4, no_traffic: 4, food: 3, coworking: 1, nightlife: 2}
+    airport_min: 100
+    ocean_min: 5
+    price: {"1": [13000, 28000], "2": [28000, 55000], "3": [50000, 100000]}
+    pros: {en: ["Calm sea", "Beach clubs", "New buildings"], ru: ["Спокойное море", "Пляжные клубы", "Новые дома"]}
+    cons: {en: ["Bike needed", "Few shops", "Resort prices"], ru: ["Нужен байк", "Мало магазинов", "Курортные цены"]}
+    osm: ["Sattahip district R18996908 clipped to 12.80-12.87 N (no tambon polygons in OSM)"]
+    flood: {level: low, note: {en: "Sandy coast; Sukhumvit and its U-turns collect water in a storm (unverified)", ru: "Песчаный берег; в ливень вода на Сукхумвите и разворотах (не проверено)"}}
+  bang_saray:
+    name: {en: "Bang Saray", ru: "Бангсарай"}
+    group: {en: "Pattaya · far south", ru: "Паттайя · дальний юг"}
+    city: pattaya
+    districts: [bang_saray]
+    center: [12.768, 100.905]
+    tags: {en: ["fishing village", "seafood", "slow life"], ru: ["рыбацкая деревня", "морепродукты", "медленно"]}
+    vibe: {en: "A fishing village that learned to rent condos: an empty beach, seafood piers, water parks and vineyards around. Cheap and very calm, popular with people who are done with the city. Pattaya is 30 minutes away, evenings are short.", ru: "Рыбацкая деревня, которая научилась сдавать кондо: пустой пляж, причалы с морепродуктами, рядом аквапарки и виноградники. Недорого и очень спокойно, сюда уезжают те, кому города хватит. До Паттайи 30 минут, вечером рано темно и тихо."}
+    scores: {surf: 1, quiet: 5, no_traffic: 5, food: 3, coworking: 1, nightlife: 1}
+    airport_min: 110
+    ocean_min: 5
+    price: {"1": [8000, 16000], "2": [18000, 35000], "3": [30000, 65000]}
+    pros: {en: ["Empty beach", "Cheap condos", "Seafood"], ru: ["Пустой пляж", "Недорогие кондо", "Морепродукты"]}
+    cons: {en: ["Far from city", "Vehicle needed", "Quiet evenings"], ru: ["Далеко до города", "Нужен транспорт", "Вечером тихо"]}
+    osm: ["Sattahip district R18996908 clipped to 12.735-12.80 N and 100.876-100.93 E (no tambon polygons in OSM)"]
+    flood: {level: medium, note: {en: "Pattaya Mail reports water on Bang Saray roads after storms; check the soi to the beach", ru: "Pattaya Mail пишет о воде на дорогах Бангсарая после ливней; проверьте сои к пляжу"}}
+  phangan_west:
+    name: {en: "Thong Sala, Sri Thanu & Chaloklum", ru: "Тонгсала, Шритану и Чалоклум"}
+    group: {en: "Koh Phangan · west and north", ru: "Пханган · запад и север"}
+    city: koh_phangan
+    districts: [thong_sala, sri_thanu, chaloklum]
+    center: [9.760, 99.999]
+    tags: {en: ["yoga", "sunsets", "pier"], ru: ["йога", "закаты", "пирс"]}
+    vibe: {en: "The calm, conscious side of the island: Thong Sala with the pier, markets and shops, Sri Thanu with yoga and vegan cafes, fishing Chaloklum in the north. Sunsets over the sea and an easy daily life. Rainiest in October–December.", ru: "Спокойная осознанная сторона острова: Тонгсала с пирсом, рынками и магазинами, Шритану с йогой и веганскими кафе, рыбацкий Чалоклум на севере. Закаты над морем и простой быт. Больше всего дождей в октябре–декабре."}
+    scores: {surf: 1, quiet: 4, no_traffic: 4, food: 4, coworking: 3, nightlife: 2}
+    airport_min: 120
+    ocean_min: 5
+    price: {"1": [10000, 25000], "2": [20000, 45000], "3": [40000, 90000]}
+    pros: {en: ["Yoga and sunsets", "Pier and shops", "Calm"], ru: ["Йога и закаты", "Пирс и магазины", "Спокойно"]}
+    cons: {en: ["Rainy Oct–Dec", "Bike only", "No airport"], ru: ["Дожди в октябре–декабре", "Только на байке", "Нет аэропорта"]}
+    osm: ["Tambon Ko Pha-ngan R20698565"]
+  phangan_east:
+    name: {en: "Ban Tai, Haad Rin & Thong Nai Pan", ru: "Бантай, Хадрин и Тонг-Най-Пан"}
+    group: {en: "Koh Phangan · south and east", ru: "Пханган · юг и восток"}
+    city: koh_phangan
+    districts: [ban_tai_ban_kai, haad_rin, thong_nai_pan]
+    center: [9.724, 100.046]
+    tags: {en: ["Full Moon", "beaches", "parties"], ru: ["фулмун", "пляжи", "вечеринки"]}
+    vibe: {en: "The party and beach side: Full Moon nights in Haad Rin, Ban Tai and Ban Kai with houses along the south coast, and remote, beautiful Thong Nai Pan bays in the north-east. Loud around party dates. Roads to the east coast are steep.", ru: "Тусовочная и пляжная сторона: фулмун-вечеринки в Хадрине, Бантай и Банкай с домами вдоль южного берега и далёкие красивые бухты Тонг-Най-Пан на северо-востоке. Около дат вечеринок шумно. Дороги на восточный берег крутые."}
+    scores: {surf: 1, quiet: 2, no_traffic: 4, food: 3, coworking: 2, nightlife: 5}
+    airport_min: 120
+    ocean_min: 5
+    price: {"1": [10000, 22000], "2": [20000, 40000], "3": [40000, 90000]}
+    pros: {en: ["Best beaches", "Parties nearby", "Houses by the sea"], ru: ["Лучшие пляжи", "Вечеринки рядом", "Дома у моря"]}
+    cons: {en: ["Loud on party dates", "Steep roads", "Far from pier"], ru: ["Шумно в даты фулмуна", "Крутые дороги", "Далеко до пирса"]}
+    osm: ["Tambon Ban Tai R20698384"]

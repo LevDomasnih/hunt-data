@@ -1,0 +1,94 @@
+id: belgrade
+name: {en: Belgrade, ru: Белград, sr: Beograd}
+center: [44.8178, 20.4569]   # Knez Mihailova / Republic Square area (OSM)
+travel: {mode: bus_tram_taxi, avg_kmh: 20, rush_factor: 1.6, note: "City buses, trams and trolleys are free of charge (city-funded, N1 2026); taxis by Yandex Go or CarGo; the Sava and Danube bridges jam 7:30-9:30 and 16-18:30. Speed and rush factor are estimates (unverified)"}
+
+# 14 areas = the ids of ../districts.yaml. Centers are inside the district outlines.
+districts:
+  stari_grad:
+    name: {en: "Stari Grad (Dorćol)", ru: "Стари-Град (Дорчол)", sr: "Stari grad"}
+    aliases: ["Dorćol", "Дорчол", "Knez Mihailova", "Kalemegdan", "Skadarlija", "Trg republike", "Gundulićev venac", "K District", "Beograd centar", "Топличин венац", "Terazije"]
+    center: [44.8200, 20.4620]
+    note: "walkable centre, cafes, bars; sample 2BR 1000-1600 EUR"
+  savamala_bw:
+    name: {en: "Savamala and Belgrade Waterfront", ru: "Савамала и Белград на воде", sr: "Savamala i Beograd na vodi"}
+    aliases: ["Beograd na vodi", "BW", "Белград на воде", "Савамала", "Zeleni venac", "Nemanjina", "Sarajevska", "Savski trg", "Palata pravde"]
+    center: [44.8055, 20.4500]
+    note: "new towers by the Sava and the club quarter; the dearest flats in the city"
+  dedinje_senjak:
+    name: {en: "Dedinje and Senjak", ru: "Дединье и Сеняк", sr: "Dedinje i Senjak"}
+    aliases: ["Дединье", "Сеняк", "Topčidersko brdo", "Topčider", "Banjica (VMA)", "Užička"]
+    center: [44.7800, 20.4520]
+    note: "villas, embassies, houses; car or taxi"
+  vracar:
+    name: {en: "Vračar", ru: "Врачар", sr: "Vračar"}
+    aliases: ["Kalenić", "Каленич", "Hram Svetog Save", "Храм Святого Саввы", "Slavija", "Cvetni trg", "Čubura", "Neimar", "Crveni krst", "Krunski venac", "Južni bulevar"]
+    center: [44.7995, 20.4755]
+    note: "central, green, family; many Russian speakers"
+  palilula:
+    name: {en: "Palilula (centre)", ru: "Палилула (центр)", sr: "Palilula"}
+    aliases: ["Tašmajdan", "Ташмайдан", "Hadžipopovac", "Profesorska kolonija", "Botanička bašta", "Viline vode", "27. marta", "Cvijićeva"]
+    center: [44.8120, 20.4790]
+    note: "only the central part of the municipality; Karaburma, Višnjička banja and the left bank (Borča, Krnjača, Kotež) are outside this outline"
+  zvezdara:
+    name: {en: "Zvezdara", ru: "Звездара", sr: "Zvezdara"}
+    aliases: ["Vukov spomenik", "Đeram", "Lion", "Bulevar kralja Aleksandra", "Konjarnik", "Cvetkova pijaca", "Zeleno brdo", "Učiteljsko naselje", "Olimp", "Bulbulder", "Šumice (Zvezdara)"]
+    center: [44.7975, 20.4990]
+    note: "trams along the Bulevar, forest above"
+  mirijevo:
+    name: {en: "Mirijevo", ru: "Мириево", sr: "Mirijevo"}
+    aliases: ["Мириево", "Novo Mirijevo", "Mirijevo 1", "Mirijevo 4"]
+    center: [44.7905, 20.5385]
+    note: "cheaper east; check the bus line of the exact part"
+  vozdovac:
+    name: {en: "Voždovac and Banjica", ru: "Вождовац и Баница", sr: "Voždovac i Banjica"}
+    aliases: ["Вождовац", "Autokomanda", "Lekino brdo", "Dušanovac", "Banjica", "Medaković", "Braća Jerković", "Vojvode Stepe", "FON", "Trošarina", "Stepa Stepanović"]
+    center: [44.7740, 20.4830]
+    note: "students and families, trams on Vojvode Stepe"
+  banovo_brdo:
+    name: {en: "Banovo brdo and Žarkovo", ru: "Баново Брдо и Жарково", sr: "Banovo brdo i Žarkovo"}
+    aliases: ["Баново Брдо", "Čukarica", "Чукарица", "Požeška", "Žarkovo", "Cerak", "Julino brdo", "Mihajlovac", "Ada"]
+    center: [44.7760, 20.4150]
+    note: "Ada lake and Košutnjak forest"
+  rakovica:
+    name: {en: "Rakovica", ru: "Раковица", sr: "Rakovica"}
+    aliases: ["Раковица", "Vidikovac", "Miljakovac", "Petlovo brdo", "Labudovo brdo", "Kneževac", "Resnik", "Kanarevo brdo"]
+    center: [44.7380, 20.4240]
+    note: "cheapest in the city, 35-50 min to the centre"
+  novi_beograd:
+    name: {en: "New Belgrade centre", ru: "Новый Белград, центр", sr: "Novi Beograd centar"}
+    aliases: ["Новый Белград", "НБГ", "NBG", "A Blok", "Блок 67", "Belville", "West 65", "Blok 65", "Airport City", "Ušće", "Fontana", "Sava Centar", "Blok 11", "Blok 21", "Blok 22", "Blok 30", "Paviljoni", "Studentski grad"]
+    center: [44.8150, 20.4190]
+    note: "offices, malls, new complexes; A Blok and West 65 cost like the centre"
+  novi_beograd_blokovi:
+    name: {en: "New Belgrade Sava blocks", ru: "Новый Белград, блоки у Савы", sr: "Savski blokovi"}
+    aliases: ["Blok 44", "Blok 45", "Blok 70", "Blok 70a", "Blok 71", "Blok 72", "Блоки 45 и 70", "Savski kej"]
+    center: [44.7955, 20.3800]
+    note: "seventies blocks on a green quay"
+  bezanija:
+    name: {en: "Bežanija and Bežanijska kosa", ru: "Бежания и Бежанийска-Коса", sr: "Bežanija i Bežanijska kosa"}
+    aliases: ["Бежания", "Bežanijska kosa", "Tošin bunar", "Blok 61", "Blok 62", "Blok 63", "Blok 64", "Dr Ivana Ribara"]
+    center: [44.8220, 20.3750]
+    note: "families, parking, close to the airport"
+  zemun:
+    name: {en: "Zemun", ru: "Земун", sr: "Zemun"}
+    aliases: ["Земун", "Gardoš", "Zemunski kej", "Gornji grad", "Altina", "Novi grad (Zemun)", "Karađorđev trg", "Nova Galenika"]
+    center: [44.8430, 20.4050]
+    note: "old town on the Danube, cheaper than the centre"
+
+price_ref:   # monthly EUR without utilities, decent furnished flat, Nov 2026
+  note: "4zida.rs sample 2026-11-25, first pages per size, n=650 after cleaning: 1BR median 700 (our re-read of the first six pages per size on 2026-11-26, 1.5-2.0 rooms, n=239, middle half 600-1000; the day before it came out at 800), 2BR median 1000 (2.5-3.0, n=260), 3BR median 2000 (n=159). First pages carry promoted premium ads, so they read high: 4zida's own average for furnished flats the same day is 548 / 717 / 726 / 1073 EUR for 1.5 / 2.0 / 2.5 / 3.0 rooms, oglasi.rs the same day dvosoban median 900 (n=57). Ranges below are toned down to the everyday middle"
+  studio: "350–600"
+  1br: "550–900"
+  2br: "750–1300"
+  3br: "1000–2200"
+
+overrides:
+  typical_terms:
+    utilities: "Infostan (heating, water, garbage, building) plus EPS and internet. City heating at a flat rate for 60 m2 is about 9,000 RSD a month, billed all 12 months (Vreme via Paragraf, 2026-10-07)"
+
+local_notes:
+  - "From late July 2026 demand jumped again: agents speak of +20-30% since July and queues at viewings (Meduza via Kurir, 2026-09-27; an estimate, not statistics)"
+  - "EXPO 2027 runs 15 May to 15 August 2027 in Surčin: ask in the lease what happens to the rent in that window, owners may think of daily lets (our expectation, unverified)"
+  - "Infostan arrives in the owner's name; keep every paid slip"
+  - "Winter air is bad on still days, better on the hills (Zvezdara, Banovo brdo, Dedinje); xeco.info shows the sensors"

@@ -1,0 +1,37 @@
+# Listing sources: portals, agencies, official sites, forums and guides. Chats and groups are yours to add.
+portals:
+  - {name: Rumah123, url: "https://www.rumah123.com", cities: [jakarta], type: portal}
+  - {name: 99.co Indonesia, url: "https://www.99.co/id", cities: [jakarta], type: portal}
+  - {name: Pinhome, url: "https://www.pinhome.id", cities: [jakarta], type: portal}
+  - {name: Lamudi Indonesia, url: "https://www.lamudi.co.id/sewa/jakarta/apartemen/", cities: [jakarta], type: portal}
+  - {name: OLX Indonesia, url: "https://www.olx.co.id", cities: [jakarta], type: classifieds}
+  - {name: Dot Property Indonesia, url: "https://www.dotproperty.id", cities: [jakarta], type: portal}
+  - {name: Travelio, url: "https://www.travelio.com/en/sewa-apartemen-jakarta/bulanan", cities: [jakarta], type: mid_term}
+  - {name: Rukita, url: "https://www.rukita.co", cities: [jakarta], type: coliving}
+  - {name: Cove, url: "https://cove.id", cities: [jakarta], type: coliving}
+  - {name: Mamikos, url: "https://mamikos.com", cities: [jakarta], type: kost}
+  - {name: Infokost, url: "https://infokost.id", cities: [jakarta], type: kost}
+  - {name: RoomMe, url: "https://roomme.id", cities: [jakarta], type: kost}
+  - {name: Sewakost, url: "https://www.sewakost.com", cities: [jakarta], type: kost}
+  - {name: Jendela360, url: "https://jendela360.com", cities: [jakarta], type: agency}
+  - {name: Flokq, url: "https://www.flokq.com", cities: [jakarta], type: coliving}
+  - {name: Flatio, url: "https://www.flatio.com", cities: [jakarta], type: mid_term}
+
+agencies:
+  - {name: "Ray White Indonesia", url: "https://www.raywhite.co.id", cities: [jakarta]}
+  - {name: "ERA Indonesia", url: "https://eraindonesia.com", cities: [jakarta]}
+  - {name: "Century 21 Indonesia", url: "https://century21.co.id", cities: [jakarta]}
+  - {name: "Brighton Real Estate", url: "https://www.brighton.co.id", cities: [jakarta]}
+  - {name: "Savills Indonesia", url: "https://www.savills.co.id", cities: [jakarta]}
+  - {name: "Jakarta Apartment", url: "https://jakarta-apartment.com", cities: [jakarta]}
+  - {name: "LetsMoveIndonesia", url: "https://www.letsmoveindonesia.com", cities: [jakarta]}
+
+guides:
+
+  - {name: "Living in Indonesia (expat.or.id): housing and logistics", url: "https://expat.or.id/info/housingforum.html", kind: guide, lang: en, cities: [jakarta]}
+  - {name: "ExpatDen: renting in Indonesia", url: "https://www.expatden.com/ru/indonesia/arenda-v-indonezii/", kind: guide, lang: en, cities: [jakarta]}
+  - {name: "Rumah123: expat housing guide Indonesia", url: "https://www.rumah123.com/en/property-guide/expat-housing-guide-indonesia/", kind: guide, lang: en, cities: [jakarta]}
+  - {name: "Expat.com Indonesia / Jakarta forum", url: "https://www.expat.com/en/forum/asia/indonesia/jakarta/", kind: forum, lang: en, cities: [jakarta]}
+  - {name: "detikProperti: 8 red flags of a rental house", url: "https://www.detik.com/properti/kepemilikan-rumah/d-8234302/waspada-8-ciri-ciri-rumah-kontrakan-red-flag-jangan-sampai-tertipu", kind: guide, lang: id, cities: [jakarta]}
+  - {name: "Jendela360: risks of renting an apartment without an agent", url: "https://jendela360.com/info/risiko-sewa-apartemen-tanpa-perantara-0226-ri/", kind: guide, lang: id, cities: [jakarta]}
+  - {name: "Rumah123: Tanya Properti, renting questions", url: "https://www.rumah123.com/explore/tanya-properti/sewa-properti/", kind: qa, lang: id, cities: [jakarta]}

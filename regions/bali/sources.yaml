@@ -1,0 +1,61 @@
+# Listing sources: portals, agencies, official sites, forums and guides. Chats and groups are yours to add.
+verified: 2026-11
+
+portals:
+  - {name: balihousing.com, url: "https://balihousing.com", cities: [all], type: aggregator}
+  - {name: baliarenda.com, url: "https://baliarenda.com", cities: [canggu, bukit], type: aggregator}
+  - {name: Rumah123, url: "https://www.rumah123.com/sewa/bali/rumah/", cities: [all], type: portal}
+  - {name: 99.co Indonesia, url: "https://www.99.co/id/sewa/rumah/bali", cities: [all], type: portal}
+  - {name: Travelio monthly villas, url: "https://www.travelio.com/sewa-villa-bali/bulanan", cities: [canggu, ubud, bukit], type: operator}
+  - {name: Bali Villa Hub, url: "https://www.balivillahub.com", cities: [all], type: aggregator}
+  - {name: Livuma, url: "https://livuma.com", cities: [canggu, bukit], type: aggregator}
+  - {name: Flatio, url: "https://www.flatio.com", cities: [canggu], type: portal}
+  - {name: OLX Indonesia, url: "https://www.olx.co.id", cities: [all], type: classifieds}
+  - {name: Lamudi, url: "https://www.lamudi.co.id", cities: [all], type: portal}
+  - {name: Airbnb monthly stays, url: "https://www.airbnb.com", cities: [all], type: platform}
+
+agencies:
+
+  - {name: Bali Home Immo, url: "https://bali-home-immo.com", cities: [canggu, bukit]}
+  - {name: Clarity Homes Bali, url: "https://clarityhomesbali.com", cities: [canggu, bukit]}
+  - {name: Alam Dewata Estate, url: "https://alamdewataestate.com", cities: [canggu]}
+  - {name: House of Reservations, url: "https://houseofreservations.com/monthly-rentals-bali", cities: [canggu]}
+  - {name: Belkin Group, url: "https://belkin-group.com", cities: [all]}
+  - {name: DomNaBali, url: "https://domnabali.com", cities: [canggu]}
+  - {name: Iji Home Group, url: "https://www.ijihomegroup.com", cities: [bukit]}
+  - {name: Seven Stones Indonesia, url: "https://sevenstonesindonesia.com", cities: [all]}
+  - {name: Balibound Realty, url: "https://baliboundrealty.com", cities: [canggu, bukit, ubud]}
+
+  - {name: Bali Villa Long Term Rentals (PT Magnus Angulus), url: "https://www.balilongtermrentals.com", cities: [canggu]}
+  - {name: Wonderful Bali Villas, url: "https://wonderfulbalivillas.com/long-term-rentals/", cities: [canggu]}
+  - {name: Triang Villas, url: "https://triangvillas.com", cities: [canggu]}
+  - {name: Apex Property, url: "https://apexbali.com", cities: [canggu]}
+  - {name: Uma di Bali, url: "https://umadibali.com", cities: [canggu]}
+  - {name: Excel Bali, url: "https://excelbali.com/bali-long-term-rentals/", cities: [canggu]}
+  - {name: Pure Land Bali, url: "https://purelandbali.com", cities: [canggu]}
+  - {name: Bali Coconut Living, url: "https://balicoconutliving.com", cities: [canggu]}
+  - {name: Exotiq Property, url: "https://exotiqproperty.com", cities: [canggu]}
+  - {name: Kibarer Property, url: "https://www.villabalisale.com", cities: [canggu]}
+  - {name: RentRoomBali, url: "https://rentroombali.com", cities: [canggu]}
+  - {name: Paradise Property Group, url: "https://ppbali.com", cities: [canggu]}
+  - {name: Optimum Bali, url: "https://optimumbali.com", cities: [canggu]}
+  - {name: Ray White Canggu, url: "https://canggu.raywhite.co.id", cities: [canggu]}
+  - {name: Bali Villa Realty (Ilot Property), url: "https://balivillarealty.com/villa/rental/monthly-villa-bali/", cities: [canggu]}
+  - {name: Harcourts Purba Bali, url: "https://harcourtspurbabali.com", cities: [canggu]}
+  - {name: Bali Realty, url: "https://www.balirealty.com", cities: [canggu]}
+  - {name: Short Stay Bali, url: "https://shortstaybali.com", cities: [canggu]}
+
+  - {name: "Telegram agents (RU)", url: "", cities: [all]}
+
+guides:
+
+  - {name: "BaliForum (Балифорум)", url: "https://baliforum.ru/", kind: forum, lang: ru, cities: [all]}
+  - {name: "BaliForum: chats and posting rules", url: "https://baliforum.ru/p/chaty-baliforuma-i-pravila-publikatsiy", kind: group_list, lang: ru, cities: [all, canggu, ubud, bukit, sanur]}
+  - {name: "BaliForum: how to find housing on Bali", url: "https://baliforum.ru/p/kak-nayti-zhile-na-bali-instruktsiya", kind: guide, lang: ru, cities: [all]}
+  - {name: "ExpatDen: finding a house or apartment for rent in Bali", url: "https://www.expatden.com/indonesia/renting-in-bali/", kind: guide, lang: en, cities: [canggu, ubud, bukit]}
+  - {name: "Bali.live: how to find accommodation in Bali (Facebook groups by area)", url: "https://bali.live/p/how-to-find-accommodation-in-bali-instruction", kind: group_list, lang: en, cities: [all, canggu, bukit, sanur, ubud]}
+  - {name: "Bali.live: check the BVRMA code or lose your deposit", url: "https://bali.live/p/villa-rental-in-bali-check-the-code-or-kiss-your-deposit-goodbye", kind: guide, lang: en, cities: [all]}
+  - {name: "Rukita: housing in Bali for expats", url: "https://www.rukita.co/stories/housing-in-bali", kind: guide, lang: en, cities: [canggu, ubud, sanur]}
+  - {name: "r/bali", url: "https://www.reddit.com/r/bali/", kind: forum, lang: en, cities: [all]}
+  - {name: "detikBali: hard to find a kos in Bali", url: "https://www.detik.com/bali/bisnis/d-7916350/sulit-cari-kos-di-bali", kind: guide, lang: id, cities: [all]}
+  - {name: "detikProperti: 8 red flags of a rental house", url: "https://www.detik.com/properti/kepemilikan-rumah/d-8234302/waspada-8-ciri-ciri-rumah-kontrakan-red-flag-jangan-sampai-tertipu", kind: guide, lang: id, cities: [all]}

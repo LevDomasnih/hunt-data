@@ -1,0 +1,43 @@
+# On-site viewing checklist for Turkey: members tick ok / not ok and add a short note in the Mini App.
+# icon = lucide icon name from the allowed list in core/PACK_FORMAT.md.
+items:
+  - id: structure
+    icon: hard-hat
+    label: {en: "Cracks and building year", ru: "Трещины и год постройки"}
+    hint: {en: "Ask the year · look at columns, stairwell, parking · any strengthening", ru: "Спроси год · посмотри колонны, лестницу, паркинг · было ли усиление"}
+  - id: water_pressure
+    icon: droplets
+    label: {en: "Water pressure and hot water", ru: "Напор и горячая вода"}
+    hint: {en: "Open the shower and the kitchen tap for a minute", ru: "Включи душ и кран на кухне на минуту"}
+  - id: heating_kombi
+    icon: flame
+    label: {en: "Kombi, radiators or AC", ru: "Котёл, батареи или кондиционеры"}
+    hint: {en: "Check the pressure and the service date · run the AC on heat", ru: "Проверь давление и дату обслуживания · включи тепло"}
+  - id: mould
+    icon: cloud-rain
+    label: {en: "Mould and damp", ru: "Плесень и сырость"}
+    hint: {en: "North walls · bathroom · behind wardrobes · smell", ru: "Северные стены · ванная · за шкафами · запах"}
+  - id: windows
+    icon: wind
+    label: {en: "Windows and drafts", ru: "Окна и сквозняки"}
+    hint: {en: "Close them all · listen for wind and the street", ru: "Закрой все · слушай ветер и улицу"}
+  - id: noise
+    icon: volume-2
+    label: {en: "Noise: road, mosque, bars", ru: "Шум: дорога, мечеть, бары"}
+    hint: {en: "A minute of silence in the bedroom · ask about evenings", ru: "Минута тишины в спальне · спроси про вечера"}
+  - id: appliances
+    icon: washing-machine
+    label: {en: "Appliances and furniture", ru: "Техника и мебель"}
+    hint: {en: "Fridge · washer · oven · what stays · photos", ru: "Холодильник · стиралка · духовка · что остаётся · фото"}
+  - id: internet
+    icon: wifi
+    label: {en: "Internet and signal", ru: "Интернет и связь"}
+    hint: {en: "Which provider · fibre or not · signal in every room", ru: "Какой провайдер · есть ли оптика · связь в комнатах"}
+  - id: meters_dask
+    icon: plug
+    label: {en: "Meters, DASK and bills", ru: "Счётчики, DASK и счета"}
+    hint: {en: "Photo the readings · ask for the policy and the last bills", ru: "Сфоткай показания · попроси полис и последние счета"}
+  - id: lift_parking
+    icon: building
+    label: {en: "Lift, parking and aidat", ru: "Лифт, парковка и айдат"}
+    hint: {en: "Ride the lift · parking spot · last aidat receipt", ru: "Прокатись на лифте · место · последняя квитанция айдата"}

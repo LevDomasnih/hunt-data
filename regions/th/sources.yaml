@@ -1,0 +1,45 @@
+# Listing sources: portals, agencies, official sites, forums and guides. Chats and groups are yours to add.
+portals:
+  - {name: DDproperty, url: "https://www.ddproperty.com", cities: [bangkok, phuket, chiang_mai, pattaya, koh_phangan], type: portal, verified: true}
+  - {name: Hipflat, url: "https://www.hipflat.co.th", cities: [bangkok, phuket, chiang_mai, pattaya], type: portal, verified: true}
+  - {name: FazWaz, url: "https://www.fazwaz.com", cities: [bangkok, phuket, chiang_mai, pattaya, koh_phangan], type: portal, verified: true}
+  - {name: Dot Property, url: "https://www.dotproperty.co.th", cities: [bangkok, phuket, chiang_mai, pattaya], type: portal, verified: true}
+  - {name: Livinginsider, url: "https://www.livinginsider.com", cities: [bangkok, phuket, chiang_mai, pattaya], type: portal, verified: true}
+  - {name: Renthub, url: "https://www.renthub.in.th/en", cities: [bangkok, chiang_mai, phuket, pattaya], type: portal, verified: true}
+  - {name: PropertyHub, url: "https://propertyhub.in.th", cities: [bangkok, chiang_mai, pattaya, phuket], type: portal, verified: true}
+  - {name: Kaidee Property, url: "https://www.kaidee.com", cities: [bangkok, phuket, chiang_mai, pattaya], type: classifieds, verified: true}
+  - {name: Baania, url: "https://www.baania.com", cities: [bangkok, chiang_mai, phuket], type: portal, verified: true}
+  - {name: Thailand-Property, url: "https://www.thailand-property.com", cities: [bangkok, phuket, pattaya, chiang_mai, koh_phangan], type: portal, verified: true}
+  - {name: Flatio, url: "https://www.flatio.com", cities: [bangkok, phuket, chiang_mai], type: mid_term_platform, verified: true}
+  - {name: Airbnb (monthly stays), url: "https://www.airbnb.com", cities: [bangkok, phuket, chiang_mai, pattaya, koh_phangan], type: mid_term_platform, verified: true}
+  - {name: Prian.ru, url: "https://prian.ru/thailand/", cities: [phuket, pattaya, bangkok], type: portal, verified: false}
+
+agencies:
+  - {name: Bangkok Citismart, url: "https://www.bkkcitismart.com", cities: [bangkok], verified: true}
+  - {name: PropertyScout, url: "https://propertyscout.co.th", cities: [bangkok, phuket, pattaya], verified: true}
+  - {name: Superagent, url: "https://www.superagent.co", cities: [bangkok, phuket, chiang_mai], verified: true}
+  - {name: Knight Frank Thailand, url: "https://www.knightfrank.co.th", cities: [bangkok, phuket], verified: true}
+  - {name: CBRE Thailand, url: "https://www.cbre.co.th", cities: [bangkok, phuket], verified: true}
+  - {name: Chiang Mai Locator, url: "https://www.chiangmailocator.com", cities: [chiang_mai], verified: true}
+  - {name: Perfect Homes Chiang Mai, url: "https://perfecthomes.co.th", cities: [chiang_mai], verified: true}
+  - {name: Pattaya Property, url: "https://pattayaproperty.com", cities: [pattaya], verified: true}
+  - {name: Koh Phangan Rentals, url: "https://kohphanganrentals.com", cities: [koh_phangan], verified: true}
+
+guides:
+
+  - {name: "ASEAN NOW (ex-ThaiVisa): Thailand Accommodation Finding Forum", url: "https://aseannow.com/forum/73-thailand-accommodation-finding-forum/", kind: forum, lang: en, cities: [bangkok, phuket, chiang_mai, pattaya, koh_phangan]}
+  - {name: "ASEAN NOW: Real Estate, Housing, House and Land Ownership", url: "https://aseannow.com/forum/59-real-estate-housing-house-and-land-ownership/", kind: forum, lang: en, cities: [bangkok, pattaya, phuket, chiang_mai]}
+  - {name: "Expat.com Thailand forum", url: "https://www.expat.com/en/forum/asia/thailand/", kind: forum, lang: en, cities: [bangkok, phuket, chiang_mai, pattaya]}
+  - {name: "r/chiangmai", url: "https://www.reddit.com/r/chiangmai/", kind: forum, lang: en, cities: [chiang_mai]}
+  - {name: "Superagent: best Bangkok expat Facebook and LINE groups for renters", url: "https://www.superagent.co/en/blog/best-bangkok-expat-facebook-and-line-groups-for-renters-and-newcomers", kind: group_list, lang: en, cities: [bangkok]}
+  - {name: "Thailand Starter Kit: renting an apartment in Bangkok", url: "https://www.thailandstarterkit.com/accommodation/bangkok-apartments/", kind: guide, lang: en, cities: [bangkok]}
+  - {name: "Thailand Starter Kit: renting in Phuket", url: "https://www.thailandstarterkit.com/accommodation/renting-in-phuket/", kind: guide, lang: en, cities: [phuket]}
+  - {name: "Thailand Starter Kit: renting in Chiang Mai", url: "https://www.thailandstarterkit.com/accommodation/renting-in-chiangmai/", kind: guide, lang: en, cities: [chiang_mai]}
+  - {name: "Monthly Chiang Mai: resources", url: "https://monthlychiangmai.pages.dev/resources/", kind: group_list, lang: en, cities: [chiang_mai]}
+  - {name: "Global Gallivanting: how to rent a house on Koh Phangan", url: "https://www.global-gallivanting.com/rent-house-koh-phangan-thailand/", kind: guide, lang: en, cities: [koh_phangan]}
+  - {name: "T-Zh: how I lived in a condo in Thailand", url: "https://t-j.ru/apartment-thailand/", kind: guide, lang: ru, cities: [bangkok, pattaya]}
+  - {name: "T-Zh: half a year looking for a flat in Bangkok", url: "https://t-j.ru/kvartiry-v-bangkoke/", kind: guide, lang: ru, cities: [bangkok]}
+  - {name: "Vinsky (awd.is): how to rent a house on Phuket", url: "https://awd.is/dom-na-phukete-kak-arendovat", kind: guide, lang: ru, cities: [phuket]}
+  - {name: "Pantip: Chaikha room (ชายคา)", url: "https://pantip.com/forum/home", kind: forum, lang: th, cities: [bangkok, phuket, chiang_mai, pattaya]}
+  - {name: "Thansettakij: OCPB new rules for house and condo leases", url: "https://www.thansettakij.com/real-estate/650793", kind: guide, lang: th, cities: [bangkok, phuket, chiang_mai, pattaya, koh_phangan]}
+  - {name: "Superagent (Thai): finding a Bangkok condo in Facebook groups, scams", url: "https://www.superagent.co/th/blog/finding-a-bangkok-condo-on-facebook-groups-scams-and-how-to-use-it", kind: guide, lang: th, cities: [bangkok]}

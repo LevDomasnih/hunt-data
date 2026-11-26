@@ -1,0 +1,78 @@
+id: chiang_mai
+name: {en: Chiang Mai, ru: Чиангмай}
+center: [18.7883, 98.9853]
+travel: {mode: scooter_grab, avg_kmh: 25, rush_factor: 1.3, note: "red songthaews and Grab/Bolt; scooter most practical; central areas walkable; rush hour on Nimman/Huay Kaew and Superhighway"}
+utilities_provider: {electricity: PEA, water: PWA}
+
+districts:
+  nimman:
+    name: {en: Nimman, ru: Нимман}
+    aliases: [Nimman, Nimmanhaemin, Nimmanhemin, Maya, One Nimman, Think Park, Soi 1-17 Nimman, นิมมาน]
+    center: [18.7990, 98.9680]
+    note: "nomad hub; cafes, coworking, Maya mall; condos; traffic and noise; highest rents in town"
+  suthep_cmu:
+    name: {en: "Suthep / CMU / Huay Kaew", ru: "Сутеп / университет"}
+    aliases: [Suthep, CMU, Chiang Mai University, Huay Kaew, Huai Kaeo, Canal Road, Klong Chonprathan, Baan Suan, สุเทพ, ห้วยแก้ว]
+    center: [18.8010, 98.9550]
+    note: "next to Nimman and the mountain; students, cheaper apartments, greener"
+  santitham:
+    name: {en: Santitham, ru: Сантитам}
+    aliases: [Santitham, Santi Tham, Chang Phueak, Chang Puak, Sirimangkalajarn, สันติธรรม, ช้างเผือก]
+    center: [18.8040, 98.9800]
+    note: "local, cheaper alternative 5-10 min from Nimman and Old City; apartments and small condos"
+  old_city:
+    name: {en: Old City, ru: "Старый город"}
+    aliases: [Old City, Old Town, Moat, Tha Phae, Thapae, Phra Singh, Chang Moi, คูเมือง, ท่าแพ]
+    center: [18.7877, 98.9931]
+    note: "inside the moat; temples, walkable; guesthouses and small apartments, few condos; tourist noise"
+  riverside_night_bazaar:
+    name: {en: "Night Bazaar / Chang Klan / Riverside", ru: "Найт-базар / Чангклан"}
+    aliases: [Night Bazaar, Chang Klan, Changklan, Ping River, Wat Ket, Wat Gate, Charoen Rat, Riverside, ช้างคลาน, วัดเกต]
+    center: [18.7875, 99.0015]
+    note: "east of the Old City along the Ping; condos with views; flooded in Oct 2024 near the river"
+  hang_dong:
+    name: {en: Hang Dong, ru: Хангдонг}
+    aliases: [Hang Dong, Hangdong, Canal Road south, Mae Hia, Ban Waen, Nong Kwai, Panyaden, หางดง, แม่เหียะ]
+    center: [18.6880, 98.9200]
+    note: "south, houses in moobaans (gated villages) with gardens; international schools (Panyaden, Lanna, Prem nearby); car/scooter essential"
+  mae_rim:
+    name: {en: Mae Rim, ru: Мэрим}
+    aliases: [Mae Rim, Maerim, Mae Sa, แม่ริม]
+    center: [18.9150, 98.9440]
+    note: "north, green valleys, houses, quieter; Prem school nearby"
+  san_sai:
+    name: {en: "San Sai / Nong Han", ru: "Сансай"}
+    aliases: [San Sai, Sansai, Nong Han, Mae Jo, Promenada, สันทราย]
+    center: [18.8530, 99.0400]
+    note: "north-east, cheap houses, Thai suburbs; Promenada mall"
+  san_kamphaeng_doi_saket:
+    name: {en: "Superhighway east / San Kamphaeng road", ru: "Восток / Сан-Кампхенг"}
+    aliases: [Superhighway, Central Festival, San Kamphaeng, Doi Saket, Nong Pa Khrang, Tasala, สันกำแพง, ดอยสะเก็ด]
+    center: [18.8050, 99.0350]
+    note: "east of the river, Central Festival mall; townhouses and houses, value"
+  chiang_mai_land_wualai:
+    name: {en: "Chiang Mai Land / Wualai / Airport", ru: "Чиангмай Ленд / Вуалай"}
+    aliases: [Chiang Mai Land, Wualai, Wua Lai, Airport Plaza, Central Airport, Hai Ya, Sri Phum south, วัวลาย]
+    center: [18.7740, 98.9850]
+    note: "south of the Old City, Saturday walking street, Central Airport mall; mixed apartments"
+
+price_ref:  # monthly, THB, 2025-2026
+  room_apartment: "4k-8k (Santitham, Suthep, local apartment buildings; often monthly contract)"
+  studio: "6k-12k"
+  1br: "9k-18k Nimman/Old City condos with pool; 7k-12k Santitham/Wualai"
+  2br: "15k-30k condo"
+  house_2_3br: "12k-25k Hang Dong/San Sai/Mae Rim moobaan; 25k-45k furnished house with pool or garden near schools"
+  sources:
+    - https://www.superagent.co/en/blog/monthly-rent-in-chiang-mai-what-expats-actually-pay-in-2026
+    - https://www.chiangmailocator.com/wiki-the-role-of-real-estate-agents-p12
+
+overrides:
+  typical_terms:
+    min_term: "Condos 6-12 months; apartment buildings rent month-to-month with 1 month deposit; nomad-oriented condos offer 1-3 months at a premium."
+    deposit: "1 month common for apartments; 2 months for condos/houses on 12-month leases."
+seasons: {high: "Nov-Feb (cool season, nomads)", smoke: "Feb-Apr burning season, PM2.5 very high: discounts, many leave; check air purifiers and window seals", rainy: "Jun-Oct; Ping River floods (Oct 2024)"}
+notes:
+  - "Russian-speaking community smaller; English and Thai are main languages."
+  - "Ask for air purifiers included (smoke season) and A/C in every bedroom."
+  - "Chiang Mai Immigration (71 Moo 3 Sanam Bin Road by the airport per its own site, 2026-11-26; older guides say Promenada) handles TM30/90-day; queues long in high season."
+verified: 2026-11

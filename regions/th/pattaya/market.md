@@ -1,0 +1,17 @@
+# Pattaya: city specifics
+
+Checked 2026-11-25.
+
+- **The shape:** a long strip along the sea with Sukhumvit Road behind it. West of Sukhumvit are condos and the beach, east of it houses, villas and schools. Crossing Sukhumvit at rush hour is the local sport, so choose the side first.
+- **Where newcomers usually live:** Jomtien (beach, many Russian speakers, the widest choice), Pratumnak (green hill, quieter, between the centre and Jomtien), Wongamat and Naklua (calm north, sea-view towers), East Pattaya (houses, pool villas, families), Na Jomtien and Bang Saray (villages by the sea, a car or bike needed). The centre suits the first month, nights are loud.
+- **Price sample:** Dot Property, first three pages per type, read on 25.11.2026, THB a month, mostly agent listings. Condos: studio median 13,000 (n=18), 1BR 20,000 (n=93, middle half 15,000-28,000), 2BR 35,000 (n=84, middle half 30,000-55,000), 3BR 87,500 (n=10). Houses: 3BR 39,000 (n=14), 4BR 70,000 (n=10). Pool villas: 3BR 65,000 (n=16), 4BR 75,000 (n=13).
+- **By area (same sample):** Na Kluea with Wongamat: studio 18,000 (n=7), 1BR 26,500 (n=32), 2BR 50,000 (n=26), many new sea-view towers. Nong Prue, which is the centre, Pratumnak and Jomtien together: studio 12,000 (n=11), 1BR 20,000 (n=61), 2BR 35,000 (n=58). By building name: Jomtien 1BR about 17,500 (n=26), Pratumnak 1BR about 16,000 (n=8), centre 1BR about 21,000 (n=6).
+- **Yearly prices read lower:** an agency overview of 2026 gives 1BR on a yearly lease at 8,000-14,000 in the east, 9,000-16,000 in the centre, 12,000-22,000 on Pratumnak, 13,000-26,000 in Naklua and Wongamat. [Aster of Asia, 2026](https://asterofasia.com/ru/blog/rent-apartment-phuket-pattaya-prices-deposit)
+- **Bargaining:** a renter's city, 10-20% off for 6-12 months is called normal. Older towers (View Talay, Jomtien Complex) give more metres for the money, new ones give pools and gyms. [Aster of Asia, 2026-10-29](https://asterofasia.com/blog/living-in-pattaya-districts-prices-pros-cons-2026), [Thailand Starter Kit, 2026-11-18](https://www.thailandstarterkit.com/moving/living-in-pattaya-with-50000-thai-baht-per-month/)
+- **Transport:** shared baht buses run fixed loops on Beach Road, Second Road and to Jomtien, 10 THB a trip on the loop (Thailand Starter Kit, 2026-11); leave the loop and you are bargaining for a taxi. Bolt and Grab work. In the east and in Bang Saray plan a bike or a car. Helmet fines are regular.
+- **Water on the roads:** on 24.09.2026 up to 50 cm, in places a metre, on Third Road, South and Central Pattaya roads, Beach Road, Soi Buakhao, Sukhumvit and the railway road at Khao Noi and Khao Talo. Check the soi after a shower, not on a sunny day. [Nation Thailand, 2026-09-24](https://www.nationthailand.com/news/general/40071409)
+- **Noise:** Walking Street, Soi Buakhao, Tree Town and the bar sois play until late; construction is everywhere in Jomtien and Wongamat. Look at the plots around the building.
+- **Electricity:** ask for PEA rate on the unit's own meter; building rates of 5-8 THB are common in older towers (unverified range).
+- **Foreign quota:** in many towers the unit belongs to a Thai company or a foreigner through a company. Ask who signs the lease and whether the name matches the Chanote or อ.ช.2.
+- **Immigration:** Chonburi Immigration is on Jomtien Soi 5; owners here know TM30 well, ask for the receipt on the day of check-in.
+- **Season:** November to March is busy with winter stays, May to October has the best yearly deals.

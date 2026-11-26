@@ -1,0 +1,65 @@
+id: almaty
+name: {en: Almaty, ru: Алматы, kk: Алматы}
+center: [43.2380, 76.9450]   # Republic Square area
+travel: {mode: car_taxi_metro, avg_kmh: 20, rush_factor: 1.5, note: "Yandex Go taxi is cheap and the default; one metro line along Abay ave and Tole bi; heavy traffic at peak; the city slopes up to the south (mountains), 'выше'/'ниже' means south/north"}
+
+# 8 administrative districts (акимат, 2026). Centers are approximate (unverified, for distance estimates only).
+districts:
+  medeu:
+    name: {en: Medeu, ru: Медеуский, kk: Медеу}
+    aliases: ["Золотой квадрат", "Golden Square", "Самал", "Самал-1", "Самал-2", "Самал-3", "Достык", "Dostyk Plaza", "Кок-Тобе", "Горный гигант", "Медеу", "Парк 28 панфиловцев", "Зелёный базар", "Нурлы Тау"]
+    center: [43.240, 76.960]
+    note: "prestige and expats; Golden Square (roughly between Abay, Dostyk, Al-Farabi and Nazarbayev/Furmanov avenues, boundaries vary by source) and Samal; old centre near Panfilov Park; foothills up to Medeu; best air in winter higher up; OLX June 2026 1-room avg 148k (older stock skews low)"
+  bostandyk:
+    name: {en: Bostandyk, ru: Бостандыкский, kk: Бостандық}
+    aliases: ["Абая-Розыбакиева", "Аль-Фараби", "Esentai", "Есентай", "Мега", "Mega Alma-Ata", "Орбита", "Коктем", "Алмагуль", "Казахфильм", "Ремизовка", "Керемет", "Тимирязева", "КазНУ", "Политех", "Хрустальный"]
+    center: [43.215, 76.910]
+    note: "most expensive district on OLX June 2026 averages (1-room 189k); many new ЖК, universities, business centres; good for families and students; higher = cleaner air"
+  almaly:
+    name: {en: Almaly, ru: Алмалинский, kk: Алмалы}
+    aliases: ["центр", "Абая-Байтурсынова", "Толе би", "Жибек Жолы", "Арбат", "Абылай хана", "Тастак (часть)"]
+    center: [43.255, 76.915]
+    note: "central, walkable, mostly Soviet stock plus infill ЖК; metro along Tole bi/Abay; close to everything; smog worse than in upper districts"
+  auezov:
+    name: {en: Auezov, ru: Ауэзовский, kk: Әуезов}
+    aliases: ["Аксай", "Аксай-1", "Аксай-2", "Аксай-3", "Аксай-4", "Аксай-5", "Жетысу-1", "Жетысу-2", "Жетысу-3", "Мамыр", "Таугуль", "Сайран", "Mart", "Москва (ТЦ)"]
+    center: [43.225, 76.855]
+    note: "large residential microdistricts, mid-price (OLX June 2026 1-room avg 178k); metro end stations at Saryarka/Momyshuly; good value for families"
+  zhetysu:
+    name: {en: Zhetysu, ru: Жетысуский, kk: Жетісу}
+    aliases: ["Кулагер", "Айнабулак", "Жулдыз", "Кокжиек", "Северное кольцо", "Райымбека (север)"]
+    center: [43.290, 76.930]
+    note: "north, cheaper, older and newer mixed; more smog and traffic; fine on a budget with a car"
+  turksib:
+    name: {en: Turksib, ru: Турксибский, kk: Түрксіб}
+    aliases: ["Аэропорт", "Жас Канат", "Кайрат", "Альмерек", "Турксиб"]
+    center: [43.330, 76.960]
+    note: "north-east by the airport; cheapest 1-room on OLX June 2026 (128k); far from the centre"
+  nauryzbay:
+    name: {en: Nauryzbay, ru: Наурызбайский, kk: Наурызбай}
+    aliases: ["Шугыла", "Каргалы", "Калкаман", "Акжар", "Таусамалы", "Аль-Фараби (запад)"]
+    center: [43.200, 76.790]
+    note: "south-west outskirts, new ЖК and private houses, fast price growth (+46.5% y/y, OLX June 2026, 1-room 167k); car needed"
+  alatau:
+    name: {en: Alatau, ru: Алатауский, kk: Алатау}
+    aliases: ["Шанырак", "Алгабас", "Саялы", "Айгерим", "Акбулак", "Улжан"]
+    center: [43.270, 76.810]
+    note: "west/north-west, many new budget ЖК; fastest rent growth in 2025–26 (+70.5% y/y, OLX June 2026, 1-room 157k); far from centre"
+
+price_ref:   # monthly KZT, decent furnished flat, Nov 2026; estimate from krisha.kz medians (28.10.2026: 1k 227.5k, 2k 350k, 3k 500k)
+  note: "1k = 1-комн (one room + kitchen, studio-like), 2k = living + 1 bedroom, 3k = living + 2 bedrooms; plus utilities"
+  studio: "160k–250k"
+  1k: "190k–300k (Medeu/Bostandyk new ЖК 250k–400k)"
+  2k: "300k–500k (Golden Square/Samal/Esentai 450k–800k)"
+  3k: "450k–800k"
+  daily: "18k–25k per night"
+
+overrides:
+  typical_terms:
+    agent_fee: "50% of one month from the tenant is common; premium flats in Medeu/Bostandyk sometimes 100% (unverified as a measured norm)"
+
+local_notes:
+  - "Seismic zone: prefer monolithic frame or newer buildings; ask the build year"
+  - "Winter smog sits in the lower (northern) part of the city; upper districts (south of Abay, foothills) have cleaner air"
+  - "Heating season 2026–27 started 9 Oct 2026 in stages (24.kz, zakon.kz)"
+  - "AC matters in July–August"

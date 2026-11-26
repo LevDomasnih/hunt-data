@@ -1,0 +1,246 @@
+id: istanbul
+name: {en: Istanbul, ru: Стамбул, tr: İstanbul}
+center: [41.0082, 28.9784]
+travel: {mode: metro_ferry_taxi, avg_kmh: 22, rush_factor: 1.7, note: "Metro, Marmaray, metrobus and ferries beat a car in the centre; taxis are short-supply in the evening. The Bosphorus bridges and the E5 jam in both rush hours; check travel times across the water, not in kilometres"}
+
+districts:
+  caferaga_moda:
+    name: {en: "Caferağa & Moda", ru: "Мода"}
+    aliases: ["Moda", "Caferağa", "Bahariye", "Kadife Sokak", "Barlar Sokağı", "Moda Caddesi"]
+    center: [40.9851, 29.0248]
+    note: "cafes, seafront, bars; most asked on the Asian side"
+  rasimpasa_yeldegirmeni:
+    name: {en: "Yeldeğirmeni", ru: "Ельдеирмени"}
+    aliases: ["Rasimpaşa", "Yeldeğirmeni", "Haydarpaşa", "Osmanağa", "Kadıköy çarşı"]
+    center: [40.997, 29.0261]
+    note: "murals, young, walk to the ferry, old buildings"
+  acibadem_kosuyolu:
+    name: {en: "Acıbadem & Koşuyolu", ru: "Аджибадем и Кошуйолу"}
+    aliases: ["Acıbadem", "Koşuyolu", "Akasya"]
+    center: [41.0035, 29.0378]
+    note: "calm, villas and new blocks, metrobus and M4"
+  hasanpasa_fikirtepe:
+    name: {en: "Hasanpaşa & Fikirtepe", ru: "Хасанпаша и Фикиртепе"}
+    aliases: ["Hasanpaşa", "Fikirtepe", "Eğitim", "Dumlupınar", "Zühtüpaşa"]
+    center: [40.9957, 29.047]
+    note: "towers and redevelopment, next to the Tuesday market"
+  caddebostan_suadiye:
+    name: {en: "Caddebostan & Suadiye", ru: "Джаддебостан и Суадие"}
+    aliases: ["Caddebostan", "Suadiye", "Şaşkınbakkal", "Bağdat Caddesi"]
+    center: [40.9642, 29.0716]
+    note: "the avenue, beach and park, expensive"
+  fenerbahce_feneryolu:
+    name: {en: "Fenerbahçe & Feneryolu", ru: "Фенербахче и Фенеръйолу"}
+    aliases: ["Fenerbahçe", "Feneryolu", "Kalamış", "Kızıltoprak"]
+    center: [40.9767, 29.0453]
+    note: "marina, stadium, calm streets"
+  goztepe_erenkoy:
+    name: {en: "Göztepe & Erenköy", ru: "Гёзтепе и Эренкёй"}
+    aliases: ["Göztepe", "Erenköy", "Ethemefendi", "Sahrayıcedit", "Merdivenköy"]
+    center: [40.9752, 29.0684]
+    note: "families, green, Marmaray stops"
+  kozyatagi_bostanci:
+    name: {en: "Kozyatağı & Bostancı", ru: "Козьятаы и Бостанджы"}
+    aliases: ["Kozyatağı", "Bostancı", "19 Mayıs", "Minibüs Caddesi"]
+    center: [40.9626, 29.0963]
+    note: "offices, ferry to the islands, metro"
+  uskudar_center:
+    name: {en: "Üsküdar centre", ru: "Центр Ускюдара"}
+    aliases: ["Üsküdar Meydan", "Mimar Sinan", "Selimiye", "Salacak", "Doğancılar"]
+    center: [41.0236, 29.0184]
+    note: "Marmaray and ferry hub, traditional"
+  kuzguncuk_beylerbeyi:
+    name: {en: "Kuzguncuk & Beylerbeyi", ru: "Кузгунджук и Бейлербейи"}
+    aliases: ["Kuzguncuk", "Beylerbeyi", "Çengelköy", "Paşalimanı"]
+    center: [41.0322, 29.036]
+    note: "village mood, wooden houses, Bosphorus"
+  altunizade_camlica:
+    name: {en: "Altunizade & Çamlıca", ru: "Алтунизаде и Чамлыджа"}
+    aliases: ["Altunizade", "Acıbadem (Üsküdar)", "Çamlıca", "Bulgurlu", "Ünalan", "Capitol"]
+    center: [41.0184, 29.0442]
+    note: "metro, malls, new blocks"
+  besiktas_center:
+    name: {en: "Beşiktaş centre", ru: "Центр Бешикташа"}
+    aliases: ["Sinanpaşa", "Türkali", "Cihannüma", "Abbasağa", "Muradiye", "Vişnezade", "Akaretler", "Köyiçi"]
+    center: [41.0461, 29.0052]
+    note: "ferry, market, students, steep streets"
+  ortakoy:
+    name: {en: "Ortaköy", ru: "Ортакёй"}
+    aliases: ["Ortaköy", "Mecidiye", "Yıldız", "Dereboyu"]
+    center: [41.0538, 29.0243]
+    note: "mosque by the bridge, weekend crowds, views"
+  gayrettepe_dikilitas:
+    name: {en: "Gayrettepe & Dikilitaş", ru: "Гайреттепе и Дикилиташ"}
+    aliases: ["Gayrettepe", "Dikilitaş", "Balmumcu", "Fulya"]
+    center: [41.0587, 29.0055]
+    note: "metro M2 and M11, offices, calmer"
+  bebek_arnavutkoy:
+    name: {en: "Bebek & Arnavutköy", ru: "Бебек и Арнавуткёй"}
+    aliases: ["Bebek", "Arnavutköy", "Kuruçeşme", "Aşiyan"]
+    center: [41.0763, 29.0433]
+    note: "Bosphorus promenade, premium, no metro"
+  etiler_akatlar:
+    name: {en: "Etiler & Akatlar", ru: "Этилер и Акатлар"}
+    aliases: ["Etiler", "Akatlar", "Akat", "Nisbetiye", "Akmerkez"]
+    center: [41.0853, 29.0306]
+    note: "restaurants, M6, expats"
+  levent_ulus:
+    name: {en: "Levent & Ulus", ru: "Левент и Улус"}
+    aliases: ["Levent", "Kültür", "Ulus", "Konaklar", "Levazım", "Zorlu"]
+    center: [41.0818, 29.0161]
+    note: "offices, malls, villas"
+  nisantasi_tesvikiye:
+    name: {en: "Nişantaşı & Teşvikiye", ru: "Нишанташи и Тешвикие"}
+    aliases: ["Nişantaşı", "Teşvikiye", "Maçka", "Harbiye", "Osmanbey", "Topağacı"]
+    center: [41.0519, 28.9966]
+    note: "elegant, shops, American Hospital"
+  bomonti_ferikoy:
+    name: {en: "Bomonti & Feriköy", ru: "Бомонти и Ферикёй"}
+    aliases: ["Bomonti", "Feriköy", "Kurtuluş", "Cumhuriyet", "Merkez"]
+    center: [41.0491, 28.9794]
+    note: "hip, markets, mixed old and tower blocks; Cumhuriyet was on the 2022 closed list"
+  mecidiyekoy:
+    name: {en: "Mecidiyeköy & Gülbahar", ru: "Меджидиекёй"}
+    aliases: ["Mecidiyeköy", "Gülbahar", "Kuştepe", "Esentepe", "Cevahir"]
+    center: [41.07, 28.9963]
+    note: "transport hub, busy; Mecidiyeköy was on the 2022 closed list"
+  cihangir:
+    name: {en: "Cihangir", ru: "Джихангир"}
+    aliases: ["Cihangir", "Firuzağa", "Çukurcuma", "Kılıçali Paşa", "Pürtelaş"]
+    center: [41.033, 28.9853]
+    note: "cats, cafes, expats, views, old buildings"
+  galata_karakoy:
+    name: {en: "Galata & Karaköy", ru: "Галата и Каракёй"}
+    aliases: ["Galata", "Karaköy", "Şahkulu", "Müeyyedzade", "Bereketzade", "Şişhane"]
+    center: [41.0253, 28.9733]
+    note: "tower, port, tourists, boutique hotels"
+  taksim_istiklal:
+    name: {en: "Taksim & İstiklal", ru: "Таксим и Истикляль"}
+    aliases: ["Taksim", "İstiklal", "Tarlabaşı", "Asmalımescit", "Gümüşsuyu", "Tepebaşı"]
+    center: [41.0313, 28.9752]
+    note: "loud, central; blocks west of Istiklal were on the closed list"
+  balat_fener:
+    name: {en: "Balat & Fener", ru: "Балат и Фенер"}
+    aliases: ["Balat", "Fener", "Ayvansaray", "Unkapanı"]
+    center: [41.032, 28.9483]
+    note: "coloured houses, cafes, cheap"
+  sultanahmet_eminonu:
+    name: {en: "Sultanahmet & Eminönü", ru: "Султанахмет и Эминёню"}
+    aliases: ["Sultanahmet", "Eminönü", "Sirkeci", "Cankurtaran", "Hobyar"]
+    center: [41.0098, 28.9764]
+    note: "old city, tourists, few homes"
+  aksaray_findikzade:
+    name: {en: "Aksaray & Fındıkzade", ru: "Аксарай и Фындыкзаде"}
+    aliases: ["Aksaray", "Fındıkzade", "Haseki", "Çapa", "Yusufpaşa"]
+    center: [41.0083, 28.9503]
+    note: "transport, budget, dense"
+  maslak_ayazaga:
+    name: {en: "Maslak & Ayazağa", ru: "Маслак и Аязага"}
+    aliases: ["Maslak", "Ayazağa", "Vadistanbul", "Darüşşafaka", "Huzur", "Ağaoğlu"]
+    center: [41.11, 29.0206]
+    note: "offices, new compounds, M2"
+  istinye_tarabya:
+    name: {en: "İstinye & Tarabya", ru: "Истинье и Тарабья"}
+    aliases: ["İstinye", "Tarabya", "Yeniköy", "Emirgan", "Ferahevler", "Rumelihisarı"]
+    center: [41.1151, 29.0555]
+    note: "Bosphorus villages, families, schools"
+  kilyos_north:
+    name: {en: "Kilyos & north", ru: "Кильос и север"}
+    aliases: ["Kilyos", "Kumköy", "Zekeriyaköy", "Demirciköy", "Sarıyer merkez", "Büyükdere"]
+    center: [41.1964, 29.0292]
+    note: "forest villas, beach, car only"
+  caglayan_merkez:
+    name: {en: "Çağlayan & centre", ru: "Чаглаян и центр"}
+    aliases: ["Çağlayan", "Merkez", "Kağıthane merkez", "Talatpaşa", "Yahya Kemal"]
+    center: [41.0746, 28.98]
+    note: "courthouse area, M7, new towers"
+  seyrantepe_cendere:
+    name: {en: "Seyrantepe & Cendere", ru: "Сейрантепе и Джендере"}
+    aliases: ["Seyrantepe", "Cendere", "Axis Kağıthane", "Hamidiye", "Yeşilce"]
+    center: [41.0968, 28.9892]
+    note: "M11 to the airport, M7, new compounds"
+  celiktepe_gultepe:
+    name: {en: "Çeliktepe & Gültepe", ru: "Челиктепе и Гюльтепе"}
+    aliases: ["Çeliktepe", "Gültepe", "Emniyetevleri", "Ortabayır", "Sanayi"]
+    center: [41.0837, 28.9998]
+    note: "cheap next to Levent, M2, steep"
+  bakirkoy_atakoy:
+    name: {en: "Bakırköy & Ataköy", ru: "Бакыркёй и Атакёй"}
+    aliases: ["Bakırköy", "Ataköy", "Osmaniye", "Zuhuratbaba", "Zeytinlik"]
+    center: [40.979, 28.8724]
+    note: "marina, malls, Marmaray, trees"
+  yesilkoy_yesilyurt:
+    name: {en: "Yeşilköy & Yeşilyurt", ru: "Йешилькёй и Йешилюрт"}
+    aliases: ["Yeşilköy", "Yeşilyurt"]
+    center: [40.959, 28.8226]
+    note: "villas, quiet, seaside cafes"
+  florya:
+    name: {en: "Florya", ru: "Флорья"}
+    aliases: ["Florya", "Şenlikköy", "Basınköy"]
+    center: [40.9811, 28.7951]
+    note: "beach, aquarium, new blocks"
+  beylikduzu_center:
+    name: {en: "Beylikdüzü centre", ru: "Центр Бейликдюзю"}
+    aliases: ["Barış", "Cumhuriyet", "Adnan Kahveci", "Büyükşehir", "Beykent"]
+    center: [40.9989, 28.6523]
+    note: "metrobus terminus, malls, Yaşam Vadisi"
+  gurpinar_marina:
+    name: {en: "Gürpınar & marina", ru: "Гюрпынар и марина"}
+    aliases: ["Gürpınar", "Marmara", "Dereağzı", "Sahil", "West Marina"]
+    center: [40.9899, 28.611]
+    note: "sea, marina, new towers"
+  yakuplu:
+    name: {en: "Yakuplu & Kavaklı", ru: "Якуплу и Кавакли"}
+    aliases: ["Yakuplu", "Kavaklı"]
+    center: [40.9884, 28.6697]
+    note: "budget, big compounds"
+  bati_atasehir:
+    name: {en: "Batı Ataşehir", ru: "Западный Аташехир"}
+    aliases: ["Batı Ataşehir", "Barbaros", "Varyap", "Watergarden"]
+    center: [40.9903, 29.1036]
+    note: "towers, restaurants"
+  dogu_atasehir:
+    name: {en: "Doğu Ataşehir", ru: "Восточный Аташехир"}
+    aliases: ["Doğu Ataşehir", "Atatürk Mahallesi", "Metropol", "Finans Merkezi"]
+    center: [40.9908, 29.1266]
+    note: "finance centre, new towers"
+  kucukbakkalkoy_icerenkoy:
+    name: {en: "Küçükbakkalköy & İçerenköy", ru: "Кючюкбаккалкёй и Ичеренкёй"}
+    aliases: ["Küçükbakkalköy", "İçerenköy", "Kayışdağı", "Ferhatpaşa", "Örnek"]
+    center: [40.9803, 29.1131]
+    note: "mixed prices, old and new"
+  maltepe_center:
+    name: {en: "Maltepe centre", ru: "Центр Мальтепе"}
+    aliases: ["Yalı", "Bağlarbaşı", "Altayçeşme", "Feyzullah", "Maltepe sahil"]
+    center: [40.9256, 29.14]
+    note: "seaside park, M4 and Marmaray"
+  kucukyali_idealtepe:
+    name: {en: "Küçükyalı & İdealtepe", ru: "Кючюкъялы и Идеалтепе"}
+    aliases: ["Küçükyalı", "İdealtepe", "Altıntepe", "Çınar", "Aydınevler"]
+    center: [40.9391, 29.1184]
+    note: "families, Hilltown, Marmaray"
+  cevizli:
+    name: {en: "Cevizli", ru: "Джевизли"}
+    aliases: ["Cevizli", "Maltepe Piazza", "Zümrütevler", "Esenkent"]
+    center: [40.9163, 29.147]
+    note: "towers near E5, M4"
+
+price_ref:   # monthly TRY, decent flat, Nov 2026; basis = bedrooms (1+1 = 1). Century 21 sample 25.11.2026 plus emlakjet statistics Oct-Nov 2026, see market.md
+  note: "Century 21 Türkiye rent ads, Istanbul, 25.11.2026: 1BR median 46k (n=20), 2BR median 55k (n=45), 3BR median 77k (n=41); weighted to Kadıköy, Sarıyer and better stock; emlakjet averages by district in market.md"
+  studio: "25k–42k (1+0)"
+  1br: "30k–60k (Fatih, Beylikdüzü 20k–32k)"
+  2br: "38k–75k (Bebek, Etiler, Bağdat Caddesi 70k–130k)"
+  3br: "55k–110k"
+  furnished_mid_term: "Flatio 561–1402 EUR a month in Nov 2026 (n=7 read of 90)"
+
+overrides:
+  typical_terms:
+    agent_fee: "One month + 20% VAT, usually all from the tenant; write down half each if you can"
+    deposit: "1 month for empty flats, 2 for furnished, never more than 3"
+
+local_notes:
+  - "Earthquake first: ask the build year, look for buildings after 2000 or rebuilt after 2012; ground on the Marmara shore is weaker"
+  - "Ikamet: Fatih and Esenyurt were still reported closed after June 2026; check the mahalle before you pay"
+  - "European side for nightlife and offices, Asian side for calm and space; a ferry ride of 20 minutes is normal"
+  - "Water pressure is low on top floors; many houses have tanks (hidrofor)"
+  - "Two airports: IST in the north-west, SAW on the Asian side"

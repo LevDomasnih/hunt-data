@@ -1,0 +1,20 @@
+# The 3D city map (skills/hunt-art/scripts/citymap.py). Coordinates are lon, lat. Landmark kinds: skills/hunt-art/scripts/citymap/houses.js.
+bangkok:
+  country: thailand
+  join: 0.012                                 # the city between the pack areas is city too
+  extend: [[100.486, 13.718, 100.506, 13.772]]   # the old town and the west bank by the river: the Grand Palace, Wat Arun
+  names: {silom_sathorn: Силом, lang_suan_ploenchit: Лангсуан, phra_khanong_on_nut: Оннут}
+  rivers: [[Чао Прайя, Chao Phraya, 100.5065, 13.705, 70]]
+  landmarks:
+    - [mahanakhon, Маханакхон, 100.5283, 13.7234]
+    - [statetower, Стейт Тауэр, 100.5168, 13.7215]
+    - [iconsiam, Иконсиам, 100.5106, 13.7267]
+    - [baiyoke, Байок, 100.5404, 13.7543]
+    - [palace, Большой дворец, 100.4913, 13.7500]
+    - [prang, Ват Арун, 100.4889, 13.7437]
+phuket:
+  country: thailand
+pattaya:
+  country: thailand
+chiang_mai:
+  country: thailand

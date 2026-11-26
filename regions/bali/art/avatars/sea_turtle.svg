@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96">
+  <path d="M36 38 C26 28 15 26 9 31 C14 39 25 45 36 47 Z" fill="#C9DFA4"/>
+  <path d="M60 38 C70 28 81 26 87 31 C82 39 71 45 60 47 Z" fill="#C9DFA4"/>
+  <path d="M39 66 C31 69 26 75 27 81 C33 80 39 76 43 71 Z" fill="#C9DFA4"/>
+  <path d="M57 66 C65 69 70 75 69 81 C63 80 57 76 53 71 Z" fill="#C9DFA4"/>
+  <path d="M45 74 L48 86 L51 74 Z" fill="#C9DFA4"/>
+  <ellipse cx="48" cy="19" rx="7.5" ry="9" fill="#C9DFA4"/>
+  <ellipse cx="48" cy="52" rx="19" ry="24" fill="#5E8B4E"/>
+  <polygon points="48,32 55,36 55,45 48,49 41,45 41,36" fill="#8DB56C"/>
+  <polygon points="48,51 55,55 55,63 48,67 41,63 41,55" fill="#8DB56C"/>
+  <path d="M39 37 L39 46 L32 50 C31 44 33 39 39 37 Z" fill="#8DB56C"/>
+  <path d="M57 37 L57 46 L64 50 C65 44 63 39 57 37 Z" fill="#8DB56C"/>
+  <path d="M39 56 L39 64 C35 63 32 59 32 54 Z" fill="#8DB56C"/>
+  <path d="M57 56 L57 64 C61 63 64 59 64 54 Z" fill="#8DB56C"/>
+  <circle cx="44.5" cy="16" r="1.8" fill="#1F2623"/><circle cx="51.5" cy="16" r="1.8" fill="#1F2623"/>
+</svg>

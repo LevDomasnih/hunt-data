@@ -1,0 +1,123 @@
+id: rs
+name: {en: Serbia, ru: Сербия, sr: Srbija}
+currency: EUR               # rents are quoted in euro; utilities and state fees are in dinars (RSD)
+drive: car                  # both cities live on foot, buses, trams and taxis; "car" = ride times, not scooter
+currency_note: "Rents are quoted in EUR and paid in EUR cash or in dinars at the day's rate. About 117 RSD per EUR in 2026 (unverified, check nbs.rs on the day). Bills (electricity, Infostan, heating) are in RSD."
+languages:
+  - {code: sr, note: "default for owners and local agents; Latin script is fine, polite Vi, short Viber or WhatsApp messages"}
+  - {code: en, note: "younger owners, agencies and almost everyone under 40 in Belgrade and Novi Sad"}
+  - {code: ru, note: "Russian-speaking realtors and Telegram chats; many owners understand some Russian but answer in Serbian"}
+timezone: Europe/Belgrade
+owner_docs: {en: "the list nepokretnosti from eKatastar and the owner's ID, so the names match", ru: "лист непокретности из eKatastar и удостоверение хозяина, чтобы имена совпали"}
+units: {area: m2, price_period: month}
+
+listing_fields:
+  rooms_rs: {type: string, note: "Serbian structure: garsonjera 0.5 = studio, jednosoban 1.0 = one room + kitchen, jednoiposoban 1.5 and dvosoban 2.0 = living room + 1 bedroom, dvoiposoban 2.5 and trosoban 3.0 = 2 bedrooms, 3.5-4.0 = 3 bedrooms"}
+  furnished: {type: enum, values: [full, partial, none], note: "namešten / polunamešten / prazan; most rentals are furnished"}
+  heating: {type: enum, values: [central_flat_rate, central_by_use, gas, heat_pump_or_ac, electric_storage, wood_pellet], note: "CG (centralno, city heating), by use (po utrošku), EG / gas, klima, TA peć, pellet; decides the winter bill"}
+  beli_karton_ok: {type: bool, note: "owner agrees to register the tenants (prijava boravišta, beli karton) within 24 h of move-in"}
+  re_registration_ok: {type: bool, note: "owner agrees to repeat the white card after each re-entry (30-day visa-free nationals) or gives a power of attorney"}
+  contract_written: {type: bool, note: "written lease in the owner's name; mandatory by law"}
+  contract_term_months: {type: int, note: "12 is the usual ask and what banks and the residence file want"}
+  statement_for_residence: {type: bool, note: "owner signs the landlord's statement (izjava stanodavca) for the residence permit address"}
+  owner_or_agent: {type: enum, values: [owner, agent, agent_says_owner], note: "vlasnik / agencija; agency ads must carry the Reg. br. of the broker register"}
+  agent_fee: {type: string, note: "usually 50% of one month, sometimes 100%, some agencies bez provizije"}
+  deposit: {type: string, note: "usually one month, return terms"}
+  infostan: {type: string, note: "Belgrade Infostan or Novi Sad objedinjena naplata: monthly RSD, summer and winter"}
+  internet_ready: {type: bool, note: "contract is normally in the owner's name"}
+  floor_lift: {type: string, note: "e.g. 4/6, lift; visoko prizemlje = raised ground floor, VPR; potkrovlje = attic"}
+  parking: {type: enum, values: [none, street_zone, own_spot, garage], note: "street zones are paid and timed in the centres"}
+  pets: {type: enum, values: [allowed, ask, no]}
+  kids: {type: enum, values: [allowed, ask, no]}
+
+brief_questions:
+  - id: citizenship_stay
+    text:
+      en: "Which passport, and how long in Serbia in total? Russia, Belarus and Kazakhstan get 30 days per entry, the EU, UK, US, Israel and Ukraine 90 days"
+      ru: "По какому паспорту и сколько всего будете в Сербии? Россия, Беларусь и Казахстан 30 дней за въезд, ЕС, Британия, США, Израиль и Украина 90 дней"
+  - id: residence_plan
+    text:
+      en: "Do you plan a residence permit (boravak), and on what basis? A lease alone is not a basis, it only proves the address"
+      ru: "Планируете ВНЖ (боравак) и на каком основании? Одна аренда не основание, она только подтверждает адрес"
+    options: [no, have_already, company_or_ip, work, study_or_course, family, property, not_sure]
+  - id: white_card
+    text:
+      en: "Is the white card (registration at the address) a must for you?"
+      ru: "Белый картон (регистрация по адресу) обязателен?"
+    options: [yes, nice_to_have, no]
+  - id: heating
+    text:
+      en: "Any heating wish? City heating is calm and fixed, gas or heat pump depends on use, electric is the dear one in winter"
+      ru: "Есть пожелания по отоплению? Городское ровное и предсказуемое, газ и тепловой насос по расходу, электрическое дорогое зимой"
+    options: [city_heating, any_but_electric, any]
+  - id: payment
+    text:
+      en: "How will you pay: euro cash, a Serbian account, or a transfer from abroad?"
+      ru: "Как будете платить: наличные евро, сербский счёт или перевод из-за границы?"
+    options: [cash_eur, serbian_account, foreign_transfer, mixed]
+  - id: agent_fee_ok
+    text:
+      en: "OK to pay an agency fee (usually half a month), or owners and no-fee agencies only?"
+      ru: "Готовы платить комиссию агентству (обычно полмесяца) или только хозяева и без комиссии?"
+    options: [ok, owners_only, depends]
+  - id: pets_kids
+    text: {en: "Pets or kids moving in?", ru: "Будут дети или животные?"}
+
+typical_terms:
+  min_term: "12 months is the standard ask, 6 months is negotiable; 1-3 months exists as a dearer mid-term or through Airbnb and stan na dan"
+  deposit: "One month's rent most often (4zida tenant guide 2026, City Expert via biznis.rs 2026-08-01); two months for pets or expensive flats (unverified as a measured norm); no legal cap"
+  advance: "First month at signing, then monthly in advance; offering 3 months upfront sometimes buys a discount"
+  agent_fee: "No legal amount; only whoever signed the brokerage contract owes it. Practice: 50% of one month from the tenant, sometimes 100%; City Expert lists many flats bez provizije"
+  utilities: "Extra: Infostan or the Novi Sad joint bill (heating, water, garbage, building), electricity (EPS), internet. Budget 80-100 EUR in summer and 150-260 EUR in a gas or electric winter for about 50 m2"
+  payment_methods: [cash, bank_transfer]
+  payment_note: "Euro cash against a signed receipt is the everyday way for non-residents. After Alta banka lost its licence on 2026-10-30 and Poštanska štedionica stopped opening accounts on a white card alone (2026-08-28), do not plan on a quick Serbian account"
+
+red_flags:
+  - {pattern: "depozit pre gledanja|kapara unapred|депозит до просмотра", why: "The main rental scam: money first, flat later or never"}
+  - {pattern: "vlasnik je u inostranstvu|ključ šalje kurir|хозяин за границей", why: "Classic remote-owner scam; 4zida's own guide lists it"}
+  - {pattern: "cena mnogo niža od ostalih|цена сильно ниже соседних", why: "Fake listing with stolen photos, or a flat with no registration"}
+  - {pattern: "bez belog kartona|ne prijavljujem strance|картон не делаем", why: "Registration within 24 h is the owner's legal duty; without it no bank, no residence permit and a fine risk"}
+  - {pattern: "bez ugovora|ugovor nije potreban", why: "The law asks for a written lease; 40% of tenants have none and have nothing to show in a dispute"}
+  - {pattern: "ključ i depozit kod prijatelja|daje rođak bez punomoćja", why: "A relative without a power of attorney cannot register you"}
+  - {pattern: "otkazni rok 7 dana|iseljenje odmah", why: "The law does not allow a notice period under 90 days in a flat lease"}
+  - {pattern: "članarina agenciji|uplata za listu stanova", why: "Paid lists and membership fees are not a brokerage service; walk away"}
+  - {pattern: "provizija pre potpisivanja ugovora", why: "The fee is for the concluded lease and only under a signed brokerage contract"}
+  - {pattern: "depozit se ne vraća", why: "A non-refundable deposit is a fee"}
+  - {pattern: "nema uknjižbe|u postupku legalizacije", why: "Not registered flat: hard to prove the owner, registration may fail; ask what document there is"}
+  - {pattern: "samo za Srbe|ne strancima", why: "Discriminatory filter; skip and do not argue"}
+
+scams:
+  - name: "Deposit for a flat that is not theirs"
+    how_to_avoid: "See the flat in person, meet the owner, compare the name on the list nepokretnosti with the ID, then sign and pay"
+  - name: "Copied photos with a low price"
+    how_to_avoid: "Reverse image search, search the same flat on 4zida, oglasi.rs and City Expert, ask for a live video with today's date"
+  - name: "Someone rents a flat and re-lets it to many"
+    how_to_avoid: "Only the registered owner or a person with a notarised power of attorney signs; sublets need the owner's written consent"
+  - name: "Paid list or membership agency"
+    how_to_avoid: "Real brokers are in the register of the Ministry of Trade, put their Reg. br. in the ad and are paid when the lease is signed"
+  - name: "Facebook group owner with an urgent story"
+    how_to_avoid: "No viewing today means no money; a 600 EUR loss on rent and deposit upfront was reported in a rental group"
+  - name: "Promised white card that never comes"
+    how_to_avoid: "Agree the registration date before paying, do it on the move-in day in eUprava or at the police together"
+  - name: "Deposit kept at move-out"
+    how_to_avoid: "Handover record with photos and meter readings, a signed deposit receipt, return days and deductions in the lease"
+
+legal_flags:
+  - {id: white_card_24h, text: "Whoever lets for money must register the foreigner within 24 hours (Law on Foreigners art 111); fine for a private landlord 5,000-150,000 RSD (art 120). Agree it before paying", when: "before signing and on move-in day"}
+  - {id: white_card_each_entry, text: "After every re-entry and every address change the white card is made anew; people on 30-day visa-free cycles need an owner who agrees to it", when: "brief and before signing"}
+  - {id: lease_not_residence_basis, text: "A lease is not a basis for a residence permit. Art 40 lists work, study, language course, family, property ownership and others; the lease and the landlord's statement only prove the address", when: "brief"}
+  - {id: stay_limit, text: "Visa-free: Russia, Belarus, Kazakhstan 30 days per entry; EU, UK, US, Israel, Ukraine, Georgia 90 days. Visa runs are risky in 2026: police may treat them as illegal stay", when: "brief"}
+  - {id: written_lease, text: "The flat lease must be in writing (Housing Law art 70); notarisation is not required", when: "before paying"}
+  - {id: notice_90, text: "The notice period agreed in a flat lease cannot be under 90 days (Housing Law art 70). A fixed-term lease ends on its date, so write your own early-exit clause; if the lease names no notice the fallback may be 8 days (Law on Obligations art 597)", when: "contract review"}
+  - {id: ownership_check, text: "Check the owner in eKatastar (free public search by address or parcel) and match with the ID", when: "before paying"}
+  - {id: address_change_3d, text: "With a residence permit, report a new address within 3 days (art 110)", when: "after move-in"}
+  - {id: landlord_tax, text: "Landlord's tax, not yours: 20% on 75% of the rent, filed by the owner within 30 days of each payment (PP OPO). A copy of the lease goes to the local tax office within 30 days", when: "if the owner refuses a contract because of tax"}
+  - {id: fee_contract, text: "You owe an agency only if you signed a brokerage contract with a stated fee; a viewing receipt is not that", when: "before a viewing with an agent"}
+  - {id: no_lockout, text: "Eviction only through an enforcement document or court; changing locks or cutting power is not lawful", when: "dispute"}
+  - {id: visa_policy_watch, text: "Serbia wants Schengen readiness by the end of 2027; the government said in August 2026 that visas for Russians are not planned, but check before each plan", when: "brief, long stays"}
+
+season_months: {high: [8, 9, 10], low: [12, 1, 2, 6, 7]}   # students and families Aug-Oct; calm midwinter and early summer (market.md); no wet season
+location: {rings: [10, 20, 40], weights: [1.0, 0.7, 0.3]}   # free-flow ride minutes and their weights; rush hour is a note via travel.rush_factor
+verified: 2026-11
+power: {prepaid: false, tokens: {en: "Monthly EPS bill by meter: pay in a bank app, at the post office or a menjačnica, or give the cash to the owner against the bill; the contract stays in the owner's name", ru: "Ежемесячный счёт EPS по счётчику: банк, почта, менячница или наличными хозяину по квитанции; договор остаётся на хозяине"}, tariff_kwh: 12, currency: RSD, outage_phone: "0800360300", note: {en: "EPS price list as quoted on 2026-08-19, before excise and VAT: up to 350 kWh a month 9.61 day and 2.40 night, 350-1200 kWh 14.42 and 3.61, above 1200 28.84 and 7.21 RSD. Night rate 0-8 in Belgrade, 23-7 in Vojvodina, two-tariff meters only. 12 RSD is our all-in estimate (unverified); an autumn 2026 increase was promised, check eps.rs", ru: "Прайс EPS на 19.08.2026 без акциза и НДС: до 350 кВт·ч в месяц 9,61 днём и 2,40 ночью, 350–1200 кВт·ч 14,42 и 3,61, выше 1200 28,84 и 7,21 динара. Ночь 0–8 в Белграде и 23–7 в Воеводине, только с двухтарифным счётчиком. 12 динаров наша оценка со всеми налогами (unverified); осенью 2026 обещали повышение, смотрите eps.rs"}}
+visa: {extend_lead_days: 14, remind_days_before: 7, note: {en: "Visa-free days: Russia, Belarus, Kazakhstan 30 per entry, EU, UK, US, Israel, Ukraine 90. They are not extended; file for residence while your stay is legal (online or at the police, decision in 30 days) or leave. Permit renewal: from 3 months before the end to the last day", ru: "Безвиз: Россия, Беларусь, Казахстан 30 дней за въезд, ЕС, Британия, США, Израиль, Украина 90. Его не продлевают: подать на ВНЖ, пока пребывание законно (онлайн или в полиции, решение 30 дней), или выехать. Продление ВНЖ с 3 месяцев до конца срока и до последнего дня"}}

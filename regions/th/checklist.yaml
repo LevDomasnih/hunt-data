@@ -1,0 +1,43 @@
+# On-site viewing checklist for Thailand: members tick ok / not ok and add a short note in the Mini App.
+# icon = lucide icon name from the allowed list in core/PACK_FORMAT.md.
+items:
+  - id: ac_all
+    icon: air-vent
+    label: {en: "AC in every room", ru: "Кондиционер в каждой комнате"}
+    hint: {en: "Run each AC for 5 minutes · cold air and no drip", ru: "Включи каждый на 5 минут · холодит и не капает"}
+  - id: water_pressure
+    icon: droplets
+    label: {en: "Water pressure and hot water", ru: "Напор и горячая вода"}
+    hint: {en: "Open the shower and the kitchen tap · check the water heater", ru: "Включи душ и кран на кухне · проверь водонагреватель"}
+  - id: mould
+    icon: cloud-rain
+    label: {en: "Mould and damp", ru: "Плесень и сырость"}
+    hint: {en: "Check ceilings · wardrobes and window frames · worse when rainy", ru: "Проверь потолки · шкафы и рамы · в сезон дождей хуже"}
+  - id: internet
+    icon: wifi
+    label: {en: "Internet and mobile signal", ru: "Интернет и мобильная связь"}
+    hint: {en: "Run a speed test · ask if fibre is included or a 12-month plan", ru: "Спидтест · интернет включён или свой контракт на год"}
+  - id: noise
+    icon: volume-2
+    label: {en: "Noise from road · bars · works", ru: "Шум · дорога · бары · стройка"}
+    hint: {en: "Listen with windows open · ask about night bars and building works", ru: "Послушай с открытым окном · спроси про бары и стройку"}
+  - id: insects
+    icon: bug
+    label: {en: "Ants and insects", ru: "Муравьи и насекомые"}
+    hint: {en: "Look in the kitchen · bathroom drains and the balcony", ru: "Посмотри кухню · сливы в ванной и балкон"}
+  - id: appliances
+    icon: refrigerator
+    label: {en: "Fridge and appliances", ru: "Холодильник и техника"}
+    hint: {en: "Fridge cools · washer runs · stove and microwave work", ru: "Холодильник морозит · стиралка крутит · плита и микроволновка"}
+  - id: electricity_rate
+    icon: zap
+    label: {en: "Power meter and rate", ru: "Счётчик и тариф на свет"}
+    hint: {en: "Photo the meter · ask THB per kWh · gov rate is about 4", ru: "Сфоткай счётчик · спроси цену за кВт·ч · госцена около 4 бат"}
+  - id: facilities
+    icon: building
+    label: {en: "Pool · gym · juristic office", ru: "Бассейн · зал · офис дома"}
+    hint: {en: "Visit the juristic office · ask rules · fees and hours", ru: "Зайди в офис управляющей · правила · сборы и часы"}
+  - id: security
+    icon: key
+    label: {en: "Security and keycards", ru: "Охрана и ключ-карты"}
+    hint: {en: "Ask how many keycards you get · check guards and CCTV", ru: "Сколько ключ-карт выдадут · охрана и камеры"}

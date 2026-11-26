@@ -1,0 +1,43 @@
+# On-site viewing checklist for Bali: members tick ok / not ok and add a short note in the Mini App.
+# icon = lucide icon name from the allowed list in core/PACK_FORMAT.md.
+items:
+  - id: water_pressure
+    icon: droplets
+    label: {en: "Water pressure and hot water", ru: "Напор и горячая вода"}
+    hint: {en: "Open the shower and the kitchen tap for a minute", ru: "Включи душ и кран на кухне на минуту"}
+  - id: mould
+    icon: cloud-rain
+    label: {en: "Mould, damp, smell", ru: "Плесень, сырость, запах"}
+    hint: {en: "Sniff wardrobes and bathrooms · look for black spots on ceilings", ru: "Понюхай шкафы и ванные · ищи чёрные пятна на потолке"}
+  - id: ac_all
+    icon: air-vent
+    label: {en: "Every AC works", ru: "Все кондиционеры работают"}
+    hint: {en: "Run each AC for 5 minutes · it cools and does not drip", ru: "Включи каждый кондиционер на 5 минут · холодит и не капает"}
+  - id: internet
+    icon: wifi
+    label: {en: "Signal and Wi-Fi", ru: "Связь и Wi-Fi"}
+    hint: {en: "Run a speed test in the bedroom · check mobile signal inside", ru: "Сделай спидтест в спальне · проверь мобильную связь внутри"}
+  - id: road_noise
+    icon: car
+    label: {en: "Road noise", ru: "Шум с дороги"}
+    hint: {en: "Stand in the bedroom with doors closed · listen for scooters", ru: "Постой в спальне с закрытыми дверями · слышны ли байки"}
+  - id: construction
+    icon: hard-hat
+    label: {en: "Construction nearby", ru: "Стройка рядом"}
+    hint: {en: "Look over the walls and ask about the plots next door", ru: "Посмотри за забор и спроси про соседние участки"}
+  - id: dogs
+    icon: dog
+    label: {en: "Neighbours' dogs", ru: "Собаки соседей"}
+    hint: {en: "Listen for barking · ask the caretaker what nights are like", ru: "Прислушайся к лаю · спроси смотрителя как ночью"}
+  - id: power_meter
+    icon: plug
+    label: {en: "Power meter (tokens)", ru: "Счётчик света (токены)"}
+    hint: {en: "Photo the meter · check token balance and VA capacity", ru: "Сфоткай счётчик · проверь остаток токенов и мощность VA"}
+  - id: pool_equipment
+    icon: waves
+    label: {en: "Pool pump and clean water", ru: "Насос и вода в бассейне"}
+    hint: {en: "Check the pump runs and the water is clear · ask who cleans it", ru: "Проверь что насос работает и вода чистая · кто чистит"}
+  - id: insects
+    icon: bug
+    label: {en: "Ants and insects", ru: "Муравьи и насекомые"}
+    hint: {en: "Look in the kitchen and under the sink for ants and droppings", ru: "Посмотри кухню и под раковиной · муравьи и помёт"}

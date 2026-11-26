@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="currentColor">
+  <mask id="ge-mark-m" maskUnits="userSpaceOnUse" x="0" y="0" width="64" height="64">
+    <rect width="64" height="64" fill="#fff"/>
+    <g fill="none" stroke="#000" stroke-width="2.4" stroke-linecap="round">
+      <path d="M24 16 Q32 19 40 16"/>
+      <path d="M32 24 V46"/>
+      <path d="M28 24 C25 30 22 36 20 45"/>
+      <path d="M36 24 C39 30 42 36 44 45"/>
+      <path d="M24.500 24 C19 29 14 34 11 41"/>
+      <path d="M39.500 24 C45 29 50 34 53 41"/>
+    </g>
+  </mask>
+  <g mask="url(#ge-mark-m)">
+    <path d="M32 4 C38 4 42 7 41.500 11 C41 15 39.500 17 41 20 C49 25 61 34 61 45 C61 54 48 59 32 59 C16 59 3 54 3 45 C3 34 15 25 23 20 C24.500 17 23 15 22.500 11 C22 7 26 4 32 4 Z"/>
+  </g>
+</svg>

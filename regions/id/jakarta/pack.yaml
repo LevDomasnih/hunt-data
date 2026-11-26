@@ -1,0 +1,100 @@
+id: jakarta
+name: {en: Jakarta, ru: Джакарта, id: Jakarta}
+center: [-6.1950, 106.8230]   # Bundaran HI
+travel: {mode: mrt_krl_taxi, avg_kmh: 18, rush_factor: 2.0, note: "Gojek, Grab and Blue Bird everywhere; MRT Lebak Bulus to Bundaran HI, LRT, commuter KRL, TransJakarta. 10 km took 26 min on average in 2025 (TomTom via detikOto, 2026-01-22). Odd-even plates on about 26 roads on workdays 06:00-10:00 and 16:00-21:00. Within 10 minutes' walk of a station beats kilometres; BSD and Alam Sutera to Sudirman is 1.5 hours by car at peak (estimate)"}
+utilities_provider: {electricity: PLN, water: "PAM Jaya in Jakarta; estate or regional water companies in BSD, Alam Sutera and Gading Serpong"}
+
+# 14 areas = unions of OSM kelurahan; ids equal the country districts.yaml areas. Centers checked to be inside the outline.
+districts:
+  menteng:
+    name: {en: Menteng and Cikini, ru: Ментенг и Чикини, id: Menteng}
+    aliases: ["Cikini", "Gondangdia", "Kebon Sirih", "Pegangsaan", "Bundaran HI", "Grand Indonesia", "Menteng Park", "Ментенг", "Чикини"]
+    center: [-6.1970, 106.8330]
+    note: "embassies, parks, MRT and KRL; few apartments, houses from premium up; some apartments near Kuningan call themselves Menteng"
+  sudirman_thamrin:
+    name: {en: "Sudirman, Thamrin and Benhil", ru: "Судирман, Тамрин и Бенхил", id: Sudirman}
+    aliases: ["Thamrin", "Benhil", "Bendungan Hilir", "Karet Tengsin", "Dukuh Atas", "Tanah Abang", "Kebon Kacang", "Thamrin Residence", "Cosmo Terrace", "Sahid Sudirman", "Sudirman Park", "GBK", "Gelora", "Судирман"]
+    center: [-6.2080, 106.8140]
+    note: "towers, MRT, airport train; older blocks (Thamrin Residence, Sudirman Park) are the affordable ones"
+  kuningan:
+    name: {en: Kuningan and Setiabudi, ru: Кунинган и Сетиабуди, id: Kuningan}
+    aliases: ["Setiabudi", "Mega Kuningan", "Rasuna Said", "Casablanca (west)", "Satrio", "Karet", "Taman Rasuna", "Bellagio", "Ciputra World", "Setiabudi Sky Garden", "Кунинган", "Сетиабуди"]
+    center: [-6.2205, 106.8290]
+    note: "the widest apartment choice from Taman Rasuna to luxury; LRT, offices, hospitals"
+  senopati_scbd:
+    name: {en: "SCBD, Senopati and Senayan", ru: "SCBD, Сенопати и Сенаян", id: "SCBD Senopati"}
+    aliases: ["SCBD", "Senopati", "Senayan", "Gunawarman", "Suryo", "Widya Chandra", "Petogogan", "Pasar Santa", "District 8", "Sudirman Mansion", "Сенопати"]
+    center: [-6.2300, 106.8090]
+    note: "the most expensive square; bars and restaurants, MRT Istora"
+  blok_m:
+    name: {en: "Blok M, Melawai and Gandaria", ru: "Блок М, Мелаваи и Гандария", id: "Blok M"}
+    aliases: ["Blok M", "Melawai", "Barito", "Mayestik", "Radio Dalam", "Dharmawangsa", "Gandaria Utara", "Cipete Utara", "Panglima Polim", "Kebayoran Baru", "Pakubuwono", "Блок М"]
+    center: [-6.2460, 106.7980]
+    note: "trees, MRT, kost and good towers at Pakubuwono and Dharmawangsa"
+  kemang:
+    name: {en: Kemang and Bangka, ru: Кеманг и Бангка, id: Kemang}
+    aliases: ["Kemang Raya", "Kemang Village", "Bangka", "Pela Mampang", "Kemang Timur", "Кеманг"]
+    center: [-6.2600, 106.8145]
+    note: "houses with gardens, cafes, no train; river floods in low pockets"
+  cilandak:
+    name: {en: "Cipete, Cilandak and TB Simatupang", ru: "Чипете, Чиландак и ТБ Симатупанг", id: Cilandak}
+    aliases: ["Cipete", "Fatmawati", "Cilandak Barat", "Cilandak Timur", "Ampera (south)", "Gandaria Selatan", "Lebak Bulus", "TB Simatupang", "Haji Nawi", "Citos", "Чиландак", "Чипете"]
+    center: [-6.2850, 106.7975]
+    note: "calm south along the MRT, schools, houses and townhouses"
+  pondok_indah:
+    name: {en: Pondok Indah and Permata Hijau, ru: Пондок-Индах и Пермата-Хиджау, id: Pondok Indah}
+    aliases: ["Pondok Indah", "Permata Hijau", "Pondok Pinang", "Kebayoran Lama", "Gandaria City", "Simprug", "Senayan Residence", "Golfhill Terraces", "Пондок Индах"]
+    center: [-6.2690, 106.7830]
+    note: "families, malls, hospital; Permata Hijau has the older cheaper apartments"
+  tebet_pancoran:
+    name: {en: "Tebet, Pancoran and Kalibata", ru: "Тебет, Панчоран и Калибата", id: Tebet}
+    aliases: ["Tebet Barat", "Tebet Timur", "Menteng Dalam", "Manggarai", "Bukit Duri", "Pancoran", "Duren Tiga", "Kalibata City", "Green Palace", "Cawang", "Cikoko", "Kota Kasablanka", "Тебет", "Калибата"]
+    center: [-6.2380, 106.8500]
+    note: "KRL, LRT, Tebet Eco Park, cheap giant complexes; Ciliwung floods"
+  tanjung_duren:
+    name: {en: "Tanjung Duren, Grogol and Slipi", ru: "Танджунг-Дурен, Грогол и Слипи", id: Tanjung Duren}
+    aliases: ["Central Park", "Podomoro City", "Taman Anggrek", "Grogol", "Tomang", "Slipi", "Kemanggisan", "Mediterania Garden", "Royal Mediterania", "Танджунг Дурен"]
+    center: [-6.1765, 106.7900]
+    note: "malls, campuses, cheap apartments, airport road; no metro"
+  kelapa_gading:
+    name: {en: Kelapa Gading, ru: Келапа-Гадинг, id: Kelapa Gading}
+    aliases: ["Kelapa Gading", "Gading", "MOI", "City Home", "Boulevard Raya", "Pegangsaan Dua", "Sunter (edge)", "Келапа Гадинг"]
+    center: [-6.1590, 106.9060]
+    note: "a town in the town, LRT, family houses and good value; flood history"
+  pik:
+    name: {en: Pantai Indah Kapuk, ru: Пантай-Индах-Капук, id: "Pantai Indah Kapuk"}
+    aliases: ["PIK", "PIK 1", "PIK 2", "Golf Island", "Gold Coast", "Tokyo Riverside", "Kapuk Muara", "Kamal Muara", "Bukit Golf Mediterania", "ПИК"]
+    center: [-6.1130, 106.7500]
+    note: "new coastal city; PIK 2 (Tokyo Riverside) lies in Tangerang regency, outside the outline"
+  bsd:
+    name: {en: BSD City and Serpong, ru: BSD City и Серпонг, id: BSD}
+    aliases: ["BSD", "Bumi Serpong Damai", "Serpong", "Cisauk", "Rawa Buntu", "The Breeze", "AEON BSD", "Casa de Parco", "Pagedangan", "БСД"]
+    center: [-6.3010, 106.6560]
+    note: "planned suburb, houses in clusters, commuter train"
+  alam_sutera:
+    name: {en: Alam Sutera and Gading Serpong, ru: Алам-Сутера и Гадинг-Серпонг, id: Alam Sutera}
+    aliases: ["Alam Sutera", "Gading Serpong", "Summarecon Serpong", "Paramount", "Serpong Utara", "Binus Alam Sutera", "UMN", "Silkwood", "Brooklyn", "Алам Сутера"]
+    center: [-6.2420, 106.6500]
+    note: "new towers and campuses, IKEA, toll to the airport; no train inside"
+
+price_ref:   # monthly IDR; middle half of live 99.co ads on 2026-11-25 (yearly asks / 12)
+  note: "Portal sample Nov 2026 (99.co, 25.11.2026, 904 apartments): 1BR median 7.5M (n=249), 2BR median 16M (n=339), 3BR median 26M (n=220); leans to the centre and south, 55% of the ads quote a year. Suburbs and Tebet are 2-3 times cheaper, see market.md"
+  studio: "3.2M–10M (n=65)"
+  1br: "4.4M–17.5M (suburbs and Tebet 3M–6M, SCBD 20M–31M)"
+  2br: "8M–25M (Kalibata 4M–6M, Kuningan 16M–34M, SCBD 30M–50M)"
+  3br: "17M–46M (Benhil and Permata Hijau 17M–30M)"
+  house: "whole houses, n=188: 3 bedrooms 6M–12M (mostly BSD, Serpong, Kelapa Gading), 4 bedrooms 12M–49M (South Jakarta 40M and more); yearly payment"
+  kost_room: "1.5M–3.2M a room (Mamikos 25.11.2026: South Jakarta median 2.65M n=240, Central 2.5M n=240, North 1.7M n=240); Rukita coliving in South Jakarta about 2.5M–9M"
+
+overrides:
+  typical_terms:
+    min_term: "Apartments: 12 months is the usual ask, 3-6 months via Travelio, Rukita and flexible owners at a higher price; the Jakarta model building rules (Pergub 133/2019) allow letting in 3-month blocks and ban daily to one-month lets. Houses: 1-2 years. Kost and coliving: monthly"
+    advance: "Houses 1-2 years upfront, apartments 12 months upfront or 3-6 months by agreement, kost monthly. Monthly payment on an owner's apartment is worth 5-15% (unverified)"
+
+local_notes:
+  - "First question about any place: has the street, the lobby or the basement flooded, and when. Then look at the map on bpbd.jakarta.go.id/infobanjir on a rainy day"
+  - "Second question: how many minutes on foot to MRT, LRT or KRL. Car times in rush hour are 2-3 times the empty-road ones"
+  - "Service charge (IPL) is the owner's bill by default, but ads often add it; ask for one final number"
+  - "Air: the dry season May-September is the dirty one, PM2.5 was unhealthy in June-July 2026 (The Star, 2026-06-22); ask for windows that close well"
+  - "Apartment power and water are often billed by the building, at its own rate; ask for last month's invoice"
+  - "Mosque loudspeakers, school drop-off and toll roads: spend five quiet minutes on the balcony"

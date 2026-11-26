@@ -1,0 +1,6 @@
+# City "Полезное" (wave 6): shown on top of the country useful.yaml for searches in this city. Checked 2026-11-20 on the public
+# t.me preview pages (title, member count; read-only, nothing joined). Same strict YAML subset as the country file.
+verified: 2026-11-20
+items:
+  - {id: tg-balichat-bukit, name: "Бали Чат · Букит", url: "https://t.me/balichat_bukit", kind: telegram, category: news, about: {ru: "чат жителей Букита: Джимбаран, Унгасан, Улувату", en: "Bukit residents: Jimbaran, Ungasan, Uluwatu"}, lang: ru, last_checked: "2026-11-20", activity: {members: 6767, at: "2026-11-20"}, events: true}
+  - {id: tg-uluwatu-bukit, name: "Аренда Улувату Букит", url: "https://t.me/uluwatu_bukit", kind: telegram, category: chats_rent, about: {ru: "маленький, но только Букит", en: "small, Bukit only"}, lang: ru, last_checked: "2026-11-20", activity: {members: 297, at: "2026-11-20"}}

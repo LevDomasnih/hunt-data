@@ -1,0 +1,1445 @@
+# Serbia points of interest for location scoring (Hunt region pack): Belgrade (areas without prefix) and Novi Sad (areas ns_*).
+# Scored by what is reachable within the pack's rings (pack.yaml `location.rings`); in both cities people mostly walk, use buses,
+# trams and taxis, so read the rings as a ride. tier: 1 = must-know (1.0), 2 = good (0.6), 3 = ordinary (0.3).
+# Coordinates and opening hours come from OpenStreetMap (Nominatim + Overpass, 2026-11-25), the source object is in `osm`.
+# "per OSM" / "по OSM" in a note = hours taken from OSM only, call or check before relying on them.
+# Areas are the ids of districts.yaml; `trip` = outside the living areas. Data: (c) OpenStreetMap contributors, ODbL 1.0.
+version: 1
+types:
+  beach: {weight_default: 0.6, emoji: "🏖"}
+  park: {weight_default: 0.8, emoji: "🌳"}
+  coworking: {weight_default: 0.8, emoji: "💻"}
+  gym: {weight_default: 0.8, emoji: "🏋"}
+  yoga: {weight_default: 0.5, emoji: "🧘"}
+  supermarket: {weight_default: 1.0, emoji: "🛒"}
+  market: {weight_default: 0.7, emoji: "🧺"}
+  hospital: {weight_default: 0.9, emoji: "🏥"}
+  pharmacy: {weight_default: 0.4, emoji: "💊"}
+  coffee: {weight_default: 0.6, emoji: "☕"}
+  food: {weight_default: 0.6, emoji: "🍽"}
+  nightlife: {weight_default: 0.3, emoji: "🎶"}
+  daytrip: {emoji: "🗺", scored: false}
+places:
+  # --- Belgrade ---
+  - id: ada-ciganlija
+    name: "Ada Ciganlija"
+    type: beach
+    tier: 1
+    area: banovo_brdo
+    lat: 44.78274
+    lon: 20.38643
+    note_ru: "Озеро, пляж 4 км, вело и бег круглый год"
+    note_en: "Lake, 4 km beach, cycling and running all year"
+    tags: [swim, bike]
+    osm: "relation/14675465"
+  - id: srp-25-maj
+    name: "SRC Milan Gale Muškatirović"
+    type: beach
+    tier: 2
+    area: stari_grad
+    lat: 44.82986
+    lon: 20.45293
+    note_ru: "Открытые бассейны на Дунае, июнь-сентябрь"
+    note_en: "Open pools by the Danube, June-September"
+    tags: [swim, pool]
+    osm: "way/416577880"
+  - id: kalemegdan
+    name: "Kalemegdan"
+    type: park
+    tier: 1
+    area: stari_grad
+    lat: 44.82339
+    lon: 20.45087
+    note_ru: "Крепость и парк над слиянием рек, закат"
+    note_en: "Fortress park above the rivers, sunset"
+    tags: [sunset, walk]
+    osm: "way/75119940"
+  - id: tasmajdan-park
+    name: "Tašmajdan Park"
+    type: park
+    tier: 1
+    area: palilula
+    lat: 44.80922
+    lon: 20.47060
+    note_ru: "Главный парк центра, площадки, собаки"
+    note_en: "The main central park, playgrounds, dogs"
+    tags: [kids, dogs]
+    osm: "way/23078690"
+  - id: kosutnjak
+    name: "Košutnjak"
+    type: park
+    tier: 1
+    area: banovo_brdo
+    lat: 44.76675
+    lon: 20.43267
+    note_ru: "Настоящий лес в городе, тропы и бассейны"
+    note_en: "A real forest in the city, trails and pools"
+    tags: [forest, run]
+    osm: "relation/6694460"
+  - id: zvezdara-forest
+    name: "Zvezdarska šuma"
+    type: park
+    tier: 1
+    area: zvezdara
+    lat: 44.80383
+    lon: 20.50555
+    note_ru: "Лес на холме, бег и обсерватория"
+    note_en: "Hill forest, running, the observatory"
+    tags: [forest, run]
+    osm: "relation/2539464"
+  - id: usce-park
+    name: "Park Ušće"
+    type: park
+    tier: 1
+    area: novi_beograd
+    lat: 44.82174
+    lon: 20.43284
+    note_ru: "Набережная у слияния, вело, концерты"
+    note_en: "Riverside by the confluence, bikes, concerts"
+    tags: [bike, walk]
+    osm: "way/198474598"
+  - id: byford-forest
+    name: "Byford forest (Banjica)"
+    type: park
+    tier: 2
+    area: vozdovac
+    lat: 44.77024
+    lon: 20.47443
+    note_ru: "Тихий лес с тропой между домами"
+    note_en: "Quiet forest with a trail among the houses"
+    tags: [forest]
+    osm: "relation/138708"
+  - id: botanical-garden
+    name: "Botanical Garden Jevremovac"
+    type: park
+    tier: 2
+    area: stari_grad
+    lat: 44.81588
+    lon: 20.47331
+    note_ru: "Оранжерея и японский сад, летом"
+    note_en: "Greenhouse and Japanese garden, in summer"
+    tags: [walk]
+    osm: "relation/1347976"
+  - id: pionirski-park
+    name: "Pionirski park"
+    type: park
+    tier: 3
+    area: stari_grad
+    lat: 44.81029
+    lon: 20.46463
+    note_ru: "Сквер у парламента"
+    note_en: "Small park by the parliament"
+    osm: "way/23078478"
+  - id: milutin-milankovic-park
+    name: "Park Milutina Milankovića"
+    type: park
+    tier: 3
+    area: savamala_bw
+    lat: 44.80028
+    lon: 20.46547
+    note_ru: "Собачья площадка у храма"
+    note_en: "Dog area near the temple"
+    tags: [dogs]
+    osm: "way/679769720"
+  - id: impact-hub-belgrade
+    name: "Impact Hub Belgrade"
+    type: coworking
+    tier: 1
+    area: stari_grad
+    lat: 44.81581
+    lon: 20.46355
+    note_ru: "Центр, события, пн-пт 9-21"
+    note_en: "Centre, events, Mon-Fri 9-21"
+    osm: "node/4730159889"
+  - id: nova-iskra
+    name: "Nova Iskra"
+    type: coworking
+    tier: 1
+    area: savamala_bw
+    lat: 44.81159
+    lon: 20.45660
+    note_ru: "Дизайн-тусовка в Савамале"
+    note_en: "Design crowd in Savamala"
+    osm: "node/12445319654"
+  - id: ict-hub-playground
+    name: "ICT Hub Playground"
+    type: coworking
+    tier: 1
+    area: stari_grad
+    lat: 44.81030
+    lon: 20.46206
+    note_ru: "Стартапы, центр, пн-пт 8-21"
+    note_en: "Startups, centre, Mon-Fri 8-21"
+    osm: "node/6237285902"
+  - id: haos-space-terazije
+    name: "Haos Space Terazije"
+    type: coworking
+    tier: 2
+    area: stari_grad
+    lat: 44.81237
+    lon: 20.45887
+    note_ru: "Рядом с Теразие"
+    note_en: "By Terazije"
+    osm: "node/12293551897"
+  - id: haos-space-artklasa
+    name: "Haos Space Artklasa"
+    type: coworking
+    tier: 2
+    area: stari_grad
+    lat: 44.82781
+    lon: 20.47207
+    note_ru: "Дорчол у Дуная"
+    note_en: "Dorćol by the Danube"
+    osm: "node/12293551896"
+  - id: the-office-belgrade
+    name: "The Office Belgrade"
+    type: coworking
+    tier: 2
+    area: stari_grad
+    lat: 44.81296
+    lon: 20.46216
+    note_ru: "Круглосуточно, центр"
+    note_en: "24/7, centre"
+    tags: [24h]
+    osm: "node/14156108630"
+  - id: work-space-one
+    name: "Work Space One"
+    type: coworking
+    tier: 2
+    area: novi_beograd
+    lat: 44.81300
+    lon: 20.40658
+    note_ru: "У бизнес-центров Нового Белграда"
+    note_en: "Near New Belgrade offices"
+    osm: "node/12686531251"
+  - id: spaces-novi-beograd
+    name: "Spaces Novi Beograd"
+    type: coworking
+    tier: 2
+    area: novi_beograd
+    lat: 44.80619
+    lon: 20.42244
+    note_ru: "Сетевой коворкинг, деловые блоки"
+    note_en: "Chain coworking, business blocks"
+    osm: "node/12279083364"
+  - id: ntp-belgrade
+    name: "Science and Technology Park Belgrade"
+    type: coworking
+    tier: 2
+    area: zvezdara
+    lat: 44.80392
+    lon: 20.50229
+    note_ru: "Технопарк у леса"
+    note_en: "Tech park by the forest"
+    osm: "way/262190638"
+  - id: non-stop-vukov
+    name: "Non Stop Fitness Vukov"
+    type: gym
+    tier: 2
+    area: zvezdara
+    lat: 44.80437
+    lon: 20.48580
+    note_ru: "Круглосуточный зал"
+    note_en: "24/7 gym"
+    tags: [24h]
+    osm: "node/5911021077"
+  - id: non-stop-savski
+    name: "Nonstop Fitness 24 Savski Venac"
+    type: gym
+    tier: 2
+    area: savamala_bw
+    lat: 44.80117
+    lon: 20.45189
+    note_ru: "Круглосуточный зал"
+    note_en: "24/7 gym"
+    tags: [24h]
+    osm: "node/10246654885"
+  - id: non-stop-vozdovac
+    name: "Non Stop Fitness Voždovac"
+    type: gym
+    tier: 2
+    area: vozdovac
+    lat: 44.77764
+    lon: 20.47348
+    note_ru: "Круглосуточный зал"
+    note_en: "24/7 gym"
+    tags: [24h]
+    osm: "node/11917855382"
+  - id: non-stop-banovo-brdo
+    name: "Non Stop Fitness Banovo brdo"
+    type: gym
+    tier: 2
+    area: banovo_brdo
+    lat: 44.78302
+    lon: 20.42188
+    note_ru: "Круглосуточный зал"
+    note_en: "24/7 gym"
+    tags: [24h]
+    osm: "node/13912643621"
+  - id: iron-republic-blokovi
+    name: "Iron RePublic Gym"
+    type: gym
+    tier: 2
+    area: novi_beograd_blokovi
+    lat: 44.80104
+    lon: 20.38406
+    note_ru: "Круглосуточный зал в блоках"
+    note_en: "24/7 gym in the blocks"
+    tags: [24h]
+    osm: "node/12260603394"
+  - id: ahilej-pinki
+    name: "Ahilej Pinki Zemun"
+    type: gym
+    tier: 2
+    area: zemun
+    lat: 44.84066
+    lon: 20.41044
+    note_ru: "Большой зал в Земуне"
+    note_en: "Big gym in Zemun"
+    osm: "node/12766917473"
+  - id: ahilej-mirijevo
+    name: "Ahilej Mirijevo"
+    type: gym
+    tier: 3
+    area: mirijevo
+    lat: 44.78930
+    lon: 20.53177
+    note_ru: "Сетевой зал в Мириево"
+    note_en: "Chain gym in Mirijevo"
+    osm: "node/4705688102"
+  - id: olimp-zvezdara
+    name: "SC Olimp"
+    type: gym
+    tier: 1
+    area: zvezdara
+    lat: 44.79445
+    lon: 20.50956
+    note_ru: "Бассейн и залы, каждый день"
+    note_en: "Pool and halls, every day"
+    tags: [pool]
+    osm: "way/265421960"
+  - id: tasmajdan-pool
+    name: "SRC Tašmajdan"
+    type: gym
+    tier: 1
+    area: palilula
+    lat: 44.80903
+    lon: 20.47329
+    note_ru: "Городской бассейн в центре"
+    note_en: "City pool in the centre"
+    tags: [pool]
+    osm: "way/23710165"
+  - id: sc-11-april
+    name: "SC 11. april"
+    type: gym
+    tier: 2
+    area: bezanija
+    lat: 44.82599
+    lon: 20.39414
+    note_ru: "Бассейн Нового Белграда"
+    note_en: "The New Belgrade pool"
+    tags: [pool]
+    osm: "way/241980943"
+  - id: kosutnjak-pools
+    name: "Košutnjak pools"
+    type: gym
+    tier: 2
+    area: banovo_brdo
+    lat: 44.76435
+    lon: 20.42386
+    note_ru: "Олимпийский бассейн в лесу"
+    note_en: "Olympic pool in the forest"
+    tags: [pool]
+    osm: "way/39257702"
+  - id: sumice
+    name: "Voždovački centar Šumice"
+    type: gym
+    tier: 2
+    area: vozdovac
+    lat: 44.78470
+    lon: 20.49036
+    note_ru: "Спортцентр и бассейн"
+    note_en: "Sports centre and pool"
+    tags: [pool]
+    osm: "way/134579246"
+  - id: gaja-yoga
+    name: "Gaja Yoga Studio"
+    type: yoga
+    tier: 2
+    area: vracar
+    lat: 44.79504
+    lon: 20.46954
+    note_ru: "Йога на Врачаре"
+    note_en: "Yoga in Vračar"
+    osm: "node/11233145547"
+  - id: kalenic-market
+    name: "Kalenić Market"
+    type: market
+    tier: 1
+    area: vracar
+    lat: 44.80006
+    lon: 20.47550
+    note_ru: "Главный рынок города, утром в субботу"
+    note_en: "The main market, best on Saturday morning"
+    osm: "way/39700723"
+  - id: zeleni-venac-market
+    name: "Zeleni Venac Market"
+    type: market
+    tier: 1
+    area: savamala_bw
+    lat: 44.81335
+    lon: 20.45745
+    note_ru: "Рынок в центре, каждый день с 6"
+    note_en: "Central market, daily from 6"
+    osm: "way/37052931"
+  - id: bajloni-market
+    name: "Skadarlija (Bajloni) Market"
+    type: market
+    tier: 1
+    area: stari_grad
+    lat: 44.81878
+    lon: 20.46749
+    note_ru: "Рынок у Скадарлии"
+    note_en: "Market by Skadarlija"
+    osm: "way/144480011"
+  - id: zemun-market
+    name: "Zemun Market"
+    type: market
+    tier: 1
+    area: zemun
+    lat: 44.84488
+    lon: 20.41419
+    note_ru: "Рыба, сыр, зелень у набережной"
+    note_en: "Fish, cheese, greens by the quay"
+    osm: "way/43790364"
+  - id: djeram-market
+    name: "Đeram Market"
+    type: market
+    tier: 2
+    area: zvezdara
+    lat: 44.80132
+    lon: 20.48724
+    note_ru: "Рынок на Бульваре"
+    note_en: "Market on the Bulevar"
+    osm: "way/206254267"
+  - id: palilula-market
+    name: "Palilula Market"
+    type: market
+    tier: 2
+    area: palilula
+    lat: 44.81146
+    lon: 20.47226
+    note_ru: "Новый крытый рынок, до 21"
+    note_en: "New covered market, until 21"
+    osm: "way/179841950"
+  - id: banovo-brdo-market
+    name: "Banovo brdo Market"
+    type: market
+    tier: 2
+    area: banovo_brdo
+    lat: 44.78165
+    lon: 20.41886
+    note_ru: "Районный рынок"
+    note_en: "Neighbourhood market"
+    osm: "way/38966573"
+  - id: banjica-market
+    name: "Banjica Market"
+    type: market
+    tier: 2
+    area: vozdovac
+    lat: 44.76062
+    lon: 20.47518
+    note_ru: "Районный рынок, пн выходной"
+    note_en: "Neighbourhood market, closed Monday"
+    osm: "way/337599791"
+  - id: mirijevo-market
+    name: "Mirijevo Market"
+    type: market
+    tier: 2
+    area: mirijevo
+    lat: 44.79030
+    lon: 20.53820
+    note_ru: "Районный рынок"
+    note_en: "Neighbourhood market"
+    osm: "way/94625803"
+  - id: galerija
+    name: "Galerija Belgrade"
+    type: supermarket
+    tier: 1
+    area: savamala_bw
+    lat: 44.80293
+    lon: 20.44574
+    note_ru: "Молл с супермаркетом, 10-22"
+    note_en: "Mall with a supermarket, 10-22"
+    tags: [mall]
+    osm: "way/542341429"
+  - id: usce-mall
+    name: "Ušće Shopping Center"
+    type: supermarket
+    tier: 1
+    area: novi_beograd
+    lat: 44.81562
+    lon: 20.43702
+    note_ru: "Молл у набережной, 10-22"
+    note_en: "Mall by the river, 10-22"
+    tags: [mall]
+    osm: "way/38460862"
+  - id: ada-mall
+    name: "Ada Mall"
+    type: supermarket
+    tier: 2
+    area: banovo_brdo
+    lat: 44.78693
+    lon: 20.41857
+    note_ru: "Молл у Ады, 10-22"
+    note_en: "Mall by Ada, 10-22"
+    tags: [mall]
+    osm: "way/485874154"
+  - id: delta-city
+    name: "Delta City"
+    type: supermarket
+    tier: 2
+    area: novi_beograd
+    lat: 44.80538
+    lon: 20.40526
+    note_ru: "Молл в Новом Белграде"
+    note_en: "Mall in New Belgrade"
+    tags: [mall]
+    osm: "way/94659322"
+  - id: piramida-blok44
+    name: "TC Piramida (Blok 44)"
+    type: supermarket
+    tier: 3
+    area: novi_beograd_blokovi
+    lat: 44.80169
+    lon: 20.38622
+    note_ru: "Торговый центр в блоках"
+    note_en: "Shopping centre in the blocks"
+    tags: [mall]
+    osm: "way/276983040"
+  - id: lidl-despota
+    name: "Lidl Despota Stefana"
+    type: supermarket
+    tier: 2
+    area: palilula
+    lat: 44.81782
+    lon: 20.47736
+    note_ru: "Недорого, до 22"
+    note_en: "Cheap, until 22"
+    osm: "way/1046292231"
+  - id: lidl-ivana-ribara
+    name: "Lidl Bežanijski blokovi"
+    type: supermarket
+    tier: 2
+    area: bezanija
+    lat: 44.80355
+    lon: 20.36751
+    note_ru: "Недорого, до 22"
+    note_en: "Cheap, until 22"
+    osm: "way/1513544928"
+  - id: lidl-tosin-bunar
+    name: "Lidl Tošin bunar"
+    type: supermarket
+    tier: 2
+    area: zemun
+    lat: 44.83682
+    lon: 20.40316
+    note_ru: "Недорого, до 22"
+    note_en: "Cheap, until 22"
+    osm: "way/730020050"
+  - id: lidl-vojislava
+    name: "Lidl Vojislava Ilića"
+    type: supermarket
+    tier: 2
+    area: zvezdara
+    lat: 44.78471
+    lon: 20.50196
+    note_ru: "Недорого, до 22"
+    note_en: "Cheap, until 22"
+    osm: "way/620119908"
+  - id: lidl-obrenovacki
+    name: "Lidl Obrenovački drum"
+    type: supermarket
+    tier: 2
+    area: banovo_brdo
+    lat: 44.78484
+    lon: 20.41048
+    note_ru: "Недорого, до 22"
+    note_en: "Cheap, until 22"
+    osm: "way/679212928"
+  - id: lidl-vidikovac
+    name: "Lidl Vidikovac"
+    type: supermarket
+    tier: 2
+    area: rakovica
+    lat: 44.74484
+    lon: 20.42804
+    note_ru: "Недорого, до 22"
+    note_en: "Cheap, until 22"
+    osm: "node/6360357614"
+  - id: lidl-banjica
+    name: "Lidl Banjica"
+    type: supermarket
+    tier: 2
+    area: vozdovac
+    lat: 44.76071
+    lon: 20.48312
+    note_ru: "Недорого, до 22"
+    note_en: "Cheap, until 22"
+    osm: "way/672477771"
+  - id: maxi-mirijevo
+    name: "Maxi Mirijevo"
+    type: supermarket
+    tier: 3
+    area: mirijevo
+    lat: 44.79008
+    lon: 20.53459
+    note_ru: "Круглосуточно"
+    note_en: "24/7"
+    tags: [24h]
+    osm: "node/463187291"
+  - id: maxi-neznanog
+    name: "Maxi Neznanog junaka"
+    type: supermarket
+    tier: 3
+    area: dedinje_senjak
+    lat: 44.77680
+    lon: 20.45853
+    note_ru: "Круглосуточно"
+    note_en: "24/7"
+    tags: [24h]
+    osm: "way/269440961"
+  - id: maxi-blok45
+    name: "Maxi Dr Ivana Ribara"
+    type: supermarket
+    tier: 3
+    area: bezanija
+    lat: 44.80161
+    lon: 20.37114
+    note_ru: "Круглосуточно"
+    note_en: "24/7"
+    tags: [24h]
+    osm: "node/9248290976"
+  - id: ukcs-emergency
+    name: "UKCS Emergency Centre"
+    type: hospital
+    tier: 1
+    area: savamala_bw
+    lat: 44.79819
+    lon: 20.45647
+    note_ru: "Главная экстренная помощь, 24/7"
+    note_en: "The main emergency centre, 24/7"
+    tags: [24h, public]
+    osm: "relation/13104412"
+  - id: kbc-zvezdara
+    name: "KBC Zvezdara"
+    type: hospital
+    tier: 2
+    area: zvezdara
+    lat: 44.80059
+    lon: 20.49967
+    note_ru: "Городская больница"
+    note_en: "City hospital"
+    tags: [24h, public]
+    osm: "way/55942888"
+  - id: kbc-zemun
+    name: "KBC Zemun"
+    type: hospital
+    tier: 2
+    area: zemun
+    lat: 44.84186
+    lon: 20.40681
+    note_ru: "Городская больница"
+    note_en: "City hospital"
+    tags: [public]
+    osm: "way/403077221"
+  - id: kbc-bezanijska
+    name: "KBC Bežanijska kosa"
+    type: hospital
+    tier: 2
+    area: zemun
+    lat: 44.83131
+    lon: 20.38317
+    note_ru: "Городская больница"
+    note_en: "City hospital"
+    tags: [24h, public]
+    osm: "way/301837951"
+  - id: vma
+    name: "Military Medical Academy (VMA)"
+    type: hospital
+    tier: 2
+    area: dedinje_senjak
+    lat: 44.76403
+    lon: 20.46839
+    note_ru: "Крупная больница, токсикология"
+    note_en: "Big hospital, toxicology"
+    tags: [public]
+    osm: "way/1565450368"
+  - id: bel-medic
+    name: "Bel Medic"
+    type: hospital
+    tier: 1
+    area: vozdovac
+    lat: 44.77849
+    lon: 20.47025
+    note_ru: "Частная клиника, говорят по-английски"
+    note_en: "Private hospital, English spoken"
+    tags: [24h, private]
+    osm: "node/8640005785"
+  - id: tirsova
+    name: "University Children's Hospital Tiršova"
+    type: hospital
+    tier: 1
+    area: savamala_bw
+    lat: 44.79934
+    lon: 20.46364
+    note_ru: "Главная детская больница"
+    note_en: "The main children's hospital"
+    tags: [kids, public]
+    osm: "way/973942383"
+  - id: prvi-maj
+    name: "Prvi maj pharmacy"
+    type: pharmacy
+    tier: 1
+    area: stari_grad
+    lat: 44.80860
+    lon: 20.46351
+    note_ru: "Круглосуточная, центр"
+    note_en: "24/7, centre"
+    tags: [24h]
+    osm: "node/3028692648"
+  - id: prima-resavska
+    name: "Prima Resavska"
+    type: pharmacy
+    tier: 2
+    area: savamala_bw
+    lat: 44.80191
+    lon: 20.45840
+    note_ru: "Круглосуточная"
+    note_en: "24/7"
+    tags: [24h]
+    osm: "node/6331197392"
+  - id: benu-zindjica
+    name: "Benu Novi Beograd"
+    type: pharmacy
+    tier: 2
+    area: novi_beograd
+    lat: 44.81282
+    lon: 20.42516
+    note_ru: "Круглосуточная"
+    note_en: "24/7"
+    tags: [24h]
+    osm: "node/13922850295"
+  - id: zemun-apoteka
+    name: "Apoteka Beograd Zemun"
+    type: pharmacy
+    tier: 2
+    area: zemun
+    lat: 44.84568
+    lon: 20.41008
+    note_ru: "Круглосуточная по OSM"
+    note_en: "24/7 per OSM"
+    tags: [24h]
+    osm: "node/552994411"
+  - id: aviator-dorcol
+    name: "Aviator Coffee Explorer"
+    type: coffee
+    tier: 1
+    area: stari_grad
+    lat: 44.82184
+    lon: 20.46688
+    note_ru: "Спешелти на Дорчоле"
+    note_en: "Specialty coffee in Dorćol"
+    osm: "node/2449386307"
+  - id: kafeterija-centar
+    name: "Kafeterija"
+    type: coffee
+    tier: 1
+    area: stari_grad
+    lat: 44.81896
+    lon: 20.45419
+    note_ru: "Своя обжарка, работать с ноутом"
+    note_en: "Own roast, laptop friendly"
+    tags: [laptop]
+    osm: "node/9282405522"
+  - id: ambar
+    name: "Ambar"
+    type: food
+    tier: 1
+    area: stari_grad
+    lat: 44.81973
+    lon: 20.44820
+    note_ru: "Балканские мезе на набережной"
+    note_en: "Balkan meze by the river"
+    osm: "node/4365488596"
+  - id: lorenzo-kakalamba
+    name: "Lorenzo & Kakalamba"
+    type: food
+    tier: 1
+    area: palilula
+    lat: 44.80956
+    lon: 20.48030
+    note_ru: "Странный интерьер, сытная кухня"
+    note_en: "Odd interior, hearty food"
+    osm: "node/3522324260"
+  - id: iva-new-balkan
+    name: "Iva New Balkan Cuisine"
+    type: food
+    tier: 1
+    area: vracar
+    lat: 44.80108
+    lon: 20.46711
+    note_ru: "Новая балканская кухня"
+    note_en: "New Balkan cuisine"
+    osm: "node/14056472067"
+  - id: kafana-question-mark
+    name: "Kafana ?"
+    type: food
+    tier: 1
+    area: stari_grad
+    lat: 44.81767
+    lon: 20.45256
+    note_ru: "Старая кафана у Соборной церкви"
+    note_en: "Old kafana by the Cathedral church"
+    osm: "way/394705975"
+  - id: walter-dorcol
+    name: "Walter"
+    type: food
+    tier: 2
+    area: stari_grad
+    lat: 44.81709
+    lon: 20.45598
+    note_ru: "Чевапи в центре"
+    note_en: "Ćevapi in the centre"
+    osm: "node/6832902890"
+  - id: drugstore
+    name: "Drugstore"
+    type: nightlife
+    tier: 1
+    area: palilula
+    lat: 44.81910
+    lon: 20.48915
+    note_ru: "Техно в бывшей бойне, пт-сб с 23"
+    note_en: "Techno, Fri-Sat from 23"
+    tags: [techno]
+    osm: "node/5302622223"
+  - id: karmakoma
+    name: "Karmakoma"
+    type: nightlife
+    tier: 2
+    area: palilula
+    lat: 44.81900
+    lon: 20.48866
+    note_ru: "Клуб рядом с Drugstore, пт-сб"
+    note_en: "Club next to Drugstore, Fri-Sat"
+    osm: "node/13359500428"
+  - id: kc-grad
+    name: "KC Grad"
+    type: nightlife
+    tier: 1
+    area: savamala_bw
+    lat: 44.81432
+    lon: 20.45042
+    note_ru: "Концерты и бар в Савамале"
+    note_en: "Concerts and bar in Savamala"
+    tags: [live]
+    osm: "node/4118716889"
+  - id: zappa-barka
+    name: "Zappa Barka"
+    type: nightlife
+    tier: 2
+    area: novi_beograd
+    lat: 44.82823
+    lon: 20.44619
+    note_ru: "Концерты на барже"
+    note_en: "Concerts on a barge"
+    tags: [live]
+    osm: "way/1446216912"
+  - id: elektropionir
+    name: "Elektropionir"
+    type: nightlife
+    tier: 2
+    area: stari_grad
+    lat: 44.81801
+    lon: 20.46553
+    note_ru: "Концерты на Цетиньской"
+    note_en: "Concerts on Cetinjska"
+    tags: [live]
+    osm: "way/39344596"
+  - id: avala
+    name: "Avala"
+    type: daytrip
+    tier: 1
+    area: trip
+    lat: 44.68909
+    lon: 20.51594
+    note_ru: "Гора с телебашней, 35 минут на машине"
+    note_en: "Hill with the TV tower, 35 min by car"
+    tags: [hike]
+    osm: "node/1800556268"
+  - id: jajinci
+    name: "Jajinci Memorial Park"
+    type: daytrip
+    tier: 3
+    area: trip
+    lat: 44.73051
+    lon: 20.48906
+    note_ru: "Большой парк на юге"
+    note_en: "Large park in the south"
+    osm: "way/482462319"
+  - id: great-war-island
+    name: "Great War Island"
+    type: daytrip
+    tier: 2
+    area: trip
+    lat: 44.83215
+    lon: 20.43586
+    note_ru: "Дикий остров и пляж Лидо, лодкой летом"
+    note_en: "Wild island, Lido beach, by boat in summer"
+    tags: [nature]
+    osm: "relation/533679"
+  - id: beograd-centar-station
+    name: "Beograd Centar (Prokop) station"
+    type: daytrip
+    tier: 1
+    area: trip
+    lat: 44.79355
+    lon: 20.45361
+    note_ru: "Поезд Soko в Нови-Сад"
+    note_en: "Soko train to Novi Sad"
+    tags: [train]
+    osm: "way/309442446"
+  - id: st-sava-temple
+    name: "Church of Saint Sava"
+    type: daytrip
+    tier: 1
+    area: vracar
+    lat: 44.79805
+    lon: 20.46919
+    note_ru: "Главный храм, мозаики"
+    note_en: "The main church, mosaics"
+    osm: "way/89808919"
+  - id: nikola-tesla-museum
+    name: "Nikola Tesla Museum"
+    type: daytrip
+    tier: 2
+    area: vracar
+    lat: 44.80510
+    lon: 20.47070
+    note_ru: "Маленький музей с катушкой"
+    note_en: "Small museum with the coil"
+    tags: [kids]
+    osm: "node/12845103007"
+  - id: msub
+    name: "Museum of Contemporary Art"
+    type: daytrip
+    tier: 2
+    area: novi_beograd
+    lat: 44.81959
+    lon: 20.44240
+    note_ru: "Музей у реки"
+    note_en: "Museum by the river"
+    osm: "way/36005092"
+  # --- Novi Sad ---
+  - id: strand
+    name: "Štrand"
+    type: beach
+    tier: 1
+    area: ns_liman
+    lat: 45.23615
+    lon: 19.84793
+    note_ru: "Городской пляж на Дунае, июнь-сентябрь"
+    note_en: "City beach on the Danube, June-September"
+    tags: [swim]
+    osm: "way/94937999"
+  - id: dunavski-park
+    name: "Dunavski park"
+    type: park
+    tier: 1
+    area: ns_stari_grad
+    lat: 45.25520
+    lon: 19.85106
+    note_ru: "Пруд и тень в центре"
+    note_en: "Pond and shade in the centre"
+    tags: [kids]
+    osm: "way/221410442"
+  - id: limanski-park
+    name: "Limanski park"
+    type: park
+    tier: 1
+    area: ns_liman
+    lat: 45.23933
+    lon: 19.84116
+    note_ru: "Большой зелёный парк Лимана"
+    note_en: "The big green park of Liman"
+    tags: [kids, dogs]
+    osm: "way/147371204"
+  - id: futoski-park
+    name: "Futoški park"
+    type: park
+    tier: 2
+    area: ns_detelinara
+    lat: 45.25080
+    lon: 19.82748
+    note_ru: "Старый парк у больницы"
+    note_en: "Old park by the hospital"
+    osm: "way/43646623"
+  - id: kamenicki-park
+    name: "Kamenički park"
+    type: park
+    tier: 2
+    area: ns_petrovaradin
+    lat: 45.22823
+    lon: 19.84861
+    note_ru: "Парк за мостом, вид на Штранд"
+    note_en: "Park across the bridge, view of Štrand"
+    osm: "way/1014065828"
+  - id: startit-ns
+    name: "Startit centar Novi Sad"
+    type: coworking
+    tier: 1
+    area: ns_stari_grad
+    lat: 45.25186
+    lon: 19.84573
+    note_ru: "Айти-сообщество, центр"
+    note_en: "Tech community, centre"
+    osm: "way/220679071"
+  - id: pionirska-coworking
+    name: "Pionirska Coworking"
+    type: coworking
+    tier: 2
+    area: ns_stari_grad
+    lat: 45.25451
+    lon: 19.84955
+    note_ru: "Центр, у парка"
+    note_en: "Centre, by the park"
+    osm: "node/3914845077"
+  - id: limun
+    name: "Limun"
+    type: coworking
+    tier: 2
+    area: ns_liman
+    lat: 45.24396
+    lon: 19.84773
+    note_ru: "Коворкинг у кампуса"
+    note_en: "Coworking by the campus"
+    osm: "node/13069565748"
+  - id: ntp-novi-sad
+    name: "Science and Technology Park Novi Sad"
+    type: coworking
+    tier: 2
+    area: ns_liman
+    lat: 45.24480
+    lon: 19.84762
+    note_ru: "Технопарк у университета"
+    note_en: "Tech park by the university"
+    osm: "relation/17305144"
+  - id: best-fit
+    name: "Best Fit"
+    type: gym
+    tier: 2
+    area: ns_liman
+    lat: 45.24349
+    lon: 19.84224
+    note_ru: "Круглосуточный зал по OSM"
+    note_en: "24/7 per OSM"
+    tags: [24h]
+    osm: "node/7594678112"
+  - id: flex-fitness
+    name: "Flex Fitness Center"
+    type: gym
+    tier: 2
+    area: ns_stari_grad
+    lat: 45.24836
+    lon: 19.84455
+    note_ru: "Круглосуточный зал по OSM"
+    note_en: "24/7 per OSM"
+    tags: [24h]
+    osm: "node/11169124137"
+  - id: synergy-ns
+    name: "Synergy"
+    type: gym
+    tier: 2
+    area: ns_detelinara
+    lat: 45.26026
+    lon: 19.80945
+    note_ru: "Зал на Детелинаре"
+    note_en: "Gym in Detelinara"
+    osm: "node/4561715989"
+  - id: koloseum-ns
+    name: "Koloseum Trening Centar"
+    type: gym
+    tier: 2
+    area: ns_novo_naselje
+    lat: 45.24807
+    lon: 19.80387
+    note_ru: "Зал на Ново-Населье"
+    note_en: "Gym in Novo Naselje"
+    osm: "node/12307383512"
+  - id: ozzy-gym
+    name: "Ozzy Gym"
+    type: gym
+    tier: 3
+    area: ns_telep
+    lat: 45.24039
+    lon: 19.81711
+    note_ru: "Зал на Телепе"
+    note_en: "Gym in Telep"
+    osm: "way/298517467"
+  - id: spens
+    name: "SPENS"
+    type: gym
+    tier: 1
+    area: ns_stari_grad
+    lat: 45.24713
+    lon: 19.84549
+    note_ru: "Бассейн, зал, каток"
+    note_en: "Pool, halls, ice rink"
+    tags: [pool]
+    osm: "way/44582024"
+  - id: slana-bara-pool
+    name: "Slana bara pool"
+    type: gym
+    tier: 3
+    area: trip
+    lat: 45.29095
+    lon: 19.82540
+    note_ru: "Бассейн на севере"
+    note_en: "Pool in the north"
+    tags: [pool]
+    osm: "way/699417678"
+  - id: futoska-market
+    name: "Futoška pijaca"
+    type: market
+    tier: 1
+    area: ns_stari_grad
+    lat: 45.25289
+    lon: 19.83711
+    note_ru: "Главный рынок, с 6 до 18"
+    note_en: "The main market, 6 to 18"
+    osm: "way/222742219"
+  - id: riblja-market
+    name: "Riblja pijaca"
+    type: market
+    tier: 1
+    area: ns_stari_grad
+    lat: 45.25746
+    lon: 19.85108
+    note_ru: "Старый рынок у Дуная"
+    note_en: "Old market by the Danube"
+    osm: "way/374370755"
+  - id: limanska-market
+    name: "Limanska pijaca"
+    type: market
+    tier: 2
+    area: ns_grbavica
+    lat: 45.24323
+    lon: 19.83719
+    note_ru: "Рынок между Лиманом и Грбавицей"
+    note_en: "Market between Liman and Grbavica"
+    osm: "way/42626624"
+  - id: satelitska-market
+    name: "Satelitska pijaca"
+    type: market
+    tier: 2
+    area: ns_novo_naselje
+    lat: 45.24674
+    lon: 19.79962
+    note_ru: "Рынок Ново-Населья"
+    note_en: "The Novo Naselje market"
+    osm: "way/115158849"
+  - id: detelinarska-market
+    name: "Detelinarska pijaca"
+    type: market
+    tier: 2
+    area: ns_detelinara
+    lat: 45.26153
+    lon: 19.81740
+    note_ru: "Районный рынок, вечера еды"
+    note_en: "Neighbourhood market, food evenings"
+    osm: "way/106763789"
+  - id: temerinska-market
+    name: "Temerinska pijaca"
+    type: market
+    tier: 2
+    area: ns_podbara
+    lat: 45.26243
+    lon: 19.84277
+    note_ru: "Рынок у Подбары"
+    note_en: "Market by Podbara"
+    osm: "way/296655785"
+  - id: najlon-market
+    name: "Najlon pijaca"
+    type: market
+    tier: 3
+    area: trip
+    lat: 45.28364
+    lon: 19.83232
+    note_ru: "Блошиный рынок на севере"
+    note_en: "Flea market in the north"
+    tags: [flea]
+    osm: "way/167523974"
+  - id: promenada-ns
+    name: "Promenada (BIG Fashion)"
+    type: supermarket
+    tier: 1
+    area: ns_stari_grad
+    lat: 45.24576
+    lon: 19.84349
+    note_ru: "Молл, 10-22"
+    note_en: "Mall, 10-22"
+    tags: [mall]
+    osm: "way/642524188"
+  - id: mercator-ns
+    name: "Mercator centar"
+    type: supermarket
+    tier: 2
+    area: ns_liman
+    lat: 45.24300
+    lon: 19.84054
+    note_ru: "Супермаркет, 9-22"
+    note_en: "Supermarket, 9-22"
+    osm: "way/1246851340"
+  - id: univerexport-24
+    name: "Univerexport 24/7"
+    type: supermarket
+    tier: 2
+    area: ns_stari_grad
+    lat: 45.24579
+    lon: 19.84500
+    note_ru: "Круглосуточно по OSM"
+    note_en: "24/7 per OSM"
+    tags: [24h]
+    osm: "node/3099672765"
+  - id: lidl-futoski
+    name: "Lidl Futoški put"
+    type: supermarket
+    tier: 2
+    area: ns_novo_naselje
+    lat: 45.24402
+    lon: 19.79010
+    note_ru: "Недорого, до 22"
+    note_en: "Cheap, until 22"
+    osm: "way/916267912"
+  - id: lidl-stepe
+    name: "Lidl Vojvode Stepe"
+    type: supermarket
+    tier: 2
+    area: ns_detelinara
+    lat: 45.26070
+    lon: 19.80601
+    note_ru: "Недорого, до 22"
+    note_en: "Cheap, until 22"
+    osm: "way/632804461"
+  - id: lidl-ive-andrica
+    name: "Lidl Ive Andrića"
+    type: supermarket
+    tier: 2
+    area: ns_liman
+    lat: 45.23609
+    lon: 19.82620
+    note_ru: "Недорого, до 22"
+    note_en: "Cheap, until 22"
+    osm: "way/971963405"
+  - id: lidl-temerinska
+    name: "Lidl Temerinska"
+    type: supermarket
+    tier: 2
+    area: ns_podbara
+    lat: 45.27148
+    lon: 19.84307
+    note_ru: "Недорого, до 22"
+    note_en: "Cheap, until 22"
+    osm: "way/923540009"
+  - id: univerexport-telep
+    name: "Univerexport Telep"
+    type: supermarket
+    tier: 3
+    area: ns_telep
+    lat: 45.24052
+    lon: 19.81031
+    note_ru: "До 22"
+    note_en: "Until 22"
+    osm: "way/737500204"
+  - id: idea-grbavica
+    name: "IDEA Futoška"
+    type: supermarket
+    tier: 3
+    area: ns_grbavica
+    lat: 45.24890
+    lon: 19.82978
+    note_ru: "До 21"
+    note_en: "Until 21"
+    osm: "way/262196723"
+  - id: univerexport-petrovaradin
+    name: "Univerexport Petrovaradin"
+    type: supermarket
+    tier: 3
+    area: ns_petrovaradin
+    lat: 45.24156
+    lon: 19.88318
+    note_ru: "Супермаркет в Садовах"
+    note_en: "Supermarket in Sadovi"
+    osm: "way/366808574"
+  - id: ukcv
+    name: "UKCV, University Clinical Centre"
+    type: hospital
+    tier: 1
+    area: ns_detelinara
+    lat: 45.25163
+    lon: 19.82206
+    note_ru: "Главная больница и экстренная"
+    note_en: "The main hospital and emergency"
+    tags: [24h, public]
+    osm: "way/43320082"
+  - id: children-institute-ns
+    name: "Institute for Child Health"
+    type: hospital
+    tier: 1
+    area: ns_detelinara
+    lat: 45.25049
+    lon: 19.82533
+    note_ru: "Детская больница"
+    note_en: "Children's hospital"
+    tags: [kids, public]
+    osm: "way/43645340"
+  - id: dom-zdravlja-ns
+    name: "Dom zdravlja Novi Sad (Liman)"
+    type: hospital
+    tier: 2
+    area: ns_liman
+    lat: 45.24101
+    lon: 19.83095
+    note_ru: "Поликлиника"
+    note_en: "Public clinic"
+    tags: [clinic, public]
+    osm: "way/139939886"
+  - id: benu-pupina
+    name: "Benu Bulevar Mihajla Pupina"
+    type: pharmacy
+    tier: 1
+    area: ns_stari_grad
+    lat: 45.25403
+    lon: 19.84840
+    note_ru: "Круглосуточная по OSM"
+    note_en: "24/7 per OSM"
+    tags: [24h]
+    osm: "node/432829056"
+  - id: benu-liman
+    name: "Benu Narodnog fronta"
+    type: pharmacy
+    tier: 2
+    area: ns_liman
+    lat: 45.24200
+    lon: 19.84313
+    note_ru: "Аптека Лимана"
+    note_en: "Liman pharmacy"
+    osm: "way/146346439"
+  - id: kafeterija-ns
+    name: "Kafeterija"
+    type: coffee
+    tier: 1
+    area: ns_stari_grad
+    lat: 45.25453
+    lon: 19.84441
+    note_ru: "Спешелти в центре"
+    note_en: "Specialty coffee in the centre"
+    tags: [laptop]
+    osm: "node/11478763570"
+  - id: radio-cafe
+    name: "Radio Cafe"
+    type: coffee
+    tier: 2
+    area: ns_stari_grad
+    lat: 45.25769
+    lon: 19.84310
+    note_ru: "Кафе с концертами"
+    note_en: "Cafe with gigs"
+    tags: [live]
+    osm: "node/11071454261"
+  - id: project-72
+    name: "Project 72 Wine & Deli"
+    type: food
+    tier: 1
+    area: ns_podbara
+    lat: 45.25976
+    lon: 19.84930
+    note_ru: "Вино и современная кухня"
+    note_en: "Wine and modern cuisine"
+    osm: "node/5821294054"
+  - id: loft-downtown
+    name: "Loft Downtown"
+    type: food
+    tier: 2
+    area: ns_stari_grad
+    lat: 45.25580
+    lon: 19.84482
+    note_ru: "Завтраки в центре"
+    note_en: "Breakfast in the centre"
+    osm: "node/5038918221"
+  - id: laze-teleckog
+    name: "Laze Telečkog street"
+    type: nightlife
+    tier: 1
+    area: ns_stari_grad
+    lat: 45.25662
+    lon: 19.84564
+    note_ru: "Улица баров"
+    note_en: "The bar street"
+    tags: [bars]
+    osm: "way/37184698"
+  - id: kineska-cetvrt
+    name: "Kineska četvrt (Creative District)"
+    type: nightlife
+    tier: 1
+    area: ns_liman
+    lat: 45.23711
+    lon: 19.84255
+    note_ru: "Клубы и мастерские в старых цехах"
+    note_en: "Clubs and studios in old workshops"
+    tags: [live]
+    osm: "way/146666458"
+  - id: petrovaradin-fortress
+    name: "Petrovaradin Fortress"
+    type: daytrip
+    tier: 1
+    area: ns_petrovaradin
+    lat: 45.25216
+    lon: 19.86383
+    note_ru: "Крепость над Дунаем, закат"
+    note_en: "Fortress above the Danube, sunset"
+    tags: [sunset]
+    osm: "way/152795360"
+  - id: strazilovo
+    name: "Stražilovo"
+    type: daytrip
+    tier: 2
+    area: trip
+    lat: 45.16907
+    lon: 19.91732
+    note_ru: "Лес Фрушка-Горы у Карловцев"
+    note_en: "Fruška gora forest near Karlovci"
+    tags: [hike]
+    osm: "node/1445790657"
+  - id: popovica-fruska-gora
+    name: "Popovica (Fruška gora)"
+    type: daytrip
+    tier: 2
+    area: trip
+    lat: 45.17935
+    lon: 19.81793
+    note_ru: "Тропы Фрушка-Горы"
+    note_en: "Fruška gora trails"
+    tags: [hike]
+    osm: "node/6680893699"
+  - id: novi-sad-station
+    name: "Novi Sad railway station"
+    type: daytrip
+    tier: 1
+    area: ns_detelinara
+    lat: 45.26553
+    lon: 19.82931
+    note_ru: "Поезд Soko в Белград"
+    note_en: "Soko train to Belgrade"
+    tags: [train]
+    osm: "relation/3618887"

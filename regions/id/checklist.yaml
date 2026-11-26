@@ -1,0 +1,43 @@
+# On-site viewing checklist for Jakarta apartments, houses and kost: members tick ok / not ok and add a short note in the Mini App.
+# icon = lucide icon name from the allowed list in core/PACK_FORMAT.md.
+items:
+  - id: flood_marks
+    icon: cloud-rain
+    label: {en: "Flood marks on the street and basement", ru: "Следы воды на улице и в паркинге"}
+    hint: {en: "Look for water lines and raised thresholds · ask the guard which year", ru: "Ищи линии воды и высокие пороги · спроси охранника, в каком году"}
+  - id: water_pressure
+    icon: droplets
+    label: {en: "Water pressure, colour and hot water", ru: "Напор, цвет воды и горячая вода"}
+    hint: {en: "Open the shower for a minute · smell it · find the heater", ru: "Включи душ на минуту · понюхай · найди бойлер"}
+  - id: ac_all
+    icon: air-vent
+    label: {en: "Every AC cools", ru: "Все кондиционеры холодят"}
+    hint: {en: "Run each for 5 minutes · no drips · ask when it was serviced", ru: "Каждый на 5 минут · не капает · когда чистили"}
+  - id: mould
+    icon: wind
+    label: {en: "Mould, damp, drain smell", ru: "Плесень, сырость, запах из стоков"}
+    hint: {en: "Wardrobes · bathroom ceiling · floor drains", ru: "Шкафы · потолок ванной · сливы в полу"}
+  - id: internet
+    icon: wifi
+    label: {en: "Internet and mobile signal", ru: "Интернет и мобильная связь"}
+    hint: {en: "Speed test in the bedroom · which providers the building allows", ru: "Спидтест в спальне · каких провайдеров пускает дом"}
+  - id: power_meter
+    icon: plug
+    label: {en: "Power: token or building bill, VA", ru: "Свет: токены или счёт дома, VA"}
+    hint: {en: "Photo the meter · see last month's invoice", ru: "Сфоткай счётчик · попроси прошлый счёт"}
+  - id: noise
+    icon: volume-2
+    label: {en: "Road, mosque and neighbours", ru: "Дорога, мечеть и соседи"}
+    hint: {en: "Balcony for two minutes · then with windows shut", ru: "Две минуты на балконе · потом с закрытыми окнами"}
+  - id: station_walk
+    icon: signal
+    label: {en: "Real walk to the station", ru: "Дорога до станции пешком"}
+    hint: {en: "Walk it with a timer · pavement · crossings · puddles", ru: "Пройди с таймером · тротуар · переходы · лужи"}
+  - id: lifts_security
+    icon: building
+    label: {en: "Lifts, access cards, guests", ru: "Лифты, карты доступа, гости"}
+    hint: {en: "Wait for a lift · ask the rules for guests and couples", ru: "Подожди лифт · спроси правила про гостей и пары"}
+  - id: insects
+    icon: bug
+    label: {en: "Cockroaches and mosquitoes", ru: "Тараканы и комары"}
+    hint: {en: "Open kitchen cabinets · check nets and drains", ru: "Открой кухонные шкафы · сетки и сливы"}

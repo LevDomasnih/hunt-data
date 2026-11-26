@@ -1,0 +1,183 @@
+# Areas for the Mini App "Districts" map mode and for the agent. Boundaries: districts.geojson (properties.id = area id), OSM desa/kelurahan polygons via Nominatim, simplified.
+# price: monthly IDR, decent whole villa, keys = bedrooms; base = market.md table (Canggu Oct 2026, Bukit Nov 2026 first-hand; Ubud, Sanur, Kuta unverified).
+# airport_min: off-peak car/taxi to Ngurah Rai (DPS); ocean_min: to the nearest good beach.
+# flood: area default for the flood-risk card (BPBD/BNPB reports and news on the Sept 2025 and Feb 2026 floods, checked 20.11.2026); listings get their own level from terrain.
+verified: 2026-11
+areas:
+  pererenan:
+    name: {en: "Pererenan", ru: "Переренан"}
+    group: {en: "Canggu area · South-west coast", ru: "Район Чангу · юго-запад Бали"}
+    city: canggu
+    districts: [pererenan]
+    center: [-8.646, 115.122]
+    tags: {en: ["calmer", "surf", "cafes"], ru: ["спокойнее", "серф", "кафе"]}
+    vibe: {en: "Canggu's calmer neighbour: the same cafes and surf, but fewer crowds and less noise at night. Lots of new villas among the last rice fields, many families and remote workers. The downside is construction everywhere and a jammed road to Canggu.", ru: "Спокойный сосед Чангу: те же кафе и серф, но меньше толпы и тише ночью. Много новых вилл среди последних рисовых полей, семьи и удалёнщики. Минус — стройки вокруг и пробка на въезде в Чангу."}
+    scores: {surf: 4, quiet: 3, no_traffic: 2, food: 4, coworking: 3, nightlife: 2}
+    flood: {level: medium, note: {en: "Low-lying lanes among rice fields next to Canggu; water can stand after heavy rain (no specific reports found)", ru: "Низкие переулки у рисовых полей рядом с Чангу; после сильного ливня может стоять вода"}}
+    airport_min: 50
+    ocean_min: 5
+    price: {"1": [12000000, 20000000], "2": [20000000, 32000000], "3": [32000000, 55000000]}
+    pros: {en: ["Quieter than Canggu", "Beach nearby", "Good cafes"], ru: ["Тише Чангу", "Пляж рядом", "Хорошие кафе"]}
+    cons: {en: ["Construction everywhere", "Traffic to Canggu", "Prices near Canggu"], ru: ["Стройки вокруг", "Пробки в Чангу", "Цены как в Чангу"]}
+    osm: ["Pererenan (desa, Mengwi) R20447933"]
+  canggu:
+    name: {en: "Canggu", ru: "Чангу"}
+    group: {en: "South-west coast", ru: "Юго-запад Бали"}
+    city: canggu
+    districts: [canggu, berawa, batu_bolong, echo_beach, padonan]
+    center: [-8.645, 115.138]
+    tags: {en: ["parties", "surf", "cafes"], ru: ["тусовки", "серф", "кафе"]}
+    vibe: {en: "The party area: beach clubs, a coffee shop on every corner, lots of Russians and digital nomads. Surf for every level. The downside is traffic on Batu Bolong and music until late.", ru: "Самый тусовый район: бич-клубы, кофейни на каждом углу, много русских и диджитал-номадов. Серф для любого уровня. Минус — пробки на Batu Bolong и музыка до ночи."}
+    scores: {surf: 5, quiet: 1, no_traffic: 1, food: 5, coworking: 5, nightlife: 5}
+    flood: {level: high, note: {en: "Berawa and Batu Bolong lanes flooded about 1 m deep in the Sept 2025 floods", ru: "В сентябре 2025 Берава и Бату Болонг стояли в воде по метру"}}
+    airport_min: 45
+    ocean_min: 5
+    price: {"1": [13000000, 22000000], "2": [22000000, 38000000], "3": [35000000, 60000000]}
+    pros: {en: ["Everything walkable-ish", "Surf for all", "Many coworkings"], ru: ["Всё рядом", "Серф для всех", "Много коворков"]}
+    cons: {en: ["Heavy traffic", "Loud at night", "Most expensive"], ru: ["Пробки", "Шумно ночью", "Дороже всего"]}
+    osm: ["Canggu (desa, Kuta Utara) R17840125", "Tibubeneng (desa, Kuta Utara) R17841138"]
+  umalas:
+    name: {en: "Umalas & Kerobokan", ru: "Умалас и Керобокан"}
+    group: {en: "Between Canggu and Seminyak", ru: "Между Чангу и Семиньяком"}
+    city: canggu
+    districts: [umalas, kerobokan]
+    center: [-8.660, 115.160]
+    tags: {en: ["families", "green", "schools"], ru: ["семьи", "зелень", "школы"]}
+    vibe: {en: "Green and family-oriented: villas with gardens, rice fields, international schools and calm lanes. Canggu and Seminyak are 10–15 minutes away. No beach of its own, and you need a bike or a car for everything.", ru: "Зелёный семейный район: виллы с садами, рисовые поля, международные школы и тихие улочки. До Чангу и Семиньяка 10–15 минут. Своего пляжа нет, всё на байке или машине."}
+    scores: {surf: 2, quiet: 4, no_traffic: 3, food: 4, coworking: 3, nightlife: 2}
+    flood: {level: high, note: {en: "The Tukad Mati river overflowed in Sept 2025; Kerobokan roads went under", ru: "В сентябре 2025 вышла река Тукад Мати, дороги Керобокана ушли под воду"}}
+    airport_min: 35
+    ocean_min: 15
+    price: {"1": [10000000, 18000000], "2": [18000000, 30000000], "3": [28000000, 45000000]}
+    pros: {en: ["Quiet and green", "Schools nearby", "Cheaper than Canggu"], ru: ["Тихо и зелено", "Школы рядом", "Дешевле Чангу"]}
+    cons: {en: ["No own beach", "Bike only", "Few walkable spots"], ru: ["Нет своего пляжа", "Только на байке", "Пешком некуда"]}
+    osm: ["Kerobokan (desa) R17841136", "Kerobokan Kelod (desa) R17841135", "Kerobokan Kaja (kelurahan) R17841137"]
+  seminyak:
+    name: {en: "Seminyak", ru: "Семиньяк"}
+    group: {en: "South-west coast", ru: "Юго-запад Бали"}
+    city: canggu
+    districts: [seminyak]
+    center: [-8.690, 115.165]
+    tags: {en: ["restaurants", "shopping", "sunsets"], ru: ["рестораны", "шопинг", "закаты"]}
+    vibe: {en: "Bali's grown-up resort: good restaurants, boutiques, beach clubs and sunset bars. Established and pricier, with older villas and many tourists. Surf is mostly for beginners, streets are busy in the evening.", ru: "Взрослый курорт Бали: хорошие рестораны, бутики, бич-клубы и закатные бары. Обжитой и дороже соседей, виллы постарше, много туристов. Серф скорее для новичков, вечером на улицах людно."}
+    scores: {surf: 2, quiet: 2, no_traffic: 1, food: 5, coworking: 3, nightlife: 4}
+    flood: {level: high, note: {en: "Repeated street flooding (2022, Dec 2025, Feb 2026)", ru: "Улицы топит регулярно (2022, декабрь 2025, февраль 2026)"}}
+    airport_min: 30
+    ocean_min: 5
+    price: {"1": [15000000, 25000000], "2": [25000000, 40000000], "3": [40000000, 70000000]}
+    pros: {en: ["Best restaurants", "Walkable streets", "Closer to airport"], ru: ["Лучшие рестораны", "Можно пешком", "Ближе к аэропорту"]}
+    cons: {en: ["Pricey", "Touristy", "Evening traffic"], ru: ["Дорого", "Много туристов", "Пробки вечером"]}
+    osm: ["Seminyak (kelurahan, Kuta) R7760995"]
+  kuta_legian:
+    name: {en: "Kuta & Legian", ru: "Кута и Легиан"}
+    group: {en: "South-west coast · by the airport", ru: "Юго-запад Бали · у аэропорта"}
+    # No city pack covers Kuta/Legian; the nearest pack is canggu (it includes Seminyak).
+    city: canggu
+    districts: []
+    center: [-8.716, 115.177]
+    tags: {en: ["budget", "tourists", "airport"], ru: ["бюджетно", "туристы", "аэропорт"]}
+    vibe: {en: "Mass tourism and budget hotels next to the airport: long beach, beginner surf schools, malls and bars. Handy for a short stay or frequent flights, less so for living. Noisy, crowded, few proper villas.", ru: "Массовый туризм и бюджетные отели у аэропорта: длинный пляж, серф-школы для новичков, моллы и бары. Удобно на короткий срок или при частых перелётах, для жизни — так себе. Шумно, людно, нормальных вилл мало."}
+    scores: {surf: 3, quiet: 1, no_traffic: 1, food: 3, coworking: 2, nightlife: 4}
+    flood: {level: high, note: {en: "Boat evacuations in Sept 2025, Legian flooded again in Feb 2026", ru: "В сентябре 2025 эвакуировали на лодках, в феврале 2026 снова топило Легиан"}}
+    airport_min: 10
+    ocean_min: 5
+    price: {"1": [8000000, 15000000], "2": [15000000, 28000000], "3": [25000000, 40000000]}
+    pros: {en: ["Airport in 10 min", "Cheaper", "Beginner surf"], ru: ["Аэропорт за 10 минут", "Дешевле", "Серф для новичков"]}
+    cons: {en: ["Crowded and noisy", "Few villas", "Touristy"], ru: ["Людно и шумно", "Мало вилл", "Туристично"]}
+    osm: ["Kuta (kelurahan, Kuta) R7760993", "Legian (kelurahan, Kuta) R7760994"]
+  sanur:
+    name: {en: "Sanur", ru: "Санур"}
+    group: {en: "South-east coast · Denpasar", ru: "Юго-восток Бали · Денпасар"}
+    city: sanur
+    districts: [sanur_kaja, sindhu, sanur_kauh, mertasari]
+    center: [-8.693, 115.256]
+    tags: {en: ["families", "calm sea", "seafront path"], ru: ["семьи", "спокойное море", "набережная"]}
+    vibe: {en: "Calm and grown-up: a long seafront path for walks and bikes, sea without big waves, families and retirees. Hospitals, schools and shops nearby, ferries to Nusa Penida. No surf or parties, and evenings are quiet.", ru: "Спокойный и взрослый: длинная набережная для прогулок и велосипеда, море без больших волн, семьи и пенсионеры. Рядом больницы, школы и магазины, паромы на Нуса-Пениду. Серфа и тусовок нет, вечером тихо."}
+    scores: {surf: 1, quiet: 4, no_traffic: 3, food: 3, coworking: 3, nightlife: 2}
+    flood: {level: medium, note: {en: "Knee-deep water in some lanes in Feb 2026", ru: "В феврале 2026 в части переулков вода по колено"}}
+    airport_min: 25
+    ocean_min: 5
+    price: {"1": [8000000, 15000000], "2": [15000000, 30000000], "3": [25000000, 45000000]}
+    pros: {en: ["Calm sea", "Seafront walks", "Hospitals nearby"], ru: ["Спокойное море", "Набережная", "Больницы рядом"]}
+    cons: {en: ["No surf", "Quiet evenings", "Older villas"], ru: ["Нет серфа", "Скучно вечером", "Виллы постарше"]}
+    osm: ["Sanur (kelurahan) R20447277", "Sanur Kaja (desa) R20447276", "Sanur Kauh (desa) R20447275"]
+  jimbaran:
+    name: {en: "Jimbaran", ru: "Джимбаран"}
+    group: {en: "Bukit neck · South Bali", ru: "Начало Букита · Южный Бали"}
+    city: bukit
+    districts: [jimbaran, balangan]
+    center: [-8.780, 115.165]
+    tags: {en: ["bay", "seafood", "airport"], ru: ["бухта", "морепродукты", "аэропорт"]}
+    vibe: {en: "A calm bay with fish restaurants on the sand, 15 minutes from the airport. Villa clusters on the hill, local life, Balangan beach on the west side. Not much nightlife, and the bay itself has no surf.", ru: "Спокойная бухта с рыбными ресторанами на песке в 15 минутах от аэропорта. Комплексы вилл на холме, местная жизнь, на западе пляж Баланган. Тусовок мало, в самой бухте серфа нет."}
+    scores: {surf: 2, quiet: 4, no_traffic: 3, food: 3, coworking: 2, nightlife: 1}
+    flood: {level: medium, note: {en: "The low bay side flooded in Sept 2025 and Feb 2026; the plateau part is dry", ru: "Нижняя часть у залива подтапливалась в 2025–2026; на плато сухо"}}
+    airport_min: 15
+    ocean_min: 5
+    price: {"1": [9000000, 16000000], "2": [16000000, 26000000], "3": [22000000, 35000000]}
+    pros: {en: ["Near the airport", "Calm bay", "More space for money"], ru: ["Близко аэропорт", "Спокойная бухта", "Больше места за деньги"]}
+    cons: {en: ["Few cafes", "Hilly lanes", "Bike or car"], ru: ["Мало кафе", "Крутые подъёмы", "Только транспорт"]}
+    osm: ["Jimbaran (kelurahan, Kuta Selatan) R20447949"]
+  nusa_dua:
+    name: {en: "Nusa Dua", ru: "Нуса-Дуа"}
+    group: {en: "Bukit east coast · South Bali", ru: "Восток Букита · Южный Бали"}
+    city: bukit
+    districts: [nusa_dua, sawangan, benoa]
+    center: [-8.800, 115.230]
+    tags: {en: ["families", "calm beaches", "resorts"], ru: ["семьи", "спокойные пляжи", "отели"]}
+    vibe: {en: "Tidy resort coast: clean calm beaches, big hotels, a mall and a hospital close by. Good for families with kids. Outside the resort zone it is ordinary residential Bualu and Sawangan, quiet and a bit sleepy.", ru: "Ухоженное курортное побережье: чистые спокойные пляжи, большие отели, рядом молл и больница. Хорошо семьям с детьми. За пределами отельной зоны — обычные жилые Буалу и Саванган, тихо и немного сонно."}
+    scores: {surf: 2, quiet: 4, no_traffic: 4, food: 3, coworking: 2, nightlife: 1}
+    flood: {level: low, note: {en: "Limestone plateau, no flooded areas reported; access roads were cut in Sept 2025", ru: "Известняковое плато, подтоплений нет; в сентябре 2025 перекрывало подъезды"}}
+    airport_min: 20
+    ocean_min: 5
+    price: {"1": [9000000, 16000000], "2": [16000000, 26000000], "3": [22000000, 35000000]}
+    pros: {en: ["Calm clean beaches", "Good roads", "Hospital nearby"], ru: ["Чистые пляжи", "Хорошие дороги", "Больница рядом"]}
+    cons: {en: ["Sleepy", "Few cafes", "Resort prices"], ru: ["Сонно", "Мало кафе", "Курортные цены"]}
+    osm: ["Benoa (kelurahan: Bualu, Kampial, Sawangan) R7760985", "Tanjung Benoa (kelurahan) R7760988"]
+  uluwatu:
+    name: {en: "Uluwatu", ru: "Улувату"}
+    group: {en: "Bukit west coast · South Bali", ru: "Запад Букита · Южный Бали"}
+    city: bukit
+    districts: [uluwatu, padang_padang, bingin, pecatu, dreamland]
+    center: [-8.815, 115.093]
+    tags: {en: ["surf", "cliffs", "ocean views"], ru: ["серф", "скалы", "вид на океан"]}
+    vibe: {en: "Surfer heaven on the cliffs: world-class waves, sunsets over the ocean and cafes on Labuansait. Villas with views cost the most on the Bukit. Distances are big, there is a lot of construction and water outages happen.", ru: "Рай для серферов на скалах: волны мирового уровня, закаты над океаном и кафе на Labuansait. Виллы с видом — самые дорогие на Буките. Расстояния большие, много строек, бывают перебои с водой."}
+    scores: {surf: 5, quiet: 3, no_traffic: 3, food: 4, coworking: 3, nightlife: 3}
+    flood: {level: low, note: {en: "Limestone karst plateau, water drains fast", ru: "Известняковое плато, вода уходит быстро"}}
+    airport_min: 40
+    ocean_min: 10
+    price: {"1": [12000000, 20000000], "2": [20000000, 32000000], "3": [25000000, 40000000]}
+    pros: {en: ["Best surf", "Ocean views", "Sunset spots"], ru: ["Лучший серф", "Виды на океан", "Закаты"]}
+    cons: {en: ["Water outages", "Lots of construction", "Far from everything"], ru: ["Перебои с водой", "Много строек", "Далеко от всего"]}
+    osm: ["Pecatu (desa, Kuta Selatan) R20447936"]
+  ungasan:
+    name: {en: "Ungasan", ru: "Унгасан"}
+    group: {en: "Bukit · South Bali", ru: "Букит · Южный Бали"}
+    city: bukit
+    districts: [ungasan, kutuh, melasti_pandawa]
+    center: [-8.826, 115.165]
+    tags: {en: ["quiet", "ocean views", "families"], ru: ["тихо", "вид на океан", "семьи"]}
+    vibe: {en: "The quiet south of the Bukit: villas with gardens and ocean views, Melasti, Green Bowl and Uluwatu nearby. Families and people who work from home. Shops and cafes exist, but everything is by bike.", ru: "Тихий юг Букита: виллы с садами и видом на океан, рядом Melasti, Green Bowl и Uluwatu. Семьи и те, кто работает из дома. Магазины и кафе есть, но всё на байке."}
+    scores: {surf: 4, quiet: 5, no_traffic: 4, food: 3, coworking: 2, nightlife: 1}
+    flood: {level: low, note: {en: "Limestone karst plateau, water drains fast", ru: "Известняковое плато, вода уходит быстро"}}
+    airport_min: 30
+    ocean_min: 10
+    price: {"1": [10000000, 17000000], "2": [18000000, 26000000], "3": [22000000, 32000000]}
+    pros: {en: ["Quiet at night", "Surf nearby", "Cheaper than Canggu"], ru: ["Тихо ночью", "Серф рядом", "Цены ниже Чангу"]}
+    cons: {en: ["Bike only", "Dark in the evening", "Few coworkings"], ru: ["Только на байке", "Темно вечером", "Мало коворков"]}
+    osm: ["Ungasan (desa, Kuta Selatan) R20447917", "Kutuh (desa, Kuta Selatan) R20447945"]
+  ubud:
+    name: {en: "Ubud", ru: "Убуд"}
+    group: {en: "Gianyar · central Bali", ru: "Гианьяр · центр Бали"}
+    city: ubud
+    districts: [ubud_center, penestanan, sayan, nyuh_kuning, pengosekan, peliatan]
+    center: [-8.510, 115.266]
+    tags: {en: ["jungle", "yoga", "rice terraces"], ru: ["джунгли", "йога", "рисовые террасы"]}
+    vibe: {en: "For those who want the jungle and an elevated life: rice terraces, yoga and retreats, vegan cafes. Cooler and quieter than the coast. The downside is an hour to the ocean and dampness in the rainy season.", ru: "Для тех, кто хочет в джунгли и жить возвышенно: рисовые террасы, йога и ретриты, веганские кафе. Прохладнее и тише побережья. Минус — до океана час, в сезон дождей сыро."}
+    scores: {surf: 1, quiet: 4, no_traffic: 2, food: 4, coworking: 4, nightlife: 2}
+    flood: {level: low, note: {en: "Hilly, floods are rare; landslides happen on river-valley slopes", ru: "Холмы, потопов почти нет; на склонах у рек бывают оползни"}}
+    airport_min: 75
+    ocean_min: 60
+    price: {"1": [7000000, 15000000], "2": [12000000, 25000000], "3": [20000000, 35000000]}
+    pros: {en: ["Cooler air", "Yoga and nature", "Cheaper villas"], ru: ["Прохладнее", "Йога и природа", "Виллы дешевле"]}
+    cons: {en: ["Ocean an hour away", "Damp and mould", "Centre traffic"], ru: ["До океана час", "Сырость и плесень", "Пробки в центре"]}
+    osm: ["Ubud (kelurahan) R20447626", "Peliatan (kelurahan) R20447654", "Sayan (desa) R20447644", "Petulu (desa) R20447650"]

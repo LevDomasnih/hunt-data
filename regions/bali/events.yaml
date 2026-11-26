@@ -1,0 +1,60 @@
+# Афиша (wave 7) for Bali: effect overrides and event sources that are not chats.
+# Effects: defaults live in regions/_generic/events.yaml; keys here override them (topic or category -> shader or
+# {shader, mix}). Telegram event sources are the useful.yaml / sources.yaml items flagged `events: true`.
+#
+# sources: venues, places and sites the agent checks in the daily sweep. LINKS WITH ATTRIBUTION ONLY: open the venue's
+#   own page/post one at a time, cite it as source_url + source_name, never bulk-scrape or copy a third-party catalog.
+#   {id, name, url, kind: venue|instagram|facebook|web|place|ticket, city?, area?, topics?: [..], recurring?: "what we verified",
+#    name_ru?, recurring_ru?, starts?: "HH:MM" (a verified recurring source fills an empty Афиша as a placeholder), lang?, note?,
+#    events_url?: the https page that LISTS the events when it differs from url, read?: jsonld|og|list|ics (wave 9)}
+#   Wave 9: items with `read` are read first in the sweep with event_source_read(events_url or url): read-only, robots.txt
+#   and noindex honoured, <= 1 request/s per host, 6 h cache; their exact date/time/line-up beat chat posts. kind ticket =
+#   a ticket platform's listing for Bali (links to the event pages, never a catalog to copy).
+#   `recurring` only for a schedule actually verified; everything else is "(unverified)" in note: confirm the night from
+#   the venue's own recent posts before sending a recurrence to events_upsert. Never invent a weekly night.
+# Checked 2026-11-20 from what we know; URLs are the venue's own site, OpenStreetMap or a Google Maps search link.
+# 2026-11-21: one HEAD per site with "HuntBot/1.0 (+read-only)": "site answered" = the domain is up (200/301, or a 404 on the
+#   guessed events path); "403 to bots" = the site refuses automated reads, event_source_read will fail there: use its
+#   Instagram / Telegram posts instead. Venue identity, events paths and markup are still (unverified).
+# Strict YAML subset (crm/scripts/copy-art.mjs): one-line flow items, free text in double quotes.
+effects:
+  # Nyepi eve ogoh-ogoh parades (torches)
+  ogoh_ogoh: embers
+sources:
+  # Bukit
+  - {id: uluwatu-temple-kecak, name: "Uluwatu Temple · Kecak & Fire Dance", url: "https://www.openstreetmap.org/way/707659668", kind: place, city: bukit, area: uluwatu, topics: [kecak, fire_show, temple], recurring: "daily at sunset, about 18:00-19:00, cliff-top amphitheatre", name_ru: "Кечак на закате · храм Улувату", recurring_ru: "каждый день на закате, около 18:00", starts: "18:00", lang: none, note: "places.yaml trip-uluwatu-temple; tickets at the gate, busy in high season; the start follows sunset, take today's time from a recent post"}
+  - {id: single-fin, name: "Single Fin", url: "https://www.singlefinbali.com", kind: venue, city: bukit, area: uluwatu, topics: [sunset_session, dj, live_music, bar], read: list, note: "(unverified) bar above the Uluwatu wave, known for sunset sessions; site answered 200 on 2026-11-21, events page not checked; verify the night and line-up from its own recent posts; map: https://www.google.com/maps/search/?api=1&query=Single+Fin+Uluwatu; places.yaml fd-single-fin"}
+  - {id: savaya, name: "Savaya", url: "https://www.savaya.com", kind: venue, city: bukit, area: uluwatu, topics: [club, dj, sunset_session, festival], read: jsonld, note: "(unverified) big cliff-top club in Pecatu with international DJ line-ups and ticketed nights; site answered 200 on 2026-11-21, events page and JSON-LD not checked; tag tickets and min spend honestly"}
+  - {id: sundays-beach-club, name: "Sundays Beach Club", url: "https://www.sundaysbeachclub.com", kind: venue, city: bukit, area: ungasan, topics: [beach_club, sunset_session, dj, sea], read: og, note: "(unverified) beach club below the cliffs (inclined lift), beach events and sunset parties; domain answered on 2026-11-21 (the guessed /events path was 404); find the events page from the home page links"}
+  - {id: ulu-cliffhouse, name: "Ulu Cliffhouse", url: "https://www.ulucliffhouse.com", kind: venue, city: bukit, area: uluwatu, topics: [beach_club, dj, sunset_session, live_music], events_url: "https://www.ulucliffhouse.com/whats-on", read: og, recurring: "Showcase Saturdays: every Saturday 21:00-02:00 on the Ocean Deck (Lost & Found, Bali music collectives)", name_ru: "Showcase Saturdays · Ulu Cliffhouse", recurring_ru: "каждую субботу с 21:00 до 02:00", starts: "21:00", lang: none, note: "verified 2026-11-21: /whats-on lists the weekly nights (Showcase Saturdays on the Ocean Deck 21:00-02:00, Off The Record pool club on Saturdays); exact dates, prices and JSON-LD Event are on the linked megatix.co.id pages"}
+  - {id: zumana-bali, name: "Zumana Bali", url: "https://zumanabali.com", kind: venue, city: bukit, area: kuta, topics: [club, dj, sunset_session], events_url: "https://zumanabali.com/events", read: list, note: "(unverified weekly nights: only dated events seen) verified 2026-11-21: Sunset Bay, Jl. Kartika Plaza, Kuta (not Uluwatu); /events lists dated nights (no JSON-LD Event), each /events/<slug> page has the date and ticket price; hours Sat 16:00-00:00, Wed/Fri 16:00-03:00, other days 16:00-23:00"}
+  # Canggu, Seminyak
+  - {id: potato-head, name: "Potato Head Beach Club", url: "https://www.potatohead.co", kind: venue, city: canggu, area: seminyak, topics: [beach_club, dj, sunset_session, live_music], events_url: "https://www.potatohead.co/events", read: jsonld, note: "(unverified) DJ line-ups and events on the venue's own site and Instagram; no fixed weekly night recorded; /events answered 403 to bots on 2026-11-21: if event_source_read is refused, use the venue's own Instagram posts; places.yaml fd-potato-head"}
+  - {id: the-lawn-canggu, name: "The Lawn Canggu", url: "https://www.thelawncanggu.com", kind: venue, city: canggu, area: canggu, topics: [beach_club, sunset_session, dj], read: og, note: "(unverified) beachfront lawn bar in Batu Bolong, sunset sessions; domain answered on 2026-11-21 (the guessed /events path was 404); events page not checked"}
+  - {id: desa-kitsune, name: "Desa Kitsune", url: "https://www.desakitsune.com", kind: venue, city: canggu, topics: [beach_club, dj, live_music, festival], read: jsonld, note: "(unverified) beach club and events venue of Maison Kitsune near Canggu; site answered 200 on 2026-11-21; area, events page and JSON-LD not checked"}
+  - {id: finns-beach-club, name: "FINNS Beach Club", url: "https://www.finnsbeachclub.com", kind: venue, city: canggu, area: canggu, topics: [beach_club, dj, party], note: "(unverified) big beach club in Berawa, events on its own site; tag the crowd honestly"}
+  - {id: la-brisa, name: "La Brisa", url: "https://www.google.com/maps/search/?api=1&query=La+Brisa+Canggu", kind: venue, city: canggu, area: canggu, topics: [beach_club, sunset_session, market], note: "(unverified) beach club built from boats, sunsets; markets/sessions mentioned in chats, verify from its own posts; places.yaml fd-la-brisa"}
+  - {id: love-anchor, name: "Love Anchor Bazaar", url: "https://www.google.com/maps/search/?api=1&query=Love+Anchor+Canggu", kind: place, city: canggu, area: canggu, topics: [market], note: "(unverified) weekend bazaar per our places layer (mkt-love-anchor); check days and hours before listing"}
+  # Ubud
+  - {id: ubud-palace-dance, name: "Ubud Palace (Puri Saren Agung) · dance performances", url: "https://www.google.com/maps/search/?api=1&query=Ubud+Palace", kind: place, city: ubud, area: ubud, topics: [dance, ceremony], lang: none, note: "(unverified schedule) evening Balinese dance shows (Legong, Barong) in the palace courtyard; confirm the night's programme from a recent post or the board at the gate"}
+  - {id: ubud-writers-festival, name: "Ubud Writers & Readers Festival", url: "https://www.ubudwritersfestival.com", kind: web, city: ubud, area: ubud, topics: [festival, workshop], note: "(unverified for this year) annual, usually in October; dates and programme only from the festival site"}
+  - {id: yoga-barn, name: "The Yoga Barn", url: "https://theyogabarn.com", kind: venue, city: ubud, area: ubud, topics: [yoga, meditation, wellness, dance], read: list, note: "(unverified) big Ubud yoga centre with a daily class schedule, ecstatic dance and workshops; site answered on 2026-11-21 (www redirects to theyogabarn.com); schedule page not checked"}
+  - {id: pyramids-of-chi, name: "Pyramids of Chi", url: "https://ubud.pyramidsofchi.com", kind: venue, city: ubud, area: ubud, topics: [meditation, wellness], read: list, note: "(unverified) sound healing and breathwork sessions in pyramids near Ubud; site answered on 2026-11-21 (pyramidsofchi.com redirects here); schedule page not checked"}
+  - {id: bali-spirit-festival, name: "BaliSpirit Festival", url: "https://www.balispiritfestival.com", kind: web, city: ubud, area: ubud, topics: [festival, yoga, music, dance], read: jsonld, note: "(unverified for this year) annual yoga, dance and music festival in Ubud; site answered 200 on 2026-11-21; dates and programme only from the festival site"}
+  - {id: ubud-food-festival, name: "Ubud Food Festival", url: "https://www.ubudfoodfestival.com", kind: web, city: ubud, area: ubud, topics: [festival, food], note: "(unverified for this year) annual food festival; dates only from the festival site"}
+  # Denpasar
+  - {id: bali-arts-festival, name: "Bali Arts Festival (Pesta Kesenian Bali), Art Centre Denpasar", url: "https://www.google.com/maps/search/?api=1&query=Taman+Werdhi+Budaya+Art+Centre+Denpasar", kind: place, area: denpasar, topics: [festival, dance, music, ceremony], lang: none, note: "(unverified for this year) annual, usually June-July, opening parade in Denpasar; take dates from the official programme"}
+  # Ticket platforms: Bali listings (links to the event pages; the organizer's own page wins when both exist)
+  - {id: megatix-bali, name: "Megatix · Bali events", url: "https://megatix.co.id", kind: ticket, topics: [club, dj, festival, party], read: list, note: "(unverified) Indonesian ticketing used by many Bali clubs and festivals; site answered 200 on 2026-11-21; the Bali listing path is not checked: open event pages one by one, cite them, never copy the catalog"}
+  - {id: ra-bali, name: "Resident Advisor · Bali", url: "https://ra.co/events/id/bali", kind: ticket, topics: [club, dj], read: list, note: "(unverified) RA listings for Bali; answered 403 to bots on 2026-11-21, so event_source_read will be refused: use it only as a link the humans open, or the organizer's own page"}
+# Party at the villa ("Своя тусовка", wave 9): local rules shown on the party screen and used for the notice draft.
+# Facts: rules.md (banjar rules on guests, noise and ceremonies differ by village), contract.md (leases often set parties
+# and noise hours; the banjar may ask for quiet days). No amounts: nobody publishes a fine table.
+party:
+  quiet_after: "22:00"
+  hint_ru: "На Бали после 22:00 принято тише: так часто пишут в правилах вилл, и этого ждут соседи. Предупредите хозяина и соседей заранее, к 22 музыку потише или в дом. В дни церемоний и на Ньепи банджар может попросить полной тишины"
+  hint_en: "In Bali keep it down after 22:00: villa rules often say so and neighbours expect it. Warn the owner and the neighbours in advance and turn the music down or move inside by 22. On ceremony days and Nyepi the banjar may ask for full quiet"
+  notice_owner: true
+  notice_neighbours: true
+  fines_ru: "Банджар (община деревни) может оштрафовать за шумную вечеринку; правила и суммы в каждой деревне свои, уточните у хозяина"
+  fines_en: "The banjar (village community) can fine a noisy party; rules and amounts differ by village, ask the owner"

@@ -1,0 +1,201 @@
+# Areas for the Mini App "Districts" map mode and for the agent. Boundaries: districts.geojson (properties.id = area id), OSM city district polygons (аудан) via Nominatim; Turksib assembled from the OSM relation via Overpass (missing in Nominatim). Simplified.
+# price: monthly KZT, decent furnished flat; keys = number of ROOMS as on krisha.kz (1-комн, 2-комн, 3-комн), not bedrooms. Base = city pack price_ref and market.md (krisha medians 28.10.2026, OLX by district June 2026), adjusted per district.
+# airport_min: off-peak taxi to ALA (Almaty) or NQZ (Astana). No ocean, so ocean_min is omitted; surf = 1 everywhere.
+verified: 2026-11
+areas:
+  medeu:
+    name: {en: "Medeu", ru: "Медеуский"}
+    group: {en: "Almaty · centre and foothills", ru: "Алматы · центр и предгорья"}
+    city: almaty
+    districts: [medeu]
+    center: [43.240, 76.960]
+    tags: {en: ["Golden Square", "mountains", "expats"], ru: ["Золотой квадрат", "горы", "экспаты"]}
+    vibe: {en: "The prestige district: the Golden Square with cafes and parks, Samal and Dostyk, and the mountains right behind. Cleaner air higher up, lots of expats and good restaurants. The price is the highest in the city, and the centre jams at rush hour.", ru: "Самый престижный район: Золотой квадрат с кофейнями и парками, Самал и Достык, а сразу за ними горы. Выше — чище воздух, много экспатов и хороших ресторанов. Цены самые высокие в городе, центр стоит в час пик."}
+    scores: {surf: 1, quiet: 3, no_traffic: 2, food: 5, coworking: 5, nightlife: 4}
+    airport_min: 30
+    price: {"1": [230000, 400000], "2": [350000, 700000], "3": [500000, 1000000]}
+    pros: {en: ["Walkable centre", "Mountains nearby", "Cleaner air"], ru: ["Центр пешком", "Горы рядом", "Воздух чище"]}
+    cons: {en: ["Most expensive", "Rush-hour jams", "Old stock in centre"], ru: ["Дороже всего", "Пробки в час пик", "Старый фонд в центре"]}
+    osm: ["Медеу ауданы R3072217"]
+  bostandyk:
+    name: {en: "Bostandyk", ru: "Бостандыкский"}
+    group: {en: "Almaty · south, above Abay", ru: "Алматы · юг, выше Абая"}
+    city: almaty
+    districts: [bostandyk]
+    center: [43.215, 76.910]
+    tags: {en: ["new buildings", "Esentai", "universities"], ru: ["новые ЖК", "Есентай", "вузы"]}
+    vibe: {en: "Modern Almaty: new residential complexes, Esentai and Mega, business centres and universities along Al-Farabi. Higher up means cleaner air in winter and views of the mountains. Popular and pricey, with busy avenues.", ru: "Современный Алматы: новые ЖК, Есентай и Мега, бизнес-центры и вузы на Аль-Фараби. Выше по склону — чище воздух зимой и вид на горы. Популярно и недёшево, проспекты загружены."}
+    scores: {surf: 1, quiet: 3, no_traffic: 2, food: 5, coworking: 5, nightlife: 4}
+    airport_min: 35
+    price: {"1": [220000, 380000], "2": [330000, 650000], "3": [480000, 900000]}
+    pros: {en: ["New buildings", "Cleaner air", "Malls nearby"], ru: ["Новые дома", "Воздух чище", "Моллы рядом"]}
+    cons: {en: ["Pricey", "Busy avenues", "Far from airport"], ru: ["Дорого", "Загруженные проспекты", "Далеко от аэропорта"]}
+    osm: ["Бостандық ауданы R3390291"]
+  almaly:
+    name: {en: "Almaly", ru: "Алмалинский"}
+    group: {en: "Almaty · old centre", ru: "Алматы · старый центр"}
+    city: almaty
+    districts: [almaly]
+    center: [43.255, 76.915]
+    tags: {en: ["centre", "metro", "walkable"], ru: ["центр", "метро", "пешком"]}
+    vibe: {en: "The central, walkable old Almaty: Soviet buildings with tall trees, Arbat, metro along Tole bi and Abay. Everything is close and cheaper than Medeu. In winter there is smog, and many flats are in older buildings.", ru: "Центральный пешеходный старый Алматы: советские дома под высокими деревьями, Арбат, метро по Толе би и Абая. Всё рядом и дешевле Медеу. Зимой смог, много квартир в старых домах."}
+    scores: {surf: 1, quiet: 2, no_traffic: 2, food: 4, coworking: 4, nightlife: 4}
+    airport_min: 25
+    price: {"1": [190000, 300000], "2": [280000, 450000], "3": [400000, 700000]}
+    pros: {en: ["Everything walkable", "Metro nearby", "Cheaper than Medeu"], ru: ["Всё пешком", "Метро рядом", "Дешевле Медеу"]}
+    cons: {en: ["Winter smog", "Old buildings", "Noisy streets"], ru: ["Смог зимой", "Старые дома", "Шумные улицы"]}
+    osm: ["Алмалы ауданы R3072807"]
+  auezov:
+    name: {en: "Auezov", ru: "Ауэзовский"}
+    group: {en: "Almaty · west, microdistricts", ru: "Алматы · запад, микрорайоны"}
+    city: almaty
+    districts: [auezov]
+    center: [43.225, 76.855]
+    tags: {en: ["families", "value", "metro"], ru: ["семьи", "недорого", "метро"]}
+    vibe: {en: "Big residential microdistricts like Aksai and Zhetysu: schools, markets, parks and the end of the metro line. A practical choice for families on a budget. Not much to do in the evening, and the centre is 25–40 minutes away.", ru: "Большие спальные микрорайоны вроде Аксая и Жетысу: школы, рынки, парки и конечные станции метро. Практичный выбор для семей с бюджетом. Вечером особо некуда, до центра 25–40 минут."}
+    scores: {surf: 1, quiet: 3, no_traffic: 3, food: 3, coworking: 2, nightlife: 2}
+    airport_min: 35
+    price: {"1": [170000, 250000], "2": [250000, 380000], "3": [350000, 550000]}
+    pros: {en: ["Mid prices", "Schools and parks", "Metro access"], ru: ["Средние цены", "Школы и парки", "Есть метро"]}
+    cons: {en: ["Far from centre", "Few cafes", "Older blocks"], ru: ["Далеко от центра", "Мало кафе", "Старые панельки"]}
+    osm: ["Әуезов ауданы R3072808"]
+  nauryzbay:
+    name: {en: "Nauryzbay", ru: "Наурызбайский"}
+    group: {en: "Almaty · south-west outskirts", ru: "Алматы · юго-западная окраина"}
+    city: almaty
+    districts: [nauryzbay]
+    center: [43.200, 76.790]
+    tags: {en: ["new buildings", "houses", "car needed"], ru: ["новые ЖК", "дома", "нужна машина"]}
+    vibe: {en: "The south-west edge of the city: new residential complexes and private houses, closer to the mountains and fresh air. Prices grow fast but are still below the centre. Without a car it is hard, and infrastructure is still catching up.", ru: "Юго-западная окраина: новые ЖК и частные дома, ближе к горам и свежему воздуху. Цены быстро растут, но пока ниже центра. Без машины тяжело, инфраструктура догоняет."}
+    scores: {surf: 1, quiet: 4, no_traffic: 3, food: 2, coworking: 1, nightlife: 1}
+    airport_min: 45
+    price: {"1": [160000, 240000], "2": [230000, 350000], "3": [320000, 500000]}
+    pros: {en: ["New buildings", "Fresher air", "Quiet"], ru: ["Новые дома", "Свежий воздух", "Тихо"]}
+    cons: {en: ["Car needed", "Far from centre", "Few services"], ru: ["Нужна машина", "Далеко от центра", "Мало сервисов"]}
+    osm: ["Наурызбай ауданы R5460063"]
+  alatau:
+    name: {en: "Alatau", ru: "Алатауский"}
+    group: {en: "Almaty · west and north-west", ru: "Алматы · запад и северо-запад"}
+    city: almaty
+    districts: [alatau]
+    center: [43.270, 76.810]
+    tags: {en: ["budget", "new buildings", "outskirts"], ru: ["бюджетно", "новые ЖК", "окраина"]}
+    vibe: {en: "Budget outskirts with lots of new affordable complexes among older private housing. Rents grew fastest in the city over the past year but are still low. Far from the centre, more smog and long commutes.", ru: "Бюджетная окраина: много новых недорогих ЖК среди старого частного сектора. Аренда за год выросла сильнее всего в городе, но всё ещё низкая. Далеко от центра, больше смога и долгая дорога."}
+    scores: {surf: 1, quiet: 3, no_traffic: 2, food: 2, coworking: 1, nightlife: 1}
+    airport_min: 35
+    price: {"1": [150000, 220000], "2": [220000, 320000], "3": [300000, 450000]}
+    pros: {en: ["Low rents", "New buildings", "Big flats"], ru: ["Низкие цены", "Новые дома", "Большие квартиры"]}
+    cons: {en: ["Far from centre", "More smog", "Long commutes"], ru: ["Далеко от центра", "Больше смога", "Долго ехать"]}
+    osm: ["Алатау ауданы R3072216"]
+  zhetysu:
+    name: {en: "Zhetysu", ru: "Жетысуский"}
+    group: {en: "Almaty · north", ru: "Алматы · север"}
+    city: almaty
+    districts: [zhetysu]
+    center: [43.290, 76.930]
+    tags: {en: ["budget", "north", "markets"], ru: ["бюджетно", "север", "рынки"]}
+    vibe: {en: "The northern part of the city: a mix of older and newer housing, markets and the northern ring road. Fine on a budget, especially with a car. More smog and traffic in winter, few places to go out.", ru: "Северная часть города: смесь старого и нового жилья, рынки и Северное кольцо. Нормально при скромном бюджете, особенно с машиной. Зимой больше смога и пробок, выходить вечером почти некуда."}
+    scores: {surf: 1, quiet: 2, no_traffic: 2, food: 2, coworking: 1, nightlife: 1}
+    airport_min: 20
+    price: {"1": [150000, 230000], "2": [220000, 340000], "3": [300000, 480000]}
+    pros: {en: ["Cheaper", "Near airport", "Big markets"], ru: ["Дешевле", "Близко аэропорт", "Рынки рядом"]}
+    cons: {en: ["Winter smog", "Traffic", "Few cafes"], ru: ["Смог зимой", "Пробки", "Мало кафе"]}
+    osm: ["Жетісу ауданы R3072130"]
+  turksib:
+    name: {en: "Turksib", ru: "Турксибский"}
+    group: {en: "Almaty · north-east, by the airport", ru: "Алматы · северо-восток, у аэропорта"}
+    city: almaty
+    districts: [turksib]
+    center: [43.330, 76.960]
+    tags: {en: ["cheapest", "airport", "far"], ru: ["дешевле всего", "аэропорт", "далеко"]}
+    vibe: {en: "The north-east next to the airport and the railway: the cheapest rents in Almaty. Mostly local life, private houses and older blocks. Far from the centre and the mountains, plane noise in some streets.", ru: "Северо-восток у аэропорта и железной дороги: самая дешёвая аренда в Алматы. В основном местная жизнь, частный сектор и старые дома. Далеко от центра и гор, местами шум самолётов."}
+    scores: {surf: 1, quiet: 2, no_traffic: 3, food: 2, coworking: 1, nightlife: 1}
+    airport_min: 10
+    price: {"1": [130000, 200000], "2": [200000, 300000], "3": [280000, 420000]}
+    pros: {en: ["Cheapest rents", "Airport nearby", "Less traffic"], ru: ["Самая низкая цена", "Аэропорт рядом", "Меньше пробок"]}
+    cons: {en: ["Far from centre", "Plane noise", "Few cafes"], ru: ["Далеко от центра", "Шум самолётов", "Мало кафе"]}
+    osm: ["Түрксіб ауданы R3072001 (geometry via Overpass)"]
+  yesil:
+    name: {en: "Yesil", ru: "Есиль"}
+    group: {en: "Astana · left bank, new city", ru: "Астана · левый берег, новый город"}
+    city: astana
+    districts: [yesil]
+    center: [51.095, 71.420]
+    tags: {en: ["left bank", "business", "new buildings"], ru: ["левый берег", "бизнес", "новые ЖК"]}
+    vibe: {en: "The new Astana: ministries, business centres, Baiterek, Khan Shatyr and EXPO, new complexes with underground parking. Most expensive per square metre and busy in August–October. Wide windy avenues, so walking in winter is tough.", ru: "Новая Астана: министерства, бизнес-центры, Байтерек, Хан Шатыр и ЭКСПО, новые ЖК с подземным паркингом. Самый дорогой метр, в августе–октябре ажиотаж. Широкие продуваемые проспекты, зимой пешком тяжело."}
+    scores: {surf: 1, quiet: 3, no_traffic: 3, food: 5, coworking: 5, nightlife: 4}
+    airport_min: 15
+    price: {"1": [230000, 350000], "2": [320000, 500000], "3": [450000, 800000]}
+    pros: {en: ["New buildings", "Near airport", "Malls and offices"], ru: ["Новые дома", "Близко аэропорт", "Моллы и офисы"]}
+    cons: {en: ["Most expensive", "Windy avenues", "Autumn rush"], ru: ["Дороже всего", "Ветрено", "Осенний ажиотаж"]}
+    osm: ["Есіл ауданы R3479876"]
+  nura:
+    name: {en: "Nura", ru: "Нура"}
+    group: {en: "Astana · left bank, south-west", ru: "Астана · левый берег, юго-запад"}
+    city: astana
+    districts: [nura]
+    center: [51.075, 71.375]
+    tags: {en: ["new buildings", "growing", "car useful"], ru: ["новые ЖК", "растёт", "удобна машина"]}
+    vibe: {en: "The fast-growing south-west of the left bank: lots of new complexes, Turan and Uly Dala avenues. A bit cheaper than Yesil with the same new housing. Shops and schools are still catching up, and a car helps.", ru: "Быстро растущий юго-запад левого берега: много новых ЖК, проспекты Туран и Улы Дала. Чуть дешевле Есиля при таком же новом жилье. Магазины и школы догоняют, удобнее с машиной."}
+    scores: {surf: 1, quiet: 3, no_traffic: 3, food: 3, coworking: 2, nightlife: 2}
+    airport_min: 20
+    price: {"1": [210000, 320000], "2": [290000, 450000], "3": [400000, 650000]}
+    pros: {en: ["New buildings", "Cheaper than Yesil", "Near airport"], ru: ["Новые дома", "Дешевле Есиля", "Близко аэропорт"]}
+    cons: {en: ["Still building up", "Car useful", "Few cafes"], ru: ["Всё ещё стройка", "Нужна машина", "Мало кафе"]}
+    osm: ["Нұра ауданы R20593940"]
+  sarayshyk:
+    name: {en: "Sarayshyk", ru: "Сарайшык"}
+    group: {en: "Astana · left bank, east", ru: "Астана · левый берег, восток"}
+    city: astana
+    districts: [sarayshyk]
+    center: [51.112, 71.465]
+    tags: {en: ["Highvill", "park", "station"], ru: ["Хайвилл", "парк", "вокзал"]}
+    vibe: {en: "The youngest district, carved out in 2024: Highvill, the Presidential Park and the Nurly Zhol station. New housing, walks along the river and quick access to Yesil. Older listings may still say Yesil or Almaty district for the same buildings.", ru: "Самый молодой район, выделен в 2024: Хайвилл, Президентский парк и вокзал Нурлы Жол. Новое жильё, прогулки у реки и быстро до Есиля. В старых объявлениях те же дома могут числиться в Есиле или районе Алматы."}
+    scores: {surf: 1, quiet: 3, no_traffic: 3, food: 4, coworking: 3, nightlife: 3}
+    airport_min: 20
+    price: {"1": [210000, 320000], "2": [300000, 450000], "3": [420000, 700000]}
+    pros: {en: ["New buildings", "Park nearby", "Train station"], ru: ["Новые дома", "Парк рядом", "Вокзал рядом"]}
+    cons: {en: ["Pricey", "Windy", "Confusing addresses"], ru: ["Недёшево", "Ветрено", "Путаница в адресах"]}
+    osm: ["Сарайшық ауданы R19733918"]
+  baikonur:
+    name: {en: "Baikonur", ru: "Байконур"}
+    group: {en: "Astana · right bank, old centre", ru: "Астана · правый берег, старый центр"}
+    city: astana
+    districts: [baikonur]
+    center: [51.165, 71.445]
+    tags: {en: ["old centre", "walkable", "cheaper"], ru: ["старый центр", "пешком", "дешевле"]}
+    vibe: {en: "Old Tselinograd on the right bank: Soviet and 2000s buildings, the main avenues, local cafes and markets. Cheaper than the left bank and easier to walk around. Older housing, so check windows and heating before winter.", ru: "Старый Целиноград на правом берегу: советские дома и дома 2000-х, главные проспекты, местные кафе и рынки. Дешевле левого берега, удобнее гулять пешком. Фонд старше — перед зимой проверить окна и отопление."}
+    scores: {surf: 1, quiet: 3, no_traffic: 3, food: 3, coworking: 3, nightlife: 3}
+    airport_min: 30
+    price: {"1": [170000, 260000], "2": [240000, 360000], "3": [330000, 520000]}
+    pros: {en: ["Cheaper", "Walkable centre", "Local life"], ru: ["Дешевле", "Центр пешком", "Местная жизнь"]}
+    cons: {en: ["Older buildings", "Far from airport", "Check heating"], ru: ["Старые дома", "Далеко аэропорт", "Проверять отопление"]}
+    osm: ["Байқоңыр ауданы R8593081"]
+  saryarka:
+    name: {en: "Saryarka", ru: "Сарыарка"}
+    group: {en: "Astana · right bank, north-west", ru: "Астана · правый берег, северо-запад"}
+    city: astana
+    districts: [saryarka]
+    center: [51.180, 71.400]
+    tags: {en: ["cheapest", "old station", "local"], ru: ["дешевле всего", "старый вокзал", "местные"]}
+    vibe: {en: "The north-west of the right bank around the old railway station: the cheapest flats per square metre in Astana. Ordinary local life, some new complexes among older blocks. Far from the business left bank.", ru: "Северо-запад правого берега у старого вокзала: самые дешёвые квартиры за метр в Астане. Обычная местная жизнь, немного новых ЖК среди старых домов. Далеко от делового левого берега."}
+    scores: {surf: 1, quiet: 3, no_traffic: 3, food: 2, coworking: 1, nightlife: 1}
+    airport_min: 30
+    price: {"1": [160000, 240000], "2": [230000, 340000], "3": [320000, 480000]}
+    pros: {en: ["Cheapest rents", "Railway station", "Less busy"], ru: ["Самая низкая цена", "Вокзал рядом", "Спокойнее"]}
+    cons: {en: ["Far from left bank", "Older blocks", "Few cafes"], ru: ["Далеко левый берег", "Старые дома", "Мало кафе"]}
+    osm: ["Сарыарқа ауданы R3486954"]
+  almaty_district:
+    name: {en: "Almaty district", ru: "район Алматы"}
+    group: {en: "Astana · right bank, east", ru: "Астана · правый берег, восток"}
+    city: astana
+    districts: [almaty_district]
+    center: [51.150, 71.480]
+    tags: {en: ["right bank", "value", "families"], ru: ["правый берег", "недорого", "семьи"]}
+    vibe: {en: "The east of the right bank: residential blocks, new complexes and lower rents than across the river. A sensible choice for families and longer stays. Not the city of Almaty, just a district of Astana with the same name.", ru: "Восток правого берега: жилые кварталы, новые ЖК и аренда ниже, чем за рекой. Разумный выбор для семей и долгого срока. Это не город Алматы, а район Астаны с таким названием."}
+    scores: {surf: 1, quiet: 3, no_traffic: 3, food: 2, coworking: 2, nightlife: 1}
+    airport_min: 30
+    price: {"1": [170000, 250000], "2": [240000, 350000], "3": [330000, 500000]}
+    pros: {en: ["Lower rents", "New buildings", "Quiet"], ru: ["Дешевле", "Есть новые дома", "Спокойно"]}
+    cons: {en: ["Far from left bank", "Name confusion", "Few cafes"], ru: ["Далеко левый берег", "Путаница с названием", "Мало кафе"]}
+    osm: ["Алматы ауданы (Astana) R3482819"]

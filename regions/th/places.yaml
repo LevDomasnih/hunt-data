@@ -1,0 +1,2736 @@
+# Thailand points of interest for location scoring (Hunt region pack): Bangkok, Phuket and Pattaya.
+#
+# Same schema as bali/places.yaml (see core/PACK_FORMAT.md). area = an id from districts.yaml (point in polygon), or `trip`
+# (outside the living areas). metro (BTS / MRT) and park are local types: in Bangkok a station in walking distance decides a lot.
+# Coordinates come from the OpenStreetMap object named in `osm` (Nominatim, 25-26.11.2026), none is guessed.
+# Opening hours and prices are not checked here, the 24h tags of hospitals are (unverified). Surf faces: the long axis of the OSM beach polygon. Chiang Mai and Koh Phangan have no places yet. Malls count as supermarkets (tag mall).
+# Data: (c) OpenStreetMap contributors, ODbL 1.0.
+version: 1
+types:
+  beach: {weight_default: 1.0, emoji: "🏖"}
+  surf: {weight_default: 1.0, emoji: "🏄"}
+  park: {weight_default: 0.9, emoji: "🌳"}
+  metro: {weight_default: 0.9, emoji: "🚇"}
+  coworking: {weight_default: 0.8, emoji: "💻"}
+  gym: {weight_default: 0.8, emoji: "🏋"}
+  yoga: {weight_default: 0.6, emoji: "🧘"}
+  supermarket: {weight_default: 1.0, emoji: "🛒"}
+  market: {weight_default: 0.5, emoji: "🧺"}
+  hospital: {weight_default: 0.9, emoji: "🏥"}
+  pharmacy: {weight_default: 0.4, emoji: "💊"}
+  coffee: {weight_default: 0.6, emoji: "☕"}
+  food: {weight_default: 0.6, emoji: "🍽"}
+  daytrip: {emoji: "🗺", scored: false}
+places:
+  # --- bangkok: park ---
+  - id: park-lumphini
+    name: "Lumphini Park"
+    type: park
+    tier: 1
+    area: lang_suan_ploenchit
+    lat: 13.7306
+    lon: 100.54154
+    note_ru: "Бег на рассвете, вараны"
+    note_en: "Dawn runs and monitor lizards"
+    tags: [run]
+    osm: "way/23483299"
+  - id: park-benjakitti
+    name: "Benjakitti Park"
+    type: park
+    tier: 1
+    area: sukhumvit
+    lat: 13.72922
+    lon: 100.55852
+    note_ru: "Лесной парк на мостках"
+    note_en: "Forest park on boardwalks"
+    tags: [run, bike]
+    osm: "way/1306732424"
+  - id: park-rot-fai
+    name: "Wachirabenchathat Park"
+    type: park
+    tier: 1
+    area: chatuchak
+    lat: 13.81182
+    lon: 100.55367
+    note_ru: "Велодорожки, прокат байков"
+    note_en: "Bike paths and rentals"
+    tags: [bike, run]
+    osm: "way/23487550"
+  - id: park-chatuchak
+    name: "Chatuchak Park"
+    type: park
+    tier: 2
+    area: chatuchak
+    lat: 13.80849
+    lon: 100.556
+    note_ru: "Тень у метро Мочит"
+    note_en: "Shade by Mo Chit"
+    osm: "way/23486417"
+  - id: park-rama9
+    name: "Suan Luang Rama IX"
+    type: park
+    tier: 2
+    area: trip
+    lat: 13.68481
+    lon: 100.66332
+    note_ru: "Огромный сад на востоке"
+    note_en: "Huge garden in the east"
+    tags: [run]
+    osm: "way/33042465"
+  - id: park-khuean-khan
+    name: "Sri Nakhon Khuean Khan Park"
+    type: park
+    tier: 1
+    area: sukhumvit
+    lat: 13.6968
+    lon: 100.56684
+    note_ru: "Зелёное лёгкое, на велосипеде"
+    note_en: "The green lung, by bicycle"
+    tags: [bike]
+    osm: "way/40348145"
+  - id: park-benchasiri
+    name: "Benchasiri Park"
+    type: park
+    tier: 2
+    area: sukhumvit
+    lat: 13.7307
+    lon: 100.56751
+    note_ru: "Маленький парк у Emporium"
+    note_en: "Small park by Emporium"
+    osm: "way/23487144"
+  # --- bangkok: metro ---
+  - id: metro-asok
+    name: "BTS Asok / MRT Sukhumvit"
+    type: metro
+    tier: 1
+    area: sukhumvit
+    lat: 13.73704
+    lon: 100.56036
+    note_ru: "Пересадка двух линий"
+    note_en: "Two lines cross"
+    osm: "node/5391625873"
+  - id: metro-phrom-phong
+    name: "BTS Phrom Phong"
+    type: metro
+    tier: 1
+    area: sukhumvit
+    lat: 13.73043
+    lon: 100.56971
+    note_ru: "EmQuartier и парк"
+    note_en: "EmQuartier and the park"
+    osm: "node/5391626093"
+  - id: metro-thong-lo
+    name: "BTS Thong Lo"
+    type: metro
+    tier: 1
+    area: sukhumvit
+    lat: 13.72423
+    lon: 100.57851
+    note_ru: "Сукхумвит 55"
+    note_en: "Sukhumvit 55"
+    osm: "node/5391626092"
+  - id: metro-ekkamai
+    name: "BTS Ekkamai"
+    type: metro
+    tier: 1
+    area: sukhumvit
+    lat: 13.71954
+    lon: 100.58511
+    note_ru: "Сукхумвит 63"
+    note_en: "Sukhumvit 63"
+    osm: "node/5405616025"
+  - id: metro-phra-khanong
+    name: "BTS Phra Khanong"
+    type: metro
+    tier: 2
+    area: sukhumvit
+    lat: 13.71517
+    lon: 100.59124
+    note_ru: "Дешевле Эккамая"
+    note_en: "Cheaper than Ekkamai"
+    osm: "node/5391610985"
+  - id: metro-on-nut
+    name: "BTS On Nut"
+    type: metro
+    tier: 1
+    area: sukhumvit
+    lat: 13.70562
+    lon: 100.601
+    note_ru: "Магазины и рынок рядом"
+    note_en: "Shops and a market"
+    osm: "node/5391620400"
+  - id: metro-bang-chak
+    name: "BTS Bang Chak"
+    type: metro
+    tier: 2
+    area: phra_khanong_on_nut
+    lat: 13.69676
+    lon: 100.60534
+    note_ru: "Тихо, недорого"
+    note_en: "Quiet, affordable"
+    osm: "node/5391618414"
+  - id: metro-punnawithi
+    name: "BTS Punnawithi"
+    type: metro
+    tier: 2
+    area: phra_khanong_on_nut
+    lat: 13.68928
+    lon: 100.609
+    note_ru: "True Digital Park"
+    note_en: "True Digital Park"
+    osm: "node/5391616767"
+  - id: metro-udom-suk
+    name: "BTS Udom Suk"
+    type: metro
+    tier: 2
+    area: bang_na
+    lat: 13.67987
+    lon: 100.60947
+    note_ru: "Рынок и кафе"
+    note_en: "Market and cafes"
+    osm: "node/5391613497"
+  - id: metro-bang-na
+    name: "BTS Bang Na"
+    type: metro
+    tier: 2
+    area: bang_na
+    lat: 13.66814
+    lon: 100.60466
+    note_ru: "BITEC, окраина"
+    note_en: "BITEC, the edge"
+    osm: "node/5391610964"
+  - id: metro-phloen-chit
+    name: "BTS Phloen Chit"
+    type: metro
+    tier: 1
+    area: lang_suan_ploenchit
+    lat: 13.74307
+    lon: 100.54898
+    note_ru: "Лангсуан и офисы"
+    note_en: "Lang Suan and offices"
+    osm: "node/5391631777"
+  - id: metro-siam
+    name: "BTS Siam"
+    type: metro
+    tier: 1
+    area: lang_suan_ploenchit
+    lat: 13.74562
+    lon: 100.53422
+    note_ru: "Пересадка линий"
+    note_en: "Line interchange"
+    osm: "node/1692209237"
+  - id: metro-sala-daeng
+    name: "BTS Sala Daeng / MRT Si Lom"
+    type: metro
+    tier: 1
+    area: silom_sathorn
+    lat: 13.72857
+    lon: 100.53434
+    note_ru: "Силом и Лумпини"
+    note_en: "Silom and Lumphini"
+    osm: "node/451697335"
+  - id: metro-chong-nonsi
+    name: "BTS Chong Nonsi"
+    type: metro
+    tier: 1
+    area: silom_sathorn
+    lat: 13.7238
+    lon: 100.52933
+    note_ru: "Саторн"
+    note_en: "Sathorn"
+    osm: "node/257066790"
+  - id: metro-saphan-taksin
+    name: "BTS Saphan Taksin"
+    type: metro
+    tier: 2
+    area: silom_sathorn
+    lat: 13.71878
+    lon: 100.51421
+    note_ru: "Лодки по реке"
+    note_en: "River boats"
+    osm: "node/257067085"
+  - id: metro-krung-thon-buri
+    name: "BTS Krung Thon Buri"
+    type: metro
+    tier: 2
+    area: riverside
+    lat: 13.72093
+    lon: 100.50272
+    note_ru: "Тонбури, к ICONSIAM"
+    note_en: "Thonburi, to ICONSIAM"
+    osm: "node/443815144"
+  - id: metro-wongwian-yai
+    name: "BTS Wongwian Yai"
+    type: metro
+    tier: 2
+    area: riverside
+    lat: 13.72108
+    lon: 100.49516
+    note_ru: "Тонбури, недорого"
+    note_en: "Thonburi, affordable"
+    osm: "node/443815142"
+  - id: metro-phra-ram-9
+    name: "MRT Phra Ram 9"
+    type: metro
+    tier: 1
+    area: ratchada
+    lat: 13.75786
+    lon: 100.5653
+    note_ru: "Central Rama 9"
+    note_en: "Central Rama 9"
+    osm: "node/280179427"
+  - id: metro-huai-khwang
+    name: "MRT Huai Khwang"
+    type: metro
+    tier: 2
+    area: ratchada
+    lat: 13.77869
+    lon: 100.57357
+    note_ru: "Ночной рынок"
+    note_en: "Night market"
+    osm: "node/280239009"
+  - id: metro-sutthisan
+    name: "MRT Sutthisan"
+    type: metro
+    tier: 2
+    area: ratchada
+    lat: 13.78949
+    lon: 100.57408
+    note_ru: "Ратчада, недорого"
+    note_en: "Ratchada, affordable"
+    osm: "node/280239362"
+  - id: metro-ari
+    name: "BTS Ari"
+    type: metro
+    tier: 1
+    area: ari
+    lat: 13.77971
+    lon: 100.54462
+    note_ru: "Кофейни Ари"
+    note_en: "Ari cafes"
+    osm: "node/5388607091"
+  - id: metro-saphan-khwai
+    name: "BTS Saphan Khwai"
+    type: metro
+    tier: 2
+    area: ari
+    lat: 13.79382
+    lon: 100.54971
+    note_ru: "Местный, дешевле Ари"
+    note_en: "Local, cheaper than Ari"
+    osm: "node/1285516977"
+  - id: metro-mo-chit
+    name: "BTS Mo Chit"
+    type: metro
+    tier: 1
+    area: chatuchak
+    lat: 13.8026
+    lon: 100.55379
+    note_ru: "Парки и рынок"
+    note_en: "Parks and the market"
+    osm: "node/5388599065"
+  - id: metro-lat-phrao
+    name: "MRT Lat Phrao"
+    type: metro
+    tier: 2
+    area: chatuchak
+    lat: 13.8065
+    lon: 100.57287
+    note_ru: "Синяя и жёлтая линии"
+    note_en: "Blue and Yellow lines"
+    osm: "node/280240577"
+  # --- bangkok: coworking ---
+  - id: cw-wework-40
+    name: "WeWork Sukhumvit 40"
+    type: coworking
+    tier: 1
+    area: sukhumvit
+    lat: 13.7222
+    lon: 100.58063
+    note_ru: "Офис у Эккамая"
+    note_en: "Office near Ekkamai"
+    osm: "node/12317920489"
+  - id: cw-spaces-ratchayothin
+    name: "Spaces Phahonyothin"
+    type: coworking
+    tier: 2
+    area: chatuchak
+    lat: 13.82059
+    lon: 100.56398
+    note_ru: "Коворкинг у Чатучака"
+    note_en: "Coworking by Chatuchak"
+    osm: "way/395155243"
+  - id: cw-true-digital
+    name: "True Digital Park"
+    type: coworking
+    tier: 1
+    area: phra_khanong_on_nut
+    lat: 13.68558
+    lon: 100.61131
+    note_ru: "Коворкинг, еда, беговой трек"
+    note_en: "Coworking, food, running track"
+    osm: "way/637524947"
+  - id: cw-tcdc
+    name: "Thailand Creative & Design Center"
+    type: coworking
+    tier: 2
+    area: silom_sathorn
+    lat: 13.72705
+    lon: 100.51518
+    note_ru: "Библиотека и рабочие места"
+    note_en: "Library and work desks"
+    osm: "node/4840964126"
+  - id: cw-hive
+    name: "The Hive"
+    type: coworking
+    tier: 1
+    area: sukhumvit
+    lat: 13.73201
+    lon: 100.57662
+    note_ru: "Коворкинг с крышей, Сукхумвит 49"
+    note_en: "Coworking with a rooftop"
+    osm: "way/292574906"
+  - id: cw-hubba
+    name: "Hubba"
+    type: coworking
+    tier: 2
+    area: sukhumvit
+    lat: 13.72529
+    lon: 100.58765
+    note_ru: "Коворкинг в Эккамае"
+    note_en: "Coworking in Ekkamai"
+    osm: "way/457285024"
+  # --- bangkok: gym ---
+  - id: gym-virgin-sathorn
+    name: "Virgin Active Sathorn"
+    type: gym
+    tier: 1
+    area: silom_sathorn
+    lat: 13.72124
+    lon: 100.52993
+    note_ru: "Бассейн и классы"
+    note_en: "Pool and classes"
+    osm: "node/6247148185"
+  - id: gym-virgin-siam
+    name: "Virgin Active Siam"
+    type: gym
+    tier: 1
+    area: lang_suan_ploenchit
+    lat: 13.74686
+    lon: 100.53163
+    note_ru: "Большой клуб в центре"
+    note_en: "Big club in the centre"
+    osm: "node/13957906221"
+  - id: gym-fitness-first-sathorn
+    name: "Fitness First Platinum Sathorn"
+    type: gym
+    tier: 2
+    area: silom_sathorn
+    lat: 13.7254
+    lon: 100.54442
+    note_ru: "Клуб у Лумпини"
+    note_en: "Club by Lumphini"
+    osm: "node/5213639422"
+  - id: gym-we-ratchada
+    name: "We Fitness Society"
+    type: gym
+    tier: 2
+    area: ratchada
+    lat: 13.76697
+    lon: 100.56983
+    note_ru: "Зал на Ратчаде"
+    note_en: "Gym on Ratchada"
+    osm: "node/3736305143"
+  - id: gym-jetts-asok
+    name: "Jetts Asok"
+    type: gym
+    tier: 1
+    area: sukhumvit
+    lat: 13.73659
+    lon: 100.56054
+    note_ru: "Круглосуточный формат"
+    note_en: "24-hour chain"
+    osm: "way/1421511189"
+  - id: gym-jetts-chongnonsi
+    name: "Jetts Chong Nonsi"
+    type: gym
+    tier: 2
+    area: silom_sathorn
+    lat: 13.72447
+    lon: 100.52937
+    note_ru: "Круглосуточный формат"
+    note_en: "24-hour chain"
+    osm: "node/6249253785"
+  # --- bangkok: supermarket ---
+  - id: sm-gourmet-emsphere
+    name: "Gourmet Market EMSPHERE"
+    type: supermarket
+    tier: 1
+    area: sukhumvit
+    lat: 13.73201
+    lon: 100.56528
+    note_ru: "Импорт и готовая еда"
+    note_en: "Imports and ready food"
+    osm: "node/12613045801"
+  - id: sm-gourmet-t21
+    name: "Gourmet Market Terminal 21"
+    type: supermarket
+    tier: 1
+    area: sukhumvit
+    lat: 13.73783
+    lon: 100.56035
+    note_ru: "У пересадки Асок"
+    note_en: "At the Asok interchange"
+    osm: "node/14402971801"
+  - id: sm-gourmet-ladprao
+    name: "Gourmet Market Lat Phrao"
+    type: supermarket
+    tier: 2
+    area: chatuchak
+    lat: 13.80627
+    lon: 100.57408
+    note_ru: "Север, у метро"
+    note_en: "North, by the MRT"
+    osm: "node/12462582927"
+  - id: sm-tops-silom
+    name: "Tops Silom"
+    type: supermarket
+    tier: 2
+    area: silom_sathorn
+    lat: 13.72384
+    lon: 100.52046
+    note_ru: "Магазин Силома"
+    note_en: "Silom shop"
+    osm: "node/1757030114"
+  - id: sm-tops-sukhumvit39
+    name: "Tops Sukhumvit"
+    type: supermarket
+    tier: 2
+    area: sukhumvit
+    lat: 13.72913
+    lon: 100.57229
+    note_ru: "У Пхромпонга"
+    note_en: "By Phrom Phong"
+    osm: "node/3450704013"
+  - id: sm-tops-thonburi
+    name: "Tops Lat Ya"
+    type: supermarket
+    tier: 2
+    area: riverside
+    lat: 13.72694
+    lon: 100.49472
+    note_ru: "Тонбури"
+    note_en: "Thonburi"
+    osm: "node/6338208385"
+  - id: mall-emquartier
+    name: "EmQuartier"
+    type: supermarket
+    tier: 1
+    area: sukhumvit
+    lat: 13.73196
+    lon: 100.56964
+    note_ru: "Молл, кино, продукты"
+    note_en: "Mall, cinema, groceries"
+    tags: [mall]
+    osm: "way/318785712"
+  - id: mall-emporium
+    name: "Emporium"
+    type: supermarket
+    tier: 2
+    area: sukhumvit
+    lat: 13.7302
+    lon: 100.56889
+    note_ru: "Молл у парка Бенчасири"
+    note_en: "Mall by Benchasiri park"
+    tags: [mall]
+    osm: "way/25505429"
+  - id: mall-centralworld
+    name: "CentralWorld"
+    type: supermarket
+    tier: 1
+    area: lang_suan_ploenchit
+    lat: 13.74658
+    lon: 100.53904
+    note_ru: "Огромный молл в центре"
+    note_en: "Giant central mall"
+    tags: [mall]
+    osm: "way/157482067"
+  - id: mall-paragon
+    name: "Siam Paragon"
+    type: supermarket
+    tier: 1
+    area: lang_suan_ploenchit
+    lat: 13.74678
+    lon: 100.53495
+    note_ru: "Молл и лучший фудхолл"
+    note_en: "Mall with a top food hall"
+    tags: [mall]
+    osm: "way/781138575"
+  - id: mall-rama9
+    name: "Central Rama 9"
+    type: supermarket
+    tier: 1
+    area: ratchada
+    lat: 13.75857
+    lon: 100.56606
+    note_ru: "Молл у метро Рама 9"
+    note_en: "Mall by Phra Ram 9 MRT"
+    tags: [mall]
+    osm: "way/176298728"
+  - id: mall-ladprao
+    name: "Central Ladprao"
+    type: supermarket
+    tier: 1
+    area: chatuchak
+    lat: 13.81684
+    lon: 100.56136
+    note_ru: "Молл севера"
+    note_en: "Northern mall"
+    tags: [mall]
+    osm: "way/157668553"
+  - id: mall-iconsiam
+    name: "ICONSIAM"
+    type: supermarket
+    tier: 1
+    area: riverside
+    lat: 13.72682
+    lon: 100.51029
+    note_ru: "Молл на реке"
+    note_en: "Riverside mall"
+    tags: [mall]
+    osm: "way/680735864"
+  - id: sm-villa-ari
+    name: "Villa Market Ari"
+    type: supermarket
+    tier: 1
+    area: ari
+    lat: 13.78317
+    lon: 100.54651
+    note_ru: "Импорт в Ари"
+    note_en: "Imports in Ari"
+    osm: "node/1970099849"
+  - id: sm-tops-ari
+    name: "Tops Phibun Watthana"
+    type: supermarket
+    tier: 2
+    area: ari
+    lat: 13.7824
+    lon: 100.53678
+    note_ru: "Магазин у дома, Ари"
+    note_en: "Neighbourhood shop, Ari"
+    osm: "way/1374667452"
+  - id: sm-bigc-saphan-khwai
+    name: "Big C Saphan Khwai"
+    type: supermarket
+    tier: 2
+    area: ari
+    lat: 13.79146
+    lon: 100.54959
+    note_ru: "Большой закуп, север Ари"
+    note_en: "Big shop north of Ari"
+    osm: "way/322651065"
+  - id: sm-villa-soi11
+    name: "Villa Market Sukhumvit 11"
+    type: supermarket
+    tier: 1
+    area: sukhumvit
+    lat: 13.74524
+    lon: 100.55628
+    note_ru: "Импорт в Нане"
+    note_en: "Imports in Nana"
+    osm: "way/242681663"
+  - id: sm-bigc-onnut
+    name: "Big C On Nut"
+    type: supermarket
+    tier: 1
+    area: sukhumvit
+    lat: 13.70911
+    lon: 100.60152
+    note_ru: "Большой закуп, Оннут"
+    note_en: "Big shop, On Nut"
+    osm: "way/25699964"
+  - id: sm-tops-phrakhanong
+    name: "Tops Phra Khanong"
+    type: supermarket
+    tier: 2
+    area: sukhumvit
+    lat: 13.71447
+    lon: 100.59185
+    note_ru: "У станции Пхра Кханонг"
+    note_en: "By Phra Khanong station"
+    osm: "node/5658795746"
+  - id: sm-bigc-ekkamai
+    name: "Big C Ekkamai"
+    type: supermarket
+    tier: 1
+    area: sukhumvit
+    lat: 13.7271
+    lon: 100.58569
+    note_ru: "Большой закуп, Эккамай"
+    note_en: "Big shop, Ekkamai"
+    osm: "node/3246091644"
+  - id: sm-lotus-phatthanakan
+    name: "Lotus's Phatthanakan"
+    type: supermarket
+    tier: 2
+    area: phra_khanong_on_nut
+    lat: 13.73769
+    lon: 100.63615
+    note_ru: "Восток, нужна машина"
+    note_en: "East, by car"
+    osm: "way/384677217"
+  - id: sm-tops-ratchada
+    name: "Tops Ratchada"
+    type: supermarket
+    tier: 2
+    area: ratchada
+    lat: 13.76703
+    lon: 100.56969
+    note_ru: "Ратчада, у метро"
+    note_en: "Ratchada, by the MRT"
+    osm: "node/9796826980"
+  - id: sm-bigc-ratchada
+    name: "Big C Ratchada"
+    type: supermarket
+    tier: 1
+    area: ratchada
+    lat: 13.76912
+    lon: 100.57129
+    note_ru: "Большой закуп, Ратчада"
+    note_en: "Big shop, Ratchada"
+    osm: "relation/5834050"
+  - id: sm-fuji
+    name: "UFM Fuji Super"
+    type: supermarket
+    tier: 2
+    area: sukhumvit
+    lat: 13.74226
+    lon: 100.57211
+    note_ru: "Японские продукты"
+    note_en: "Japanese groceries"
+    osm: "node/3076793698"
+  - id: sm-bigc-bangna
+    name: "Big C Bang Na"
+    type: supermarket
+    tier: 1
+    area: bang_na
+    lat: 13.66891
+    lon: 100.63575
+    note_ru: "Большой закуп, Бангна"
+    note_en: "Big shop, Bang Na"
+    osm: "way/25620995"
+  - id: sm-tops-lasalle
+    name: "Tops Lasalle"
+    type: supermarket
+    tier: 2
+    area: bang_na
+    lat: 13.65504
+    lon: 100.64547
+    note_ru: "Магазин на Lasalle"
+    note_en: "Shop on Lasalle"
+    osm: "node/8274256539"
+  - id: mall-bangna
+    name: "Central Bangna"
+    type: supermarket
+    tier: 1
+    area: bang_na
+    lat: 13.66954
+    lon: 100.63458
+    note_ru: "Молл и аквапарк на крыше"
+    note_en: "Mall with a rooftop water park"
+    tags: [mall]
+    osm: "way/25620935"
+  - id: mall-samyan
+    name: "Samyan Mitrtown"
+    type: supermarket
+    tier: 2
+    area: lang_suan_ploenchit
+    lat: 13.73435
+    lon: 100.52827
+    note_ru: "Молл, кино House, допоздна"
+    note_en: "Mall with House cinema, open late"
+    tags: [mall]
+    osm: "way/157591121"
+  # --- bangkok: market ---
+  - id: mkt-chatuchak
+    name: "Chatuchak Market"
+    type: market
+    tier: 1
+    area: chatuchak
+    lat: 13.80027
+    lon: 100.55112
+    note_ru: "Рынок выходных, приезжать утром"
+    note_en: "Weekend market, come early"
+    osm: "way/37911198"
+  - id: mkt-or-tor-kor
+    name: "Or Tor Kor Market"
+    type: market
+    tier: 1
+    area: chatuchak
+    lat: 13.79713
+    lon: 100.54757
+    note_ru: "Лучшие фрукты города"
+    note_en: "Best fruit in town"
+    osm: "way/156639205"
+  - id: mkt-khlong-toei
+    name: "Khlong Toei Market"
+    type: market
+    tier: 1
+    area: sukhumvit
+    lat: 13.71813
+    lon: 100.56072
+    note_ru: "Главный продуктовый, дёшево"
+    note_en: "Main fresh market, cheap"
+    osm: "relation/20443109"
+  - id: mkt-jodd-fairs
+    name: "Jodd Fairs Ratchada"
+    type: market
+    tier: 2
+    area: ratchada
+    lat: 13.76817
+    lon: 100.57092
+    note_ru: "Вечерняя еда"
+    note_en: "Evening food"
+    osm: "way/1331925616"
+  - id: mkt-wang-lang
+    name: "Wang Lang Market"
+    type: market
+    tier: 2
+    area: trip
+    lat: 13.75451
+    lon: 100.48596
+    note_ru: "Уличная еда у реки"
+    note_en: "Street food by the river"
+    osm: "relation/4051990"
+  - id: mkt-asiatique
+    name: "Asiatique The Riverfront"
+    type: market
+    tier: 3
+    area: riverside
+    lat: 13.70416
+    lon: 100.50271
+    note_ru: "Набережная, туристично"
+    note_en: "Riverfront, touristy"
+    osm: "way/196107455"
+  - id: mkt-onnut
+    name: "On Nut Fresh Market"
+    type: market
+    tier: 1
+    area: sukhumvit
+    lat: 13.71018
+    lon: 100.60067
+    note_ru: "Фрукты и еда, дёшево"
+    note_en: "Fruit and food, cheap"
+    osm: "way/113107209"
+  - id: mkt-bang-nam-phueng
+    name: "Bang Nam Phueng Floating Market"
+    type: market
+    tier: 2
+    area: trip
+    lat: 13.68014
+    lon: 100.57426
+    note_ru: "Выходные в Банг Крачао"
+    note_en: "Weekends in Bang Krachao"
+    osm: "way/1356352387"
+  # --- bangkok: hospital ---
+  - id: hosp-bumrungrad
+    name: "Bumrungrad International Hospital"
+    type: hospital
+    tier: 1
+    area: sukhumvit
+    lat: 13.74641
+    lon: 100.55243
+    note_ru: "Международная, круглосуточно"
+    note_en: "International, day and night"
+    tags: [24h, international]
+    osm: "relation/19809956"
+  - id: hosp-bangkok
+    name: "Bangkok Hospital"
+    type: hospital
+    tier: 1
+    area: ratchada
+    lat: 13.74991
+    lon: 100.58366
+    note_ru: "Международная, круглосуточно"
+    note_en: "International, day and night"
+    tags: [24h, international]
+    osm: "way/402895256"
+  - id: hosp-samitivej
+    name: "Samitivej Sukhumvit Hospital"
+    type: hospital
+    tier: 1
+    area: sukhumvit
+    lat: 13.73486
+    lon: 100.57653
+    note_ru: "Любимая у семей"
+    note_en: "Family favourite"
+    tags: [24h, international]
+    osm: "way/25829192"
+  - id: hosp-bnh
+    name: "BNH Hospital"
+    type: hospital
+    tier: 1
+    area: silom_sathorn
+    lat: 13.72482
+    lon: 100.53502
+    note_ru: "Силом, женское здоровье"
+    note_en: "Silom, women's health"
+    tags: [24h, international]
+    osm: "way/1197051606"
+  - id: hosp-medpark
+    name: "MedPark Hospital"
+    type: hospital
+    tier: 2
+    area: sukhumvit
+    lat: 13.7217
+    lon: 100.55669
+    note_ru: "Новая частная у Рама 4"
+    note_en: "New private, Rama 4"
+    tags: [24h, international]
+    osm: "way/1186854016"
+  - id: hosp-praram9
+    name: "Praram 9 Hospital"
+    type: hospital
+    tier: 2
+    area: ratchada
+    lat: 13.75303
+    lon: 100.57118
+    note_ru: "Частная, Ратчада"
+    note_en: "Private, Ratchada"
+    tags: [24h]
+    osm: "way/1577597065"
+  - id: hosp-siriraj
+    name: "Siriraj Hospital"
+    type: hospital
+    tier: 2
+    area: trip
+    lat: 13.75782
+    lon: 100.48538
+    note_ru: "Главная государственная"
+    note_en: "Leading public hospital"
+    tags: [24h, public]
+    osm: "relation/10888392"
+  - id: hosp-vibhavadi
+    name: "Vibhavadi Hospital"
+    type: hospital
+    tier: 2
+    area: chatuchak
+    lat: 13.8462
+    lon: 100.56203
+    note_ru: "Частная, север"
+    note_en: "Private, north"
+    tags: [24h]
+    osm: "way/31134625"
+  - id: hosp-sikarin
+    name: "Sikarin Hospital"
+    type: hospital
+    tier: 2
+    area: bang_na
+    lat: 13.65444
+    lon: 100.64616
+    note_ru: "Частная, Бангна"
+    note_en: "Private, Bang Na"
+    tags: [24h]
+    osm: "way/402132679"
+  - id: hosp-saint-louis
+    name: "Saint Louis Hospital"
+    type: hospital
+    tier: 2
+    area: silom_sathorn
+    lat: 13.71908
+    lon: 100.52515
+    note_ru: "Частная, Саторн"
+    note_en: "Private, Sathorn"
+    tags: [24h]
+    osm: "way/347919475"
+  # --- bangkok: coffee ---
+  - id: cf-roots
+    name: "Roots Thong Lo"
+    type: coffee
+    tier: 1
+    area: sukhumvit
+    lat: 13.73515
+    lon: 100.58214
+    note_ru: "Спешелти в The Commons"
+    note_en: "Specialty at The Commons"
+    osm: "node/5109057126"
+  - id: cf-roots-saladaeng
+    name: "Roots Sala Daeng"
+    type: coffee
+    tier: 2
+    area: silom_sathorn
+    lat: 13.72583
+    lon: 100.53849
+    note_ru: "Спешелти в Силоме"
+    note_en: "Specialty in Silom"
+    osm: "node/11419961254"
+  - id: cf-factory
+    name: "Factory Coffee"
+    type: coffee
+    tier: 1
+    area: ari
+    lat: 13.75988
+    lon: 100.53577
+    note_ru: "Чемпионский кофе у Пхаятай"
+    note_en: "Champion coffee by Phaya Thai"
+    osm: "node/6281147185"
+  # --- bangkok: food ---
+  - id: mall-commons
+    name: "The Commons"
+    type: food
+    tier: 1
+    area: sukhumvit
+    lat: 13.73495
+    lon: 100.58216
+    note_ru: "Двор с кафе в Тонглоре"
+    note_en: "Cafe courtyard in Thong Lo"
+    osm: "way/325613818"
+  # --- bangkok: daytrip ---
+  - id: trip-grand-palace
+    name: "Grand Palace"
+    type: daytrip
+    tier: 1
+    area: trip
+    lat: 13.74935
+    lon: 100.49186
+    note_ru: "Прийти к открытию, закрытая одежда"
+    note_en: "Come at opening, cover up"
+    osm: "way/23482754"
+  - id: trip-wat-arun
+    name: "Wat Arun"
+    type: daytrip
+    tier: 1
+    area: trip
+    lat: 13.7439
+    lon: 100.48851
+    note_ru: "Закат с другого берега"
+    note_en: "Sunset from across the river"
+    osm: "way/23481741"
+  - id: trip-wat-pho
+    name: "Wat Pho"
+    type: daytrip
+    tier: 2
+    area: riverside
+    lat: 13.74635
+    lon: 100.49274
+    note_ru: "Лежащий Будда и массаж"
+    note_en: "Reclining Buddha and massage"
+    osm: "relation/11169995"
+  - id: trip-jim-thompson
+    name: "Jim Thompson House"
+    type: daytrip
+    tier: 2
+    area: lang_suan_ploenchit
+    lat: 13.74923
+    lon: 100.52828
+    note_ru: "Тиковые дома и шёлк"
+    note_en: "Teak houses and silk"
+    osm: "way/341577338"
+  - id: trip-bacc
+    name: "Bangkok Art and Culture Centre"
+    type: daytrip
+    tier: 2
+    area: lang_suan_ploenchit
+    lat: 13.74678
+    lon: 100.53026
+    note_ru: "Бесплатные выставки"
+    note_en: "Free exhibitions"
+    osm: "way/48966995"
+  - id: trip-yaowarat
+    name: "Yaowarat"
+    type: daytrip
+    tier: 1
+    area: riverside
+    lat: 13.74191
+    lon: 100.50895
+    note_ru: "Чайнатаун, вечерняя еда"
+    note_en: "Chinatown, evening food"
+    osm: "node/340165036"
+  - id: trip-erawan
+    name: "Erawan Museum"
+    type: daytrip
+    tier: 3
+    area: trip
+    lat: 13.6285
+    lon: 100.58954
+    note_ru: "Трёхголовый слон"
+    note_en: "Three-headed elephant"
+    osm: "way/666021136"
+  - id: trip-rajadamnern
+    name: "Rajadamnern Stadium"
+    type: daytrip
+    tier: 2
+    area: trip
+    lat: 13.761
+    lon: 100.50876
+    note_ru: "Муай-тай каждый вечер"
+    note_en: "Muay Thai every night"
+    osm: "way/176753957"
+  # --- phuket: beach ---
+  - id: bch-nai-harn
+    name: "Nai Harn Beach"
+    type: beach
+    tier: 1
+    area: rawai
+    lat: 7.77571
+    lon: 98.30582
+    note_ru: "Лучший пляж юга, озеро рядом"
+    note_en: "Best beach of the south, lake behind"
+    tags: [swim, sunset]
+    osm: "relation/6162518"
+  - id: bch-rawai
+    name: "Rawai Beach"
+    type: beach
+    tier: 3
+    area: rawai
+    lat: 7.77028
+    lon: 98.3193
+    note_ru: "Лодки и еда, не для купания"
+    note_en: "Boats and food, not for swimming"
+    osm: "relation/17281600"
+  - id: bch-laem-ka
+    name: "Laem Ka Beach"
+    type: beach
+    tier: 2
+    area: rawai
+    lat: 7.77693
+    lon: 98.33609
+    note_ru: "Маленький тихий пляж в Раваи"
+    note_en: "Small quiet beach in Rawai"
+    osm: "way/448589467"
+  - id: bch-kata
+    name: "Kata Beach"
+    type: beach
+    tier: 1
+    area: kata_karon
+    lat: 7.81936
+    lon: 98.29805
+    note_ru: "Семейный пляж, летом серф"
+    note_en: "Family beach, surf in summer"
+    tags: [swim]
+    osm: "relation/4235947"
+  - id: bch-kata-noi
+    name: "Kata Noi Beach"
+    type: beach
+    tier: 1
+    area: kata_karon
+    lat: 7.80634
+    lon: 98.29874
+    note_ru: "Чище и спокойнее Каты"
+    note_en: "Cleaner and calmer than Kata"
+    tags: [swim]
+    osm: "relation/4235946"
+  - id: bch-karon
+    name: "Karon Beach"
+    type: beach
+    tier: 1
+    area: kata_karon
+    lat: 7.84396
+    lon: 98.29342
+    note_ru: "Длинный, сильные волны летом"
+    note_en: "Long, strong waves in summer"
+    tags: [swim]
+    osm: "way/134394729"
+  - id: bch-freedom
+    name: "Freedom Beach"
+    type: beach
+    tier: 2
+    area: kata_karon
+    lat: 7.87483
+    lon: 98.27556
+    note_ru: "Белый песок, тропа или лодка"
+    note_en: "White sand, trail or boat"
+    osm: "way/260282418"
+  - id: bch-patong
+    name: "Patong Beach"
+    type: beach
+    tier: 2
+    area: patong
+    lat: 7.89663
+    lon: 98.29543
+    note_ru: "Шумно, всё под рукой"
+    note_en: "Loud, everything at hand"
+    osm: "relation/14018589"
+  - id: bch-tri-trang
+    name: "Tri Trang Beach"
+    type: beach
+    tier: 2
+    area: patong
+    lat: 7.88649
+    lon: 98.27726
+    note_ru: "Тихая бухта у Патонга"
+    note_en: "Quiet bay by Patong"
+    osm: "way/188637338"
+  - id: bch-kalim
+    name: "Kalim Beach"
+    type: beach
+    tier: 3
+    area: patong
+    lat: 7.91046
+    lon: 98.29552
+    note_ru: "Камни и закаты"
+    note_en: "Rocks and sunsets"
+    osm: "way/188637523"
+  - id: bch-kamala
+    name: "Kamala Beach"
+    type: beach
+    tier: 1
+    area: kamala
+    lat: 7.95007
+    lon: 98.27895
+    note_ru: "Спокойный залив, пологий вход"
+    note_en: "Calm bay, gentle entry"
+    tags: [swim]
+    osm: "relation/6892478"
+  - id: bch-laem-sing
+    name: "Laem Sing Beach"
+    type: beach
+    tier: 2
+    area: kamala
+    lat: 7.96836
+    lon: 98.27962
+    note_ru: "Бухта между Камалой и Сурином"
+    note_en: "Cove between Kamala and Surin"
+    osm: "relation/14010438"
+  - id: bch-surin
+    name: "Surin Beach"
+    type: beach
+    tier: 1
+    area: bang_tao
+    lat: 7.97604
+    lon: 98.27836
+    note_ru: "Бирюза, летом опасный прибой"
+    note_en: "Turquoise, rough in summer"
+    tags: [swim]
+    osm: "relation/14010442"
+  - id: bch-bang-tao
+    name: "Bang Tao Beach"
+    type: beach
+    tier: 1
+    area: bang_tao
+    lat: 8.0083
+    lon: 98.29224
+    note_ru: "Шесть км, бег и пляжные клубы"
+    note_en: "Six km, runs and beach clubs"
+    tags: [swim, run]
+    osm: "way/150298518"
+  - id: bch-layan
+    name: "Layan Beach"
+    type: beach
+    tier: 1
+    area: bang_tao
+    lat: 8.03463
+    lon: 98.28433
+    note_ru: "Тихо, нацпарк рядом"
+    note_en: "Quiet, national park next door"
+    osm: "way/150299345"
+  - id: bch-nai-thon
+    name: "Nai Thon Beach"
+    type: beach
+    tier: 2
+    area: trip
+    lat: 8.05786
+    lon: 98.27761
+    note_ru: "Почти пустой север"
+    note_en: "Nearly empty north"
+    osm: "way/53166566"
+  - id: bch-nai-yang
+    name: "Nai Yang Beach"
+    type: beach
+    tier: 2
+    area: trip
+    lat: 8.09035
+    lon: 98.29773
+    note_ru: "Тень деревьев у аэропорта"
+    note_en: "Tree shade by the airport"
+    osm: "way/1020477061"
+  - id: bch-ao-yon
+    name: "Ao Yon Beach"
+    type: beach
+    tier: 2
+    area: trip
+    lat: 7.81406
+    lon: 98.39633
+    note_ru: "Восток, спокойно круглый год"
+    note_en: "East side, calm all year"
+    tags: [swim]
+    osm: "relation/16057231"
+  # --- phuket: surf ---
+  - id: surf-kata
+    name: "Kata Beach surf"
+    type: surf
+    tier: 1
+    area: kata_karon
+    lat: 7.81936
+    lon: 98.29805
+    note_ru: "Школы и мягкая волна, май-октябрь"
+    note_en: "Schools and soft waves, May to October"
+    tags: [level-beginner, beach-break, wet-season]
+    faces: 243
+    osm: "relation/4235947"
+  - id: surf-kata-noi
+    name: "Kata Noi surf"
+    type: surf
+    tier: 2
+    area: kata_karon
+    lat: 7.80634
+    lon: 98.29874
+    note_ru: "Круче Каты, май-октябрь"
+    note_en: "Steeper than Kata, May to October"
+    tags: [level-intermediate, beach-break, wet-season]
+    faces: 268
+    osm: "relation/4235946"
+  - id: surf-kalim
+    name: "Kalim surf"
+    type: surf
+    tier: 2
+    area: patong
+    lat: 7.91046
+    lon: 98.29552
+    note_ru: "Риф, для уверенных"
+    note_en: "Reef, for confident surfers"
+    tags: [level-advanced, reef, wet-season]
+    osm: "way/188637523"
+  - id: surf-surin
+    name: "Surin surf"
+    type: surf
+    tier: 2
+    area: bang_tao
+    lat: 7.97604
+    lon: 98.27836
+    note_ru: "Мощный шорбрейк, осторожно"
+    note_en: "Powerful shore break, careful"
+    tags: [level-advanced, beach-break, wet-season]
+    faces: 263
+    osm: "relation/14010442"
+  # --- phuket: park ---
+  - id: park-nai-harn-lake
+    name: "Nai Harn Lake"
+    type: park
+    tier: 1
+    area: rawai
+    lat: 7.7782
+    lon: 98.30959
+    note_ru: "Круг для бега и велосипеда"
+    note_en: "Running and cycling loop"
+    tags: [run]
+    osm: "way/217503082"
+  - id: park-saphan-hin
+    name: "Saphan Hin Park"
+    type: park
+    tier: 2
+    area: phuket_town
+    lat: 7.86486
+    lon: 98.40014
+    note_ru: "Парк у моря в городе"
+    note_en: "Seaside park in town"
+    tags: [run]
+    osm: "way/553700377"
+  - id: park-bang-wad
+    name: "Bang Wad Reservoir"
+    type: park
+    tier: 2
+    area: kathu
+    lat: 7.8854
+    lon: 98.33529
+    note_ru: "Круг для бега в Кату"
+    note_en: "Running loop in Kathu"
+    tags: [run]
+    osm: "way/136624779"
+  # --- phuket: coworking ---
+  - id: cw-lets-work
+    name: "Let's Work"
+    type: coworking
+    tier: 1
+    area: rawai
+    lat: 7.77189
+    lon: 98.32101
+    note_ru: "Коворкинг в Раваи"
+    note_en: "Coworking in Rawai"
+    osm: "way/1068884981"
+  - id: cw-btc
+    name: "BTC Space"
+    type: coworking
+    tier: 2
+    area: chalong
+    lat: 7.82717
+    lon: 98.34067
+    note_ru: "Коворкинг в Чалонге"
+    note_en: "Coworking in Chalong"
+    osm: "way/1068812819"
+  - id: cw-flamingo
+    name: "Flamingo coworking space"
+    type: coworking
+    tier: 3
+    area: trip
+    lat: 7.8113
+    lon: 98.38958
+    note_ru: "Ао Йон, вид на бухту"
+    note_en: "Ao Yon, bay view"
+    osm: "node/10264244324"
+  # --- phuket: gym ---
+  - id: gym-unit27
+    name: "Unit 27"
+    type: gym
+    tier: 1
+    area: chalong
+    lat: 7.85322
+    lon: 98.34628
+    note_ru: "Кроссфит на Soi Ta-iad"
+    note_en: "CrossFit on Soi Ta-iad"
+    osm: "way/1073021925"
+  - id: gym-phuket-fit
+    name: "Phuket Fit"
+    type: gym
+    tier: 2
+    area: rawai
+    lat: 7.77002
+    lon: 98.31542
+    note_ru: "Зал и курсы в Раваи"
+    note_en: "Gym and courses in Rawai"
+    osm: "way/1051082774"
+  - id: mt-aka
+    name: "AKA Thailand"
+    type: gym
+    tier: 1
+    area: rawai
+    lat: 7.8145
+    lon: 98.32866
+    note_ru: "Единоборства и зал"
+    note_en: "Fight camp and gym"
+    tags: [muay-thai]
+    osm: "way/1072609909"
+  - id: mt-sinbi
+    name: "Sinbi Muay Thai"
+    type: gym
+    tier: 2
+    area: rawai
+    lat: 7.79679
+    lon: 98.3295
+    note_ru: "Муай-тай в Раваи"
+    note_en: "Muay Thai in Rawai"
+    tags: [muay-thai]
+    osm: "way/1191351568"
+  - id: sport-thanyapura
+    name: "Thanyapura"
+    type: gym
+    tier: 1
+    area: trip
+    lat: 8.04869
+    lon: 98.35287
+    note_ru: "Бассейн 50 м, теннис, триатлон"
+    note_en: "50 m pool, tennis, triathlon"
+    osm: "node/11220546815"
+  - id: sport-saphan-hin-pool
+    name: "Saphan Hin swimming pool"
+    type: gym
+    tier: 2
+    area: phuket_town
+    lat: 7.86615
+    lon: 98.39504
+    note_ru: "Городской бассейн"
+    note_en: "City pool"
+    osm: "way/475818964"
+  - id: gym-utime
+    name: "UTime Fitness"
+    type: gym
+    tier: 1
+    area: bang_tao
+    lat: 7.98699
+    lon: 98.31884
+    note_ru: "Зал в Черенг Талей"
+    note_en: "Gym in Cherng Talay"
+    osm: "node/11220566867"
+  - id: gym-dons-kata
+    name: "Don's gym"
+    type: gym
+    tier: 2
+    area: kata_karon
+    lat: 7.82151
+    lon: 98.30152
+    note_ru: "Зал в Кате"
+    note_en: "Gym in Kata"
+    osm: "node/11743343794"
+  - id: gym-hero-patong
+    name: "Fitness Hero Sports Club"
+    type: gym
+    tier: 2
+    area: patong
+    lat: 7.89252
+    lon: 98.29497
+    note_ru: "Зал в Патонге"
+    note_en: "Gym in Patong"
+    osm: "node/13864772901"
+  - id: gym-justfit
+    name: "Just Fit Gym Phuket"
+    type: gym
+    tier: 2
+    area: kathu
+    lat: 7.89952
+    lon: 98.34839
+    note_ru: "Зал в Кату"
+    note_en: "Gym in Kathu"
+    osm: "way/1047155281"
+  # --- phuket: yoga ---
+  - id: yoga-hot
+    name: "Hot yoga"
+    type: yoga
+    tier: 2
+    area: chalong
+    lat: 7.85143
+    lon: 98.34847
+    note_ru: "Горячая йога на Soi Ta-iad"
+    note_en: "Hot yoga on Soi Ta-iad"
+    osm: "way/1073027234"
+  - id: yoga-vk
+    name: "VK yoga"
+    type: yoga
+    tier: 2
+    area: chalong
+    lat: 7.84109
+    lon: 98.36237
+    note_ru: "Студия в Чалонге"
+    note_en: "Studio in Chalong"
+    osm: "way/1073350643"
+  - id: yoga-kim-white
+    name: "Kim White Yoga"
+    type: yoga
+    tier: 2
+    area: rawai
+    lat: 7.79985
+    lon: 98.32914
+    note_ru: "Студия в Раваи"
+    note_en: "Studio in Rawai"
+    osm: "node/11099506133"
+  - id: yoga-bangtao
+    name: "Yga Phuket on the beach"
+    type: yoga
+    tier: 1
+    area: bang_tao
+    lat: 7.9891
+    lon: 98.28922
+    note_ru: "Йога на пляже Бангтао"
+    note_en: "Yoga on Bang Tao beach"
+    osm: "node/11092828785"
+  - id: yoga-republic
+    name: "Yoga Republic"
+    type: yoga
+    tier: 2
+    area: bang_tao
+    lat: 7.98672
+    lon: 98.3186
+    note_ru: "Студия в Blue Tree"
+    note_en: "Studio at Blue Tree"
+    osm: "node/11099646381"
+  # --- phuket: supermarket ---
+  - id: sm-villa-boat
+    name: "Villa Market Boat Avenue"
+    type: supermarket
+    tier: 1
+    area: bang_tao
+    lat: 7.99381
+    lon: 98.30462
+    note_ru: "Импорт, Бангтао"
+    note_en: "Imports, Bang Tao"
+    osm: "way/475942037"
+  - id: sm-villa-chalong
+    name: "Villa Market Chalong"
+    type: supermarket
+    tier: 1
+    area: chalong
+    lat: 7.82407
+    lon: 98.33978
+    note_ru: "Импорт, юг"
+    note_en: "Imports, south"
+    osm: "node/4391463189"
+  - id: sm-makro-rawai
+    name: "Makro Rawai"
+    type: supermarket
+    tier: 1
+    area: rawai
+    lat: 7.79694
+    lon: 98.33284
+    note_ru: "Опт рядом с Раваи"
+    note_en: "Wholesale near Rawai"
+    osm: "node/12219062134"
+  - id: sm-makro-chalong
+    name: "Makro Chalong"
+    type: supermarket
+    tier: 2
+    area: rawai
+    lat: 7.81538
+    lon: 98.33963
+    note_ru: "Опт у круга Чалонг"
+    note_en: "Wholesale by Chalong circle"
+    osm: "node/3268417497"
+  - id: sm-makro-kata
+    name: "Makro Kata"
+    type: supermarket
+    tier: 2
+    area: kata_karon
+    lat: 7.82816
+    lon: 98.30097
+    note_ru: "Опт у Каты"
+    note_en: "Wholesale by Kata"
+    osm: "way/473587520"
+  - id: sm-makro-patong
+    name: "Makro Patong"
+    type: supermarket
+    tier: 2
+    area: patong
+    lat: 7.88462
+    lon: 98.30148
+    note_ru: "Опт в Патонге"
+    note_en: "Wholesale in Patong"
+    osm: "node/3738516895"
+  - id: sm-makro-thalang
+    name: "Makro Thalang"
+    type: supermarket
+    tier: 2
+    area: trip
+    lat: 8.01995
+    lon: 98.33426
+    note_ru: "Опт на севере"
+    note_en: "Wholesale in the north"
+    osm: "node/3260927748"
+  - id: sm-lotus-chalong
+    name: "Lotus's Chalong"
+    type: supermarket
+    tier: 1
+    area: chalong
+    lat: 7.83983
+    lon: 98.33349
+    note_ru: "Большой закуп, юг"
+    note_en: "Big shop, south"
+    osm: "way/321326472"
+  - id: sm-tops-rawai
+    name: "Tops Rawai"
+    type: supermarket
+    tier: 1
+    area: rawai
+    lat: 7.80812
+    lon: 98.33709
+    note_ru: "Магазин у дома"
+    note_en: "Neighbourhood shop"
+    osm: "node/2687401715"
+  - id: sm-tops-town
+    name: "Tops Phuket Town"
+    type: supermarket
+    tier: 2
+    area: phuket_town
+    lat: 7.87785
+    lon: 98.38066
+    note_ru: "Магазин в городе"
+    note_en: "Shop in town"
+    osm: "way/1205265981"
+  - id: sm-supercheap-rawai
+    name: "Super Cheap Rawai"
+    type: supermarket
+    tier: 2
+    area: rawai
+    lat: 7.77759
+    lon: 98.32785
+    note_ru: "Дёшево и всё подряд"
+    note_en: "Cheap and everything"
+    osm: "way/474790679"
+  - id: mall-central-festival
+    name: "Central Phuket Festival"
+    type: supermarket
+    tier: 1
+    area: phuket_town
+    lat: 7.89194
+    lon: 98.36793
+    note_ru: "Главный молл острова"
+    note_en: "The island's main mall"
+    tags: [mall]
+    osm: "way/152773784"
+  - id: mall-central-floresta
+    name: "Central Phuket Floresta"
+    type: supermarket
+    tier: 2
+    area: phuket_town
+    lat: 7.88984
+    lon: 98.36639
+    note_ru: "Молл и аквариум"
+    note_en: "Mall and aquarium"
+    tags: [mall]
+    osm: "way/388937428"
+  - id: mall-jungceylon
+    name: "Jungceylon"
+    type: supermarket
+    tier: 2
+    area: patong
+    lat: 7.89036
+    lon: 98.29982
+    note_ru: "Молл Патонга"
+    note_en: "Patong's mall"
+    tags: [mall]
+    osm: "relation/8869853"
+  - id: mall-porto
+    name: "Porto de Phuket"
+    type: supermarket
+    tier: 1
+    area: bang_tao
+    lat: 7.99183
+    lon: 98.30531
+    note_ru: "Уличный молл, Бангтао"
+    note_en: "Open-air mall, Bang Tao"
+    tags: [mall]
+    osm: "way/1028561010"
+  - id: mall-robinson-thalang
+    name: "Robinson Lifestyle Thalang"
+    type: supermarket
+    tier: 2
+    area: trip
+    lat: 7.98088
+    lon: 98.36217
+    note_ru: "Молл севера"
+    note_en: "Northern mall"
+    tags: [mall]
+    osm: "way/1043462555"
+  - id: sm-supercheap-kathu
+    name: "Super Cheap Kathu"
+    type: supermarket
+    tier: 1
+    area: kathu
+    lat: 7.9109
+    lon: 98.33498
+    note_ru: "Дёшево, Кату"
+    note_en: "Cheap, Kathu"
+    osm: "way/675748458"
+  - id: sm-lotus-kathu
+    name: "Lotus's Kathu"
+    type: supermarket
+    tier: 1
+    area: kathu
+    lat: 7.91316
+    lon: 98.33646
+    note_ru: "Магазин Кату"
+    note_en: "Kathu shop"
+    osm: "way/479909347"
+  - id: sm-tops-kathu
+    name: "Tops Kathu"
+    type: supermarket
+    tier: 2
+    area: kathu
+    lat: 7.90848
+    lon: 98.35215
+    note_ru: "Магазин у дома"
+    note_en: "Neighbourhood shop"
+    osm: "node/6179304185"
+  - id: sm-lotus-cherngtalay
+    name: "Lotus's Bang Tao"
+    type: supermarket
+    tier: 1
+    area: bang_tao
+    lat: 7.98601
+    lon: 98.30123
+    note_ru: "Большой закуп, Бангтао"
+    note_en: "Big shop, Bang Tao"
+    osm: "way/477860050"
+  - id: sm-bigc-kamala
+    name: "Big C Kamala"
+    type: supermarket
+    tier: 1
+    area: kamala
+    lat: 7.94803
+    lon: 98.28034
+    note_ru: "Главный магазин Камалы"
+    note_en: "Kamala's main shop"
+    osm: "way/643743493"
+  - id: sm-bigc-patong
+    name: "Big C Patong"
+    type: supermarket
+    tier: 2
+    area: patong
+    lat: 7.88971
+    lon: 98.3004
+    note_ru: "Продукты в Jungceylon"
+    note_en: "Groceries in Jungceylon"
+    osm: "node/800423670"
+  - id: mall-bigc-town
+    name: "Big C Phuket"
+    type: supermarket
+    tier: 2
+    area: kathu
+    lat: 7.89595
+    lon: 98.367
+    note_ru: "Гипермаркет у Central"
+    note_en: "Hypermarket by Central"
+    osm: "way/89795448"
+  # --- phuket: market ---
+  - id: mkt-rawai-seafood
+    name: "Rawai Seafood Market"
+    type: market
+    tier: 1
+    area: rawai
+    lat: 7.77572
+    lon: 98.3288
+    note_ru: "Выбрал рыбу, готовят рядом"
+    note_en: "Pick the fish, cooked next door"
+    osm: "node/1562225024"
+  - id: mkt-banzaan
+    name: "Banzaan Fresh Market"
+    type: market
+    tier: 1
+    area: patong
+    lat: 7.89129
+    lon: 98.30174
+    note_ru: "Рынок Патонга"
+    note_en: "Patong's market"
+    osm: "way/557157422"
+  - id: mkt-chillva
+    name: "Chillva Market"
+    type: market
+    tier: 1
+    area: phuket_town
+    lat: 7.90734
+    lon: 98.37348
+    note_ru: "Вечерний рынок молодёжи"
+    note_en: "Young night market"
+    osm: "way/593275772"
+  - id: mkt-lard-yai
+    name: "Lard Yai Sunday Market"
+    type: market
+    tier: 1
+    area: phuket_town
+    lat: 7.88478
+    lon: 98.38904
+    note_ru: "Воскресный вечер в старом городе"
+    note_en: "Sunday evening in the Old Town"
+    osm: "way/1354861346"
+  - id: mkt-naka
+    name: "Naka Market"
+    type: market
+    tier: 1
+    area: phuket_town
+    lat: 7.88053
+    lon: 98.36633
+    note_ru: "Ночной рынок выходных"
+    note_en: "Weekend night market"
+    osm: "node/4292203389"
+  # --- phuket: hospital ---
+  - id: hosp-bangkok-hkt
+    name: "Bangkok Hospital Phuket"
+    type: hospital
+    tier: 1
+    area: phuket_town
+    lat: 7.90407
+    lon: 98.37613
+    note_ru: "Международная, круглосуточно"
+    note_en: "International, day and night"
+    tags: [24h, international]
+    osm: "way/1262489352"
+  - id: hosp-siriroj
+    name: "Bangkok Hospital Siriroj"
+    type: hospital
+    tier: 1
+    area: kathu
+    lat: 7.89784
+    lon: 98.36735
+    note_ru: "Бывшая Phuket International"
+    note_en: "Former Phuket International"
+    tags: [24h, international]
+    osm: "way/1562103727"
+  - id: hosp-vachira
+    name: "Vachira Phuket Hospital"
+    type: hospital
+    tier: 1
+    area: phuket_town
+    lat: 7.89743
+    lon: 98.38301
+    note_ru: "Главная государственная"
+    note_en: "Main public hospital"
+    tags: [24h, public]
+    osm: "way/232078198"
+  - id: hosp-chalong
+    name: "Chalong Hospital"
+    type: hospital
+    tier: 2
+    area: chalong
+    lat: 7.82444
+    lon: 98.34113
+    note_ru: "Государственная на юге"
+    note_en: "Public, south"
+    tags: [public]
+    osm: "way/1547793841"
+  - id: hosp-patong
+    name: "Patong Hospital"
+    type: hospital
+    tier: 2
+    area: patong
+    lat: 7.89588
+    lon: 98.30144
+    note_ru: "Государственная в Патонге"
+    note_en: "Public, Patong"
+    tags: [24h, public]
+    osm: "way/639893301"
+  - id: hosp-thalang
+    name: "Thalang Hospital"
+    type: hospital
+    tier: 2
+    area: trip
+    lat: 8.02379
+    lon: 98.339
+    note_ru: "Государственная на севере"
+    note_en: "Public, north"
+    tags: [public]
+    osm: "way/1547795060"
+  - id: hosp-dibuk
+    name: "Dibuk Hospital"
+    type: hospital
+    tier: 2
+    area: trip
+    lat: 7.87192
+    lon: 98.36019
+    note_ru: "Частная между городом и Чалонгом"
+    note_en: "Private, between town and Chalong"
+    osm: "way/485839439"
+  - id: hosp-mission
+    name: "Mission Hospital Phuket"
+    type: hospital
+    tier: 2
+    area: phuket_town
+    lat: 7.90653
+    lon: 98.39099
+    note_ru: "Частная, без толп"
+    note_en: "Private, no crowds"
+    osm: "node/1743126088"
+  # --- phuket: pharmacy ---
+  - id: ph-boots-chalong
+    name: "Boots Chalong"
+    type: pharmacy
+    tier: 2
+    area: chalong
+    lat: 7.82451
+    lon: 98.33911
+    note_ru: "Сетевая аптека, юг"
+    note_en: "Chain pharmacy, south"
+    osm: "node/4380754389"
+  - id: ph-boots-bangtao
+    name: "Boots Bang Tao"
+    type: pharmacy
+    tier: 2
+    area: bang_tao
+    lat: 7.98631
+    lon: 98.30138
+    note_ru: "Сетевая аптека, Бангтао"
+    note_en: "Chain pharmacy, Bang Tao"
+    osm: "node/5458206523"
+  # --- phuket: food ---
+  - id: fd-catch
+    name: "Catch Beach Club"
+    type: food
+    tier: 2
+    area: bang_tao
+    lat: 7.98858
+    lon: 98.28918
+    note_ru: "Пляжный клуб, бранч по воскресеньям"
+    note_en: "Beach club, Sunday brunch"
+    osm: "node/3014367766"
+  - id: fd-cafe-del-mar
+    name: "Cafe del Mar"
+    type: food
+    tier: 2
+    area: kamala
+    lat: 7.96105
+    lon: 98.28388
+    note_ru: "Пляжный клуб в Камале"
+    note_en: "Beach club in Kamala"
+    osm: "way/1179643968"
+  - id: fd-promthep
+    name: "Cape Promthep restaurant"
+    type: food
+    tier: 2
+    area: rawai
+    lat: 7.76432
+    lon: 98.3054
+    note_ru: "Ужин с закатом на мысе"
+    note_en: "Dinner with a cape sunset"
+    osm: "node/4179214790"
+  # --- phuket: daytrip ---
+  - id: trip-big-buddha-hkt
+    name: "Phuket Big Buddha"
+    type: daytrip
+    tier: 1
+    area: kata_karon
+    lat: 7.82774
+    lon: 98.31281
+    note_ru: "Вид на Кату и Чалонг, бывает закрыт"
+    note_en: "Views of Kata and Chalong, may close"
+    osm: "way/242673270"
+  - id: trip-wat-chalong
+    name: "Wat Chalong"
+    type: daytrip
+    tier: 2
+    area: chalong
+    lat: 7.84626
+    lon: 98.33747
+    note_ru: "Главный храм острова"
+    note_en: "The island's main temple"
+    osm: "way/242673271"
+  - id: trip-karon-view
+    name: "Karon View Point"
+    type: daytrip
+    tier: 2
+    area: kata_karon
+    lat: 7.79725
+    lon: 98.30218
+    note_ru: "Три бухты сразу"
+    note_en: "Three bays at once"
+    osm: "node/1562239992"
+  - id: trip-old-town
+    name: "Phuket Old Town"
+    type: daytrip
+    tier: 1
+    area: phuket_town
+    lat: 7.88357
+    lon: 98.39077
+    note_ru: "Цветные дома и кофейни"
+    note_en: "Painted houses and cafes"
+    osm: "node/14382745664"
+  - id: trip-bang-pae
+    name: "Bang Pae Waterfall"
+    type: daytrip
+    tier: 2
+    area: trip
+    lat: 8.03823
+    lon: 98.39041
+    note_ru: "Водопад и гиббоны"
+    note_en: "Waterfall and gibbons"
+    osm: "node/2434607516"
+  - id: trip-kathu-fall
+    name: "Kathu Waterfall"
+    type: daytrip
+    tier: 3
+    area: kathu
+    lat: 7.93442
+    lon: 98.32305
+    note_ru: "Водопад в дождливый сезон"
+    note_en: "Waterfall in the rainy season"
+    osm: "node/6109600385"
+  - id: trip-blue-tree
+    name: "Blue Tree"
+    type: daytrip
+    tier: 2
+    area: bang_tao
+    lat: 7.98982
+    lon: 98.31991
+    note_ru: "Лагуна и горки"
+    note_en: "Lagoon and slides"
+    osm: "way/897610595"
+  - id: trip-chalong-pier
+    name: "Chalong Pier"
+    type: daytrip
+    tier: 2
+    area: chalong
+    lat: 7.81971
+    lon: 98.35048
+    note_ru: "Лодки на острова"
+    note_en: "Boats to the islands"
+    osm: "way/149701364"
+  # --- pattaya: beach ---
+  - id: bch-pattaya
+    name: "Pattaya Beach"
+    type: beach
+    tier: 3
+    area: central_pattaya
+    lat: 12.93953
+    lon: 100.88352
+    note_ru: "Людно, катера, купаться так себе"
+    note_en: "Busy, boats, so-so for swimming"
+    osm: "way/149698464"
+  - id: bch-wong-amat
+    name: "Wong Amat Beach"
+    type: beach
+    tier: 1
+    area: wongamat_naklua
+    lat: 12.9626
+    lon: 100.88449
+    note_ru: "Спокойная бухта, чище центра"
+    note_en: "Calm bay, cleaner than the centre"
+    tags: [swim]
+    osm: "way/183413169"
+  - id: bch-jomtien
+    name: "Jomtien Beach"
+    type: beach
+    tier: 1
+    area: pattaya_jomtien
+    lat: 12.87727
+    lon: 100.88437
+    note_ru: "Шесть км песка, ветер для кайта"
+    note_en: "Six km of sand, wind for kites"
+    tags: [swim, kite]
+    osm: "way/1297672173"
+  - id: bch-dongtan
+    name: "Dongtan Beach"
+    type: beach
+    tier: 1
+    area: pattaya_jomtien
+    lat: 12.90185
+    lon: 100.86303
+    note_ru: "Тень деревьев, без машин"
+    note_en: "Tree shade, no cars"
+    tags: [swim]
+    osm: "way/173154608"
+  - id: bch-cosy
+    name: "Cosy Beach"
+    type: beach
+    tier: 2
+    area: pratumnak
+    lat: 12.92103
+    lon: 100.8588
+    note_ru: "Маленькая бухта на Пратамнаке"
+    note_en: "Small bay on Pratumnak"
+    osm: "way/169474825"
+  - id: bch-yinyom
+    name: "Yinyom Beach"
+    type: beach
+    tier: 2
+    area: pratumnak
+    lat: 12.90746
+    lon: 100.85792
+    note_ru: "Тихий песок под холмом"
+    note_en: "Quiet sand under the hill"
+    osm: "way/183416012"
+  - id: bch-na-jomtien
+    name: "North Na Jomtien Beach"
+    type: beach
+    tier: 2
+    area: na_jomtien
+    lat: 12.84772
+    lon: 100.90182
+    note_ru: "Пляжные кафе и закат"
+    note_en: "Beach cafes and sunset"
+    osm: "way/185459752"
+  - id: bch-na-jomtien-south
+    name: "South Na Jomtien Beach"
+    type: beach
+    tier: 2
+    area: na_jomtien
+    lat: 12.83644
+    lon: 100.90633
+    note_ru: "Мало людей, нужен байк"
+    note_en: "Few people, bike needed"
+    osm: "relation/14116925"
+  - id: bch-bang-saray
+    name: "Bang Saray Beach"
+    type: beach
+    tier: 1
+    area: bang_saray
+    lat: 12.77146
+    lon: 100.89893
+    note_ru: "Рыбацкая деревня, пустой песок"
+    note_en: "Fishing village, empty sand"
+    tags: [swim]
+    osm: "way/186507650"
+  # --- pattaya: park ---
+  - id: park-chaloem
+    name: "Chaloem Phra Kiat Park"
+    type: park
+    tier: 1
+    area: pratumnak
+    lat: 12.91598
+    lon: 100.8685
+    note_ru: "Бег на холме с видом"
+    note_en: "Hilltop runs with a view"
+    tags: [run]
+    osm: "way/329818676"
+  - id: park-lan-pho
+    name: "Lan Pho Park"
+    type: park
+    tier: 2
+    area: wongamat_naklua
+    lat: 12.9739
+    lon: 100.90545
+    note_ru: "Набережная Наклуа"
+    note_en: "Naklua waterfront"
+    osm: "way/367065568"
+  - id: park-mabprachan
+    name: "Map Prachan Reservoir"
+    type: park
+    tier: 1
+    area: east_pattaya
+    lat: 12.93445
+    lon: 100.96228
+    note_ru: "Велокруг и пробежки у озера"
+    note_en: "Cycling loop and lake runs"
+    tags: [run, bike]
+    osm: "way/26692109"
+  # --- pattaya: coworking ---
+  - id: cw-rpod
+    name: "rPod Coworking Space"
+    type: coworking
+    tier: 2
+    area: wongamat_naklua
+    lat: 12.96276
+    lon: 100.89253
+    note_ru: "Коворкинг в Наклуа"
+    note_en: "Coworking in Naklua"
+    osm: "node/6297077986"
+  # --- pattaya: gym ---
+  - id: gym-tonys-buakhao
+    name: "Tony's Fitness Third Road"
+    type: gym
+    tier: 1
+    area: pattaya_jomtien
+    lat: 12.92329
+    lon: 100.88253
+    note_ru: "Старая сеть, есть бокс"
+    note_en: "Old local chain, boxing too"
+    osm: "node/417324409"
+  - id: gym-tonys-jomtien
+    name: "Tony's Fitness Jomtien"
+    type: gym
+    tier: 1
+    area: pattaya_jomtien
+    lat: 12.90089
+    lon: 100.87099
+    note_ru: "Зал у пляжа Джомтьен"
+    note_en: "Gym near Jomtien beach"
+    osm: "way/311867371"
+  - id: gym-tonys-naklua
+    name: "Tony's Fitness Naklua"
+    type: gym
+    tier: 2
+    area: wongamat_naklua
+    lat: 12.96879
+    lon: 100.90194
+    note_ru: "Зал на севере"
+    note_en: "Gym in the north"
+    osm: "way/338278324"
+  - id: gym-tonys-east
+    name: "Tony's Fitness Porn Prapa Nimit"
+    type: gym
+    tier: 2
+    area: east_pattaya
+    lat: 12.93996
+    lon: 100.91933
+    note_ru: "Зал в Восточной Паттайе"
+    note_en: "Gym in East Pattaya"
+    osm: "way/337151312"
+  - id: gym-universe
+    name: "Universe Gym"
+    type: gym
+    tier: 1
+    area: central_pattaya
+    lat: 12.93503
+    lon: 100.89955
+    note_ru: "Железо, недорого"
+    note_en: "Iron gym, affordable"
+    osm: "way/400963191"
+  - id: gym-jetts-pattaya
+    name: "Jetts Fitness Little Walk"
+    type: gym
+    tier: 2
+    area: wongamat_naklua
+    lat: 12.936
+    lon: 100.90397
+    note_ru: "Круглосуточный формат"
+    note_en: "24-hour chain"
+    osm: "node/11178277202"
+  - id: gym-muscle-factory
+    name: "Muscle Factory"
+    type: gym
+    tier: 1
+    area: pratumnak
+    lat: 12.91184
+    lon: 100.85773
+    note_ru: "Большой зал на Пратамнаке"
+    note_en: "Big gym on Pratumnak"
+    osm: "node/6813743189"
+  - id: mt-fairtex
+    name: "Fairtex"
+    type: gym
+    tier: 1
+    area: wongamat_naklua
+    lat: 12.95155
+    lon: 100.88988
+    note_ru: "Муай-тай, бассейн, теннис"
+    note_en: "Muay Thai, pool, tennis"
+    tags: [muay-thai]
+    osm: "node/3450816427"
+  - id: mt-sityodtong
+    name: "Sityodtong"
+    type: gym
+    tier: 2
+    area: east_pattaya
+    lat: 12.94556
+    lon: 100.92928
+    note_ru: "Классический лагерь муай-тай"
+    note_en: "Classic Muay Thai camp"
+    tags: [muay-thai]
+    osm: "node/4402299891"
+  - id: gym-maxifit
+    name: "Maxi Fit"
+    type: gym
+    tier: 2
+    area: east_pattaya
+    lat: 12.92257
+    lon: 100.91101
+    note_ru: "Зал в Восточной Паттайе"
+    note_en: "Gym in East Pattaya"
+    osm: "node/13286849115"
+  # --- pattaya: supermarket ---
+  - id: sm-foodland
+    name: "Foodland"
+    type: supermarket
+    tier: 1
+    area: central_pattaya
+    lat: 12.93373
+    lon: 100.89714
+    note_ru: "Круглосуточный, импорт"
+    note_en: "Open all night, imports"
+    osm: "way/311061298"
+  - id: sm-villa-avenue
+    name: "Villa Market"
+    type: supermarket
+    tier: 1
+    area: central_pattaya
+    lat: 12.92969
+    lon: 100.8817
+    note_ru: "Импорт на Второй улице"
+    note_en: "Imports on Second Road"
+    osm: "node/1553398550"
+  - id: sm-friendship
+    name: "Friendship Supermarket"
+    type: supermarket
+    tier: 1
+    area: pattaya_jomtien
+    lat: 12.9235
+    lon: 100.8798
+    note_ru: "Любимый у экспатов, сыр и мясо"
+    note_en: "Expat favourite, cheese and meat"
+    osm: "way/253420258"
+  - id: sm-best-naklua
+    name: "Best Supermarket Naklua"
+    type: supermarket
+    tier: 2
+    area: wongamat_naklua
+    lat: 12.95659
+    lon: 100.89063
+    note_ru: "Импорт на севере"
+    note_en: "Imports in the north"
+    osm: "way/1368740151"
+  - id: sm-lotus-north
+    name: "Lotus's North Pattaya"
+    type: supermarket
+    tier: 1
+    area: wongamat_naklua
+    lat: 12.95117
+    lon: 100.89372
+    note_ru: "Большой закуп"
+    note_en: "Big weekly shop"
+    osm: "way/142333438"
+  - id: sm-tops-pratumnak
+    name: "Tops Pratumnak"
+    type: supermarket
+    tier: 1
+    area: pratumnak
+    lat: 12.91769
+    lon: 100.86685
+    note_ru: "Главный магазин холма"
+    note_en: "The hill's main shop"
+    osm: "way/1474629392"
+  - id: sm-tops-jomtien
+    name: "Tops Jomtien"
+    type: supermarket
+    tier: 1
+    area: pattaya_jomtien
+    lat: 12.89704
+    lon: 100.87162
+    note_ru: "Магазин у иммиграции"
+    note_en: "Shop by immigration"
+    osm: "node/11598283677"
+  - id: sm-tops-sukhumvit
+    name: "Tops Sukhumvit"
+    type: supermarket
+    tier: 2
+    area: pattaya_jomtien
+    lat: 12.91428
+    lon: 100.89457
+    note_ru: "На границе с востоком"
+    note_en: "On the edge of the east side"
+    osm: "node/6753992085"
+  - id: sm-makro-south
+    name: "Makro South Pattaya"
+    type: supermarket
+    tier: 2
+    area: pattaya_jomtien
+    lat: 12.89784
+    lon: 100.89468
+    note_ru: "Опт, пятничный закуп"
+    note_en: "Wholesale, bulk shop"
+    osm: "way/200085657"
+  - id: sm-makro-north
+    name: "Makro North Pattaya"
+    type: supermarket
+    tier: 2
+    area: wongamat_naklua
+    lat: 12.94833
+    lon: 100.90249
+    note_ru: "Опт на севере"
+    note_en: "Wholesale in the north"
+    osm: "way/404928433"
+  - id: mall-terminal21-pty
+    name: "Terminal 21 Pattaya"
+    type: supermarket
+    tier: 1
+    area: wongamat_naklua
+    lat: 12.94988
+    lon: 100.88977
+    note_ru: "Молл, фудкорт, продукты"
+    note_en: "Mall, food court, groceries"
+    tags: [mall]
+    osm: "way/651015521"
+  - id: mall-central-pty
+    name: "Central Pattaya"
+    type: supermarket
+    tier: 1
+    area: central_pattaya
+    lat: 12.93469
+    lon: 100.88348
+    note_ru: "Молл на пляже"
+    note_en: "Mall on the beach"
+    tags: [mall]
+    osm: "way/151000011"
+  - id: mall-harbor
+    name: "Harbor Mall"
+    type: supermarket
+    tier: 2
+    area: central_pattaya
+    lat: 12.93424
+    lon: 100.89768
+    note_ru: "Семейный: каток и детские парки"
+    note_en: "Family mall: ice rink and play parks"
+    tags: [mall]
+    osm: "way/407694993"
+  - id: sm-bigc-south
+    name: "Big C South Pattaya"
+    type: supermarket
+    tier: 1
+    area: pattaya_jomtien
+    lat: 12.91577
+    lon: 100.89404
+    note_ru: "Большой закуп, юг"
+    note_en: "Big shop, south"
+    osm: "way/142569150"
+  - id: sm-bigc-north
+    name: "Big C North Pattaya"
+    type: supermarket
+    tier: 2
+    area: wongamat_naklua
+    lat: 12.94567
+    lon: 100.89123
+    note_ru: "Большой закуп, север"
+    note_en: "Big shop, north"
+    osm: "way/228433893"
+  - id: sm-bigc-east
+    name: "Big C Padtanakan"
+    type: supermarket
+    tier: 1
+    area: east_pattaya
+    lat: 12.90796
+    lon: 100.92406
+    note_ru: "Восточная Паттайя"
+    note_en: "East Pattaya"
+    osm: "node/7483601782"
+  - id: sm-tops-east
+    name: "Tops Boonsampan"
+    type: supermarket
+    tier: 1
+    area: east_pattaya
+    lat: 12.92268
+    lon: 100.91122
+    note_ru: "Восток, The Chilled"
+    note_en: "East side, The Chilled"
+    osm: "node/4105655690"
+  - id: sm-lotus-chaiyapruek
+    name: "Lotus's Chaiyapruek 2"
+    type: supermarket
+    tier: 1
+    area: huay_yai
+    lat: 12.88342
+    lon: 100.90674
+    note_ru: "Юг Джомтьена"
+    note_en: "South of Jomtien"
+    osm: "way/380957958"
+  - id: sm-lotus-na-jomtien
+    name: "Lotus's Na Jomtien"
+    type: supermarket
+    tier: 1
+    area: na_jomtien
+    lat: 12.81988
+    lon: 100.91677
+    note_ru: "Главный магазин берега"
+    note_en: "The coast's main shop"
+    osm: "node/995551160"
+  - id: sm-cj-bang-saray
+    name: "CJ Supermarket Bang Saray"
+    type: supermarket
+    tier: 2
+    area: bang_saray
+    lat: 12.76195
+    lon: 100.89689
+    note_ru: "Магазин деревни"
+    note_en: "Village shop"
+    osm: "node/7602714343"
+  # --- pattaya: market ---
+  - id: mkt-thepprasit
+    name: "Thepprasit Night Market"
+    type: market
+    tier: 1
+    area: pattaya_jomtien
+    lat: 12.90844
+    lon: 100.893
+    note_ru: "Вечерний рынок выходных"
+    note_en: "Weekend night market"
+    osm: "way/305417056"
+  - id: mkt-jomtien-night
+    name: "Jomtien Night Market"
+    type: market
+    tier: 1
+    area: pattaya_jomtien
+    lat: 12.89175
+    lon: 100.87461
+    note_ru: "Еда у пляжа каждый вечер"
+    note_en: "Food by the beach in the evenings"
+    osm: "way/307546385"
+  - id: mkt-lan-pho
+    name: "Lan Pho Market"
+    type: market
+    tier: 1
+    area: wongamat_naklua
+    lat: 12.97344
+    lon: 100.90642
+    note_ru: "Рыба и креветки, готовят рядом"
+    note_en: "Seafood, grilled next door"
+    osm: "way/363719863"
+  - id: mkt-buakhao
+    name: "Buakhao Market"
+    type: market
+    tier: 2
+    area: central_pattaya
+    lat: 12.92467
+    lon: 100.8798
+    note_ru: "Овощи и одежда, центр"
+    note_en: "Vegetables and clothes, centre"
+    osm: "way/170594051"
+  - id: mkt-chak-ngaeo
+    name: "Chak Ngaeo Saturday Market"
+    type: market
+    tier: 1
+    area: huay_yai
+    lat: 12.83314
+    lon: 100.96434
+    note_ru: "Старый китайский рынок, суббота"
+    note_en: "Old Chinese market, Saturdays"
+    osm: "node/14159395971"
+  - id: mkt-wanasin
+    name: "Rattanakornwanasin Market"
+    type: market
+    tier: 2
+    area: east_pattaya
+    lat: 12.9401
+    lon: 100.92124
+    note_ru: "Продуктовый рынок востока"
+    note_en: "Fresh market of the east"
+    osm: "way/1148463842"
+  - id: mkt-na-jomtien
+    name: "Na Jomtien Night Market"
+    type: market
+    tier: 2
+    area: na_jomtien
+    lat: 12.82111
+    lon: 100.91467
+    note_ru: "Вечерняя еда, Бан Ампё"
+    note_en: "Evening food, Ban Amphoe"
+    osm: "way/1199983658"
+  # --- pattaya: hospital ---
+  - id: hosp-bangkok-pty
+    name: "Bangkok Hospital Pattaya"
+    type: hospital
+    tier: 1
+    area: wongamat_naklua
+    lat: 12.95378
+    lon: 100.90545
+    note_ru: "Международная, круглосуточно"
+    note_en: "International, day and night"
+    tags: [24h, international]
+    osm: "way/226823896"
+  - id: hosp-memorial-pty
+    name: "Pattaya Memorial Hospital"
+    type: hospital
+    tier: 2
+    area: central_pattaya
+    lat: 12.93558
+    lon: 100.8866
+    note_ru: "Частная в центре"
+    note_en: "Private, centre"
+    tags: [24h]
+    osm: "way/1212167013"
+  - id: hosp-international-pty
+    name: "Pattaya International Hospital"
+    type: hospital
+    tier: 2
+    area: wongamat_naklua
+    lat: 12.94389
+    lon: 100.88765
+    note_ru: "Частная, центр и север"
+    note_en: "Private, centre and north"
+    tags: [24h]
+    osm: "way/1212165124"
+  - id: hosp-jomtien
+    name: "Jomtien Hospital"
+    type: hospital
+    tier: 1
+    area: pattaya_jomtien
+    lat: 12.91257
+    lon: 100.8974
+    note_ru: "Частная у Сукхумвита"
+    note_en: "Private, by Sukhumvit"
+    osm: "way/1561991929"
+  - id: hosp-city-pty
+    name: "Pattaya City Hospital"
+    type: hospital
+    tier: 2
+    area: central_pattaya
+    lat: 12.92731
+    lon: 100.88467
+    note_ru: "Муниципальная, центр"
+    note_en: "City hospital, centre"
+    tags: [public]
+    osm: "way/1211753054"
+  - id: hosp-bhattamakun
+    name: "Pattaya Bhattamakun Hospital"
+    type: hospital
+    tier: 2
+    area: wongamat_naklua
+    lat: 12.96629
+    lon: 100.90651
+    note_ru: "Госпиталь на севере"
+    note_en: "Hospital in the north"
+    osm: "way/240370871"
+  # --- pattaya: pharmacy ---
+  - id: ph-boots-second
+    name: "Boots Second Road"
+    type: pharmacy
+    tier: 2
+    area: wongamat_naklua
+    lat: 12.94782
+    lon: 100.88867
+    note_ru: "Сетевая аптека"
+    note_en: "Chain pharmacy"
+    osm: "node/6775062981"
+  - id: ph-boots-sukhumvit
+    name: "Boots Sukhumvit"
+    type: pharmacy
+    tier: 2
+    area: pattaya_jomtien
+    lat: 12.91591
+    lon: 100.89451
+    note_ru: "Сетевая аптека у Tops"
+    note_en: "Chain pharmacy by Tops"
+    osm: "node/3440255378"
+  # --- pattaya: food ---
+  - id: fd-glass-house
+    name: "The Glass House Boho"
+    type: food
+    tier: 1
+    area: na_jomtien
+    lat: 12.84883
+    lon: 100.90186
+    note_ru: "Ужин на песке"
+    note_en: "Dinner on the sand"
+    osm: "node/1958429777"
+  - id: fd-cave
+    name: "Cave Beach Club"
+    type: food
+    tier: 2
+    area: na_jomtien
+    lat: 12.8484
+    lon: 100.90266
+    note_ru: "Пляжный клуб-пещера"
+    note_en: "Cave-style beach club"
+    osm: "node/9459727417"
+  # --- pattaya: daytrip ---
+  - id: trip-sanctuary
+    name: "Sanctuary of Truth"
+    type: daytrip
+    tier: 1
+    area: wongamat_naklua
+    lat: 12.97278
+    lon: 100.88915
+    note_ru: "Деревянный храм у моря"
+    note_en: "Wooden temple by the sea"
+    osm: "way/223698118"
+  - id: trip-big-buddha-pty
+    name: "Wat Phra Yai, Big Buddha"
+    type: daytrip
+    tier: 2
+    area: pratumnak
+    lat: 12.91407
+    lon: 100.86869
+    note_ru: "Вид на город с холма"
+    note_en: "City view from the hill"
+    osm: "way/322626265"
+  - id: trip-viewpoint-pty
+    name: "Pratumnak viewpoint"
+    type: daytrip
+    tier: 2
+    area: pratumnak
+    lat: 12.92482
+    lon: 100.86472
+    note_ru: "Открыточный вид на бухту"
+    note_en: "Postcard view of the bay"
+    osm: "node/7046130526"
+  - id: trip-floating
+    name: "Pattaya Floating Market"
+    type: daytrip
+    tier: 3
+    area: pattaya_jomtien
+    lat: 12.86857
+    lon: 100.90652
+    note_ru: "Туристично, разово"
+    note_en: "Touristy, once is enough"
+    osm: "way/962535135"
+  - id: trip-ramayana
+    name: "Ramayana Water Park"
+    type: daytrip
+    tier: 1
+    area: trip
+    lat: 12.75054
+    lon: 100.9621
+    note_ru: "Лучший аквапарк рядом"
+    note_en: "The best water park around"
+    osm: "way/421610458"
+  - id: trip-aquaverse
+    name: "Columbia Pictures Aquaverse"
+    type: daytrip
+    tier: 2
+    area: bang_saray
+    lat: 12.7853
+    lon: 100.91432
+    note_ru: "Аквапарк у Банг Сарая"
+    note_en: "Water park by Bang Saray"
+    osm: "way/185276005"
+  - id: trip-silverlake
+    name: "Silverlake Vineyard"
+    type: daytrip
+    tier: 2
+    area: trip
+    lat: 12.75873
+    lon: 100.96334
+    note_ru: "Виноградник и озеро"
+    note_en: "Vineyard and a lake"
+    osm: "way/318679730"
+  - id: trip-nong-nooch
+    name: "Nong Nooch Botanical Garden"
+    type: daytrip
+    tier: 1
+    area: bang_saray
+    lat: 12.76468
+    lon: 100.93612
+    note_ru: "Сад на полдня, динозавры"
+    note_en: "Half-day garden, dinosaurs"
+    osm: "way/318679723"

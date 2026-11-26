@@ -1,0 +1,57 @@
+# Emergency numbers and 24/7 places for the Mini App "Important" screen (nearest to the home).
+# Sources (checked 2026-11-25): one number 112 and service lines 186 / 185 / 187 / 122 from istanbul.com and e-yasamrehberi.com lists, YİMER 157 from the Migration Presidency emergency brochure (en.goc.gov.tr). Hospital coordinates, phones and emergency tags from OpenStreetMap (Nominatim, Nov 2026); missing phones are left out.
+# Pharmacies take turns at night (nöbetçi eczane): the list is on every pharmacy door, on e-Devlet and at the chamber site. No pharmacy below is marked 24/7.
+verified: 2026-11
+numbers:
+  - {id: emergency, phone: "112", label: {en: "Emergency: ambulance, police, fire", ru: "112: скорая, полиция, пожарные"}}
+  - {id: police, phone: "155", label: {en: "Police", ru: "Полиция"}}
+  - {id: jandarma, phone: "156", label: {en: "Gendarmerie (villages, coast)", ru: "Жандармерия (сёла, побережье)"}}
+  - {id: fire, phone: "110", label: {en: "Fire", ru: "Пожарные"}}
+  - {id: gas_leak, phone: "187", label: {en: "Gas leak", ru: "Утечка газа"}}
+  - {id: water, phone: "185", label: {en: "Water fault", ru: "Авария воды"}}
+  - {id: afad, phone: "122", label: {en: "AFAD disasters", ru: "AFAD, катастрофы"}}
+  - {id: yimer, phone: "157", label: {en: "Foreigners' line YİMER, 24/7, English and Russian", ru: "YİMER для иностранцев, круглосуточно, по-русски"}}
+power: {name: "186", phone: "186", label: {en: "Power cut", ru: "Отключили свет"}, note: {en: "One short number for your local grid company: BEDAŞ and AYEDAŞ in Istanbul, AEDAŞ in Antalya; have the address ready", ru: "Короткий номер местной сети: BEDAŞ и AYEDAŞ в Стамбуле, AEDAŞ в Анталье; держите адрес под рукой"}}
+places:
+  # istanbul
+  - {id: ist_american, kind: hospital, name: "American Hospital, Nişantaşı", city: istanbul, lat: 41.05338, lng: 28.99529, hours: "24/7", note: {en: "Private, English spoken", ru: "Частная, говорят по-английски"}}
+  - {id: ist_memorial_sisli, kind: hospital, name: "Memorial Şişli", city: istanbul, lat: 41.06165, lng: 28.9727, phone: "+90 212 314 6666", hours: "24/7"}
+  - {id: ist_florence, kind: hospital, name: "Istanbul Florence Nightingale, Şişli", city: istanbul, lat: 41.06957, lng: 28.98418, hours: "24/7"}
+  - {id: ist_acibadem_maslak, kind: hospital, name: "Acıbadem Maslak", city: istanbul, lat: 41.12752, lng: 29.02508, hours: "24/7", note: {en: "Private, international desk", ru: "Частная, отдел для иностранцев"}}
+  - {id: ist_liv_ulus, kind: hospital, name: "Liv Hospital Ulus", city: istanbul, lat: 41.06089, lng: 29.02848, hours: "24/7"}
+  - {id: ist_taksim, kind: hospital, name: "Taksim Training and Research Hospital", city: istanbul, lat: 41.03311, lng: 28.98316, hours: "24/7", note: {en: "Public, near Cihangir", ru: "Государственная, у Джихангира"}}
+  - {id: ist_cam_sakura, kind: hospital, name: "Başakşehir Çam ve Sakura City Hospital", city: istanbul, lat: 41.10502, lng: 28.77642, phone: "+90 212 909 6000", hours: "24/7", note: {en: "Public, west of the city", ru: "Государственная, запад города"}}
+  - {id: ist_sadi_konuk, kind: hospital, name: "Bakırköy Sadi Konuk Hospital", city: istanbul, lat: 40.99375, lng: 28.86535, hours: "24/7", note: {en: "Public", ru: "Государственная"}}
+  - {id: ist_beylikduzu, kind: hospital, name: "Beylikdüzü State Hospital", city: istanbul, lat: 41.0148, lng: 28.62451, hours: "24/7", note: {en: "Public, west side", ru: "Государственная, запад"}}
+  - {id: ist_goztepe, kind: hospital, name: "Göztepe Süleyman Yalçın City Hospital", city: istanbul, lat: 40.98715, lng: 29.05652, hours: "24/7", note: {en: "Public, Asian side", ru: "Государственная, азиатская сторона"}}
+  - {id: ist_acibadem_kadikoy, kind: hospital, name: "Acıbadem Kadıköy", city: istanbul, lat: 41.00727, lng: 29.04289, phone: "+90 216 544 4444", hours: "24/7"}
+  - {id: ist_acibadem_atasehir, kind: hospital, name: "Acıbadem Ataşehir", city: istanbul, lat: 40.99433, lng: 29.12681, phone: "+90 216 512 4444", hours: "24/7"}
+  - {id: ist_umraniye, kind: hospital, name: "Ümraniye Training and Research Hospital", city: istanbul, lat: 41.03228, lng: 29.10166, hours: "24/7", note: {en: "Public", ru: "Государственная"}}
+  - {id: ist_kartal, kind: hospital, name: "Kartal Lütfi Kırdar City Hospital", city: istanbul, lat: 40.91547, lng: 29.17521, hours: "24/7", note: {en: "Public, east of the city", ru: "Государственная, восток"}}
+  - {id: ist_moda_eczane, kind: pharmacy, name: "Moda Eczanesi", city: istanbul, lat: 40.98573, lng: 29.02533, note: {en: "Day hours; ask for the night pharmacy list", ru: "Днём; ночной список спросите в аптеке"}}
+  - {id: ist_rebul_eczane, kind: pharmacy, name: "Rebul 1895 Eczanesi, Taksim", city: istanbul, lat: 41.03581, lng: 28.98347}
+  - {id: ist_nisantasi_eczane, kind: pharmacy, name: "Nişantaşı Eczanesi", city: istanbul, lat: 41.05033, lng: 28.99369}
+  - {id: ist_besiktas_eczane, kind: pharmacy, name: "Beşiktaş Eczanesi", city: istanbul, lat: 41.04557, lng: 29.00715}
+  - {id: ist_etiler_eczane, kind: pharmacy, name: "Etiler Eczanesi", city: istanbul, lat: 41.09235, lng: 29.02789}
+  - {id: ist_uskudar_eczane, kind: pharmacy, name: "Üsküdar Eczanesi", city: istanbul, lat: 41.01989, lng: 29.03413}
+  - {id: ist_bakirkoy_eczane, kind: pharmacy, name: "Bakırköy Eczanesi", city: istanbul, lat: 40.97851, lng: 28.87818}
+  - {id: ist_beylikduzu_eczane, kind: pharmacy, name: "Beylikdüzü Eczanesi", city: istanbul, lat: 41.01517, lng: 28.6256}
+  - {id: ist_maltepe_eczane, kind: pharmacy, name: "Maltepe Eczanesi, Bağlarbaşı", city: istanbul, lat: 40.92137, lng: 29.13737}
+  # antalya and alanya
+  - {id: ant_eah, kind: hospital, name: "Antalya Training and Research Hospital", city: antalya, lat: 36.88981, lng: 30.67824, hours: "24/7", note: {en: "Public, central", ru: "Государственная, в центре"}}
+  - {id: ant_sehir, kind: hospital, name: "Antalya City Hospital", city: antalya, lat: 36.95339, lng: 30.66668, hours: "24/7", note: {en: "Public, north", ru: "Государственная, север"}}
+  - {id: ant_kepez, kind: hospital, name: "Kepez State Hospital", city: antalya, lat: 36.93192, lng: 30.72699, hours: "24/7", note: {en: "Public", ru: "Государственная"}}
+  - {id: ant_memorial, kind: hospital, name: "Memorial Antalya", city: antalya, lat: 36.91766, lng: 30.6935, phone: "+90 242 314 6666", hours: "24/7", note: {en: "Private, international patients", ru: "Частная, принимают иностранцев"}}
+  - {id: ant_medical_park, kind: hospital, name: "Medical Park Antalya", city: antalya, lat: 36.8566, lng: 30.74683, hours: "24/7"}
+  - {id: ant_lara_anadolu, kind: hospital, name: "Lara Anadolu Hospital", city: antalya, lat: 36.85886, lng: 30.79397, phone: "+90 242 349 4040", hours: "24/7", note: {en: "Private, near the airport", ru: "Частная, у аэропорта"}}
+  - {id: ant_olimpos, kind: hospital, name: "Olimpos Hospital, Konyaaltı", city: antalya, lat: 36.87096, lng: 30.63427, phone: "+90 242 228 0909", note: {en: "Private, hours not confirmed", ru: "Частная, часы не подтверждены"}}
+  - {id: ant_alanya_anadolu, kind: hospital, name: "Alanya Anadolu Hospital", city: antalya, lat: 36.55553, lng: 31.99068, phone: "+90 242 522 6262", hours: "24/7", note: {en: "Alanya, private, used to tourists", ru: "Аланья, частная, работают с туристами"}}
+  - {id: ant_alanya_yasam, kind: hospital, name: "Yaşam Hospital Alanya", city: antalya, lat: 36.54768, lng: 32.0017, phone: "+90 242 212 0555", hours: "24/7", note: {en: "Alanya centre, private", ru: "Аланья, центр, частная"}}
+  - {id: ant_selmin_eczane, kind: pharmacy, name: "Eczane Selmin, Konyaaltı", city: antalya, lat: 36.86935, lng: 30.6286}
+  - {id: ant_buyuk_eczane, kind: pharmacy, name: "Büyük Eczane, Uncalı side", city: antalya, lat: 36.89315, lng: 30.62129}
+  - {id: ant_zeynep_eczane, kind: pharmacy, name: "Eczane Zeynep Akman, Sinan", city: antalya, lat: 36.8829, lng: 30.71297}
+  - {id: ant_umut_eczane, kind: pharmacy, name: "Umut Eczane, Kundu (Kemerağzı)", city: antalya, lat: 36.85691, lng: 30.87264}
+  - {id: ant_lara_eczane, kind: pharmacy, name: "Lara Eczanesi, Altıntaş", city: antalya, lat: 36.9032, lng: 30.81726}
+  - {id: ant_gul_eczane, kind: pharmacy, name: "Gül Eczanesi, Alanya", city: antalya, lat: 36.54207, lng: 31.99649}
+  - {id: ant_sifa_eczane, kind: pharmacy, name: "Şifa Eczanesi, Alanya", city: antalya, lat: 36.54397, lng: 32.00592}
+  - {id: ant_akdenizli_eczane, kind: pharmacy, name: "Akdenizli Eczanesi, Kargıcak", city: antalya, lat: 36.47457, lng: 32.11137}

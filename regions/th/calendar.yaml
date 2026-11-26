@@ -1,0 +1,17 @@
+# Thai days that change daily life for tenants (Hunt region pack): closures, alcohol sale bans, traffic, water fights.
+# Sources (checked 20.11.2026): Bank of Thailand holiday notification 37/2569 (2027 list); Royal Thai Embassy 2026 list; BOT news 17.11.2026 (16 Dec 2026
+# holiday for the Royal Cremation); TAT news (Loy Krathong 24 Nov 2026). Alcohol sales are banned on Makha, Visakha, Asanha Bucha, Khao Phansa and
+# Ok Phansa; since 7 Nov 2026 airports, hotels, licensed venues and tourist zones are exempt. Khao Phansa 2027 = the day after Asanha Bucha.
+# Rainy season: TMD / thailand.go.th; the Gulf islands (Koh Phangan) get the main rains October-December.
+verified: 2026-11
+events:
+  - {id: loy_krathong_2026, date: "2026-11-24", kind: festival, impact: low, title: {en: "Loy Krathong", ru: "Лой Кратонг"}, note: {en: "Evening festival on rivers and the sea, busy roads and fireworks", ru: "Вечером праздник на реках и у моря, пробки и фейерверки"}}
+  - {id: cremation_2026, date: "2026-12-16", kind: holiday, impact: medium, title: {en: "Royal Cremation holiday", ru: "Выходной: королевская кремация"}, note: {en: "Public holiday, government offices and banks closed", ru: "Госвыходной, офисы и банки закрыты"}}
+  - {id: new_year_2027, date: "2026-12-31", to: "2027-01-01", kind: holiday, impact: low, title: {en: "New Year", ru: "Новый год"}, note: {en: "Banks closed, busy roads", ru: "Банки закрыты, пробки"}}
+  - {id: makha_2027, date: "2027-02-21", kind: holiday, impact: low, title: {en: "Makha Bucha", ru: "Макха Буча"}, note: {en: "No alcohol sales in shops (bank holiday on Mon 22 Feb)", ru: "Алкоголь в магазинах не продают (выходной банков в пн 22.02)"}}
+  - {id: songkran_2027, date: "2027-04-13", to: "2027-04-15", kind: festival, impact: high, title: {en: "Songkran", ru: "Сонгкран"}, note: {en: "Water fights everywhere, heavy traffic and many road accidents; protect phones and documents", ru: "Водные бои на улицах, пробки и много аварий; телефоны и документы в пакет"}, remind: [{days: 2, title: {en: "Songkran soon", ru: "Скоро Сонгкран"}, note: {en: "Buy food and water, waterproof bags; ride carefully or stay home", ru: "Еда, вода, гермопакеты; на байке осторожно или сидеть дома"}}]}
+  - {id: visakha_2027, date: "2027-05-20", kind: holiday, impact: low, title: {en: "Visakha Bucha", ru: "Висакха Буча"}, note: {en: "No alcohol sales in shops", ru: "Алкоголь в магазинах не продают"}}
+  - {id: asanha_2027, date: "2027-07-18", to: "2027-07-19", kind: holiday, impact: low, title: {en: "Asanha Bucha and Khao Phansa", ru: "Асанха Буча и Кхао Пханса"}, note: {en: "Two days without alcohol sales in shops", ru: "Два дня алкоголь в магазинах не продают"}}
+  - {id: kings_birthday_2027, date: "2027-07-28", kind: holiday, impact: low, title: {en: "King's Birthday", ru: "День рождения короля"}, note: {en: "Government offices and banks closed", ru: "Офисы и банки закрыты"}}
+seasons:
+  - {id: rainy, from: "05-15", to: "10-15", title: {en: "Rainy season", ru: "Сезон дождей"}, note: {en: "Mid-May to mid-October in Bangkok, Chiang Mai and Phuket; on Koh Phangan the main rains come in October-December", ru: "С середины мая до середины октября в Бангкоке, Чиангмае и на Пхукете; на Пангане основные дожди в октябре–декабре"}}

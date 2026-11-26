@@ -1,0 +1,27 @@
+# Sanur (Denpasar city). Minimal pack: no first-hand search yet, prices unverified.
+id: sanur
+name: {en: Sanur, ru: Санур, id: Sanur}
+center: [-8.690, 115.262]
+travel: {mode: scooter, avg_kmh: 22, rush_factor: 1.2, note: "flat, calmer traffic, beach promenade for walking/cycling; bypass road to the airport ~25-35 min; Canggu 45-60 min"}
+admin: {regency: Denpasar (city), district: Denpasar Selatan, dukcapil: Denpasar}
+
+districts:
+  sanur_kaja:   {name: {en: Sanur Kaja, ru: Санур Каджа}, aliases: [Санур Каджа, North Sanur, Jl. Danau Poso north], center: [-8.676, 115.262], note: "north Sanur, residential"}
+  sindhu:       {name: {en: Sindhu / central Sanur, ru: Центр Санура}, aliases: [Санур, Sindhu, Jl. Danau Tamblingan, Sanur center], center: [-8.683, 115.264], note: "walkable centre by the beach, cafes"}
+  sanur_kauh:   {name: {en: Sanur Kauh, ru: Санур Кау}, aliases: [Санур Кау, Jl. Danau Poso], center: [-8.695, 115.255], note: "west/south Sanur, quieter, cheaper"}
+  mertasari:    {name: {en: Mertasari, ru: Мертасари}, aliases: [Мертасари, Mertasari beach, Semawang], center: [-8.712, 115.252], note: "south end, kitesurf beach, quiet"}
+  renon:        {name: {en: Renon, ru: Ренон}, aliases: [Ренон, Niti Mandala], center: [-8.674, 115.235], note: "Denpasar government area, houses and apartments, not touristy"}
+  padang_galak: {name: {en: Padang Galak, ru: Паданг Галак}, aliases: [Паданг Галак, Kesiman], center: [-8.660, 115.268], note: "north of Sanur, new villas, quieter beach"}
+
+price_ref:                 # monthly IDR (unverified)
+  1br: "8M-15M"
+  2br: "15M-30M"
+  3br: "25M-45M"
+  note: "(unverified) Older, more family/retiree-oriented area; more houses with closed living rooms than Canggu/Bukit; ferries to Nusa Penida/Lembongan."
+
+overrides: {}
+
+sources:
+  note: "Use Bali-wide TG chats and FB 'Bali Long Term Villa Rentals'; no Sanur-specific source verified yet; see ../sources.yaml"
+
+verified: 2026-11

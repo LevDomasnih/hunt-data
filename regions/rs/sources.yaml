@@ -1,0 +1,38 @@
+# Listing sources: portals, agencies, official sites, forums and guides. Chats and groups are yours to add.
+portals:
+  - {name: 4zida.rs, url: "https://www.4zida.rs/izdavanje-stanova", cities: [belgrade, novi_sad], type: portal}
+  - {name: Halo oglasi, url: "https://www.halooglasi.com/nekretnine/izdavanje-stanova", cities: [belgrade, novi_sad], type: portal}
+  - {name: Nekretnine.rs, url: "https://www.nekretnine.rs", cities: [belgrade, novi_sad], type: portal}
+  - {name: City Expert, url: "https://cityexpert.rs/izdavanje-nekretnina/beograd", cities: [belgrade, novi_sad], type: agency_portal}
+  - {name: oglasi.rs, url: "https://www.oglasi.rs/nekretnine/izdavanje-stanova", cities: [belgrade, novi_sad], type: portal}
+  - {name: KupujemProdajem, url: "https://www.kupujemprodajem.com", cities: [belgrade, novi_sad], type: classifieds}
+  - {name: Airbnb, url: "https://www.airbnb.com", cities: [belgrade, novi_sad], type: short_term}
+
+agencies:
+  - {name: "City Expert", url: "https://cityexpert.rs", cities: [belgrade, novi_sad]}
+  - {name: "Any agency with a Reg. br. on 4zida or oglasi.rs", url: "https://www.oglasi.rs/nekretnine/izdavanje-stanova", cities: [belgrade, novi_sad]}
+
+official:
+  - {name: "Welcome to Serbia", url: "https://welcometoserbia.gov.rs"}
+  - {name: "eForeigner", url: "https://eforeigner.welcometoserbia.gov.rs"}
+  - {name: "eUprava", url: "https://euprava.gov.rs"}
+  - {name: "MFA visa regime", url: "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime"}
+  - {name: "eKatastar", url: "https://katastar.rgz.gov.rs"}
+  - {name: "Paragraf laws", url: "https://www.paragraf.rs/propisi/zakon_o_strancima.html"}
+
+guides:
+
+  - {name: "Expat.com Serbia forum", url: "https://www.expat.com/en/forum/europe/serbia/", kind: forum, lang: en, cities: [belgrade, novi_sad]}
+  - {name: "Welcome to Serbia: Worry-free housing, first steps", url: "https://welcometoserbia.gov.rs/worry-free-housing-your-first-steps", kind: guide, lang: en, cities: [belgrade, novi_sad]}
+  - {name: "City Expert: renting commission-free in Belgrade, a guide for foreigners in 2026", url: "https://cityexpert.rs/blog/en/advice/renting-an-apartment-commission-free-in-belgrade-a-guide-for-foreigners-in-2026", kind: guide, lang: en, cities: [belgrade]}
+  - {name: "Cyril Jarnias: tips and tricks for finding housing in Serbia", url: "https://www.jarniascyril.com/expatriation/guide-moving-to-serbia-expats/find-housing-serbia-tips-tricks/", kind: guide, lang: en, cities: [belgrade, novi_sad]}
+  - {name: "Т-Ж: как снять жилье в Белграде", url: "https://t-j.ru/rent-belgrade/", kind: guide, lang: ru, cities: [belgrade]}
+  - {name: "Parallax: аренда квартиры в Сербии", url: "https://parallax.company/blog/serbia/arenda-kvartiry/", kind: guide, lang: ru, cities: [belgrade, novi_sad]}
+  - {name: "Т-Ж: что надо знать при переезде в Сербию", url: "https://t-j.ru/go-to-serbia/", kind: guide, lang: ru, cities: [belgrade, novi_sad]}
+  - {name: "International Investment: аренда квартиры в Нови-Саде", url: "https://internationalinvestment.biz/real-estate/3991-arenda-kvartiry-v-gorode-novi-sad-gde-iskat-skolko-stoit-i-drugie-osobennosti.html", kind: guide, lang: ru, cities: [novi_sad]}
+  - {name: "russian.rs: договор аренды жилья в Сербии", url: "https://russian.rs/dogovor-arendy-zhilya-v-serbii/", kind: guide, lang: ru, cities: [belgrade, novi_sad]}
+  - {name: "Kurir: prevare sa izdavanjem stanova u Beogradu", url: "https://biznis.kurir.rs/nekretnine/4367077/prevare-sa-izdavanjem-stanova-u-beogradu", kind: guide, lang: sr, cities: [belgrade]}
+  - {name: "B92 Moj kvadrat: šta kada stanodavac preko noći podigne kiriju", url: "https://www.b92.net/biz/moj-kvadrat/vodic/106707/sta-kada-stanodavac-preko-noci-podigne-kiriju/vest", kind: guide, lang: sr, cities: [belgrade, novi_sad]}
+  - {name: "021.rs: ugovor o zakupu stana, šta treba da sadrži", url: "https://www.021.rs/info/srbija/343603/ugovor-o-zakupu-stana-sta-sve-treba-da-sadrzi-od-cega-sve-stiti-i-da-li-moze-biti-usmen", kind: guide, lang: sr, cities: [novi_sad, belgrade]}
+  - {name: "Stanovanje bez brige: vaši prvi koraci (Welcome to Serbia)", url: "https://welcometoserbia.gov.rs/stanovanje-bez-brige-vasi-prvi-koraci", kind: guide, lang: sr, cities: [belgrade, novi_sad]}
+

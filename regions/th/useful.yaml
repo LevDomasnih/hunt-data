@@ -1,0 +1,10 @@
+# "Полезное" for Thailand (wave 6): a short starter list; the agent and members add more (D1 useful_links).
+# Checked 2026-11-20: Grab, Bolt, LINE MAN links answered; DDproperty blocks automated requests, so it has no last_checked.
+# Links only, nothing copied. Strict YAML subset (crm/scripts/copy-art.mjs).
+verified: 2026-11-20
+items:
+  - {id: app-grab-th, name: "Grab", url: "https://www.grab.com/th/", kind: app, category: apps, icon: car, about: {ru: "такси, байк-такси, доставка", en: "rides, bike taxi, delivery"}, lang: multi, last_checked: "2026-11-20"}
+  - {id: app-bolt, name: "Bolt", url: "https://bolt.eu/", kind: app, category: apps, icon: car, about: {ru: "такси, часто дешевле Grab", en: "rides, often cheaper than Grab"}, lang: multi, last_checked: "2026-11-20"}
+  - {id: app-lineman, name: "LINE MAN", url: "https://lineman.line.me/", kind: app, category: apps, icon: utensils, about: {ru: "доставка еды и продуктов", en: "food and grocery delivery"}, lang: th, last_checked: "2026-11-20"}
+  - {id: web-ddproperty, name: "DDproperty", url: "https://www.ddproperty.com", kind: web, category: guides, icon: house, about: {ru: "крупный портал аренды кондо", en: "big condo rental portal"}, lang: multi, attribution: "DDproperty (ddproperty.com)"}
+  - {id: hunt-places, name: "Наша подборка мест", url: "hunt:spots", kind: hunt, category: maps, icon: map, about: {ru: "места Hunt + ваши списки из Google", en: "Hunt places + your Google lists"}, lang: multi}

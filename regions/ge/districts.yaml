@@ -1,0 +1,331 @@
+# Areas for the Mini App "Districts" map mode and for the agent. Boundaries: districts.geojson (properties.id = area id), OSM boundary relations (city quarters of Tbilisi, city districts of Batumi) via Nominatim lookup, 25.11.2026, unioned per area, simplified.
+# price: monthly USD, decent furnished flat, keys = number of bedrooms; house prices where the area is houses. Base: our samples of 25.11.2026 (tbilisi/pack.yaml, batumi/pack.yaml), Galt & Taggart per m2 (Sept 2026) and Georgia Today ranges (17.08.2026); thin areas are estimates (unverified).
+# airport_min: off-peak taxi to TBS (Tbilisi) or BUS (Batumi), estimate. ocean_min: Batumi, minutes to the beach. No surf on the Black Sea here, surf = 1 everywhere.
+# flood: Batumi from the record rain of 19-20.09.2026, 273 mm in 24 hours (Caliber 20.09.2026, TourDom 19.09.2026); Vere valley from the 2015 flood. Air on Tsereteli ave: dfwatch 16.06.2026.
+verified: 2026-11
+areas:
+  vake:
+    name: {en: "Vake", ru: "Ваке"}
+    group: {en: "Tbilisi · west, the prestige side", ru: "Тбилиси · запад, престижный"}
+    city: tbilisi
+    districts: [vake]
+    center: [41.7095, 44.7560]
+    tags: {en: ["parks", "families", "expats"], ru: ["парки", "семьи", "экспаты"]}
+    vibe: {en: "The most expensive address in the city: Vake Park, Turtle Lake, good schools, cafes on Chavchavadze and Paliashvili. Green and well kept, half of the flats are new or renovated. There is no metro, and Chavchavadze Avenue stands still at rush hour.", ru: "Самый дорогой адрес города: парк Ваке, Черепашье озеро, хорошие школы, кофейни на Чавчавадзе и Палиашвили. Зелено и ухоженно, половина квартир новые или после ремонта. Метро нет, и проспект Чавчавадзе в час пик стоит."}
+    scores: {surf: 1, quiet: 3, no_traffic: 2, food: 5, coworking: 5, nightlife: 4}
+    airport_min: 30
+    price: {"1": [800, 1300], "2": [1100, 1800], "3": [1400, 2500]}
+    pros: {en: ["Parks and air", "Cafes and shops", "Good buildings"], ru: ["Парки и воздух", "Кофейни и магазины", "Хорошие дома"]}
+    cons: {en: ["Most expensive", "No metro", "Rush-hour jams"], ru: ["Дороже всего", "Нет метро", "Пробки в час пик"]}
+    osm: ["Vake quarter R14900501", "Bagebi R20124909"]
+  vera:
+    name: {en: "Vera", ru: "Вера"}
+    group: {en: "Tbilisi · centre, above Rustaveli", ru: "Тбилиси · центр, выше Руставели"}
+    city: tbilisi
+    districts: [vera]
+    center: [41.7058, 44.7828]
+    tags: {en: ["bars", "cafes", "walkable"], ru: ["бары", "кофейни", "пешком"]}
+    vibe: {en: "Small leafy streets above Rustaveli with wine bars, bakeries and Stamba next door. Old houses mixed with a few new ones, everything on foot and a metro below. The streets climb, and bar corners are loud till late.", ru: "Небольшие зелёные улицы над Руставели: винные бары, пекарни, рядом Стамба. Старые дома вперемешку с редкими новыми, всё пешком, внизу метро. Улицы идут в гору, а у баров шумно допоздна."}
+    scores: {surf: 1, quiet: 2, no_traffic: 2, food: 5, coworking: 4, nightlife: 5}
+    airport_min: 25
+    price: {"1": [700, 1300], "2": [900, 1600], "3": [1200, 2000]}
+    pros: {en: ["Walkable centre", "Best bars", "Metro below"], ru: ["Центр пешком", "Лучшие бары", "Метро внизу"]}
+    cons: {en: ["Hills and stairs", "Noisy corners", "Old pipes"], ru: ["Горки и лестницы", "Шумные углы", "Старые трубы"]}
+    osm: ["Vera quarter R13949830"]
+    flood: {level: low, note: {en: "The lower part touches the Vere river valley, flooded badly in June 2015; check ground floors near Heroes' Square", ru: "Низ района у долины Вере, в июне 2015 там было сильное наводнение; проверьте первые этажи у площади Героев"}}
+  saburtalo:
+    name: {en: "Saburtalo", ru: "Сабуртало"}
+    group: {en: "Tbilisi · west, business and metro", ru: "Тбилиси · запад, бизнес и метро"}
+    city: tbilisi
+    districts: [saburtalo]
+    center: [41.7255, 44.7600]
+    tags: {en: ["metro", "new blocks", "universities"], ru: ["метро", "новостройки", "вузы"]}
+    vibe: {en: "The busiest rental market in Tbilisi: Pekini and Kazbegi avenues, malls, metro, universities, hundreds of new blocks. Practical and central without the stairs of the old town. Few trees, a lot of cars and construction.", ru: "Самый большой рынок аренды в Тбилиси: Пекина и Казбеги, моллы, метро, вузы и сотни новых домов. Удобно и близко к центру, без лестниц старого города. Мало зелени, много машин и строек."}
+    scores: {surf: 1, quiet: 2, no_traffic: 2, food: 4, coworking: 4, nightlife: 3}
+    airport_min: 30
+    price: {"1": [600, 1000], "2": [900, 1400], "3": [1300, 2000]}
+    pros: {en: ["Metro", "Huge choice", "Shops nearby"], ru: ["Метро", "Большой выбор", "Магазины рядом"]}
+    cons: {en: ["Construction", "Few trees", "Parking is hard"], ru: ["Стройки", "Мало зелени", "Трудно с парковкой"]}
+    osm: ["Vedzisi, Kazbegi, Gotua, Saburtalo Street R16749657", "Kostava, Bakhtrioni, Dolidze, Khiliani R18181580"]
+  vazha_nutsubidze:
+    name: {en: "Vazha-Pshavela and Nutsubidze", ru: "Важа-Пшавела и Нуцубидзе"}
+    group: {en: "Tbilisi · west, end of the blue line", ru: "Тбилиси · запад, конец синей ветки"}
+    city: tbilisi
+    districts: [vazha_nutsubidze]
+    center: [41.7270, 44.7290]
+    tags: {en: ["metro", "Lisi lake", "value"], ru: ["метро", "озеро Лиси", "недорого"]}
+    vibe: {en: "The calmer end of Saburtalo: Soviet blocks and new towers along Vazha-Pshavela, City Mall, three metro stations, a short ride to Lisi Lake. Cheaper per metre than Kazbegi. The slope of Nutsubidze is steep, so look where the bus and the lift go.", ru: "Более тихий конец Сабуртало: советские дома и новые башни вдоль Важа-Пшавела, City Mall, три станции метро и недалеко озеро Лиси. Метр дешевле, чем на Казбеги. Склон Нуцубидзе крутой, смотрите, где автобус и лифт."}
+    scores: {surf: 1, quiet: 3, no_traffic: 3, food: 3, coworking: 2, nightlife: 2}
+    airport_min: 35
+    price: {"1": [500, 850], "2": [700, 1200], "3": [900, 1500]}
+    pros: {en: ["Metro to centre", "Near Lisi Lake", "Fair prices"], ru: ["Метро в центр", "Рядом озеро Лиси", "Честные цены"]}
+    cons: {en: ["Steep slope", "Soviet blocks", "Quiet evenings"], ru: ["Крутой склон", "Советские дома", "Вечером тихо"]}
+    osm: ["Vazha-Pshavela Blocks R14900500", "Nutsubidze Microdistricts R16355076"]
+  mtatsminda_sololaki:
+    name: {en: "Sololaki and Mtatsminda", ru: "Сололаки и Мтацминда"}
+    group: {en: "Tbilisi · old centre, on the hill", ru: "Тбилиси · старый центр, на холме"}
+    city: tbilisi
+    districts: [mtatsminda_sololaki]
+    center: [41.6920, 44.7950]
+    tags: {en: ["old houses", "views", "romance"], ru: ["старые дома", "виды", "романтика"]}
+    vibe: {en: "Carved balconies, painted hallways, views over the whole city and Freedom Square at the bottom. The prettiest place to live and the most capricious: thin windows, odd layouts, steep streets. Good renovations exist, they cost like Vake.", ru: "Резные балконы, расписные парадные, вид на весь город, а внизу площадь Свободы. Самое красивое место для жизни и самое капризное: тонкие окна, странные планировки, крутые улицы. Хороший ремонт бывает, стоит как в Ваке."}
+    scores: {surf: 1, quiet: 3, no_traffic: 2, food: 5, coworking: 4, nightlife: 4}
+    airport_min: 25
+    price: {"1": [600, 1200], "2": [800, 1500], "3": [1200, 2000]}
+    pros: {en: ["Beautiful streets", "Everything on foot", "City views"], ru: ["Красивые улицы", "Всё пешком", "Виды на город"]}
+    cons: {en: ["Cold old houses", "Steep, no lifts", "Damp ground floors"], ru: ["Старые дома холодные", "Круто, нет лифтов", "Сырые первые этажи"]}
+    osm: ["Mtatsminda, Sololaki R16749658"]
+  old_town_ortachala:
+    name: {en: "Old Town and Ortachala", ru: "Старый город и Ортачала"}
+    group: {en: "Tbilisi · centre, along the Mtkvari", ru: "Тбилиси · центр, вдоль Куры"}
+    city: tbilisi
+    districts: [old_town_ortachala]
+    center: [41.6890, 44.8090]
+    tags: {en: ["baths", "river", "new towers"], ru: ["бани", "река", "новые башни"]}
+    vibe: {en: "Two worlds in one area: Kala and the sulphur baths for visitors, and Ortachala down the river with new towers, a hospital and cheaper rent. Central, with views of Narikala. The old streets are full of tourists and restaurants at night.", ru: "Два мира в одном районе: Кала и серные бани для туристов и Ортачала ниже по реке с новыми башнями, больницей и ценами пониже. Центрально, с видом на Нарикалу. На старых улицах вечером туристы и рестораны."}
+    scores: {surf: 1, quiet: 2, no_traffic: 2, food: 4, coworking: 3, nightlife: 4}
+    airport_min: 20
+    price: {"1": [500, 950], "2": [750, 1300], "3": [1000, 1900]}
+    pros: {en: ["Very central", "River and views", "New towers"], ru: ["Самый центр", "Река и виды", "Новые башни"]}
+    cons: {en: ["Tourist noise", "Embankment traffic", "Uneven quality"], ru: ["Шум туристов", "Машины у набережной", "Разное качество"]}
+    osm: ["Kala, Ortachala R16417582"]
+  avlabari:
+    name: {en: "Avlabari", ru: "Авлабари"}
+    group: {en: "Tbilisi · left bank, opposite the old town", ru: "Тбилиси · левый берег, напротив старого города"}
+    city: tbilisi
+    districts: [avlabari]
+    center: [41.6930, 44.8200]
+    tags: {en: ["metro", "views", "mixed"], ru: ["метро", "виды", "всё вместе"]}
+    vibe: {en: "Sameba cathedral, Rike Park and a metro station, ten minutes on foot from the old town. New complexes near the metro, simple old houses with yards behind them. Uneven: choose the street, not the district.", ru: "Собор Самеба, парк Рике и метро, до старого города десять минут пешком. У метро новые комплексы, за ними простые старые дома с дворами. Район неровный: выбирайте улицу, а не район."}
+    scores: {surf: 1, quiet: 3, no_traffic: 2, food: 3, coworking: 2, nightlife: 2}
+    airport_min: 20
+    price: {"1": [450, 800], "2": [650, 1200], "3": [850, 1500]}
+    pros: {en: ["Metro", "Walk to centre", "Good value"], ru: ["Метро", "Центр пешком", "Цена и место"]}
+    cons: {en: ["Uneven streets", "Old yards", "Traffic at the square"], ru: ["Неровные улицы", "Старые дворы", "Пробки у площади"]}
+    osm: ["Zemo Avlabari, Metromsheni R16417585"]
+  chugureti:
+    name: {en: "Chugureti and Marjanishvili", ru: "Чугурети и Марджанишвили"}
+    group: {en: "Tbilisi · left bank, Fabrika side", ru: "Тбилиси · левый берег, у Фабрики"}
+    city: tbilisi
+    districts: [chugureti]
+    center: [41.7110, 44.7990]
+    tags: {en: ["Fabrika", "cafes", "creative"], ru: ["Фабрика", "кофейни", "творческие"]}
+    vibe: {en: "Aghmashenebeli Avenue, Fabrika, coffee on every corner and a young crowd. Flat streets, a metro in the middle, prices below Vera. Behind the avenue there are tired houses and, uphill, quiet streets without much around.", ru: "Проспект Агмашенебели, Фабрика, кофе на каждом углу и молодая публика. Ровные улицы, метро посередине, дешевле Веры. За проспектом есть усталые дома, а выше в гору тихие улицы, где почти ничего нет."}
+    scores: {surf: 1, quiet: 2, no_traffic: 2, food: 5, coworking: 5, nightlife: 4}
+    airport_min: 25
+    price: {"1": [450, 900], "2": [750, 1200], "3": [900, 1600]}
+    pros: {en: ["Cafes and Fabrika", "Metro", "Flat streets"], ru: ["Кофейни и Фабрика", "Метро", "Ровные улицы"]}
+    cons: {en: ["Old stock", "Night noise", "Few parks"], ru: ["Старый фонд", "Шум ночью", "Мало парков"]}
+    osm: ["Kveda Chugureti R14900503", "Zemo Chugureti R16393288"]
+  didube:
+    name: {en: "Didube", ru: "Дидубе"}
+    group: {en: "Tbilisi · north-west, by the river", ru: "Тбилиси · северо-запад, у реки"}
+    city: tbilisi
+    districts: [didube]
+    center: [41.7350, 44.7840]
+    tags: {en: ["metro", "stadium", "practical"], ru: ["метро", "стадион", "практично"]}
+    vibe: {en: "Tsereteli Avenue, Dinamo stadium with Bassiani under it, two metro stations and markets. Not pretty, very practical and noticeably cheaper than Saburtalo across the river. The avenue has some of the worst air readings in the city.", ru: "Проспект Церетели, стадион «Динамо» с Бассиани внизу, две станции метро и рынки. Некрасиво, зато практично и заметно дешевле Сабуртало через реку. На проспекте одни из худших замеров воздуха в городе."}
+    scores: {surf: 1, quiet: 2, no_traffic: 2, food: 3, coworking: 2, nightlife: 4}
+    airport_min: 30
+    price: {"1": [400, 700], "2": [600, 1000], "3": [800, 1300]}
+    pros: {en: ["Two metro stations", "Cheaper", "Markets"], ru: ["Две станции метро", "Дешевле", "Рынки"]}
+    cons: {en: ["Dusty avenue", "Traffic", "Little green"], ru: ["Пыльный проспект", "Машины", "Мало зелени"]}
+    osm: ["Didube quarter R16749659"]
+  dighomi:
+    name: {en: "Dighomi and Didi Dighomi", ru: "Дигоми и Диди-Дигоми"}
+    group: {en: "Tbilisi · north-west, new city", ru: "Тбилиси · северо-запад, новый город"}
+    city: tbilisi
+    districts: [dighomi]
+    center: [41.7890, 44.7550]
+    tags: {en: ["new blocks", "parking", "families"], ru: ["новостройки", "парковка", "семьи"]}
+    vibe: {en: "Wide streets, new complexes with yards and parking, Tbilisi Mall, hospitals and houses towards Lisi. The best new-build metres for the money. No metro and not much life in the evening: you live by car or bus.", ru: "Широкие улицы, новые комплексы с дворами и парковкой, Tbilisi Mall, больницы и дома в сторону Лиси. Лучшие новые метры за свои деньги. Метро нет, вечером скучновато: жить на машине или автобусе."}
+    scores: {surf: 1, quiet: 4, no_traffic: 3, food: 3, coworking: 2, nightlife: 1}
+    airport_min: 35
+    price: {"1": [450, 800], "2": [600, 1000], "3": [750, 1500]}
+    pros: {en: ["New buildings", "Parking", "Space for less"], ru: ["Новые дома", "Парковка", "Больше метров"]}
+    cons: {en: ["No metro", "Far from centre", "Boring evenings"], ru: ["Нет метро", "Далеко от центра", "Вечером пусто"]}
+    osm: ["Dighomi Massive R16356610", "Dighomi, Vashlijvari R16356611", "Didi Dighomi R18183807"]
+  nadzaladevi:
+    name: {en: "Nadzaladevi and Temka", ru: "Надзаладеви и Темка"}
+    group: {en: "Tbilisi · north-east, Soviet blocks", ru: "Тбилиси · северо-восток, советские дома"}
+    city: tbilisi
+    districts: [nadzaladevi]
+    center: [41.7370, 44.8150]
+    tags: {en: ["budget", "metro", "local"], ru: ["бюджетно", "метро", "по-местному"]}
+    vibe: {en: "Working Tbilisi: Soviet blocks, small shops, neighbours who know everyone, a metro line along the valley. Cheap and honest, almost no foreigners. Check the heating and the lift twice, the stock is tired.", ru: "Рабочий Тбилиси: советские дома, маленькие лавки, соседи знают всех, вдоль долины метро. Дёшево и честно, иностранцев почти нет. Отопление и лифт проверяйте дважды, дома уставшие."}
+    scores: {surf: 1, quiet: 3, no_traffic: 3, food: 2, coworking: 1, nightlife: 1}
+    airport_min: 30
+    price: {"1": [350, 600], "2": [500, 850], "3": [650, 1100]}
+    pros: {en: ["Cheap", "Metro", "Local life"], ru: ["Дёшево", "Метро", "Местная жизнь"]}
+    cons: {en: ["Tired buildings", "Few cafes", "Far from centre"], ru: ["Уставшие дома", "Мало кафе", "Далеко от центра"]}
+    osm: ["Nadzaladevi District R11300438, without Chugureti, Didube and Gldani quarters"]
+  gldani:
+    name: {en: "Gldani and Mukhiani", ru: "Глдани и Мухиани"}
+    group: {en: "Tbilisi · north, end of the red line", ru: "Тбилиси · север, конец красной ветки"}
+    city: tbilisi
+    districts: [gldani]
+    center: [41.7980, 44.8230]
+    tags: {en: ["cheapest", "metro", "blocks"], ru: ["дешевле всего", "метро", "спальный"]}
+    vibe: {en: "Huge Soviet microdistricts with a metro terminus, City Mall and the lowest rent in the city. Everything for daily life is downstairs. Half an hour to the centre and little charm.", ru: "Огромные советские микрорайоны, конечная метро, City Mall и самая низкая аренда в городе. Всё для быта прямо внизу. До центра полчаса, красоты мало."}
+    scores: {surf: 1, quiet: 3, no_traffic: 3, food: 2, coworking: 1, nightlife: 1}
+    airport_min: 35
+    price: {"1": [300, 550], "2": [400, 750], "3": [550, 900]}
+    pros: {en: ["Cheapest rent", "Metro", "Mall nearby"], ru: ["Самая дешёвая аренда", "Метро", "Молл рядом"]}
+    cons: {en: ["30 min to centre", "Grey blocks", "Few foreigners"], ru: ["30 минут до центра", "Серые дома", "Мало иностранцев"]}
+    osm: ["Gldanis Kenti R16392862", "Gldanis Lutsi R16392863", "Mukhiani R16414999", "Avchala, Gldani Khevi R16358572"]
+  isani_varketili:
+    name: {en: "Isani and Varketili", ru: "Исани и Варкетили"}
+    group: {en: "Tbilisi · south-east, towards the airport", ru: "Тбилиси · юго-восток, к аэропорту"}
+    city: tbilisi
+    districts: [isani_varketili]
+    center: [41.6980, 44.8730]
+    tags: {en: ["metro", "airport", "value"], ru: ["метро", "аэропорт", "недорого"]}
+    vibe: {en: "Metro from Isani to Varketili, new complexes like Archi and Green City between Soviet massifs, East Point mall and a short ride to the airport. A lot of new flats for moderate money. Noisy highways, and the centre is 20-25 minutes by metro.", ru: "Метро от Исани до Варкетили, новые комплексы вроде Archi и Green City среди советских массивов, молл East Point и близко аэропорт. Много новых квартир за умеренные деньги. Шумные трассы, до центра 20–25 минут на метро."}
+    scores: {surf: 1, quiet: 2, no_traffic: 3, food: 2, coworking: 2, nightlife: 1}
+    airport_min: 15
+    price: {"1": [400, 700], "2": [500, 900], "3": [650, 1100]}
+    pros: {en: ["Metro", "Near airport", "New flats cheaper"], ru: ["Метро", "Рядом аэропорт", "Новое дешевле"]}
+    cons: {en: ["Highways", "Wind and dust", "Far from bars"], ru: ["Трассы", "Ветер и пыль", "Далеко от баров"]}
+    osm: ["Vazisubani, 8th Legion R16568021", "Navtlughi R16568211", "Mesame Masivi R14900509", "Varketili R16749662"]
+  tskneti:
+    name: {en: "Tskneti", ru: "Цкнети"}
+    group: {en: "Tbilisi · west, mountains above Vake", ru: "Тбилиси · запад, горы над Ваке"}
+    city: tbilisi
+    districts: [tskneti]
+    center: [41.6940, 44.6970]
+    tags: {en: ["houses", "cool summers", "forest"], ru: ["дома", "прохладное лето", "лес"]}
+    vibe: {en: "Houses with gardens in the pines 400 metres above the city, cool in July when Tbilisi melts. Space, terraces, dogs welcome, good for a group. A car is a must, winter is snowy, and heating a house is the main bill.", ru: "Дома с садами среди сосен, на 400 метров выше города: в июле тут прохладно, когда Тбилиси плавится. Простор, террасы, с собакой можно, хорошо компанией. Без машины никак, зимой снег, а главный счёт здесь за отопление."}
+    scores: {surf: 1, quiet: 5, no_traffic: 4, food: 1, coworking: 1, nightlife: 1}
+    airport_min: 45
+    price: {"2": [700, 1200], "3": [900, 1900], "4": [1400, 3000]}
+    pros: {en: ["Houses and gardens", "Cool in summer", "Quiet"], ru: ["Дома и сады", "Летом прохладно", "Тихо"]}
+    cons: {en: ["Car needed", "Expensive heating", "Snow on the road"], ru: ["Нужна машина", "Дорогое отопление", "Снег на дороге"]}
+    osm: ["Tsqneti quarter R14900502"]
+  old_batumi:
+    name: {en: "Old Batumi", ru: "Старый Батуми"}
+    group: {en: "Batumi · centre, by the port", ru: "Батуми · центр, у порта"}
+    city: batumi
+    districts: [old_batumi]
+    center: [41.6500, 41.6390]
+    tags: {en: ["walkable", "sea", "restaurants"], ru: ["пешком", "море", "рестораны"]}
+    vibe: {en: "Low streets with balconies, Piazza, the port and the old boulevard. The part of Batumi that lives all year, with cafes open in January. Old houses are damp, summers are loud, and every second flat is on Airbnb.", ru: "Невысокие улицы с балконами, Пьяцца, порт и старый бульвар. Эта часть Батуми живёт круглый год, кофейни работают и в январе. Старые дома сырые, летом шумно, каждая вторая квартира на Airbnb."}
+    scores: {surf: 1, quiet: 2, no_traffic: 2, food: 5, coworking: 4, nightlife: 4}
+    airport_min: 15
+    ocean_min: 5
+    price: {"1": [500, 850], "2": [700, 1200], "3": [900, 1500]}
+    pros: {en: ["Alive all year", "Everything on foot", "Sea nearby"], ru: ["Живой круглый год", "Всё пешком", "Море рядом"]}
+    cons: {en: ["Damp old houses", "Summer noise", "Pricey"], ru: ["Сырые старые дома", "Летний шум", "Дороговато"]}
+    osm: ["Old Batumi R12695439"]
+    flood: {level: medium, note: {en: "Streets flood in heavy autumn rain; avoid ground floors and ask about September 2026", ru: "В сильные осенние ливни улицы топит; избегайте первых этажей и спросите про сентябрь 2026"}}
+  rustaveli:
+    name: {en: "Rustaveli and Old Boulevard", ru: "Руставели и старый бульвар"}
+    group: {en: "Batumi · west of the old town", ru: "Батуми · запад от старого города"}
+    city: batumi
+    districts: [rustaveli]
+    center: [41.6460, 41.6260]
+    tags: {en: ["boulevard", "park", "balanced"], ru: ["бульвар", "парк", "золотая середина"]}
+    vibe: {en: "6 May Park with the lake, the green part of the boulevard and normal shops on Gorgiladze. The balanced choice: sea in five minutes and the city still works in winter. Gorgiladze and Lermontov flood in the big rains.", ru: "Парк 6 мая с озером, зелёная часть бульвара и обычные магазины на Горгиладзе. Золотая середина: море в пяти минутах, а город работает и зимой. Горгиладзе и Лермонтова топит в большие дожди."}
+    scores: {surf: 1, quiet: 3, no_traffic: 3, food: 4, coworking: 4, nightlife: 3}
+    airport_min: 12
+    ocean_min: 5
+    price: {"1": [450, 800], "2": [650, 1100], "3": [900, 1400]}
+    pros: {en: ["Park and sea", "Shops all year", "Walk to centre"], ru: ["Парк и море", "Магазины весь год", "Центр пешком"]}
+    cons: {en: ["Flooded streets", "Summer prices", "Mixed buildings"], ru: ["Топит улицы", "Летние цены", "Разные дома"]}
+    osm: ["Rustaveli R12695438"]
+    flood: {level: medium, note: {en: "Gorgiladze and the streets around it flood in heavy rain", ru: "Горгиладзе и соседние улицы топит в сильный дождь"}}
+  new_boulevard:
+    name: {en: "New Boulevard (Khimshiashvili)", ru: "Новый бульвар (Химшиашвили)"}
+    group: {en: "Batumi · seafront towers", ru: "Батуми · башни у моря"}
+    city: batumi
+    districts: [new_boulevard]
+    center: [41.6360, 41.6110]
+    tags: {en: ["sea view", "studios", "towers"], ru: ["вид на море", "студии", "башни"]}
+    vibe: {en: "Orbi, Alliance and other towers right at the beach, thousands of studios, pool and gym downstairs. The cheapest sea view in winter and a full resort from June. Half empty and windy off season, loud and twice the price in summer.", ru: "Orbi, Alliance и другие башни прямо у пляжа, тысячи студий, бассейн и зал внизу. Самый дешёвый вид на море зимой и полноценный курорт с июня. Не в сезон пустовато и ветрено, летом шумно и вдвое дороже."}
+    scores: {surf: 1, quiet: 2, no_traffic: 2, food: 3, coworking: 3, nightlife: 4}
+    airport_min: 10
+    ocean_min: 3
+    price: {"1": [400, 700], "2": [600, 1000], "3": [900, 1400]}
+    pros: {en: ["Beach downstairs", "Cheap in winter", "New buildings"], ru: ["Пляж у дома", "Зимой дёшево", "Новые дома"]}
+    cons: {en: ["Summer price jump", "Electric heating", "Crowds in season"], ru: ["Летом цена вдвое", "Отопление электричеством", "Толпы в сезон"]}
+    osm: ["Khimshiashvili R12695437"]
+    flood: {level: low, note: {en: "Sea storms and wind are the main risk; ask about the windows on the sea side", ru: "Главный риск: шторм и ветер; спросите про окна со стороны моря"}}
+  bagrationi:
+    name: {en: "Bagrationi and centre", ru: "Багратиони и центр"}
+    group: {en: "Batumi · middle of the city", ru: "Батуми · середина города"}
+    city: batumi
+    districts: [bagrationi]
+    center: [41.6405, 41.6365]
+    tags: {en: ["local", "shops", "value"], ru: ["по-местному", "магазины", "недорого"]}
+    vibe: {en: "The everyday city: schools, clinics, Pushkin and Bagrationi streets, buses everywhere. Soviet blocks and mid-rise new houses, rents below the seafront. Fifteen minutes on foot to the sea, and it is fine all year.", ru: "Обычный город: школы, клиники, улицы Пушкина и Багратиони, автобусы во все стороны. Советские дома и невысокие новостройки, дешевле набережной. До моря пятнадцать минут пешком, зато хорошо круглый год."}
+    scores: {surf: 1, quiet: 3, no_traffic: 2, food: 3, coworking: 3, nightlife: 2}
+    airport_min: 12
+    ocean_min: 12
+    price: {"1": [350, 600], "2": [500, 850], "3": [700, 1100]}
+    pros: {en: ["Lives all year", "Fair prices", "Clinics and schools"], ru: ["Живёт весь год", "Честные цены", "Клиники и школы"]}
+    cons: {en: ["Traffic", "Floods in rain", "No sea view"], ru: ["Машины", "Топит в дождь", "Без вида на море"]}
+    osm: ["Bagrationi I R15057027", "Bagrationi II R12695436"]
+    flood: {level: medium, note: {en: "Streets flood in heavy autumn rain; avoid ground floors and ask about September 2026", ru: "В сильные осенние ливни улицы топит; избегайте первых этажей и спросите про сентябрь 2026"}}
+  javakhishvili:
+    name: {en: "Javakhishvili and Aghmashenebeli", ru: "Джавахишвили и Агмашенебели"}
+    group: {en: "Batumi · south, away from the sea", ru: "Батуми · юг, дальше от моря"}
+    city: batumi
+    districts: [javakhishvili]
+    center: [41.6290, 41.6270]
+    tags: {en: ["budget", "families", "local"], ru: ["бюджетно", "семьи", "местные"]}
+    vibe: {en: "Residential Batumi with Agrohub, the stadium and family blocks. The best money per square metre inside the city. Twenty minutes on foot to the beach and nothing resort-like, which is exactly the point.", ru: "Спальный Батуми: Agrohub, стадион, семейные дома. Лучшие метры за деньги внутри города. До пляжа минут двадцать пешком и ничего курортного, в этом и плюс."}
+    scores: {surf: 1, quiet: 3, no_traffic: 3, food: 2, coworking: 2, nightlife: 1}
+    airport_min: 10
+    ocean_min: 20
+    price: {"1": [320, 550], "2": [450, 800], "3": [600, 1000]}
+    pros: {en: ["Best value", "Not touristy", "Parking easier"], ru: ["Лучшие цены", "Без туристов", "Легче с парковкой"]}
+    cons: {en: ["Far from sea", "Rain puddles", "Simple houses"], ru: ["Далеко от моря", "Лужи в дождь", "Простые дома"]}
+    osm: ["Javakhishvili R12695435", "Agmashenebeli R12822696"]
+    flood: {level: medium, note: {en: "Streets flood in heavy autumn rain; avoid ground floors and ask about September 2026", ru: "В сильные осенние ливни улицы топит; избегайте первых этажей и спросите про сентябрь 2026"}}
+  airport_adlia:
+    name: {en: "Airport and Adlia", ru: "Аэропорт и Адлия"}
+    group: {en: "Batumi · south-west edge", ru: "Батуми · юго-западный край"}
+    city: batumi
+    districts: [airport_adlia]
+    center: [41.6200, 41.5945]
+    tags: {en: ["cheap", "new blocks", "beach"], ru: ["дёшево", "новостройки", "пляж"]}
+    vibe: {en: "New blocks on flat land between the runway and a quiet beach at the end of the boulevard. Cheap and close to the sea. Planes, unfinished streets and a bus or taxi for almost everything.", ru: "Новые дома на равнине между полосой и тихим пляжем в конце бульвара. Дёшево и близко к морю. Самолёты, недостроенные улицы и почти за всем на автобусе или такси."}
+    scores: {surf: 1, quiet: 2, no_traffic: 4, food: 2, coworking: 1, nightlife: 1}
+    airport_min: 5
+    ocean_min: 8
+    price: {"1": [300, 500], "2": [450, 700], "3": [600, 900]}
+    pros: {en: ["Cheapest near sea", "Quiet beach", "New houses"], ru: ["Дёшево у моря", "Тихий пляж", "Новые дома"]}
+    cons: {en: ["Planes", "Unfinished streets", "Car or bus"], ru: ["Самолёты", "Недострой", "Машина или автобус"]}
+    osm: ["Airport R12715721"]
+    flood: {level: medium, note: {en: "Streets flood in heavy autumn rain; avoid ground floors and ask about September 2026", ru: "В сильные осенние ливни улицы топит; избегайте первых этажей и спросите про сентябрь 2026"}}
+  makhinjauri:
+    name: {en: "Makhinjauri and Green Cape", ru: "Махинджаури и Зелёный мыс"}
+    group: {en: "Batumi · north, towards the botanical garden", ru: "Батуми · север, к ботаническому саду"}
+    city: batumi
+    districts: [makhinjauri]
+    center: [41.6880, 41.7110]
+    tags: {en: ["nature", "garden", "quiet"], ru: ["природа", "сад", "тишина"]}
+    vibe: {en: "Subtropical hills, the Botanical Garden and pebble beaches, houses with sea views and a few new complexes. Green, slow and cheaper than the centre. It rains the most here, so check damp first; the city is 15 minutes away.", ru: "Субтропические холмы, Ботанический сад и галечные пляжи, дома с видом на море и несколько новых комплексов. Зелено, неспешно, дешевле центра. Тут больше всего дождей, сначала смотрите сырость; до города 15 минут."}
+    scores: {surf: 1, quiet: 4, no_traffic: 4, food: 2, coworking: 1, nightlife: 1}
+    airport_min: 25
+    ocean_min: 6
+    price: {"1": [350, 600], "2": [500, 800], "3": [700, 1100]}
+    pros: {en: ["Nature and sea", "Quiet", "Cheaper"], ru: ["Природа и море", "Тихо", "Дешевле"]}
+    cons: {en: ["Very damp", "Car needed", "Landslide slopes"], ru: ["Очень сыро", "Нужна машина", "Оползневые склоны"]}
+    osm: ["Makhinjauri R15641492", "Mtsvane-Kontskhi R12865104"]
+    flood: {level: medium, note: {en: "Steep wet slopes: check retaining walls and the access road after rain", ru: "Крутые мокрые склоны: смотрите подпорные стены и подъезд после дождя"}}
+  gonio_kvariati:
+    name: {en: "Gonio and Kvariati", ru: "Гонио и Квариати"}
+    group: {en: "Batumi · south, the cleanest sea", ru: "Батуми · юг, самое чистое море"}
+    city: batumi
+    districts: [gonio_kvariati]
+    center: [41.5650, 41.5720]
+    tags: {en: ["clean sea", "houses", "summer"], ru: ["чистое море", "дома", "лето"]}
+    vibe: {en: "The clearest water near Batumi, a Roman fortress, guest houses and villas at the foot of the mountains. Wonderful from May to October. In winter half of it is closed and you will drive to Batumi for everything; the road to the Turkish border is busy.", ru: "Самая чистая вода рядом с Батуми, римская крепость, гостевые дома и виллы под горами. Чудесно с мая по октябрь. Зимой половина закрыта, за всем ездить в Батуми, а трасса к турецкой границе загружена."}
+    scores: {surf: 1, quiet: 4, no_traffic: 3, food: 2, coworking: 1, nightlife: 2}
+    airport_min: 12
+    ocean_min: 4
+    price: {"1": [350, 650], "2": [500, 900], "3": [700, 1300]}
+    pros: {en: ["Clear water", "Houses with yards", "Mountains behind"], ru: ["Чистая вода", "Дома с двором", "Горы рядом"]}
+    cons: {en: ["Empty in winter", "Car needed", "Busy border road"], ru: ["Зимой пусто", "Нужна машина", "Трасса к границе"]}
+    osm: ["Gonio-Kvariati R15066811"]
+    flood: {level: low, note: {en: "Streams from the mountains rise after heavy rain", ru: "После ливней поднимаются ручьи с гор"}}

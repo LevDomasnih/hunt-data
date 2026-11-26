@@ -1,0 +1,9 @@
+avatars:
+  - {slug: street_cat, name: {en: Street cat, ru: Уличный кот}, bg_light: "#F3C08F", bg_dark: "#42260D"}
+  - {slug: seagull, name: {en: Seagull, ru: Чайка}, bg_light: "#C6D6E4", bg_dark: "#1B2C3C"}
+  - {slug: flamingo, name: {en: Flamingo, ru: Фламинго}, bg_light: "#FBD3DA", bg_dark: "#46141F"}
+  - {slug: monk_seal, name: {en: Monk seal, ru: Тюлень-монах}, bg_light: "#CBD6E2", bg_dark: "#1D2A38"}
+  - {slug: octopus, name: {en: Octopus, ru: Осьминог}, bg_light: "#F9CFC2", bg_dark: "#471710"}
+  - {slug: caracal, name: {en: Caracal, ru: Каракал}, bg_light: "#F0DBBF", bg_dark: "#3A230F"}
+  - {slug: tortoise, name: {en: Tortoise, ru: Черепаха}, bg_light: "#E9E3B4", bg_dark: "#302B0C"}
+  - {slug: chukar, name: {en: Chukar partridge, ru: Кеклик}, bg_light: "#F3D0CB", bg_dark: "#33262A"}

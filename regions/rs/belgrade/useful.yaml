@@ -1,0 +1,12 @@
+# City "Полезное": shown on top of the country useful.yaml for searches in Belgrade. Checked 2026-11-25 on the public t.me previews and sites.
+verified: 2026-11-25
+items:
+  - {id: tg-belgrade-ru, name: "Белград · чат про недвижимость", url: "https://t.me/belgrade_ru", kind: telegram, category: chats_rent, about: {ru: "снять, сдать, риелторы", en: "rent, let, realtors"}, lang: ru, last_checked: "2026-11-25", activity: {members: 7120, at: "2026-11-25"}}
+  - {id: tg-belgrade-flats, name: "Belgrade Flats", url: "https://t.me/belgrade_flats", kind: telegram, category: chats_rent, about: {ru: "новые объявления с порталов", en: "new deals from rent sites"}, lang: en, last_checked: "2026-11-25", activity: {members: 552, at: "2026-11-25"}}
+  - {id: tg-belgrade-chat, name: "Beograd", url: "https://t.me/Belgrade_Chat", kind: telegram, category: news, about: {ru: "городской чат и специалисты", en: "city chat and specialists"}, lang: ru, last_checked: "2026-11-25", activity: {members: 4115, at: "2026-11-25"}}
+  - {id: tg-belgrad-bazar, name: "Белград Базар", url: "https://t.me/BelgradBazar", kind: telegram, category: flea, about: {ru: "объявления и услуги", en: "ads and services"}, lang: ru, last_checked: "2026-11-25", activity: {members: 488, at: "2026-11-25"}}
+  - {id: tg-events4child, name: "Детские мероприятия. Белград", url: "https://t.me/events4child", kind: telegram, category: other, about: {ru: "куда сходить с детьми", en: "things to do with kids"}, lang: ru, events: true, last_checked: "2026-11-25", activity: {members: 617, at: "2026-11-25"}}
+  - {id: web-bgprevoz, name: "Beograd javni prevoz", url: "https://www.bgprevoz.rs", kind: web, category: apps, icon: map, about: {ru: "автобусы и трамваи, бесплатно", en: "buses and trams, free of charge"}, lang: sr, last_checked: "2026-11-25"}
+  - {id: web-infostan, name: "Infostan", url: "https://www.infostan.rs", kind: web, category: apps, icon: wallet, about: {ru: "коммунальный счёт Белграда", en: "the Belgrade utilities bill"}, lang: sr, last_checked: "2026-11-25"}
+  - {id: web-beoelektrane, name: "Beogradske elektrane", url: "https://beoelektrane.co.rs", kind: web, category: apps, icon: zap, about: {ru: "городское отопление", en: "city heating"}, lang: sr, last_checked: "2026-11-25"}
+  - {id: web-tob, name: "Belgrade tourist office", url: "https://www.tob.rs/en", kind: web, category: guides, icon: book-open, about: {ru: "музеи, события, маршруты", en: "museums, events, routes"}, lang: multi, attribution: "TOB", last_checked: "2026-11-25"}

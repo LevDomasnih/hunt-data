@@ -1,0 +1,45 @@
+# Emergency numbers and places for the Mini App "Important" screen (nearest to the home).
+# Sources: 112 is the single number for police, ambulance and fire (112.gov.ge FAQ; Madloba, 2026); hospital phones from OpenStreetMap tags,
+# AMC phones also from the UK government list (updated 2026-10-16); Telasi phone from telasi.ge (footer, read 2026-11-25).
+# Coordinates and 24/7 pharmacy hours: OpenStreetMap (Overpass, 2026-11-25). hours given only where OSM says 24/7.
+# The Energo-Pro (Batumi) hotline could not be confirmed (site closed the connection), so only its name is in the note.
+verified: 2026-11
+numbers:
+  - {id: emergency, phone: "112", label: {en: "Emergency: police, ambulance, fire", ru: "112: полиция, скорая, пожарные"}}
+  - {id: mfa_consular, phone: "+995 32 294 50 50", label: {en: "MFA consular line (visa questions)", ru: "Консульская линия МИД (визовые вопросы)"}}
+power: {name: "Telasi", phone: "+995 32 277 99 99", label: {en: "Power cut (Tbilisi)", ru: "Отключили свет (Тбилиси)"}, note: {en: "Tbilisi: Telasi. Batumi: Energo-Pro Georgia, the hotline is on the bill. First check the breakers and the balance: unpaid bills are the usual reason", ru: "Тбилиси: Telasi. Батуми: Energo-Pro Georgia, номер указан в счёте. Сначала проверьте автоматы и баланс: чаще всего дело в неоплате"}}
+places:
+  # tbilisi
+  - {id: tbilisi_american_hospital, kind: hospital, name: "American Hospital Tbilisi, Chkheidze 17", city: tbilisi, lat: 41.7098, lng: 44.7927, phone: "+995 32 200 90 09", note: {en: "English-speaking doctors, expensive; emergency round the clock per the Japanese MFA guide", ru: "Врачи говорят по-английски, недёшево; приёмное круглосуточно по данным МИД Японии"}}
+  - {id: tbilisi_new_hospital, kind: hospital, name: "PSP New Hospital, Krtsanisi 12", city: tbilisi, lat: 41.6750, lng: 44.8246, phone: "+995 32 219 01 90", note: {en: "Multi-profile, emergency, Ortachala side", ru: "Многопрофильная, приёмное, район Ортачала"}}
+  - {id: tbilisi_mediclub, kind: hospital, name: "MediClub Georgia, Tashkenti 22a", city: tbilisi, lat: 41.7284, lng: 44.7633, phone: "+995 32 225 19 91", note: {en: "English-speaking doctors, Saburtalo", ru: "Врачи говорят по-английски, Сабуртало"}}
+  - {id: tbilisi_khechinashvili, kind: hospital, name: "Simon Khechinashvili University Clinic", city: tbilisi, lat: 41.7116, lng: 44.7620, phone: "+995 32 221 44 00", note: {en: "Vake, has an emergency department", ru: "Ваке, есть приёмное отделение"}}
+  - {id: tbilisi_caucasus_mc, kind: hospital, name: "Caucasus Medical Centre, Vazha-Pshavela", city: tbilisi, lat: 41.7221, lng: 44.7315, hours: "24/7", note: {en: "Multi-profile", ru: "Многопрофильная"}}
+  - {id: tbilisi_zhordania, kind: hospital, name: "I. Zhordania Memorial Medical Center", city: tbilisi, lat: 41.7286, lng: 44.7174, phone: "+995 32 224 32 32", note: {en: "Vazha-Pshavela side, emergency", ru: "Важа-Пшавела, приёмное отделение"}}
+  - {id: tbilisi_central_hospital, kind: hospital, name: "Tbilisi Central Hospital, Dighomi", city: tbilisi, lat: 41.7752, lng: 44.7765, phone: "+995 32 210 44 44", note: {en: "North-west, emergency", ru: "Северо-запад, приёмное отделение"}}
+  - {id: tbilisi_gudushauri, kind: hospital, name: "Gudushauri National Medical Center", city: tbilisi, lat: 41.7792, lng: 44.7728, phone: "+995 32 251 87 15", note: {en: "Multi-profile, north", ru: "Многопрофильная, север города"}}
+  - {id: tbilisi_iashvili, kind: hospital, name: "M. Iashvili Children's Central Hospital", city: tbilisi, lat: 41.7728, lng: 44.7765, note: {en: "Children", ru: "Детская"}}
+  - {id: tbilisi_medison, kind: hospital, name: "Medison, Gldani", city: tbilisi, lat: 41.7826, lng: 44.8259, note: {en: "Gldani side, emergency", ru: "Глдани, приёмное отделение"}}
+  - {id: tbilisi_geo_hospitals, kind: hospital, name: "Geo Hospitals, Isani", city: tbilisi, lat: 41.6890, lng: 44.8296, phone: "+995 32 250 52 22", note: {en: "Isani side", ru: "Исани"}}
+  - {id: tbilisi_psp_pekini, kind: pharmacy, name: "PSP, Pekini ave", city: tbilisi, lat: 41.7215, lng: 44.7742, hours: "24/7"}
+  - {id: tbilisi_psp_vazha, kind: pharmacy, name: "PSP, Vazha-Pshavela ave", city: tbilisi, lat: 41.7238, lng: 44.7247, hours: "24/7"}
+  - {id: tbilisi_neopharmi_vake, kind: pharmacy, name: "Neopharmi, Abashidze st", city: tbilisi, lat: 41.7073, lng: 44.7734, hours: "24/7"}
+  - {id: tbilisi_pharmadepot_vera, kind: pharmacy, name: "Pharmadepot, Rustaveli side", city: tbilisi, lat: 41.7031, lng: 44.7910, hours: "24/7"}
+  - {id: tbilisi_pharmadepot_sololaki, kind: pharmacy, name: "Pharmadepot, Machabeli st", city: tbilisi, lat: 41.6925, lng: 44.7999, hours: "24/7"}
+  - {id: tbilisi_psp_aghmashenebeli, kind: pharmacy, name: "PSP, Aghmashenebeli ave", city: tbilisi, lat: 41.7109, lng: 44.7964, hours: "24/7"}
+  - {id: tbilisi_gpc_avlabari, kind: pharmacy, name: "GPC, Avlabari", city: tbilisi, lat: 41.6929, lng: 44.8152, hours: "24/7"}
+  - {id: tbilisi_psp_ortachala, kind: pharmacy, name: "PSP, Ortachala", city: tbilisi, lat: 41.6828, lng: 44.8232, hours: "24/7"}
+  - {id: tbilisi_pharmadepot_dighomi, kind: pharmacy, name: "Pharmadepot, Didi Dighomi", city: tbilisi, lat: 41.7927, lng: 44.7597, hours: "24/7"}
+  - {id: tbilisi_neopharmi_gldani, kind: pharmacy, name: "Neopharmi, Gldani", city: tbilisi, lat: 41.7887, lng: 44.8224, hours: "24/7"}
+  - {id: tbilisi_psp_varketili, kind: pharmacy, name: "PSP, Varketili", city: tbilisi, lat: 41.6895, lng: 44.8734, hours: "24/7"}
+  # batumi
+  - {id: batumi_referral, kind: hospital, name: "Batumi Referral Hospital, Bagrationi", city: batumi, lat: 41.6338, lng: 41.6254, phone: "+995 32 260 06 00", note: {en: "Multi-profile", ru: "Многопрофильная"}}
+  - {id: batumi_bau, kind: hospital, name: "BAU International Hospital", city: batumi, lat: 41.6318, lng: 41.6183, phone: "+995 422 21 33 33", note: {en: "Multi-profile, emergency", ru: "Многопрофильная, приёмное отделение"}}
+  - {id: batumi_republic, kind: hospital, name: "Batumi Republic Hospital", city: batumi, lat: 41.6400, lng: 41.6244, note: {en: "State hospital, emergency", ru: "Государственная, приёмное отделение"}}
+  - {id: batumi_medcenter, kind: hospital, name: "MedCenter Batumi", city: batumi, lat: 41.6425, lng: 41.6352, note: {en: "Centre, emergency", ru: "Центр, приёмное отделение"}}
+  - {id: batumi_amc, kind: clinic, name: "American Medical Centers Batumi", city: batumi, lat: 41.6425, lng: 41.6175, phone: "+995 32 250 00 77", note: {en: "English spoken", ru: "Говорят по-английски"}}
+  - {id: batumi_psp_old, kind: pharmacy, name: "PSP, Old Batumi", city: batumi, lat: 41.6492, lng: 41.6371, phone: "+995 32 240 20 20", hours: "24/7"}
+  - {id: batumi_gpc_gorgiladze, kind: pharmacy, name: "GPC, Gorgiladze side", city: batumi, lat: 41.6444, lng: 41.6234, phone: "+995 32 271 07 07", hours: "24/7"}
+  - {id: batumi_psp_new_boulevard, kind: pharmacy, name: "PSP, New Boulevard", city: batumi, lat: 41.6344, lng: 41.6085, phone: "+995 32 240 20 20", hours: "24/7"}
+  - {id: batumi_aversi_khimshiashvili, kind: pharmacy, name: "Aversi, Aghmashenebeli side", city: batumi, lat: 41.6353, lng: 41.6116, hours: "24/7"}
+  - {id: batumi_aversi_makhinjauri, kind: pharmacy, name: "Aversi, Tamar settlement", city: batumi, lat: 41.6580, lng: 41.6846, hours: "24/7"}

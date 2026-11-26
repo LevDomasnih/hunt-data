@@ -1,0 +1,43 @@
+# On-site viewing checklist for Serbia: members tick ok / not ok and add a short note in the Mini App.
+# icon = lucide icon name from the allowed list in core/PACK_FORMAT.md.
+items:
+  - id: heating_type
+    icon: thermometer
+    label: {en: "Heating: what kind and how warm", ru: "Отопление: какое и греет ли"}
+    hint: {en: "City, gas, AC or electric · touch the radiators · ask for a January bill", ru: "Городское, газ, кондиционер или ТА-печь · потрогай батареи · попроси счёт за январь"}
+  - id: windows
+    icon: wind
+    label: {en: "Windows and drafts", ru: "Окна и сквозняки"}
+    hint: {en: "Open and close each window · run a hand along the frame · košava wind side", ru: "Открой и закрой каждое окно · проведи рукой по раме · не на ветер ли выходит"}
+  - id: mould
+    icon: cloud-rain
+    label: {en: "Mould and damp", ru: "Плесень и сырость"}
+    hint: {en: "Corners · behind wardrobes · bathroom · ground floor and attic first", ru: "Углы · за шкафами · ванная · особенно первый этаж и мансарда"}
+  - id: hot_water
+    icon: shower-head
+    label: {en: "Hot water and boiler size", ru: "Горячая вода и объём бойлера"}
+    hint: {en: "Run the shower a minute · boiler litres · 80 l is fine for two", ru: "Включи душ на минуту · сколько литров бойлер · 80 л хватает на двоих"}
+  - id: noise
+    icon: volume-2
+    label: {en: "Noise: street, bars, neighbours", ru: "Шум: улица, бары, соседи"}
+    hint: {en: "A silent minute in the bedroom · look for a kafana or a tram under the window", ru: "Минута тишины в спальне · нет ли кафаны или трамвая под окном"}
+  - id: internet
+    icon: wifi
+    label: {en: "Internet and mobile signal", ru: "Интернет и связь"}
+    hint: {en: "Provider and whose contract · speed test · signal in the back room", ru: "Провайдер и на кого договор · спидтест · связь в дальней комнате"}
+  - id: appliances
+    icon: washing-machine
+    label: {en: "Appliances and AC", ru: "Техника и кондиционер"}
+    hint: {en: "Washer · fridge · oven · AC on heat for five minutes", ru: "Стиралка · холодильник · духовка · кондиционер на тепло минут пять"}
+  - id: meters_bills
+    icon: plug
+    label: {en: "Meters and real bills", ru: "Счётчики и реальные счета"}
+    hint: {en: "Photo the meter · two-tariff or not · last Infostan and EPS slips", ru: "Сфоткай счётчик · двухтарифный ли · последние Infostan и EPS"}
+  - id: building
+    icon: building
+    label: {en: "Entrance, lift, parking zone", ru: "Подъезд, лифт, зона парковки"}
+    hint: {en: "Lift works · door code · colour of the parking zone outside", ru: "Лифт работает · код двери · какая зона парковки у дома"}
+  - id: owner_white_card
+    icon: key
+    label: {en: "Owner in person and the white card", ru: "Сам хозяин и белый картон"}
+    hint: {en: "Met the owner · agreed who registers you and on what day", ru: "Видели хозяина · договорились, кто и в какой день делает картон"}

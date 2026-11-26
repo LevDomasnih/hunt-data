@@ -1,0 +1,7 @@
+# The 3D city map (skills/hunt-art/scripts/citymap.py). Coordinates are lon, lat. Landmark kinds: skills/hunt-art/scripts/citymap/houses.js.
+istanbul:
+  country: turkey
+  landmarks:
+    - [church, Айя-София, 28.9800, 41.0086]
+antalya:
+  country: turkey

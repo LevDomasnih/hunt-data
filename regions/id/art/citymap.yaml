@@ -1,0 +1,5 @@
+# The 3D city map (skills/hunt-art/scripts/citymap.py). Coordinates are lon, lat. Landmark kinds: skills/hunt-art/scripts/citymap/houses.js.
+jakarta:
+  country: indonesia
+  landmarks:
+    - [monument, Монас, 106.8272, -6.1754]

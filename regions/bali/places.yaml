@@ -1,0 +1,2115 @@
+# Bali points of interest for location scoring (Hunt region pack).
+#
+# Hunt scores a listing's location by what is reachable on a scooter within the pack's rings (pack.yaml `location.rings`, default 10/20/40 free-flow minutes).
+# Each place contributes  type weight x tier weight x ring weight.
+#   tier: 1 = must-know/top (1.0), 2 = good (0.6), 3 = ordinary (0.3)
+# The user's own Google Maps lists (mostly cafes/restaurants) are layered on top, so this
+# base set focuses on beaches, surf, coworking, gyms, yoga, groceries, markets and medical.
+# coffee/food here are only a few tier-1 landmarks per area. daytrip places are shown, not scored.
+#
+# Schema
+#   version: 1
+#   types:   <type>: {weight_default: float, emoji: str, scored: bool (default true)}
+#   places:  list of
+#     id        kebab-case, unique
+#     name      display name (latin)
+#     type      one of the keys in `types`
+#     tier      1 | 2 | 3
+#     area      pererenan | canggu | umalas | seminyak | kuta | sanur | jimbaran | nusadua |
+#               uluwatu | ungasan | ubud | trip   (trip = outside the living areas;
+#               a daytrip inside a living area keeps that area)
+#     lat, lon  WGS84, verified against OpenStreetMap (Nominatim/Overpass, Nov 2026)
+#     note_ru   <= 60 chars, Russian
+#     note_en   <= 60 chars, English
+#     tags      optional list; surf: level-beginner|level-intermediate|level-advanced,
+#               reef|beach-break, wet-season
+#               hospital: 24h, international, public, clinic (24/7 clinic with ER, not a hospital)
+#     faces     surf only, optional: integer compass degrees the beach faces (seaward normal of the
+#               coastline at the access point; west-facing = 270). Offshore wind blows FROM faces+180.
+#               Derived from the OSM coastline (length-weighted bearing of natural=coastline segments
+#               within ~300 m, +90 since OSM keeps land on the left), Nov 2026; omitted where unclear.
+#     osm       optional "<type>/<id>" of the OSM object the coordinates come from
+#
+# Surf breaks sit offshore; their coordinates are the beach / access point the break is
+# reached from (the `osm` ref points to that beach or landmark).
+# Data: (c) OpenStreetMap contributors, ODbL 1.0.
+version: 1
+types:
+  beach: {weight_default: 1.0, emoji: "🏖"}
+  surf: {weight_default: 1.0, emoji: "🏄"}
+  coworking: {weight_default: 0.8, emoji: "💻"}
+  gym: {weight_default: 0.8, emoji: "🏋"}
+  yoga: {weight_default: 0.6, emoji: "🧘"}
+  supermarket: {weight_default: 1.0, emoji: "🛒"}
+  market: {weight_default: 0.5, emoji: "🧺"}
+  hospital: {weight_default: 0.9, emoji: "🏥"}
+  pharmacy: {weight_default: 0.4, emoji: "💊"}
+  coffee: {weight_default: 0.6, emoji: "☕"}
+  food: {weight_default: 0.6, emoji: "🍽"}
+  daytrip: {emoji: "🗺", scored: false}
+places:
+  # --- beach ---
+  - id: pererenan-beach
+    name: "Pererenan Beach"
+    type: beach
+    tier: 1
+    area: pererenan
+    lat: -8.65157
+    lon: 115.12109
+    note_ru: "Чёрный песок, закаты, тише Чангу"
+    note_en: "Black sand, sunsets, calmer than Canggu"
+    tags: [sunset, black-sand]
+    osm: "way/260664583"
+  - id: seseh-beach
+    name: "Seseh Beach"
+    type: beach
+    tier: 2
+    area: pererenan
+    lat: -8.64791
+    lon: 115.11582
+    note_ru: "Дикий пляж, мало людей, храм на берегу"
+    note_en: "Wild beach, few people, temple on the shore"
+    tags: [quiet, black-sand]
+    osm: "node/5680895021"
+  - id: echo-beach
+    name: "Echo Beach"
+    type: beach
+    tier: 1
+    area: canggu
+    lat: -8.65478
+    lon: 115.12488
+    note_ru: "Скалистый берег, бары, закаты"
+    note_en: "Rocky shore, bars, sunsets"
+    tags: [sunset, rocky]
+    osm: "relation/17840124"
+  - id: batu-bolong-beach
+    name: "Batu Bolong Beach"
+    type: beach
+    tier: 1
+    area: canggu
+    lat: -8.65953
+    lon: 115.13014
+    note_ru: "Сердце Чангу, серферы и бары"
+    note_en: "Heart of Canggu, surfers and bars"
+    tags: [sunset, busy]
+    osm: "node/10703647325"
+  - id: berawa-beach
+    name: "Berawa Beach"
+    type: beach
+    tier: 1
+    area: canggu
+    lat: -8.66690
+    lon: 115.13940
+    note_ru: "Широкий пляж у Finns, бич-клубы"
+    note_en: "Wide beach by Finns, beach clubs"
+    tags: [sunset, beach-club]
+  - id: nelayan-beach
+    name: "Nelayan Beach"
+    type: beach
+    tier: 2
+    area: canggu
+    lat: -8.66138
+    lon: 115.13298
+    note_ru: "Рыбацкий пляж между Бату Болонг и Берава"
+    note_en: "Fishing beach between Batu Bolong and Berawa"
+    tags: [quiet]
+    osm: "way/1139069363"
+  - id: batu-belig-beach
+    name: "Batu Belig Beach"
+    type: beach
+    tier: 2
+    area: umalas
+    lat: -8.67334
+    lon: 115.14485
+    note_ru: "Ближайший пляж к Умаласу, спокойный"
+    note_en: "Closest beach to Umalas, calm"
+    tags: [sunset]
+    osm: "node/5494234323"
+  - id: seminyak-beach
+    name: "Seminyak Beach"
+    type: beach
+    tier: 1
+    area: seminyak
+    lat: -8.68441
+    lon: 115.15260
+    note_ru: "Длинный песчаный пляж, закаты"
+    note_en: "Long sandy beach, sunsets"
+    tags: [sunset, swim]
+    osm: "relation/17822273"
+  - id: petitenget-beach
+    name: "Petitenget Beach"
+    type: beach
+    tier: 2
+    area: seminyak
+    lat: -8.68220
+    lon: 115.15159
+    note_ru: "Пляж у храма Петитенгет и бич-клубов"
+    note_en: "Beach by Petitenget temple and beach clubs"
+    tags: [sunset, beach-club]
+    osm: "node/9916801439"
+  - id: double-six-beach
+    name: "Double Six Beach"
+    type: beach
+    tier: 1
+    area: seminyak
+    lat: -8.69738
+    lon: 115.16189
+    note_ru: "Пуфики, закаты, мягкие волны"
+    note_en: "Beanbags, sunsets, gentle waves"
+    tags: [sunset]
+    osm: "node/9916910377"
+  - id: legian-beach
+    name: "Legian Beach"
+    type: beach
+    tier: 1
+    area: kuta
+    lat: -8.70345
+    lon: 115.16410
+    note_ru: "Широкий песок, школы серфинга"
+    note_en: "Wide sand, surf schools"
+    tags: [sunset]
+    osm: "way/30904902"
+  - id: kuta-beach
+    name: "Kuta Beach"
+    type: beach
+    tier: 1
+    area: kuta
+    lat: -8.71797
+    lon: 115.16800
+    note_ru: "Главный пляж Куты, людно, закаты"
+    note_en: "Kuta's main beach, crowded, sunsets"
+    tags: [sunset, busy]
+    osm: "way/260605192"
+  - id: jerman-beach
+    name: "Jerman Beach"
+    type: beach
+    tier: 3
+    area: kuta
+    lat: -8.73412
+    lon: 115.16229
+    note_ru: "Тихий пляж у аэропорта, самолёты"
+    note_en: "Quiet beach by the airport, planes overhead"
+    tags: [quiet]
+    osm: "way/260602513"
+  - id: sanur-beach
+    name: "Sanur Beach"
+    type: beach
+    tier: 1
+    area: sanur
+    lat: -8.70402
+    lon: 115.26454
+    note_ru: "Спокойная вода за рифом, рассветы"
+    note_en: "Calm water behind the reef, sunrises"
+    tags: [sunrise, swim, family]
+    osm: "node/1572432793"
+  - id: sindhu-beach
+    name: "Sindhu Beach"
+    type: beach
+    tier: 1
+    area: sanur
+    lat: -8.68581
+    lon: 115.26450
+    note_ru: "Променад, кафе, купаться в прилив"
+    note_en: "Promenade, cafes, swim at high tide"
+    tags: [sunrise, swim]
+    osm: "node/5001050621"
+  - id: mertasari-beach
+    name: "Mertasari Beach (Pengembak)"
+    type: beach
+    tier: 2
+    area: sanur
+    lat: -8.71299
+    lon: 115.24526
+    note_ru: "Юг Санура, кайтсерф, мелко"
+    note_en: "South Sanur, kitesurfing, shallow"
+    tags: [kite, quiet]
+    osm: "way/545341140"
+  - id: jimbaran-beach
+    name: "Jimbaran Beach"
+    type: beach
+    tier: 1
+    area: jimbaran
+    lat: -8.78089
+    lon: 115.16392
+    note_ru: "Залив, морепродукты на песке, закаты"
+    note_en: "Bay, seafood on the sand, sunsets"
+    tags: [sunset, swim]
+    osm: "node/986320558"
+  - id: kedonganan-beach
+    name: "Kedonganan Beach"
+    type: beach
+    tier: 2
+    area: jimbaran
+    lat: -8.76998
+    lon: 115.16838
+    note_ru: "Северная часть залива, рыбацкие лодки"
+    note_en: "North end of the bay, fishing boats"
+    tags: [sunset]
+    osm: "relation/21391213"
+  - id: tegal-wangi-beach
+    name: "Tegal Wangi Beach"
+    type: beach
+    tier: 2
+    area: jimbaran
+    lat: -8.78242
+    lon: 115.14068
+    note_ru: "Маленькая бухта под скалой, закаты"
+    note_en: "Small cove under the cliff, sunsets"
+    tags: [sunset, cove]
+    osm: "way/80911427"
+  - id: nusa-dua-beach
+    name: "Nusa Dua Beach"
+    type: beach
+    tier: 1
+    area: nusadua
+    lat: -8.79611
+    lon: 115.23261
+    note_ru: "Белый песок, отели, спокойная вода"
+    note_en: "White sand, resorts, calm water"
+    tags: [swim, family]
+    osm: "relation/3498598"
+  - id: geger-beach
+    name: "Geger Beach"
+    type: beach
+    tier: 1
+    area: nusadua
+    lat: -8.81980
+    lon: 115.22436
+    note_ru: "Белый песок, храм на скале, тихо"
+    note_en: "White sand, cliff temple, quiet"
+    tags: [swim, family]
+    osm: "node/5154330421"
+  - id: tanjung-benoa-beach
+    name: "Tanjung Benoa Beach"
+    type: beach
+    tier: 2
+    area: nusadua
+    lat: -8.76551
+    lon: 115.22323
+    note_ru: "Водные развлечения, мелкая вода"
+    note_en: "Water sports, shallow water"
+    tags: [watersport]
+    osm: "way/165052263"
+  - id: balangan-beach
+    name: "Balangan Beach"
+    type: beach
+    tier: 1
+    area: uluwatu
+    lat: -8.79230
+    lon: 115.12324
+    note_ru: "Длинный пляж под скалой, закаты"
+    note_en: "Long beach under the cliff, sunsets"
+    tags: [sunset]
+    osm: "way/128027878"
+  - id: dreamland-beach
+    name: "Dreamland Beach"
+    type: beach
+    tier: 1
+    area: uluwatu
+    lat: -8.79955
+    lon: 115.11718
+    note_ru: "Песок, волны, людно днём"
+    note_en: "Sand, waves, busy in the day"
+    tags: [swim]
+    osm: "relation/9848424"
+  - id: bingin-beach
+    name: "Bingin Beach"
+    type: beach
+    tier: 1
+    area: uluwatu
+    lat: -8.80564
+    lon: 115.11321
+    note_ru: "Лестница вниз, риф, кафе на скале"
+    note_en: "Steps down, reef, cliffside cafes"
+    tags: [sunset, reef]
+    osm: "relation/9845879"
+  - id: padang-padang-beach
+    name: "Padang Padang Beach"
+    type: beach
+    tier: 1
+    area: uluwatu
+    lat: -8.81122
+    lon: 115.10377
+    note_ru: "Бухта между скал, людно днём"
+    note_en: "Cove between rocks, busy by day"
+    tags: [swim, cove]
+    osm: "way/156791354"
+  - id: thomas-beach
+    name: "Thomas Beach"
+    type: beach
+    tier: 2
+    area: uluwatu
+    lat: -8.81232
+    lon: 115.09742
+    note_ru: "Тихая бухта, мало людей"
+    note_en: "Quiet cove, few people"
+    tags: [quiet]
+    osm: "way/156791355"
+  - id: suluban-beach
+    name: "Suluban Beach (Blue Point)"
+    type: beach
+    tier: 1
+    area: uluwatu
+    lat: -8.81516
+    lon: 115.08855
+    note_ru: "Пещеры, бары на скале, вход к волне Улувату"
+    note_en: "Caves, cliff bars, access to the Uluwatu wave"
+    tags: [sunset, reef]
+    osm: "way/468508102"
+  - id: nyang-nyang-beach
+    name: "Nyang Nyang Beach"
+    type: beach
+    tier: 2
+    area: uluwatu
+    lat: -8.83980
+    lon: 115.09589
+    note_ru: "Дикий пляж, долгий спуск"
+    note_en: "Wild beach, long walk down"
+    tags: [quiet, wild]
+    osm: "way/404236273"
+  - id: melasti-beach
+    name: "Melasti Beach"
+    type: beach
+    tier: 1
+    area: ungasan
+    lat: -8.84823
+    lon: 115.15763
+    note_ru: "Белый песок, бирюза, к вечеру людно"
+    note_en: "White sand, turquoise water, busy at dusk"
+    tags: [sunset, swim]
+    osm: "relation/9754137"
+  - id: green-bowl-beach
+    name: "Green Bowl Beach"
+    type: beach
+    tier: 2
+    area: ungasan
+    lat: -8.84863
+    lon: 115.17105
+    note_ru: "300 ступенек вниз, пещеры, мало людей"
+    note_en: "300 steps down, caves, few people"
+    tags: [quiet, steps]
+    osm: "node/4279662490"
+  - id: pandawa-beach
+    name: "Pandawa Beach"
+    type: beach
+    tier: 1
+    area: ungasan
+    lat: -8.84586
+    lon: 115.18417
+    note_ru: "Широкий пляж, каяки, тихая вода"
+    note_en: "Wide beach, kayaks, calm water"
+    tags: [swim, family]
+    osm: "way/284984714"
+  - id: gunung-payung-beach
+    name: "Gunung Payung Beach"
+    type: beach
+    tier: 2
+    area: ungasan
+    lat: -8.84113
+    lon: 115.19882
+    note_ru: "Спуск по ступеням, чистая вода"
+    note_en: "Steps down, clear water"
+    tags: [quiet, steps]
+    osm: "node/12843473401"
+  # --- surf ---
+  - id: surf-pererenan
+    name: "Pererenan"
+    type: surf
+    tier: 2
+    area: pererenan
+    lat: -8.65157
+    lon: 115.12109
+    note_ru: "Правая над рифом и песком, местные"
+    note_en: "Right over reef and sand, locals"
+    tags: [level-intermediate, reef]
+    faces: 219
+    osm: "way/260664583"
+  - id: surf-echo-beach
+    name: "Echo Beach"
+    type: surf
+    tier: 1
+    area: canggu
+    lat: -8.65478
+    lon: 115.12488
+    note_ru: "Мощная левая и правая, толпа"
+    note_en: "Powerful left and right, crowded"
+    tags: [level-advanced, reef]
+    faces: 225
+    osm: "relation/17840124"
+  - id: surf-batu-bolong
+    name: "Batu Bolong / Old Man's"
+    type: surf
+    tier: 1
+    area: canggu
+    lat: -8.65905
+    lon: 115.13086
+    note_ru: "Мягкие длинные волны, лонгборд"
+    note_en: "Soft long waves, longboard"
+    tags: [level-beginner, reef]
+    faces: 221
+    osm: "way/373169842"
+  - id: surf-berawa
+    name: "Berawa"
+    type: surf
+    tier: 2
+    area: canggu
+    lat: -8.66690
+    lon: 115.13940
+    note_ru: "Бичбрейк, лучше в отлив"
+    note_en: "Beach break, better at low tide"
+    tags: [level-intermediate, beach-break]
+    faces: 228
+  - id: surf-nelayan
+    name: "Nelayan"
+    type: surf
+    tier: 3
+    area: canggu
+    lat: -8.66138
+    lon: 115.13298
+    note_ru: "Левая над рифом, меньше народу"
+    note_en: "Left over reef, fewer people"
+    tags: [level-intermediate, reef]
+    faces: 220
+    osm: "way/1139069363"
+  - id: surf-double-six
+    name: "Double Six"
+    type: surf
+    tier: 2
+    area: seminyak
+    lat: -8.69738
+    lon: 115.16189
+    note_ru: "Бичбрейк, школы, ровные волны"
+    note_en: "Beach break, schools, mellow waves"
+    tags: [level-beginner, beach-break]
+    faces: 241
+    osm: "node/9916910377"
+  - id: surf-legian
+    name: "Legian"
+    type: surf
+    tier: 2
+    area: kuta
+    lat: -8.70345
+    lon: 115.16410
+    note_ru: "Бичбрейк для первых уроков"
+    note_en: "Beach break for first lessons"
+    tags: [level-beginner, beach-break]
+    faces: 246
+    osm: "way/30904902"
+  - id: surf-kuta-beach
+    name: "Kuta Beach"
+    type: surf
+    tier: 1
+    area: kuta
+    lat: -8.71797
+    lon: 115.16800
+    note_ru: "Главное место для новичков, песок"
+    note_en: "Main beginner spot, sandy bottom"
+    tags: [level-beginner, beach-break]
+    faces: 256
+    osm: "way/260605192"
+  - id: surf-balangan
+    name: "Balangan"
+    type: surf
+    tier: 2
+    area: uluwatu
+    lat: -8.79230
+    lon: 115.12324
+    note_ru: "Левая над рифом, в отлив мелко"
+    note_en: "Left over reef, shallow at low tide"
+    tags: [level-intermediate, reef]
+    faces: 317
+    osm: "way/128027878"
+  - id: surf-dreamland
+    name: "Dreamland"
+    type: surf
+    tier: 2
+    area: uluwatu
+    lat: -8.79955
+    lon: 115.11718
+    note_ru: "Пик над рифом и песком, людно"
+    note_en: "Peak over reef and sand, crowded"
+    tags: [level-intermediate, reef]
+    faces: 284
+    osm: "relation/9848424"
+  - id: surf-bingin
+    name: "Bingin"
+    type: surf
+    tier: 1
+    area: uluwatu
+    lat: -8.80564
+    lon: 115.11321
+    note_ru: "Короткая трубная левая, мелкий риф"
+    note_en: "Short hollow left, shallow reef"
+    tags: [level-advanced, reef]
+    faces: 324
+    osm: "relation/9845879"
+  - id: surf-impossibles
+    name: "Impossibles"
+    type: surf
+    tier: 2
+    area: uluwatu
+    lat: -8.80759
+    lon: 115.10894
+    note_ru: "Длинные быстрые секции, риф"
+    note_en: "Long fast sections, reef"
+    tags: [level-advanced, reef]
+    faces: 333
+    osm: "relation/9849151"
+  - id: surf-padang-padang
+    name: "Padang Padang"
+    type: surf
+    tier: 1
+    area: uluwatu
+    lat: -8.81122
+    lon: 115.10377
+    note_ru: "Знаменитая труба, только для опытных"
+    note_en: "Famous barrel, experts only"
+    tags: [level-advanced, reef]
+    faces: 348
+    osm: "way/156791354"
+  - id: surf-uluwatu
+    name: "Uluwatu"
+    type: surf
+    tier: 1
+    area: uluwatu
+    lat: -8.81516
+    lon: 115.08855
+    note_ru: "Главная левая Бали, вход через пещеру"
+    note_en: "Bali's main left, paddle out via the cave"
+    tags: [level-advanced, reef]
+    faces: 312
+    osm: "way/468508102"
+  - id: surf-nyang-nyang
+    name: "Nyang Nyang"
+    type: surf
+    tier: 3
+    area: uluwatu
+    lat: -8.83980
+    lon: 115.09589
+    note_ru: "Далёкий риф, мало людей"
+    note_en: "Remote reef, few people"
+    tags: [level-advanced, reef]
+    faces: 198
+    osm: "way/404236273"
+  - id: surf-green-bowl
+    name: "Green Bowl"
+    type: surf
+    tier: 2
+    area: ungasan
+    lat: -8.84863
+    lon: 115.17105
+    note_ru: "Правая над рифом, сезон дождей"
+    note_en: "Right over reef, wet season"
+    tags: [level-advanced, reef, wet-season]
+    faces: 168
+    osm: "node/4279662490"
+  - id: surf-nusa-dua
+    name: "Nusa Dua reef (Geger)"
+    type: surf
+    tier: 2
+    area: nusadua
+    lat: -8.81980
+    lon: 115.22436
+    note_ru: "Риф далеко от берега, сезон дождей"
+    note_en: "Reef far offshore, wet season"
+    tags: [level-advanced, reef, wet-season]
+    faces: 125
+    osm: "node/5154330421"
+  - id: surf-sanur-reef
+    name: "Sanur Reef"
+    type: surf
+    tier: 2
+    area: sanur
+    lat: -8.70402
+    lon: 115.26454
+    note_ru: "Правая на рифе, в сезон дождей"
+    note_en: "Right on the reef, wet season"
+    tags: [level-advanced, reef, wet-season]
+    faces: 109
+    osm: "node/1572432793"
+  - id: surf-keramas
+    name: "Keramas"
+    type: surf
+    tier: 2
+    area: sanur
+    lat: -8.60001
+    lon: 115.33299
+    note_ru: "Правая труба, 25 мин от Санура"
+    note_en: "Hollow right, 25 min from Sanur"
+    tags: [level-advanced, reef, wet-season]
+    faces: 154
+    osm: "node/11925078295"
+  # --- coworking ---
+  - id: cowork-tribal-bali
+    name: "Tribal Bali"
+    type: coworking
+    tier: 1
+    area: pererenan
+    lat: -8.64883
+    lon: 115.12500
+    note_ru: "Коворкинг-хостел, бассейн, комьюнити"
+    note_en: "Coworking hostel, pool, community"
+    osm: "node/10574088609"
+  - id: cowork-bwork
+    name: "BWork Bali"
+    type: coworking
+    tier: 1
+    area: canggu
+    lat: -8.65382
+    lon: 115.13510
+    note_ru: "Большой коворкинг с кафе и бассейном"
+    note_en: "Big coworking with cafe and pool"
+    osm: "node/9863279917"
+  - id: cowork-tropical-nomad
+    name: "Tropical Nomad"
+    type: coworking
+    tier: 1
+    area: canggu
+    lat: -8.65266
+    lon: 115.13800
+    note_ru: "Коворкинг на шорткате, звонковые"
+    note_en: "Coworking on the Shortcut, call booths"
+    osm: "node/12813348701"
+  - id: cowork-outpost-canggu
+    name: "Outpost Canggu"
+    type: coworking
+    tier: 2
+    area: canggu
+    lat: -8.65799
+    lon: 115.14023
+    note_ru: "Коворкинг при коливинге, тихо"
+    note_en: "Coworking with coliving, quiet"
+    osm: "node/8015754186"
+  - id: cowork-awan
+    name: "Awan Coworking"
+    type: coworking
+    tier: 3
+    area: canggu
+    lat: -8.64336
+    lon: 115.14291
+    note_ru: "Небольшой коворкинг на втором этаже"
+    note_en: "Small upstairs coworking"
+    osm: "node/11366515393"
+  - id: cowork-outpost-ubud
+    name: "Outpost Ubud Penestanan"
+    type: coworking
+    tier: 1
+    area: ubud
+    lat: -8.50669
+    lon: 115.25167
+    note_ru: "Коворкинг среди рисовых полей"
+    note_en: "Coworking among rice fields"
+    osm: "way/1171098809"
+  # --- gym ---
+  - id: gym-nirvana-strength
+    name: "Nirvana Strength"
+    type: gym
+    tier: 1
+    area: canggu
+    lat: -8.64263
+    lon: 115.15437
+    note_ru: "Большой зал, свободные веса"
+    note_en: "Big gym, free weights"
+    tags: [gym]
+    osm: "way/593191698"
+  - id: gym-crossfit-wanderlust
+    name: "CrossFit Wanderlust"
+    type: gym
+    tier: 1
+    area: canggu
+    lat: -8.64149
+    lon: 115.15593
+    note_ru: "Кроссфит, группы утром и вечером"
+    note_en: "CrossFit, morning and evening classes"
+    tags: [crossfit]
+    osm: "node/4759448324"
+  - id: gym-soma-fight-club
+    name: "Soma Fight Club"
+    type: gym
+    tier: 2
+    area: canggu
+    lat: -8.64368
+    lon: 115.15733
+    note_ru: "Муай-тай и бокс, групповые"
+    note_en: "Muay thai and boxing classes"
+    tags: [muay-thai]
+    osm: "node/13683475101"
+  - id: gym-fitness-plus-canggu
+    name: "Fitness Plus Canggu"
+    type: gym
+    tier: 2
+    area: canggu
+    lat: -8.64932
+    lon: 115.13567
+    note_ru: "Обычный зал с кондиционером"
+    note_en: "Regular air-conditioned gym"
+    tags: [gym]
+    osm: "way/1132348020"
+  - id: gym-saya-club
+    name: "Saya Club"
+    type: gym
+    tier: 2
+    area: canggu
+    lat: -8.66171
+    lon: 115.13643
+    note_ru: "Фитнес-клуб у Бату Болонг"
+    note_en: "Fitness club near Batu Bolong"
+    tags: [gym]
+    osm: "node/11056149817"
+  - id: gym-bali-mma
+    name: "Bali MMA"
+    type: gym
+    tier: 2
+    area: canggu
+    lat: -8.63453
+    lon: 115.15948
+    note_ru: "ММА, муай-тай, джиу-джитсу"
+    note_en: "MMA, muay thai, BJJ"
+    tags: [muay-thai, mma]
+    osm: "node/5441643221"
+  - id: gym-victory-fitness
+    name: "Victory Fitness Club"
+    type: gym
+    tier: 2
+    area: pererenan
+    lat: -8.64265
+    lon: 115.12928
+    note_ru: "Зал в Переренане, веса и кардио"
+    note_en: "Gym in Pererenan, weights and cardio"
+    tags: [gym]
+    osm: "node/4970955823"
+  - id: gym-f45-kerobokan
+    name: "F45 Training Kerobokan"
+    type: gym
+    tier: 2
+    area: umalas
+    lat: -8.67284
+    lon: 115.15193
+    note_ru: "Функциональные тренировки F45"
+    note_en: "F45 functional training"
+    tags: [functional]
+    osm: "node/9803166582"
+  - id: gym-dee-muay-thai
+    name: "Dee Muay Thai"
+    type: gym
+    tier: 2
+    area: umalas
+    lat: -8.66766
+    lon: 115.16948
+    note_ru: "Муай-тай лагерь в Керобокане"
+    note_en: "Muay thai camp in Kerobokan"
+    tags: [muay-thai]
+    osm: "node/4493014590"
+  - id: gym-louis-fitness
+    name: "Louis Fitness"
+    type: gym
+    tier: 3
+    area: umalas
+    lat: -8.68334
+    lon: 115.17309
+    note_ru: "Недорогой зал у Сансет-роуд"
+    note_en: "Budget gym near Sunset Road"
+    tags: [gym]
+    osm: "node/9801285360"
+  - id: gym-celebrity-fitness-lippo
+    name: "Celebrity Fitness Lippo Plaza"
+    type: gym
+    tier: 2
+    area: kuta
+    lat: -8.71512
+    lon: 115.18556
+    note_ru: "Сетевой фитнес в ТЦ Lippo"
+    note_en: "Chain gym in the mall"
+    tags: [gym]
+    osm: "node/4178153900"
+  - id: gym-body-star-jimbaran
+    name: "Body Star Fitness"
+    type: gym
+    tier: 3
+    area: jimbaran
+    lat: -8.78368
+    lon: 115.17146
+    note_ru: "Местный зал в Джимбаране"
+    note_en: "Local gym in Jimbaran"
+    tags: [gym]
+    osm: "way/499051690"
+  - id: gym-bambu-fitness
+    name: "Bambu Fitness"
+    type: gym
+    tier: 2
+    area: uluwatu
+    lat: -8.81161
+    lon: 115.11409
+    note_ru: "Зал у Бингина"
+    note_en: "Gym near Bingin"
+    tags: [gym]
+    osm: "node/11824585265"
+  - id: gym-360-move
+    name: "360 MOVE Gym"
+    type: gym
+    tier: 2
+    area: uluwatu
+    lat: -8.81936
+    lon: 115.08984
+    note_ru: "Зал и тренировки у Улувату"
+    note_en: "Gym and training near Uluwatu"
+    tags: [gym]
+    osm: "node/11808327123"
+  - id: gym-mades-gym
+    name: "Made's Gym"
+    type: gym
+    tier: 3
+    area: ungasan
+    lat: -8.82157
+    lon: 115.18339
+    note_ru: "Простой местный зал"
+    note_en: "Simple local gym"
+    tags: [gym]
+    osm: "node/13564344949"
+  - id: gym-ubud-fitness
+    name: "Ubud Fitness Centre"
+    type: gym
+    tier: 2
+    area: ubud
+    lat: -8.50954
+    lon: 115.27389
+    note_ru: "Зал в Убуде, веса и кардио"
+    note_en: "Ubud gym, weights and cardio"
+    tags: [gym]
+    osm: "node/8755446937"
+  - id: gym-ubud-muay-thai
+    name: "Ubud Muay Thai"
+    type: gym
+    tier: 2
+    area: ubud
+    lat: -8.52721
+    lon: 115.25709
+    note_ru: "Муай-тай в Ньюх Кунинге"
+    note_en: "Muay thai in Nyuh Kuning"
+    tags: [muay-thai]
+    osm: "node/12863418802"
+  # --- yoga ---
+  - id: yoga-the-practice
+    name: "The Practice"
+    type: yoga
+    tier: 1
+    area: canggu
+    lat: -8.65609
+    lon: 115.13226
+    note_ru: "Известная шала, традиционная йога"
+    note_en: "Well-known shala, traditional yoga"
+    osm: "way/1069140102"
+  - id: yoga-samadi
+    name: "Samadi Bali"
+    type: yoga
+    tier: 1
+    area: canggu
+    lat: -8.64404
+    lon: 115.13712
+    note_ru: "Йога, кафе, воскресный рынок"
+    note_en: "Yoga, cafe, Sunday market"
+    osm: "node/5072875621"
+  - id: yoga-desa-seni
+    name: "Desa Seni"
+    type: yoga
+    tier: 1
+    area: canggu
+    lat: -8.66609
+    lon: 115.14674
+    note_ru: "Йога-деревня в саду"
+    note_en: "Yoga village in a garden"
+    osm: "node/3039078141"
+  - id: yoga-serenity
+    name: "Serenity Yoga"
+    type: yoga
+    tier: 2
+    area: canggu
+    lat: -8.65977
+    lon: 115.13415
+    note_ru: "Классы весь день, у Бату Болонг"
+    note_en: "Classes all day, near Batu Bolong"
+    osm: "way/1069213851"
+  - id: yoga-seminyak-shala
+    name: "Seminyak Yoga Shala"
+    type: yoga
+    tier: 2
+    area: umalas
+    lat: -8.68354
+    lon: 115.16661
+    note_ru: "Аштанга майсор, утренние классы"
+    note_en: "Mysore ashtanga, morning classes"
+    osm: "node/4414402991"
+  - id: yoga-power-of-now
+    name: "Power of Now Oasis"
+    type: yoga
+    tier: 1
+    area: sanur
+    lat: -8.71084
+    lon: 115.25492
+    note_ru: "Бамбуковая шала у пляжа"
+    note_en: "Bamboo shala by the beach"
+    osm: "way/684121565"
+  - id: yoga-the-space-bali
+    name: "The Space Bali"
+    type: yoga
+    tier: 2
+    area: uluwatu
+    lat: -8.81221
+    lon: 115.11321
+    note_ru: "Йога и пилатес у Бингина"
+    note_en: "Yoga and pilates near Bingin"
+    osm: "node/11824372962"
+  - id: yoga-alchemy-uluwatu
+    name: "Alchemy Yoga Uluwatu"
+    type: yoga
+    tier: 2
+    area: uluwatu
+    lat: -8.81453
+    lon: 115.11309
+    note_ru: "Йога и медитации, филиал Убуда"
+    note_en: "Yoga and meditation, Ubud's sister studio"
+    osm: "node/11781549861"
+  - id: yoga-yoga-barn
+    name: "The Yoga Barn"
+    type: yoga
+    tier: 1
+    area: ubud
+    lat: -8.51958
+    lon: 115.26581
+    note_ru: "Главный йога-центр Убуда"
+    note_en: "Ubud's main yoga centre"
+    osm: "node/4757530430"
+  - id: yoga-radiantly-alive
+    name: "Radiantly Alive"
+    type: yoga
+    tier: 1
+    area: ubud
+    lat: -8.50927
+    lon: 115.26710
+    note_ru: "Много классов, центр Убуда"
+    note_en: "Lots of classes, central Ubud"
+    osm: "way/404713866"
+  - id: yoga-intuitive-flow
+    name: "Intuitive Flow"
+    type: yoga
+    tier: 2
+    area: ubud
+    lat: -8.50281
+    lon: 115.25205
+    note_ru: "Шала над рисовыми полями"
+    note_en: "Shala above the rice fields"
+    osm: "node/4550022990"
+  - id: yoga-ubud-yoga-centre
+    name: "Ubud Yoga Centre"
+    type: yoga
+    tier: 2
+    area: ubud
+    lat: -8.52866
+    lon: 115.25448
+    note_ru: "Просторная студия в Сингакерте"
+    note_en: "Spacious studio in Singakerta"
+    osm: "way/704829267"
+  - id: yoga-alchemy-ubud
+    name: "Alchemy Yoga Ubud"
+    type: yoga
+    tier: 2
+    area: ubud
+    lat: -8.50580
+    lon: 115.25141
+    note_ru: "Йога и медитации в Пенестанане"
+    note_en: "Yoga and meditation in Penestanan"
+    osm: "way/1354585832"
+  # --- supermarket ---
+  - id: sm-pepito-pererenan
+    name: "Pepito Pererenan"
+    type: supermarket
+    tier: 2
+    area: pererenan
+    lat: -8.63070
+    lon: 115.13311
+    note_ru: "Пепито на Джалан Рая Чангу"
+    note_en: "Pepito on Jalan Raya Canggu"
+    tags: [pepito]
+    osm: "node/5816688453"
+  - id: sm-pepito-market-canggu
+    name: "Pepito Market Canggu"
+    type: supermarket
+    tier: 1
+    area: canggu
+    lat: -8.64318
+    lon: 115.14242
+    note_ru: "Большой Пепито, импорт и свежее"
+    note_en: "Big Pepito, imports and fresh food"
+    tags: [pepito]
+    osm: "node/5835409888"
+  - id: sm-popular-berawa
+    name: "Popular Deli & Market Berawa"
+    type: supermarket
+    tier: 1
+    area: canggu
+    lat: -8.66926
+    lon: 115.14666
+    note_ru: "Деликатесы, хороший выбор импорта"
+    note_en: "Deli, good choice of imports"
+    tags: [popular]
+    osm: "node/5664247921"
+  - id: sm-frestive-canggu
+    name: "Frestive Canggu"
+    type: supermarket
+    tier: 1
+    area: canggu
+    lat: -8.65972
+    lon: 115.13906
+    note_ru: "Свежие продукты, рядом с Бату Болонг"
+    note_en: "Fresh produce near Batu Bolong"
+    tags: [frestive]
+    osm: "node/5930668085"
+  - id: sm-pepito-tibubeneng
+    name: "Pepito Tibubeneng"
+    type: supermarket
+    tier: 2
+    area: canggu
+    lat: -8.64383
+    lon: 115.15775
+    note_ru: "Пепито на Рая Чангу"
+    note_en: "Pepito on Raya Canggu"
+    tags: [pepito]
+    osm: "node/3912876647"
+  - id: sm-coco-mart-canggu
+    name: "Coco Mart Canggu"
+    type: supermarket
+    tier: 3
+    area: canggu
+    lat: -8.64938
+    lon: 115.14634
+    note_ru: "Мини-маркет у дома"
+    note_en: "Neighbourhood mini market"
+    tags: [coco]
+    osm: "node/3800873045"
+  - id: sm-frestive-sunset-point
+    name: "Frestive Sunset Point"
+    type: supermarket
+    tier: 1
+    area: umalas
+    lat: -8.67339
+    lon: 115.16505
+    note_ru: "Свежее и импорт, ТЦ Sunset Point"
+    note_en: "Fresh and imports, Sunset Point mall"
+    tags: [frestive]
+    osm: "node/2276393245"
+  - id: sm-pepito-umalas
+    name: "Pepito Umalas"
+    type: supermarket
+    tier: 2
+    area: umalas
+    lat: -8.65813
+    lon: 115.16281
+    note_ru: "Пепито в Умаласе"
+    note_en: "Pepito in Umalas"
+    tags: [pepito]
+    osm: "node/7684318585"
+  - id: sm-pepito-express-umalas
+    name: "Pepito Express Umalas"
+    type: supermarket
+    tier: 3
+    area: umalas
+    lat: -8.66537
+    lon: 115.16303
+    note_ru: "Маленький Пепито"
+    note_en: "Small Pepito"
+    tags: [pepito]
+    osm: "node/4418645319"
+  - id: sm-coco-kerobokan
+    name: "Coco Supermarket Kerobokan"
+    type: supermarket
+    tier: 2
+    area: umalas
+    lat: -8.68345
+    lon: 115.16277
+    note_ru: "Коко, обычный набор и бакалея"
+    note_en: "Coco, everyday groceries"
+    tags: [coco]
+    osm: "way/395858372"
+  - id: sm-bintang-seminyak
+    name: "Bintang Supermarket Seminyak"
+    type: supermarket
+    tier: 1
+    area: seminyak
+    lat: -8.69421
+    lon: 115.16804
+    note_ru: "Большой Бинтанг, всё и сразу"
+    note_en: "Big Bintang, everything in one place"
+    tags: [bintang]
+    osm: "node/1408180809"
+  - id: sm-bali-deli
+    name: "Bali Deli"
+    type: supermarket
+    tier: 2
+    area: seminyak
+    lat: -8.68852
+    lon: 115.17059
+    note_ru: "Деликатесы, сыры, вино"
+    note_en: "Deli, cheese, wine"
+    tags: [deli]
+    osm: "node/4410814235"
+  - id: sm-grand-lucky-sunset
+    name: "Grand Lucky Sunset Road"
+    type: supermarket
+    tier: 1
+    area: kuta
+    lat: -8.70987
+    lon: 115.18412
+    note_ru: "Огромный супермаркет, импорт"
+    note_en: "Huge supermarket, imports"
+    tags: [grand-lucky]
+    osm: "way/1566323590"
+  - id: sm-papaya-sunset
+    name: "Papaya Fresh Gallery"
+    type: supermarket
+    tier: 2
+    area: kuta
+    lat: -8.70993
+    lon: 115.18303
+    note_ru: "Японский супермаркет, рыба и мясо"
+    note_en: "Japanese supermarket, fish and meat"
+    tags: [japanese]
+    osm: "node/4180715456"
+  - id: sm-pepito-kuta
+    name: "Pepito Kuta"
+    type: supermarket
+    tier: 2
+    area: kuta
+    lat: -8.73838
+    lon: 115.17230
+    note_ru: "Пепито в южной Куте"
+    note_en: "Pepito in south Kuta"
+    tags: [pepito]
+    osm: "node/2113367726"
+  - id: sm-hypermart-galeria
+    name: "Hypermart Mall Bali Galeria"
+    type: supermarket
+    tier: 2
+    area: kuta
+    lat: -8.72312
+    lon: 115.18528
+    note_ru: "Гипермаркет в ТЦ Галерия"
+    note_en: "Hypermarket in Galeria mall"
+    tags: [hypermarket]
+    osm: "node/6795232555"
+  - id: sm-pepito-sanur
+    name: "Pepito Market Sanur"
+    type: supermarket
+    tier: 1
+    area: sanur
+    lat: -8.70662
+    lon: 115.25939
+    note_ru: "Большой Пепито на Джалан Чемара"
+    note_en: "Big Pepito on Jalan Cemara"
+    tags: [pepito]
+    osm: "node/5427996523"
+  - id: sm-grand-lucky-sanur
+    name: "Grand Lucky Sanur"
+    type: supermarket
+    tier: 1
+    area: sanur
+    lat: -8.68022
+    lon: 115.25854
+    note_ru: "Огромный выбор, на байпасе"
+    note_en: "Huge choice, on the bypass"
+    tags: [grand-lucky]
+    osm: "node/11736271969"
+  - id: sm-pepito-jimbaran
+    name: "Pepito Jimbaran"
+    type: supermarket
+    tier: 2
+    area: jimbaran
+    lat: -8.79634
+    lon: 115.16117
+    note_ru: "Пепито у юга залива"
+    note_en: "Pepito at the south of the bay"
+    tags: [pepito]
+    osm: "node/6265405287"
+  - id: sm-coco-jimbaran
+    name: "Coco Supermarket Jimbaran"
+    type: supermarket
+    tier: 2
+    area: jimbaran
+    lat: -8.77783
+    lon: 115.16997
+    note_ru: "Коко на Джалан Улувату"
+    note_en: "Coco on Jalan Uluwatu"
+    tags: [coco]
+    osm: "node/6426483985"
+  - id: sm-nirmala-jimbaran
+    name: "Nirmala Supermarket Jimbaran"
+    type: supermarket
+    tier: 3
+    area: jimbaran
+    lat: -8.78966
+    lon: 115.17699
+    note_ru: "Местная сеть, дёшево"
+    note_en: "Local chain, cheap"
+    tags: [nirmala]
+    osm: "way/311712190"
+  - id: sm-pepito-express-bualu
+    name: "Pepito Express Bualu"
+    type: supermarket
+    tier: 2
+    area: nusadua
+    lat: -8.79994
+    lon: 115.21760
+    note_ru: "Пепито у входа в Нуса Дуа"
+    note_en: "Pepito by the Nusa Dua gate"
+    tags: [pepito]
+    osm: "node/4464274791"
+  - id: sm-cocomart-nusadua
+    name: "Cocomart Nusa Dua"
+    type: supermarket
+    tier: 3
+    area: nusadua
+    lat: -8.80633
+    lon: 115.20144
+    note_ru: "Коко Март, бытовое"
+    note_en: "Coco Mart, basics"
+    tags: [coco]
+    osm: "way/464475734"
+  - id: sm-nirmala-pecatu
+    name: "Nirmala Supermarket Pecatu"
+    type: supermarket
+    tier: 2
+    area: uluwatu
+    lat: -8.82027
+    lon: 115.14979
+    note_ru: "Местная сеть на Рая Улувату"
+    note_en: "Local chain on Raya Uluwatu"
+    tags: [nirmala]
+    osm: "node/7130959585"
+  - id: sm-nirmala-dreamland
+    name: "Nirmala Supermarket Dreamland"
+    type: supermarket
+    tier: 3
+    area: uluwatu
+    lat: -8.79826
+    lon: 115.13130
+    note_ru: "Нирмала у поворота на Дримленд"
+    note_en: "Nirmala by the Dreamland turn"
+    tags: [nirmala]
+    osm: "node/6124268322"
+  - id: sm-pepito-market-uluwatu
+    name: "Pepito Market Uluwatu"
+    type: supermarket
+    tier: 1
+    area: ungasan
+    lat: -8.80688
+    lon: 115.15910
+    note_ru: "Главный Пепито Букита"
+    note_en: "Main Pepito of the Bukit"
+    tags: [pepito]
+    osm: "way/304203602"
+  - id: sm-pepito-express-ungasan
+    name: "Pepito Express Ungasan"
+    type: supermarket
+    tier: 3
+    area: ungasan
+    lat: -8.81991
+    lon: 115.15155
+    note_ru: "Маленький Пепито на Рая Улувату"
+    note_en: "Small Pepito on Raya Uluwatu"
+    tags: [pepito]
+    osm: "node/6224813586"
+  - id: sm-bintang-ubud
+    name: "Bintang Supermarket Ubud"
+    type: supermarket
+    tier: 1
+    area: ubud
+    lat: -8.49978
+    lon: 115.25233
+    note_ru: "Большой Бинтанг на Сангинган"
+    note_en: "Big Bintang on Sanggingan"
+    tags: [bintang]
+    osm: "way/204788158"
+  - id: sm-coco-ubud
+    name: "Coco Supermarket Ubud"
+    type: supermarket
+    tier: 1
+    area: ubud
+    lat: -8.51803
+    lon: 115.26384
+    note_ru: "Коко на Пенгосекан"
+    note_en: "Coco on Pengosekan"
+    tags: [coco]
+    osm: "way/371348349"
+  - id: sm-delta-dewata-ubud
+    name: "Delta Dewata Ubud"
+    type: supermarket
+    tier: 2
+    area: ubud
+    lat: -8.50782
+    lon: 115.27109
+    note_ru: "Местный супермаркет на Андонг"
+    note_en: "Local supermarket on Andong"
+    tags: [delta]
+    osm: "way/204788415"
+  - id: sm-pepito-andong
+    name: "Pepito Market Andong"
+    type: supermarket
+    tier: 2
+    area: ubud
+    lat: -8.50416
+    lon: 115.27153
+    note_ru: "Пепито на Андонг"
+    note_en: "Pepito on Andong"
+    tags: [pepito]
+    osm: "way/545154883"
+  - id: sm-popular-ubud
+    name: "Popular Market Ubud"
+    type: supermarket
+    tier: 2
+    area: ubud
+    lat: -8.52446
+    lon: 115.26463
+    note_ru: "Popular, импорт и деликатесы"
+    note_en: "Popular, imports and deli"
+    tags: [popular]
+    osm: "node/6942522085"
+  # --- market ---
+  - id: mkt-love-anchor
+    name: "Love Anchor Bazaar"
+    type: market
+    tier: 2
+    area: canggu
+    lat: -8.65182
+    lon: 115.13374
+    note_ru: "Базар по выходным, одежда и еда"
+    note_en: "Weekend bazaar, clothes and food"
+    tags: [weekend]
+    osm: "node/5613723877"
+  - id: mkt-pasar-berawa
+    name: "Pasar Berawa"
+    type: market
+    tier: 3
+    area: canggu
+    lat: -8.64941
+    lon: 115.14856
+    note_ru: "Местный утренний рынок"
+    note_en: "Local morning market"
+    tags: [traditional]
+    osm: "node/4549354686"
+  - id: mkt-pasar-kuta
+    name: "Pasar Kuta"
+    type: market
+    tier: 3
+    area: kuta
+    lat: -8.72284
+    lon: 115.17702
+    note_ru: "Традиционный рынок Куты"
+    note_en: "Kuta traditional market"
+    tags: [traditional]
+    osm: "way/520799091"
+  - id: mkt-pasar-seni-kuta
+    name: "Pasar Seni Kuta"
+    type: market
+    tier: 3
+    area: kuta
+    lat: -8.72478
+    lon: 115.17041
+    note_ru: "Сувенирный арт-рынок"
+    note_en: "Souvenir art market"
+    tags: [art]
+    osm: "node/4266401290"
+  - id: mkt-sindhu-night
+    name: "Sindhu Night Market"
+    type: market
+    tier: 1
+    area: sanur
+    lat: -8.68523
+    lon: 115.25999
+    note_ru: "Ночной рынок, уличная еда"
+    note_en: "Night market, street food"
+    tags: [night, food]
+    osm: "node/6805049371"
+  - id: mkt-pasar-intaran
+    name: "Pasar Intaran"
+    type: market
+    tier: 2
+    area: sanur
+    lat: -8.68510
+    lon: 115.25012
+    note_ru: "Утренний рынок Санура, фрукты"
+    note_en: "Sanur morning market, fruit"
+    tags: [traditional]
+    osm: "way/563190478"
+  - id: mkt-kedonganan-fish
+    name: "Kedonganan Fish Market"
+    type: market
+    tier: 1
+    area: jimbaran
+    lat: -8.75704
+    lon: 115.16835
+    note_ru: "Рыбный рынок, свежак и гриль рядом"
+    note_en: "Fish market, fresh catch and grills nearby"
+    tags: [fish]
+    osm: "way/386307269"
+  - id: mkt-jimbaran-morning
+    name: "Jimbaran Morning Market"
+    type: market
+    tier: 2
+    area: jimbaran
+    lat: -8.77065
+    lon: 115.17343
+    note_ru: "Утренний рынок у храма Улун Сиви"
+    note_en: "Morning market by Ulun Siwi temple"
+    tags: [traditional]
+    osm: "node/2185032410"
+  - id: mkt-pasar-bualu
+    name: "Pasar Adat Bualu"
+    type: market
+    tier: 3
+    area: nusadua
+    lat: -8.79804
+    lon: 115.22301
+    note_ru: "Местный рынок у Нуса Дуа"
+    note_en: "Local market near Nusa Dua"
+    tags: [traditional]
+    osm: "way/562930602"
+  - id: mkt-pasar-ubud
+    name: "Ubud Market (Pasar Ubud)"
+    type: market
+    tier: 1
+    area: ubud
+    lat: -8.50780
+    lon: 115.26345
+    note_ru: "Утром продукты, днём арт-рынок"
+    note_en: "Food in the morning, art market by day"
+    tags: [traditional, art]
+    osm: "way/238194819"
+  - id: mkt-peliatan-night
+    name: "Peliatan Night Market"
+    type: market
+    tier: 3
+    area: ubud
+    lat: -8.51764
+    lon: 115.26889
+    note_ru: "Вечерняя уличная еда"
+    note_en: "Evening street food"
+    tags: [night, food]
+    osm: "node/12863417711"
+  # --- hospital ---
+  - id: hosp-bimc-kuta
+    name: "BIMC Hospital Kuta"
+    type: hospital
+    tier: 1
+    area: kuta
+    lat: -8.72150
+    lon: 115.18443
+    note_ru: "Международная больница 24/7"
+    note_en: "International hospital, 24/7"
+    tags: [24h, international]
+    osm: "way/416084292"
+  - id: hosp-siloam-denpasar
+    name: "Siloam Hospitals Denpasar"
+    type: hospital
+    tier: 1
+    area: kuta
+    lat: -8.71516
+    lon: 115.18517
+    note_ru: "Большая частная больница, 24/7"
+    note_en: "Large private hospital, 24/7"
+    tags: [24h, international]
+    osm: "way/1029920304"
+  - id: hosp-sos-bali
+    name: "International SOS Bali Clinic"
+    type: hospital
+    tier: 1
+    area: kuta
+    lat: -8.72170
+    lon: 115.19141
+    note_ru: "Клиника SOS, скорая 24/7"
+    note_en: "SOS clinic, 24/7 emergency"
+    tags: [24h, international, clinic]
+    osm: "node/4258092975"
+  - id: hosp-balimed
+    name: "BaliMed Hospital"
+    type: hospital
+    tier: 2
+    area: umalas
+    lat: -8.65692
+    lon: 115.19087
+    note_ru: "Частная больница в Денпасаре"
+    note_en: "Private hospital in Denpasar"
+    tags: [24h]
+    osm: "way/783773571"
+  - id: hosp-bimc-nusadua
+    name: "BIMC Siloam Nusa Dua"
+    type: hospital
+    tier: 1
+    area: nusadua
+    lat: -8.79903
+    lon: 115.22839
+    note_ru: "Международная больница 24/7"
+    note_en: "International hospital, 24/7"
+    tags: [24h, international]
+    osm: "way/1029175777"
+  - id: hosp-surya-husadha-nusadua
+    name: "Surya Husadha Nusa Dua"
+    type: hospital
+    tier: 2
+    area: nusadua
+    lat: -8.80427
+    lon: 115.21741
+    note_ru: "Частная больница, 24/7"
+    note_en: "Private hospital, 24/7"
+    tags: [24h]
+    osm: "way/1027411862"
+  - id: hosp-kasih-ibu-kedonganan
+    name: "Kasih Ibu Hospital Kedonganan"
+    type: hospital
+    tier: 1
+    area: jimbaran
+    lat: -8.76022
+    lon: 115.17584
+    note_ru: "Частная больница 24/7, ближе к Букиту"
+    note_en: "Private hospital, 24/7, closest to Bukit"
+    tags: [24h]
+    osm: "node/600488283"
+  - id: hosp-unud
+    name: "Udayana University Hospital"
+    type: hospital
+    tier: 2
+    area: jimbaran
+    lat: -8.79032
+    lon: 115.17428
+    note_ru: "Университетская больница, 24/7"
+    note_en: "University hospital, 24/7"
+    tags: [24h]
+    osm: "way/304194714"
+  - id: hosp-bali-international
+    name: "Bali International Hospital"
+    type: hospital
+    tier: 1
+    area: sanur
+    lat: -8.67738
+    lon: 115.26063
+    note_ru: "Новая международная больница"
+    note_en: "New international hospital"
+    tags: [24h, international]
+    osm: "way/37374977"
+  - id: hosp-bali-royal
+    name: "Bali Royal Hospital (BROS)"
+    type: hospital
+    tier: 1
+    area: sanur
+    lat: -8.66842
+    lon: 115.22784
+    note_ru: "Частная больница в Ренон, 24/7"
+    note_en: "Private hospital in Renon, 24/7"
+    tags: [24h, international]
+    osm: "node/9810776091"
+  - id: hosp-bali-mandara
+    name: "RSUD Bali Mandara"
+    type: hospital
+    tier: 2
+    area: sanur
+    lat: -8.70349
+    lon: 115.24880
+    note_ru: "Большая госбольница, 24/7"
+    note_en: "Large public hospital, 24/7"
+    tags: [24h, public]
+    osm: "way/722943088"
+  - id: hosp-bimc-ubud
+    name: "BIMC Ubud"
+    type: hospital
+    tier: 1
+    area: ubud
+    lat: -8.48760
+    lon: 115.25382
+    note_ru: "Международная клиника BIMC"
+    note_en: "International BIMC clinic"
+    tags: [international]
+    osm: "node/5396384059"
+  - id: hosp-ubud-clinic
+    name: "Ubud Clinic"
+    type: hospital
+    tier: 2
+    area: ubud
+    lat: -8.50471
+    lon: 115.25541
+    note_ru: "Клиника в центре, круглосуточно"
+    note_en: "Central clinic, 24 hours"
+    tags: [24h, clinic]
+    osm: "node/4531824791"
+  - id: hosp-ari-canti
+    name: "RS Ari Canti"
+    type: hospital
+    tier: 2
+    area: ubud
+    lat: -8.55182
+    lon: 115.27323
+    note_ru: "Больница в Масе, 24/7"
+    note_en: "Hospital in Mas, 24/7"
+    tags: [24h]
+    osm: "way/328141196"
+  # --- pharmacy ---
+  - id: ph-guardian-pererenan
+    name: "Guardian Pererenan"
+    type: pharmacy
+    tier: 3
+    area: pererenan
+    lat: -8.64718
+    lon: 115.12502
+    note_ru: "Аптека Guardian, 8–22"
+    note_en: "Guardian pharmacy, 8am to 10pm"
+    tags: [guardian]
+    osm: "node/12452392071"
+  - id: ph-guardian-batu-bolong
+    name: "Guardian Batu Bolong"
+    type: pharmacy
+    tier: 3
+    area: canggu
+    lat: -8.65971
+    lon: 115.13982
+    note_ru: "Аптека Guardian"
+    note_en: "Guardian pharmacy"
+    tags: [guardian]
+    osm: "node/5026076826"
+  - id: ph-kimia-farma-seminyak
+    name: "Kimia Farma Raya Seminyak"
+    type: pharmacy
+    tier: 3
+    area: seminyak
+    lat: -8.69481
+    lon: 115.16817
+    note_ru: "Аптека Kimia Farma"
+    note_en: "Kimia Farma pharmacy"
+    tags: [kimia-farma]
+    osm: "node/9916499679"
+  - id: ph-kimia-farma-kuta
+    name: "Kimia Farma Kuta"
+    type: pharmacy
+    tier: 3
+    area: kuta
+    lat: -8.72195
+    lon: 115.17850
+    note_ru: "Аптека Kimia Farma"
+    note_en: "Kimia Farma pharmacy"
+    tags: [kimia-farma]
+    osm: "node/4430893489"
+  - id: ph-kimia-farma-sanur
+    name: "Kimia Farma Sanur"
+    type: pharmacy
+    tier: 3
+    area: sanur
+    lat: -8.68892
+    lon: 115.26335
+    note_ru: "Аптека на Данау Тамблинган"
+    note_en: "Pharmacy on Danau Tamblingan"
+    tags: [kimia-farma]
+    osm: "node/1456256765"
+  - id: ph-k24-jimbaran
+    name: "Apotek K-24 Jimbaran"
+    type: pharmacy
+    tier: 2
+    area: jimbaran
+    lat: -8.78106
+    lon: 115.17632
+    note_ru: "Круглосуточная аптека"
+    note_en: "24-hour pharmacy"
+    tags: [24h, k24]
+    osm: "node/4905042098"
+  - id: ph-kimia-farma-bualu
+    name: "Kimia Farma Bualu"
+    type: pharmacy
+    tier: 3
+    area: nusadua
+    lat: -8.79983
+    lon: 115.21769
+    note_ru: "Аптека Kimia Farma"
+    note_en: "Kimia Farma pharmacy"
+    tags: [kimia-farma]
+    osm: "node/10706286030"
+  - id: ph-kimia-farma-pecatu
+    name: "Kimia Farma Pecatu"
+    type: pharmacy
+    tier: 3
+    area: uluwatu
+    lat: -8.82969
+    lon: 115.13601
+    note_ru: "Аптека на Рая Улувату"
+    note_en: "Pharmacy on Raya Uluwatu"
+    tags: [kimia-farma]
+    osm: "node/14014620201"
+  - id: ph-kimia-farma-ungasan
+    name: "Kimia Farma Ungasan"
+    type: pharmacy
+    tier: 3
+    area: ungasan
+    lat: -8.80694
+    lon: 115.15897
+    note_ru: "Аптека у Pepito Market Uluwatu"
+    note_en: "Pharmacy by Pepito Market Uluwatu"
+    tags: [kimia-farma]
+    osm: "node/6328171886"
+  - id: ph-guardian-ubud
+    name: "Guardian Ubud"
+    type: pharmacy
+    tier: 3
+    area: ubud
+    lat: -8.51198
+    lon: 115.26098
+    note_ru: "Аптека Guardian, 8–22"
+    note_en: "Guardian pharmacy, 8am to 10pm"
+    tags: [guardian]
+    osm: "node/5026104121"
+  # --- coffee ---
+  - id: cf-crate-cafe
+    name: "Crate Cafe"
+    type: coffee
+    tier: 1
+    area: canggu
+    lat: -8.64869
+    lon: 115.13720
+    note_ru: "Культовое кафе Чангу, завтраки"
+    note_en: "Canggu's cult cafe, breakfasts"
+    osm: "node/5211758157"
+  - id: cf-satu-satu
+    name: "Satu Satu Coffee"
+    type: coffee
+    tier: 1
+    area: canggu
+    lat: -8.65578
+    lon: 115.14757
+    note_ru: "Хороший кофе на Берава"
+    note_en: "Good coffee in Berawa"
+    osm: "node/4860940621"
+  # --- food ---
+  - id: fd-la-brisa
+    name: "La Brisa"
+    type: food
+    tier: 1
+    area: canggu
+    lat: -8.65458
+    lon: 115.12481
+    note_ru: "Бич-клуб из лодок, закаты"
+    note_en: "Beach club built from boats, sunsets"
+    tags: [sunset]
+    osm: "node/5246521825"
+  # --- coffee ---
+  - id: cf-revolver
+    name: "Revolver Espresso"
+    type: coffee
+    tier: 1
+    area: seminyak
+    lat: -8.68445
+    lon: 115.15797
+    note_ru: "Легендарный кофе в переулке"
+    note_en: "Legendary coffee down an alley"
+    osm: "node/3729596372"
+  # --- food ---
+  - id: fd-sisterfields
+    name: "Sisterfields"
+    type: food
+    tier: 1
+    area: seminyak
+    lat: -8.68295
+    lon: 115.15756
+    note_ru: "Популярные бранчи"
+    note_en: "Popular brunch spot"
+    osm: "node/3737037449"
+  - id: fd-potato-head
+    name: "Potato Head Beach Club"
+    type: food
+    tier: 1
+    area: seminyak
+    lat: -8.67941
+    lon: 115.14996
+    note_ru: "Главный бич-клуб Семиньяка"
+    note_en: "Seminyak's main beach club"
+    tags: [sunset]
+    osm: "way/260611621"
+  - id: fd-massimo
+    name: "Massimo"
+    type: food
+    tier: 1
+    area: sanur
+    lat: -8.70476
+    lon: 115.26071
+    note_ru: "Итальянская кухня и джелато"
+    note_en: "Italian food and gelato"
+    osm: "node/610377227"
+  # --- coffee ---
+  - id: cf-genius-cafe
+    name: "Genius Cafe"
+    type: coffee
+    tier: 1
+    area: sanur
+    lat: -8.71145
+    lon: 115.25375
+    note_ru: "Кафе на пляже, работать с ноутом"
+    note_en: "Beachfront cafe, laptop friendly"
+    osm: "way/1545531071"
+  # --- food ---
+  - id: fd-menega-cafe
+    name: "Menega Cafe"
+    type: food
+    tier: 1
+    area: jimbaran
+    lat: -8.78072
+    lon: 115.16438
+    note_ru: "Морепродукты гриль на пляже"
+    note_en: "Grilled seafood on the beach"
+    tags: [sunset]
+    osm: "node/956676780"
+  - id: fd-single-fin
+    name: "Single Fin"
+    type: food
+    tier: 1
+    area: uluwatu
+    lat: -8.81501
+    lon: 115.08892
+    note_ru: "Бар над волной Улувату, закаты"
+    note_en: "Bar above the Uluwatu wave, sunsets"
+    tags: [sunset]
+    osm: "way/560610083"
+  # --- coffee ---
+  - id: cf-suka-espresso-uluwatu
+    name: "Suka Espresso Uluwatu"
+    type: coffee
+    tier: 1
+    area: uluwatu
+    lat: -8.81639
+    lon: 115.09606
+    note_ru: "Кофе и завтраки серферов"
+    note_en: "Coffee and surfer breakfasts"
+    osm: "node/4574293192"
+  # --- food ---
+  - id: fd-bukit-cafe
+    name: "Bukit Cafe"
+    type: food
+    tier: 1
+    area: uluwatu
+    lat: -8.81392
+    lon: 115.10948
+    note_ru: "Сытные завтраки и боулы"
+    note_en: "Hearty breakfasts and bowls"
+    osm: "node/4356742992"
+  - id: fd-sundays-beach-club
+    name: "Sundays Beach Club"
+    type: food
+    tier: 1
+    area: ungasan
+    lat: -8.84747
+    lon: 115.15152
+    note_ru: "Бич-клуб внизу на фуникулёре"
+    note_en: "Beach club down by funicular"
+    tags: [sunset]
+    osm: "node/4914310021"
+  # --- coffee ---
+  - id: cf-seniman
+    name: "Seniman Coffee Studio"
+    type: coffee
+    tier: 1
+    area: ubud
+    lat: -8.50673
+    lon: 115.26520
+    note_ru: "Лучший кофе Убуда"
+    note_en: "Ubud's best known coffee"
+    osm: "node/1726069192"
+  # --- food ---
+  - id: fd-clear-cafe
+    name: "Clear Cafe"
+    type: food
+    tier: 1
+    area: ubud
+    lat: -8.50929
+    lon: 115.26497
+    note_ru: "Здоровая еда, большое меню"
+    note_en: "Healthy food, big menu"
+    osm: "node/4231244095"
+  - id: fd-sayuri
+    name: "Sayuri Healing Food"
+    type: food
+    tier: 1
+    area: ubud
+    lat: -8.50992
+    lon: 115.26893
+    note_ru: "Веганское и сыроедческое кафе"
+    note_en: "Vegan and raw food cafe"
+    tags: [vegan]
+    osm: "node/4940280621"
+  # --- daytrip ---
+  - id: trip-tanah-lot
+    name: "Tanah Lot Temple"
+    type: daytrip
+    tier: 1
+    area: trip
+    lat: -8.62123
+    lon: 115.08688
+    note_ru: "Храм на скале в море, закат"
+    note_en: "Temple on a sea rock, sunset"
+    tags: [temple, sunset]
+    osm: "way/480035623"
+  - id: trip-uluwatu-temple
+    name: "Uluwatu Temple"
+    type: daytrip
+    tier: 1
+    area: uluwatu
+    lat: -8.82937
+    lon: 115.08434
+    note_ru: "Храм на обрыве, кечак на закате"
+    note_en: "Clifftop temple, kecak at sunset"
+    tags: [temple, sunset]
+    osm: "way/707659668"
+  - id: trip-monkey-forest
+    name: "Sacred Monkey Forest"
+    type: daytrip
+    tier: 1
+    area: ubud
+    lat: -8.51873
+    lon: 115.25832
+    note_ru: "Лес с обезьянами, береги очки"
+    note_en: "Monkey forest, mind your sunglasses"
+    tags: [nature]
+    osm: "relation/9732447"
+  - id: trip-campuhan-ridge
+    name: "Campuhan Ridge Walk"
+    type: daytrip
+    tier: 2
+    area: ubud
+    lat: -8.49902
+    lon: 115.25516
+    note_ru: "Прогулка по хребту, рано утром"
+    note_en: "Ridge walk, go early morning"
+    tags: [walk]
+    osm: "way/827349577"
+  - id: trip-goa-gajah
+    name: "Goa Gajah"
+    type: daytrip
+    tier: 2
+    area: ubud
+    lat: -8.52369
+    lon: 115.28669
+    note_ru: "Пещера Слона, древний храм"
+    note_en: "Elephant Cave, ancient temple"
+    tags: [temple]
+    osm: "way/1026007014"
+  - id: trip-sanur-harbour
+    name: "Sanur Harbour (Nusa Penida boats)"
+    type: daytrip
+    tier: 1
+    area: sanur
+    lat: -8.66962
+    lon: 115.26088
+    note_ru: "Скоростные лодки на Нуса Пениду"
+    note_en: "Fast boats to Nusa Penida"
+    tags: [boat]
+    osm: "way/560851096"
+  - id: trip-tegallalang
+    name: "Tegallalang Rice Terraces"
+    type: daytrip
+    tier: 1
+    area: trip
+    lat: -8.43362
+    lon: 115.28054
+    note_ru: "Рисовые террасы, едем к рассвету"
+    note_en: "Rice terraces, go at sunrise"
+    tags: [rice]
+    osm: "way/123203251"
+  - id: trip-tirta-empul
+    name: "Tirta Empul"
+    type: daytrip
+    tier: 1
+    area: trip
+    lat: -8.41439
+    lon: 115.31600
+    note_ru: "Храм со священными источниками"
+    note_en: "Temple with holy springs"
+    tags: [temple]
+    osm: "node/10208648218"
+  - id: trip-tibumana
+    name: "Tibumana Waterfall"
+    type: daytrip
+    tier: 2
+    area: trip
+    lat: -8.50680
+    lon: 115.33306
+    note_ru: "Водопад недалеко от Убуда"
+    note_en: "Waterfall close to Ubud"
+    tags: [waterfall]
+    osm: "node/4858759616"
+  - id: trip-tukad-cepung
+    name: "Tukad Cepung Waterfall"
+    type: daytrip
+    tier: 2
+    area: trip
+    lat: -8.44232
+    lon: 115.38790
+    note_ru: "Водопад в пещере, лучи утром"
+    note_en: "Waterfall in a cave, light beams in the morning"
+    tags: [waterfall]
+    osm: "node/5002610612"
+  - id: trip-batur
+    name: "Mount Batur (Kintamani)"
+    type: daytrip
+    tier: 1
+    area: trip
+    lat: -8.23942
+    lon: 115.37796
+    note_ru: "Рассветный трек на вулкан"
+    note_en: "Sunrise volcano trek"
+    tags: [volcano, sunrise]
+    osm: "node/292801401"
+  - id: trip-sekumpul
+    name: "Sekumpul Waterfall"
+    type: daytrip
+    tier: 1
+    area: trip
+    lat: -8.17781
+    lon: 115.18269
+    note_ru: "Самый красивый водопад, далеко"
+    note_en: "Most beautiful waterfall, far"
+    tags: [waterfall]
+    osm: "node/1757186004"
+  - id: trip-ulun-danu-beratan
+    name: "Ulun Danu Beratan Temple"
+    type: daytrip
+    tier: 1
+    area: trip
+    lat: -8.27551
+    lon: 115.16626
+    note_ru: "Храм на озере в горах, прохладно"
+    note_en: "Lake temple in the mountains, cool air"
+    tags: [temple, lake]
+    osm: "relation/9037048"
+  - id: trip-jatiluwih
+    name: "Jatiluwih Rice Terraces"
+    type: daytrip
+    tier: 2
+    area: trip
+    lat: -8.37020
+    lon: 115.13120
+    note_ru: "Террасы ЮНЕСКО, просторно"
+    note_en: "UNESCO terraces, wide open"
+    tags: [rice]
+    osm: "node/12969144602"
+  - id: trip-lempuyang
+    name: "Lempuyang Temple"
+    type: daytrip
+    tier: 2
+    area: trip
+    lat: -8.39519
+    lon: 115.64806
+    note_ru: "Врата небес, очередь за фото"
+    note_en: "Gates of Heaven, photo queue"
+    tags: [temple]
+    osm: "way/389139240"
+  - id: trip-padang-bai
+    name: "Padang Bai Harbour"
+    type: daytrip
+    tier: 2
+    area: trip
+    lat: -8.53156
+    lon: 115.50976
+    note_ru: "Лодки на Гили и Ломбок"
+    note_en: "Boats to the Gilis and Lombok"
+    tags: [boat]
+    osm: "node/1443522738"

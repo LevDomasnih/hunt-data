@@ -1,0 +1,41 @@
+# "Полезное" for Bali (wave 6): chats, apps, guides and maps people living here actually use. Shown in the Mini App to every
+# search in Bali, together with the links members suggested and the agent/owner approved (D1 useful_links).
+# Links only: third-party guides and catalogs are linked with attribution, never copied into Hunt.
+# Checked 2026-11-20: Telegram titles and member counts from the public t.me preview pages (read-only, nothing joined);
+# rental chats also had fresh listings in our Bukit scrape of 2026-11-16; app/web links answered 200.
+# `events: true` (wave 7 Афиша): the agent also reads it for local events in the daily sweep. READ ONLY: never join, never
+# post; only chats the hunter's account is already in or public channels readable without joining.
+# Strict YAML subset (crm/scripts/copy-art.mjs): one-line flow items, free text in double quotes.
+verified: 2026-11-20
+items:
+  # Telegram · rentals
+  - {id: tg-arendabali, name: "Вместе на Бали · жильё", url: "https://t.me/arendabali", kind: telegram, category: chats_rent, about: {ru: "много свежих вилл каждый день", en: "lots of fresh villas every day"}, lang: ru, last_checked: "2026-11-20", activity: {members: 8464, at: "2026-11-20"}}
+  - {id: tg-balichatarenda, name: "БалиЧат · аренда", url: "https://t.me/balichatarenda", kind: telegram, category: chats_rent, about: {ru: "Балифорум, лучший по Букиту", en: "Baliforum chat, best for Bukit"}, lang: ru, last_checked: "2026-11-20", activity: {members: 29828, at: "2026-11-20"}}
+  - {id: tg-balirental, name: "Жильё на Бали · CHATIK", url: "https://t.me/balirental", kind: telegram, category: chats_rent, about: {ru: "большой чат поиска жилья", en: "big housing search chat"}, lang: ru, last_checked: "2026-11-20", activity: {members: 22186, at: "2026-11-20"}}
+  - {id: tg-rent-in-bali, name: "Бали недвижимость · аренда", url: "https://t.me/rent_in_bali", kind: telegram, category: chats_rent, about: {ru: "виллы, дома, комнаты", en: "villas, houses, rooms"}, lang: ru, last_checked: "2026-11-20", activity: {members: 5833, at: "2026-11-20"}}
+  - {id: tg-belkin, name: "Belkin Group · аренда", url: "https://t.me/Belkin_Bali_Rent", kind: telegram, category: chats_rent, about: {ru: "агентство: виллы, байки, авто помесячно", en: "agency: villas, bikes, cars by the month"}, lang: ru, last_checked: "2026-11-20", activity: {members: 25411, at: "2026-11-20"}}
+  - {id: tg-arenda-bali-2, name: "Недвижимость на Бали", url: "https://t.me/arenda_bali_2", kind: telegram, category: chats_rent, about: {ru: "аренда и продажа, есть хозяева", en: "rent and sale, some owners"}, lang: ru, last_checked: "2026-11-20", activity: {members: 3589, at: "2026-11-20"}}
+  - {id: tg-balichatroommates, name: "БалиЧат · соседи", url: "https://t.me/balichatroommates", kind: telegram, category: chats_rent, about: {ru: "ищут соседей в виллу, без агентов", en: "flatmates for a villa, no agents"}, lang: ru, last_checked: "2026-11-20", activity: {members: 8147, at: "2026-11-20"}}
+  # Telegram · flea market, bikes
+  - {id: tg-balichatmarket, name: "БалиЧат · маркет", url: "https://t.me/balichatmarket", kind: telegram, category: flea, icon: shopping-cart, about: {ru: "барахолка: купить и продать вещи", en: "flea market: buy and sell"}, lang: ru, last_checked: "2026-11-20", activity: {members: 18601, at: "2026-11-20"}}
+  - {id: tg-baraholka-bali, name: "Бали объявления · барахолка", url: "https://t.me/baraholka_bali", kind: telegram, category: flea, icon: shopping-cart, about: {ru: "доска объявлений, вещи и услуги", en: "classifieds, things and services"}, lang: ru, last_checked: "2026-11-20", activity: {members: 3948, at: "2026-11-20"}}
+  - {id: tg-rentbalibike, name: "Bali Bike & Car Rent", url: "https://t.me/rentbalibike", kind: telegram, category: bikes, icon: bike, about: {ru: "аренда байков и машин", en: "scooter and car rental"}, lang: en, last_checked: "2026-11-20", activity: {members: 8842, at: "2026-11-20"}}
+  - {id: tg-solar-bike, name: "Байки на Бали", url: "https://t.me/solar_bike", kind: telegram, category: bikes, icon: bike, about: {ru: "аренда и продажа байков", en: "rent and sell scooters"}, lang: ru, last_checked: "2026-11-20", activity: {members: 2352, at: "2026-11-20"}}
+  # Telegram · news, visas, medicine, services
+  - {id: tg-balichat, name: "Бали Чат · Балифорум", url: "https://t.me/balichat", kind: telegram, category: news, about: {ru: "главный чат острова, правила и список чатов", en: "the island's main chat, rules and chat list"}, lang: ru, last_checked: "2026-11-20", activity: {members: 71075, at: "2026-11-20"}, events: true}
+  - {id: tg-balichatnews, name: "Бали Чат · новости", url: "https://t.me/balichatnews", kind: telegram, category: news, about: {ru: "новости Бали и Индонезии, канал", en: "Bali and Indonesia news, a channel"}, lang: ru, last_checked: "2026-11-20", activity: {members: 12216, at: "2026-11-20"}, events: true}
+  - {id: tg-balichatvisa, name: "Бали Чат · виза", url: "https://t.me/balichatvisa", kind: telegram, category: visas, icon: stamp, about: {ru: "визы, продления, въезд", en: "visas, extensions, entry"}, lang: ru, last_checked: "2026-11-20", activity: {members: 13440, at: "2026-11-20"}}
+  - {id: tg-bali-visa, name: "Виза на Бали · CHATIK", url: "https://t.me/bali_visa", kind: telegram, category: visas, icon: stamp, about: {ru: "визовые вопросы и свежие правила", en: "visa questions and current rules"}, lang: ru, last_checked: "2026-11-20", activity: {members: 5154, at: "2026-11-20"}}
+  - {id: tg-balichathealth, name: "Бали Чат · здоровье", url: "https://t.me/balichathealth", kind: telegram, category: medicine, icon: pill, about: {ru: "врачи, клиники, аптеки", en: "doctors, clinics, pharmacies"}, lang: ru, last_checked: "2026-11-20", activity: {members: 7175, at: "2026-11-20"}}
+  - {id: tg-uslugi-na-bali, name: "Бали объявления · услуги", url: "https://t.me/uslugi_na_bali", kind: telegram, category: other, about: {ru: "мастера: уборка, ремонт, стирка", en: "cleaning, repairs, laundry"}, lang: ru, last_checked: "2026-11-20", activity: {members: 6781, at: "2026-11-20"}}
+  # Events (Афиша) channels to verify before adding here (read the public t.me preview; never join):
+  #   @balichatafisha: t.me shows only a generic contact page on 2026-11-20 (not confirmed as a channel)
+  #   BaliChat's own resource list (pinned rules post in @balichat) may name an afisha/events chat: check it read-only
+  #   city afisha / party channels named in the city chats: add only after reading several recent posts
+  # Apps
+  - {id: app-gojek, name: "Gojek", url: "https://www.gojek.com/id-id/", kind: app, category: apps, icon: bike, about: {ru: "такси, байк-такси, доставка еды", en: "taxi, bike taxi, food delivery"}, lang: multi, last_checked: "2026-11-20"}
+  - {id: app-grab, name: "Grab", url: "https://www.grab.com/id/", kind: app, category: apps, icon: car, about: {ru: "такси и доставка, удобно с картой", en: "rides and delivery, easy with a card"}, lang: multi, last_checked: "2026-11-20"}
+  - {id: app-pln-mobile, name: "PLN Mobile", url: "https://play.google.com/store/apps/details?id=com.icon.pln123", kind: app, category: apps, icon: zap, about: {ru: "купить токены на свет", en: "buy power tokens"}, lang: id, last_checked: "2026-11-20"}
+  # Guides and maps (external guides: links with attribution only)
+  - {id: web-baliforum-places, name: "Балифорум · места", url: "https://bali.live/places", kind: web, category: guides, icon: book-open, about: {ru: "каталог мест с отзывами", en: "places catalog with reviews"}, lang: ru, attribution: "Балифорум (bali.live)", last_checked: "2026-11-20"}
+  - {id: hunt-places, name: "Наша подборка мест", url: "hunt:spots", kind: hunt, category: maps, icon: map, about: {ru: "{n} мест + ваши списки из Google", en: "{n} places + your Google lists"}, lang: multi}

@@ -1,0 +1,1584 @@
+# Turkey points of interest for location scoring (Hunt region pack): Istanbul (ids ist-*) and Antalya with Alanya (ids ant-*).
+#
+# Each place contributes type weight x tier weight x ring weight (pack.yaml location.rings, free-flow minutes by car).
+#   tier: 1 = must-know/top (1.0), 2 = good (0.6), 3 = ordinary (0.3)
+#   area: a districts.yaml area id, or `trip` = outside the living areas. daytrip places are shown, not scored.
+#   mall and transit are Turkey types: a mall always has a big supermarket; transit = ferry, metro, Marmaray and metrobus hubs.
+# Coordinates verified against OpenStreetMap (Nominatim, 25 Nov 2026); `osm` is the source object. Weekly market days are in the OSM name of the market unless noted; confirm before a trip.
+# Pharmacies in Turkey take turns at night (nöbetçi eczane), so none here is marked 24/7.
+# Data: (c) OpenStreetMap contributors, ODbL 1.0.
+version: 1
+types:
+  beach: {weight_default: 0.9, emoji: "🏖"}
+  park: {weight_default: 0.8, emoji: "🌳"}
+  transit: {weight_default: 1.0, emoji: "⛴"}
+  coworking: {weight_default: 0.8, emoji: "💻"}
+  gym: {weight_default: 0.7, emoji: "🏋"}
+  yoga: {weight_default: 0.5, emoji: "🧘"}
+  supermarket: {weight_default: 0.8, emoji: "🛒"}
+  mall: {weight_default: 0.7, emoji: "🛍"}
+  market: {weight_default: 0.6, emoji: "🧺"}
+  hospital: {weight_default: 0.9, emoji: "🏥"}
+  pharmacy: {weight_default: 0.4, emoji: "💊"}
+  coffee: {weight_default: 0.6, emoji: "☕"}
+  food: {weight_default: 0.6, emoji: "🍽"}
+  daytrip: {emoji: "🗺", scored: false}
+places:
+  # --- Istanbul · beach ---
+  - id: ist-caddebostan-beach
+    name: "Caddebostan Beach"
+    type: beach
+    tier: 1
+    area: bagdat_caddesi
+    lat: 40.96396
+    lon: 29.05843
+    note_ru: "Городской пляж у парка, летом людно"
+    note_en: "City beach by the park, busy in summer"
+    tags: [swim]
+    osm: "way/239932367"
+  - id: ist-florya-beach
+    name: "Florya Beach"
+    type: beach
+    tier: 2
+    area: bakirkoy
+    lat: 40.97183
+    lon: 28.78678
+    note_ru: "Пляж на Мраморном море, рядом Мармарай"
+    note_en: "Marmara beach by the Marmaray line"
+    tags: [swim]
+    osm: "way/219018322"
+  - id: ist-kilyos-beach
+    name: "Kilyos Beach"
+    type: beach
+    tier: 2
+    area: sariyer
+    lat: 41.24681
+    lon: 29.03417
+    note_ru: "Чёрное море, широкий песок, бывают течения"
+    note_en: "Black Sea, wide sand, mind the currents"
+    tags: [swim]
+    osm: "relation/20388983"
+  - id: ist-west-marina-beach
+    name: "West Istanbul Marina Beach"
+    type: beach
+    tier: 3
+    area: beylikduzu
+    lat: 40.96257
+    lon: 28.65434
+    note_ru: "Пляж у марины Бейликдюзю"
+    note_en: "Beach by the Beylikdüzü marina"
+    tags: [swim]
+    osm: "way/1015679682"
+  - id: ist-yorukali-beach
+    name: "Yörükali Beach, Büyükada"
+    type: beach
+    tier: 2
+    area: trip
+    lat: 40.85951
+    lon: 29.11333
+    note_ru: "Пляж на острове, ехать паромом"
+    note_en: "Island beach, take the ferry"
+    tags: [swim]
+    osm: "way/526091858"
+  # --- Istanbul · park ---
+  - id: ist-moda-park
+    name: "Moda Park"
+    type: park
+    tier: 1
+    area: kadikoy_moda
+    lat: 40.98095
+    lon: 29.0212
+    note_ru: "Закаты с пледом и кофе над морем"
+    note_en: "Sunset lawns above the sea"
+    tags: [sunset]
+    osm: "way/1202390879"
+  - id: ist-goztepe-park
+    name: "Göztepe 60. Yıl Park"
+    type: park
+    tier: 1
+    area: bagdat_caddesi
+    lat: 40.96959
+    lon: 29.05799
+    note_ru: "Большой парк у моря, розарий"
+    note_en: "Big seaside park with a rose garden"
+    osm: "way/51814119"
+  - id: ist-validebag
+    name: "Validebağ Grove"
+    type: park
+    tier: 2
+    area: uskudar
+    lat: 41.01503
+    lon: 29.04577
+    note_ru: "Роща для прогулок и бега"
+    note_en: "Grove for walks and runs"
+    osm: "way/153690111"
+  - id: ist-fethi-pasa
+    name: "Fethi Paşa Grove"
+    type: park
+    tier: 2
+    area: uskudar
+    lat: 41.03271
+    lon: 29.02743
+    note_ru: "Лес с видом на Босфор"
+    note_en: "Wooded hill with Bosphorus views"
+    osm: "relation/8310515"
+  - id: ist-macka-park
+    name: "Maçka Democracy Park"
+    type: park
+    tier: 1
+    area: sisli
+    lat: 41.04431
+    lon: 28.99328
+    note_ru: "Зелень в центре, пикники и собаки"
+    note_en: "Central green for picnics and dogs"
+    osm: "way/26970150"
+  - id: ist-yildiz-park
+    name: "Yıldız Park"
+    type: park
+    tier: 1
+    area: besiktas
+    lat: 41.0483
+    lon: 29.01542
+    note_ru: "Большой тенистый парк на холме"
+    note_en: "Large shady park on the hill"
+    osm: "relation/6606776"
+  - id: ist-bebek-park
+    name: "Bebek Park"
+    type: park
+    tier: 2
+    area: bebek_etiler
+    lat: 41.07584
+    lon: 29.04379
+    note_ru: "Лавочки у Босфора"
+    note_en: "Benches on the Bosphorus"
+    osm: "way/41724831"
+  - id: ist-emirgan
+    name: "Emirgan Grove"
+    type: park
+    tier: 1
+    area: sariyer
+    lat: 41.10901
+    lon: 29.05252
+    note_ru: "Тюльпаны в апреле, тень летом"
+    note_en: "Tulips in April, shade in summer"
+    osm: "way/569310851"
+  - id: ist-ataturk-forest
+    name: "Atatürk City Forest"
+    type: park
+    tier: 2
+    area: sariyer
+    lat: 41.13432
+    lon: 29.03334
+    note_ru: "Лесные тропы у метро Хаджиосман"
+    note_en: "Forest trails by Hacıosman metro"
+    osm: "way/31384330"
+  - id: ist-hasbahce
+    name: "Kağıthane Hasbahçe"
+    type: park
+    tier: 3
+    area: kagithane
+    lat: 41.07501
+    lon: 28.96689
+    note_ru: "Парк вдоль реки"
+    note_en: "Riverside park"
+    osm: "way/559113185"
+  - id: ist-gulhane
+    name: "Gülhane Park"
+    type: park
+    tier: 2
+    area: fatih
+    lat: 41.01303
+    lon: 28.9809
+    note_ru: "Старый парк у Топкапы"
+    note_en: "Old park by Topkapı palace"
+    osm: "way/25542618"
+  - id: ist-bakirkoy-botanik
+    name: "Bakırköy Botanic Park"
+    type: park
+    tier: 2
+    area: bakirkoy
+    lat: 40.99848
+    lon: 28.87883
+    note_ru: "Зелёный парк для прогулок"
+    note_en: "Green park for walks"
+    osm: "way/463423529"
+  - id: ist-yasam-vadisi
+    name: "Yaşam Vadisi"
+    type: park
+    tier: 1
+    area: beylikduzu
+    lat: 40.99459
+    lon: 28.64271
+    note_ru: "Длинный парк через весь район"
+    note_en: "Long valley park through the district"
+    osm: "way/822888295"
+  - id: ist-orhangazi
+    name: "Orhangazi City Park"
+    type: park
+    tier: 1
+    area: maltepe
+    lat: 40.92638
+    lon: 29.11925
+    note_ru: "Огромный парк у моря, велодорожки"
+    note_en: "Huge seaside park with bike lanes"
+    osm: "way/313096938"
+  # --- Istanbul · coworking ---
+  - id: ist-kolektif-levent
+    name: "Kolektif House Levent"
+    type: coworking
+    tier: 1
+    area: sisli
+    lat: 41.07988
+    lon: 29.00861
+    note_ru: "Большой коворкинг у Левента"
+    note_en: "Big coworking next to Levent"
+    osm: "node/12744141028"
+  - id: ist-impact-hub
+    name: "Impact Hub Istanbul"
+    type: coworking
+    tier: 2
+    area: kagithane
+    lat: 41.09326
+    lon: 29.00317
+    note_ru: "Коворкинг с сообществом у 4. Левента"
+    note_en: "Community coworking near 4. Levent"
+    osm: "node/4902931035"
+  - id: ist-idea-kadikoy
+    name: "İdea Kadıköy"
+    type: coworking
+    tier: 1
+    area: kadikoy_moda
+    lat: 40.98036
+    lon: 29.02776
+    note_ru: "Муниципальный коворкинг в Моде"
+    note_en: "Municipal coworking in Moda"
+    osm: "node/12848918282"
+  # --- Istanbul · gym ---
+  - id: ist-macfit-caddebostan
+    name: "MACFit Caddebostan"
+    type: gym
+    tier: 2
+    area: bagdat_caddesi
+    lat: 40.97313
+    lon: 29.05591
+    note_ru: "Сетевой зал на Багдат-джаддеси"
+    note_en: "Chain gym on Bağdat Caddesi"
+    osm: "node/10304048977"
+  - id: ist-macfit-ulus
+    name: "MACFit Ulus"
+    type: gym
+    tier: 2
+    area: besiktas
+    lat: 41.05888
+    lon: 29.02444
+    note_ru: "Сетевой зал у Ортакёя"
+    note_en: "Chain gym above Ortaköy"
+    osm: "node/4961671723"
+  - id: ist-sports-int-atakoy
+    name: "Sports International Ataköy"
+    type: gym
+    tier: 2
+    area: bakirkoy
+    lat: 40.97102
+    lon: 28.87355
+    note_ru: "Большой клуб у марины"
+    note_en: "Large club by the marina"
+    osm: "way/162139988"
+  # --- Istanbul · yoga ---
+  - id: ist-nefess-yoga
+    name: "Nefess Yoga Moda"
+    type: yoga
+    tier: 2
+    area: kadikoy_moda
+    lat: 40.9801
+    lon: 29.02286
+    note_ru: "Йога-студия в Моде"
+    note_en: "Yoga studio in Moda"
+    osm: "node/5088148525"
+  # --- Istanbul · supermarket ---
+  - id: ist-migros-moda
+    name: "Migros Moda"
+    type: supermarket
+    tier: 2
+    area: kadikoy_moda
+    lat: 40.9864
+    lon: 29.02576
+    note_ru: "Супермаркет на Мода-джаддеси"
+    note_en: "Supermarket on Moda Caddesi"
+    osm: "node/6525503142"
+  - id: ist-macro-caddebostan
+    name: "Macrocenter Caddebostan"
+    type: supermarket
+    tier: 2
+    area: bagdat_caddesi
+    lat: 40.96907
+    lon: 29.06584
+    note_ru: "Дорогие и импортные продукты"
+    note_en: "Premium and imported food"
+    osm: "node/10992716786"
+  - id: ist-migros-cihangir
+    name: "Migros Cihangir"
+    type: supermarket
+    tier: 2
+    area: beyoglu
+    lat: 41.03136
+    lon: 28.98459
+    note_ru: "Супермаркет в центре Джихангира"
+    note_en: "Supermarket in the heart of Cihangir"
+    osm: "node/1770562255"
+  - id: ist-carrefour-kucukyali
+    name: "CarrefourSA Küçükyalı"
+    type: supermarket
+    tier: 3
+    area: maltepe
+    lat: 40.94829
+    lon: 29.11394
+    note_ru: "Обычный супермаркет"
+    note_en: "Everyday supermarket"
+    osm: "node/5304750592"
+  # --- Istanbul · mall ---
+  - id: ist-tepe-nautilus
+    name: "Tepe Nautilus"
+    type: mall
+    tier: 2
+    area: kadikoy_moda
+    lat: 40.99962
+    lon: 29.0315
+    note_ru: "Молл у метро Айрылык Чешмеси"
+    note_en: "Mall by Ayrılık Çeşmesi station"
+    osm: "way/51815600"
+  - id: ist-akasya
+    name: "Akasya"
+    type: mall
+    tier: 1
+    area: uskudar
+    lat: 41.0016
+    lon: 29.05487
+    note_ru: "Большой молл в Аджибадеме"
+    note_en: "Large mall in Acıbadem"
+    osm: "relation/10098365"
+  - id: ist-zorlu
+    name: "Zorlu Center"
+    type: mall
+    tier: 1
+    area: bebek_etiler
+    lat: 41.06649
+    lon: 29.01804
+    note_ru: "Магазины, продукты, концертный зал"
+    note_en: "Shops, groceries and a concert hall"
+    osm: "relation/4840435"
+  - id: ist-kanyon
+    name: "Kanyon"
+    type: mall
+    tier: 1
+    area: sisli
+    lat: 41.07813
+    lon: 29.01121
+    note_ru: "Открытый молл у метро Левент"
+    note_en: "Open-air mall by Levent metro"
+    osm: "node/6760596685"
+  - id: ist-cevahir
+    name: "Cevahir"
+    type: mall
+    tier: 2
+    area: sisli
+    lat: 41.0626
+    lon: 28.99299
+    note_ru: "Огромный молл у метро Шишли"
+    note_en: "Huge mall by Şişli metro"
+    osm: "way/46962419"
+  - id: ist-istinyepark
+    name: "İstinyePark"
+    type: mall
+    tier: 1
+    area: sariyer
+    lat: 41.11033
+    lon: 29.03264
+    note_ru: "Молл с рынком и ресторанами"
+    note_en: "Mall with a food market"
+    osm: "way/163625174"
+  - id: ist-vadistanbul
+    name: "Vadistanbul"
+    type: mall
+    tier: 2
+    area: sariyer
+    lat: 41.10739
+    lon: 28.98748
+    note_ru: "Молл в долине, хаварай до метро"
+    note_en: "Valley mall, monorail to the metro"
+    osm: "way/655013017"
+  - id: ist-capacity
+    name: "Capacity"
+    type: mall
+    tier: 2
+    area: bakirkoy
+    lat: 40.9775
+    lon: 28.87129
+    note_ru: "Молл в центре Бакыркёя"
+    note_en: "Mall in central Bakırköy"
+    osm: "way/957439942"
+  - id: ist-marmara-park
+    name: "Marmara Park"
+    type: mall
+    tier: 2
+    area: beylikduzu
+    lat: 41.00968
+    lon: 28.65934
+    note_ru: "Главный молл запада, метробус рядом"
+    note_en: "The west side mall by the metrobus"
+    osm: "way/218513250"
+  - id: ist-watergarden
+    name: "Watergarden"
+    type: mall
+    tier: 2
+    area: atasehir
+    lat: 40.99764
+    lon: 29.09895
+    note_ru: "Рестораны вокруг фонтанов"
+    note_en: "Restaurants around fountains"
+    osm: "relation/15745066"
+  - id: ist-metropol
+    name: "Metropol Istanbul"
+    type: mall
+    tier: 1
+    area: atasehir
+    lat: 40.99417
+    lon: 29.12185
+    note_ru: "Молл у финансового центра"
+    note_en: "Mall by the finance centre"
+    osm: "node/6862325256"
+  - id: ist-hilltown
+    name: "Hilltown Küçükyalı"
+    type: mall
+    tier: 2
+    area: maltepe
+    lat: 40.95266
+    lon: 29.12203
+    note_ru: "Открытый молл на холме"
+    note_en: "Open-air mall on the hill"
+    osm: "way/660103529"
+  # --- Istanbul · market ---
+  - id: ist-sali-pazari
+    name: "Kadıköy Salı Pazarı"
+    type: market
+    tier: 1
+    area: kadikoy_moda
+    lat: 40.9976
+    lon: 29.05028
+    note_ru: "Большой рынок, главный день вторник"
+    note_en: "Big market, main day is Tuesday"
+    tags: [weekly]
+    osm: "way/286318732"
+  - id: ist-bomonti-pazar
+    name: "Bomonti (Feriköy) Market"
+    type: market
+    tier: 1
+    area: sisli
+    lat: 41.05668
+    lon: 28.98045
+    note_ru: "Сб органик, вс антиквариат"
+    note_en: "Organic on Sat, antiques on Sun"
+    tags: [weekly]
+    osm: "way/1206977438"
+  - id: ist-misir-carsisi
+    name: "Spice Bazaar"
+    type: market
+    tier: 2
+    area: fatih
+    lat: 41.01648
+    lon: 28.97054
+    note_ru: "Специи, сыр и сладости"
+    note_en: "Spices, cheese and sweets"
+    osm: "way/24234971"
+  - id: ist-kapali-carsi
+    name: "Grand Bazaar"
+    type: market
+    tier: 3
+    area: fatih
+    lat: 41.01095
+    lon: 28.96802
+    note_ru: "Ковры и сувениры, по воскресеньям закрыт"
+    note_en: "Carpets and gifts, closed on Sundays"
+    osm: "way/303807317"
+  # --- Istanbul · hospital ---
+  - id: ist-american-hospital
+    name: "American Hospital"
+    type: hospital
+    tier: 1
+    area: sisli
+    lat: 41.05338
+    lon: 28.99529
+    note_ru: "Частная, говорят по-английски"
+    note_en: "Private, English spoken"
+    tags: [24h, international]
+    osm: "node/2311684920"
+  - id: ist-memorial-sisli
+    name: "Memorial Şişli"
+    type: hospital
+    tier: 2
+    area: sisli
+    lat: 41.06165
+    lon: 28.9727
+    note_ru: "Частная многопрофильная"
+    note_en: "Private multi-specialty"
+    tags: [24h]
+    osm: "way/382843570"
+  - id: ist-acibadem-maslak
+    name: "Acıbadem Maslak"
+    type: hospital
+    tier: 1
+    area: sariyer
+    lat: 41.12752
+    lon: 29.02508
+    note_ru: "Частная, международный отдел"
+    note_en: "Private, international desk"
+    tags: [24h, international]
+    osm: "way/1319843595"
+  - id: ist-acibadem-kadikoy
+    name: "Acıbadem Kadıköy"
+    type: hospital
+    tier: 1
+    area: kadikoy_moda
+    lat: 41.00727
+    lon: 29.04289
+    note_ru: "Частная многопрофильная"
+    note_en: "Private multi-specialty"
+    tags: [24h]
+    osm: "way/237946576"
+  - id: ist-goztepe-sehir
+    name: "Göztepe City Hospital"
+    type: hospital
+    tier: 1
+    area: kadikoy_moda
+    lat: 40.98715
+    lon: 29.05652
+    note_ru: "Большая государственная больница"
+    note_en: "Large public hospital"
+    tags: [24h, public]
+    osm: "way/148469927"
+  - id: ist-liv-ulus
+    name: "Liv Hospital Ulus"
+    type: hospital
+    tier: 2
+    area: bebek_etiler
+    lat: 41.06089
+    lon: 29.02848
+    note_ru: "Частная у Левента"
+    note_en: "Private, near Levent"
+    tags: [24h]
+    osm: "way/403552357"
+  - id: ist-taksim-eah
+    name: "Taksim Training Hospital"
+    type: hospital
+    tier: 2
+    area: beyoglu
+    lat: 41.03311
+    lon: 28.98316
+    note_ru: "Государственная в Джихангире"
+    note_en: "Public, in Cihangir"
+    tags: [24h, public]
+    osm: "way/785092798"
+  - id: ist-sadi-konuk
+    name: "Bakırköy Sadi Konuk Hospital"
+    type: hospital
+    tier: 2
+    area: bakirkoy
+    lat: 40.99375
+    lon: 28.86535
+    note_ru: "Государственная"
+    note_en: "Public hospital"
+    tags: [24h, public]
+    osm: "way/397822277"
+  - id: ist-beylikduzu-devlet
+    name: "Beylikdüzü State Hospital"
+    type: hospital
+    tier: 2
+    area: beylikduzu
+    lat: 41.0148
+    lon: 28.62451
+    note_ru: "Государственная"
+    note_en: "Public hospital"
+    tags: [24h, public]
+    osm: "way/260613837"
+  - id: ist-acibadem-atasehir
+    name: "Acıbadem Ataşehir"
+    type: hospital
+    tier: 2
+    area: atasehir
+    lat: 40.99433
+    lon: 29.12681
+    note_ru: "Частная многопрофильная"
+    note_en: "Private multi-specialty"
+    tags: [24h]
+    osm: "way/732839951"
+  # --- Istanbul · pharmacy ---
+  - id: ist-moda-eczane
+    name: "Moda Eczanesi"
+    type: pharmacy
+    tier: 3
+    area: kadikoy_moda
+    lat: 40.98573
+    lon: 29.02533
+    note_ru: "Аптека на Мода-джаддеси"
+    note_en: "Pharmacy on Moda Caddesi"
+    osm: "node/6525503129"
+  - id: ist-rebul-eczane
+    name: "Rebul 1895 Eczanesi"
+    type: pharmacy
+    tier: 3
+    area: beyoglu
+    lat: 41.03581
+    lon: 28.98347
+    note_ru: "Историческая аптека у Таксима"
+    note_en: "Historic pharmacy near Taksim"
+    osm: "node/4829213630"
+  # --- Istanbul · coffee ---
+  - id: ist-petra
+    name: "Petra Roasting Gayrettepe"
+    type: coffee
+    tier: 1
+    area: besiktas
+    lat: 41.06209
+    lon: 29.00948
+    note_ru: "Обжарщики, удобно работать"
+    note_en: "Roastery, good for work"
+    osm: "node/5608761521"
+  - id: ist-montag
+    name: "Montag Coffee Roasters"
+    type: coffee
+    tier: 1
+    area: kadikoy_moda
+    lat: 40.99007
+    lon: 29.02418
+    note_ru: "Обжарщики в Кадыкёе"
+    note_en: "Roasters in Kadıköy"
+    osm: "node/4427092292"
+  - id: ist-coffee-department
+    name: "Coffee Department Balat"
+    type: coffee
+    tier: 1
+    area: fatih
+    lat: 41.03291
+    lon: 28.9458
+    note_ru: "Кофейня в Балате"
+    note_en: "Coffee shop in Balat"
+    osm: "node/4145039607"
+  - id: ist-kronotrop-moda
+    name: "Kronotrop Moda"
+    type: coffee
+    tier: 2
+    area: kadikoy_moda
+    lat: 40.986
+    lon: 29.02583
+    note_ru: "Известная сеть обжарщиков"
+    note_en: "Well-known roaster chain"
+    osm: "node/6900253528"
+  # --- Istanbul · food ---
+  - id: ist-ciya
+    name: "Çiya Sofrası"
+    type: food
+    tier: 1
+    area: kadikoy_moda
+    lat: 40.98935
+    lon: 29.02443
+    note_ru: "Анатолийская кухня, знают все"
+    note_en: "Anatolian food, a classic"
+    osm: "node/9869626517"
+  - id: ist-gulluoglu
+    name: "Karaköy Güllüoğlu"
+    type: food
+    tier: 1
+    area: beyoglu
+    lat: 41.02489
+    lon: 28.98096
+    note_ru: "Баклава на паромном причале"
+    note_en: "Baklava by the ferry pier"
+    osm: "node/4548658690"
+  - id: ist-karakoy-lokantasi
+    name: "Karaköy Lokantası"
+    type: food
+    tier: 1
+    area: beyoglu
+    lat: 41.02459
+    lon: 28.98003
+    note_ru: "Обеды и мезе"
+    note_en: "Lunch dishes and meze"
+    osm: "node/1898334690"
+  - id: ist-kanaat
+    name: "Kanaat Lokantası"
+    type: food
+    tier: 1
+    area: uskudar
+    lat: 41.02582
+    lon: 29.01647
+    note_ru: "Столовая старой школы"
+    note_en: "Old-school lokanta"
+    osm: "node/5427228422"
+  - id: ist-van-kahvalti
+    name: "Van Kahvaltı Evi"
+    type: food
+    tier: 2
+    area: beyoglu
+    lat: 41.03051
+    lon: 28.98247
+    note_ru: "Большой восточный завтрак"
+    note_en: "Big eastern breakfast"
+    osm: "node/3658718683"
+  # --- Istanbul · transit ---
+  - id: ist-kadikoy-ferry
+    name: "Kadıköy Ferry Pier"
+    type: transit
+    tier: 1
+    area: kadikoy_moda
+    lat: 40.99291
+    lon: 29.02287
+    note_ru: "Паромы в Европу весь день"
+    note_en: "Ferries to Europe all day"
+    osm: "way/560203763"
+  - id: ist-besiktas-ferry
+    name: "Beşiktaş Ferry Pier"
+    type: transit
+    tier: 1
+    area: besiktas
+    lat: 41.04004
+    lon: 29.00559
+    note_ru: "Паромы в Кадыкёй и Ускюдар"
+    note_en: "Ferries to Kadıköy and Üsküdar"
+    osm: "way/415337536"
+  - id: ist-uskudar-ferry
+    name: "Üsküdar Pier and Marmaray"
+    type: transit
+    tier: 1
+    area: uskudar
+    lat: 41.02814
+    lon: 29.01529
+    note_ru: "Паром, Мармарай и метро М5"
+    note_en: "Ferry, Marmaray and M5 metro"
+    osm: "node/6356616321"
+  - id: ist-bostanci-ferry
+    name: "Bostancı Ferry Pier"
+    type: transit
+    tier: 2
+    area: bagdat_caddesi
+    lat: 40.95156
+    lon: 29.09426
+    note_ru: "Паромы на острова"
+    note_en: "Ferries to the islands"
+    osm: "node/12606510007"
+  - id: ist-ayrilik-cesmesi
+    name: "Ayrılık Çeşmesi Station"
+    type: transit
+    tier: 1
+    area: kadikoy_moda
+    lat: 41.00008
+    lon: 29.03034
+    note_ru: "Пересадка Мармарай и М4"
+    note_en: "Marmaray and M4 interchange"
+    osm: "node/1898304351"
+  - id: ist-sogutlucesme
+    name: "Söğütlüçeşme Metrobus"
+    type: transit
+    tier: 2
+    area: kadikoy_moda
+    lat: 40.99172
+    lon: 29.03781
+    note_ru: "Начало метробуса в Европу"
+    note_en: "Metrobus terminus to Europe"
+    osm: "way/1088320811"
+  - id: ist-4levent
+    name: "4. Levent Metro"
+    type: transit
+    tier: 1
+    area: sisli
+    lat: 41.08611
+    lon: 29.00717
+    note_ru: "Метро М2 и М6"
+    note_en: "M2 and M6 metro"
+    osm: "node/7725394063"
+  - id: ist-taksim
+    name: "Taksim Square"
+    type: transit
+    tier: 1
+    area: beyoglu
+    lat: 41.03783
+    lon: 28.98502
+    note_ru: "Метро М2 и фуникулёр"
+    note_en: "M2 metro and funicular"
+    osm: "relation/4473230"
+  - id: ist-nurtepe
+    name: "Nurtepe M7 Station"
+    type: transit
+    tier: 2
+    area: kagithane
+    lat: 41.07986
+    lon: 28.96348
+    note_ru: "Метро М7"
+    note_en: "M7 metro"
+    osm: "node/6507303852"
+  # --- Istanbul · daytrip ---
+  - id: ist-buyukada
+    name: "Büyükada Pier"
+    type: daytrip
+    tier: 1
+    area: trip
+    lat: 40.87494
+    lon: 29.1283
+    note_ru: "Остров без машин, паром из города"
+    note_en: "Car-free island by ferry"
+    osm: "way/495802555"
+  - id: ist-belgrad
+    name: "Belgrad Forest"
+    type: daytrip
+    tier: 1
+    area: trip
+    lat: 41.18662
+    lon: 28.93355
+    note_ru: "Бег и пикники в лесу"
+    note_en: "Forest runs and picnics"
+    osm: "relation/8845862"
+  - id: ist-polonezkoy
+    name: "Polonezköy"
+    type: daytrip
+    tier: 2
+    area: trip
+    lat: 41.11004
+    lon: 29.21181
+    note_ru: "Деревня в лесу, завтраки"
+    note_en: "Forest village, long breakfasts"
+    osm: "relation/9479803"
+  - id: ist-sile
+    name: "Şile Lighthouse"
+    type: daytrip
+    tier: 2
+    area: trip
+    lat: 41.17789
+    lon: 29.61651
+    note_ru: "Чёрное море и маяк"
+    note_en: "Black Sea town with a lighthouse"
+    osm: "way/693889618"
+  - id: ist-rumeli-feneri
+    name: "Rumeli Feneri Fortress"
+    type: daytrip
+    tier: 2
+    area: sariyer
+    lat: 41.23762
+    lon: 29.11107
+    note_ru: "Крепость у выхода Босфора"
+    note_en: "Fortress where the Bosphorus ends"
+    osm: "way/31619713"
+  # --- Antalya and Alanya · beach ---
+  - id: ant-konyaalti-beach
+    name: "Konyaaltı Beach"
+    type: beach
+    tier: 1
+    area: konyaalti
+    lat: 36.86477
+    lon: 30.64493
+    note_ru: "Длинная галька под горами"
+    note_en: "Long pebble beach under mountains"
+    tags: [swim, sunset]
+    osm: "relation/7447994"
+  - id: ant-sarisu-beach
+    name: "Sarısu Beach"
+    type: beach
+    tier: 2
+    area: konyaalti
+    lat: 36.82579
+    lon: 30.59935
+    note_ru: "Тише, у порта и сосен"
+    note_en: "Quieter, pines by the port"
+    tags: [swim]
+    osm: "relation/7480660"
+  - id: ant-lara-beach
+    name: "Lara Beach"
+    type: beach
+    tier: 1
+    area: lara
+    lat: 36.84933
+    lon: 30.8345
+    note_ru: "Широкий песок, мелко"
+    note_en: "Wide sand, shallow water"
+    tags: [swim, sand]
+    osm: "way/120444429"
+  - id: ant-kundu-beach
+    name: "Kundu Beach"
+    type: beach
+    tier: 2
+    area: altintas
+    lat: 36.85243
+    lon: 30.8689
+    note_ru: "Песок у отелей"
+    note_en: "Sand by the resorts"
+    tags: [swim, sand]
+    osm: "way/120444428"
+  - id: ant-cleopatra-beach
+    name: "Cleopatra Beach"
+    type: beach
+    tier: 1
+    area: alanya_center
+    lat: 36.5483
+    lon: 31.97999
+    note_ru: "Визитка Аланьи, чистая вода"
+    note_en: "Alanya icon, clear water"
+    tags: [swim]
+    osm: "way/308856447"
+  - id: ant-damlatas-beach
+    name: "Damlataş Beach"
+    type: beach
+    tier: 2
+    area: alanya_center
+    lat: 36.54166
+    lon: 31.98829
+    note_ru: "Под крепостью, рядом пещера"
+    note_en: "Under the castle, cave next door"
+    tags: [swim]
+    osm: "way/736593508"
+  - id: ant-keykubat-beach
+    name: "Keykubat Beach"
+    type: beach
+    tier: 1
+    area: alanya_center
+    lat: 36.53933
+    lon: 32.0249
+    note_ru: "Песок вдоль набережной"
+    note_en: "Sand along the promenade"
+    tags: [swim, sand]
+    osm: "relation/12184698"
+  - id: ant-incekum-beach
+    name: "İncekum Beach"
+    type: beach
+    tier: 2
+    area: trip
+    lat: 36.63526
+    lon: 31.74984
+    note_ru: "Мелкий песок, 25 минут от Аланьи"
+    note_en: "Fine sand, 25 min from Alanya"
+    tags: [swim, sand]
+    osm: "way/285017296"
+  - id: ant-cirali-beach
+    name: "Çıralı Beach"
+    type: beach
+    tier: 1
+    area: trip
+    lat: 36.40851
+    lon: 30.48013
+    note_ru: "Дикая бухта, черепахи"
+    note_en: "Wild bay with turtles"
+    tags: [swim]
+    osm: "way/28320583"
+  # --- Antalya and Alanya · park ---
+  - id: ant-karaalioglu
+    name: "Karaalioğlu Park"
+    type: park
+    tier: 1
+    area: kaleici_center
+    lat: 36.87968
+    lon: 30.70481
+    note_ru: "Парк на скалах, закаты"
+    note_en: "Cliff park with sunsets"
+    tags: [sunset]
+    osm: "way/110321827"
+  - id: ant-ataturk-park
+    name: "Atatürk Culture Park"
+    type: park
+    tier: 1
+    area: konyaalti
+    lat: 36.87255
+    lon: 30.65549
+    note_ru: "Большой парк над пляжем"
+    note_en: "Big park above the beach"
+    osm: "relation/8398636"
+  - id: ant-duden-lower
+    name: "Lower Düden Waterfall"
+    type: park
+    tier: 1
+    area: lara
+    lat: 36.85089
+    lon: 30.78314
+    note_ru: "Водопад падает в море"
+    note_en: "Waterfall into the sea"
+    osm: "node/13328587763"
+  - id: ant-duden-upper
+    name: "Düden Waterfall"
+    type: park
+    tier: 2
+    area: kepez
+    lat: 36.96483
+    lon: 30.72666
+    note_ru: "Прохлада в жару"
+    note_en: "Cool spot in the heat"
+    osm: "node/1238850237"
+  - id: ant-kent-meydani
+    name: "Kepez City Square Park"
+    type: park
+    tier: 3
+    area: kepez
+    lat: 36.92596
+    lon: 30.70491
+    note_ru: "Парк у домов"
+    note_en: "Neighbourhood park"
+    osm: "way/1070686074"
+  # --- Antalya and Alanya · coworking ---
+  - id: ant-lara-coworking
+    name: "LARA Coworking"
+    type: coworking
+    tier: 1
+    area: lara
+    lat: 36.85573
+    lon: 30.78032
+    note_ru: "Коворкинг у моря"
+    note_en: "Coworking by the sea"
+    osm: "node/10251092809"
+  # --- Antalya and Alanya · gym ---
+  - id: ant-macfit-erasta
+    name: "MACFit Erasta"
+    type: gym
+    tier: 2
+    area: kepez
+    lat: 36.90848
+    lon: 30.66494
+    note_ru: "Сетевой зал в молле"
+    note_en: "Chain gym in the mall"
+    osm: "node/11957702945"
+  - id: ant-macfit-lara
+    name: "MACFit Lara"
+    type: gym
+    tier: 1
+    area: lara
+    lat: 36.86436
+    lon: 30.72947
+    note_ru: "Сетевой зал в Ширинъялы"
+    note_en: "Chain gym in Şirinyalı"
+    osm: "node/14389888702"
+  - id: ant-talo-fitness
+    name: "Talo Fitness Club"
+    type: gym
+    tier: 2
+    area: konyaalti
+    lat: 36.85508
+    lon: 30.61301
+    note_ru: "Зал в Лимане"
+    note_en: "Gym in Liman"
+    osm: "node/11218531437"
+  - id: ant-dragon-gym
+    name: "Dragon Gym Mahmutlar"
+    type: gym
+    tier: 2
+    area: alanya_mahmutlar
+    lat: 36.47932
+    lon: 32.10926
+    note_ru: "Зал в Махмутларе"
+    note_en: "Gym in Mahmutlar"
+    osm: "node/10678151051"
+  # --- Antalya and Alanya · mall ---
+  - id: ant-migros-5m
+    name: "5M Migros Mall"
+    type: mall
+    tier: 1
+    area: konyaalti
+    lat: 36.88246
+    lon: 30.65967
+    note_ru: "Большой молл у пляжа"
+    note_en: "Big mall by the beach"
+    osm: "way/220067296"
+  - id: ant-markantalya
+    name: "MarkAntalya"
+    type: mall
+    tier: 1
+    area: kaleici_center
+    lat: 36.89292
+    lon: 30.70404
+    note_ru: "Молл в центре, трамвай рядом"
+    note_en: "Central mall on the tram"
+    osm: "way/1152366389"
+  - id: ant-terracity
+    name: "TerraCity"
+    type: mall
+    tier: 1
+    area: lara
+    lat: 36.85248
+    lon: 30.75717
+    note_ru: "Главный молл Лары"
+    note_en: "The main mall in Lara"
+    osm: "way/168667578"
+  - id: ant-erasta
+    name: "Erasta"
+    type: mall
+    tier: 2
+    area: kepez
+    lat: 36.90732
+    lon: 30.66523
+    note_ru: "Молл у университета"
+    note_en: "Mall near the university"
+    osm: "way/432144670"
+  - id: ant-ozdilek
+    name: "Özdilekpark"
+    type: mall
+    tier: 2
+    area: kepez
+    lat: 36.91039
+    lon: 30.67753
+    note_ru: "Молл с гипермаркетом"
+    note_en: "Mall with a hypermarket"
+    osm: "way/228116489"
+  - id: ant-mall-of-antalya
+    name: "Mall of Antalya"
+    type: mall
+    tier: 2
+    area: kepez
+    lat: 36.92197
+    lon: 30.78568
+    note_ru: "Молл у аэропорта"
+    note_en: "Mall near the airport"
+    osm: "way/492731205"
+  - id: ant-agora
+    name: "Agora Antalya"
+    type: mall
+    tier: 2
+    area: kepez
+    lat: 36.91492
+    lon: 30.77221
+    note_ru: "Новый большой молл"
+    note_en: "New large mall"
+    osm: "way/648491949"
+  - id: ant-alanyum
+    name: "Alanyum"
+    type: mall
+    tier: 1
+    area: alanya_center
+    lat: 36.54357
+    lon: 32.03206
+    note_ru: "Главный молл Аланьи"
+    note_en: "The main mall of Alanya"
+    osm: "way/485953119"
+  # --- Antalya and Alanya · supermarket ---
+  - id: ant-migros-hurma
+    name: "Migros Hurma"
+    type: supermarket
+    tier: 2
+    area: konyaalti
+    lat: 36.85931
+    lon: 30.60578
+    note_ru: "Супермаркет на Богачае"
+    note_en: "Supermarket by Boğaçay"
+    osm: "node/5407668298"
+  - id: ant-macro-liman
+    name: "Macrocenter Liman"
+    type: supermarket
+    tier: 2
+    area: konyaalti
+    lat: 36.84831
+    lon: 30.61233
+    note_ru: "Импортные продукты"
+    note_en: "Imported groceries"
+    osm: "node/6533326083"
+  - id: ant-carrefour-center
+    name: "CarrefourSA Yüksekalan"
+    type: supermarket
+    tier: 3
+    area: kaleici_center
+    lat: 36.88901
+    lon: 30.71204
+    note_ru: "Супермаркет в центре"
+    note_en: "Central supermarket"
+    osm: "node/3836481357"
+  - id: ant-migros-fener
+    name: "Migros Fener"
+    type: supermarket
+    tier: 2
+    area: lara
+    lat: 36.85786
+    lon: 30.75972
+    note_ru: "Супермаркет в Ларе"
+    note_en: "Supermarket in Lara"
+    osm: "node/6853610980"
+  - id: ant-migros-kundu
+    name: "Migros Kundu"
+    type: supermarket
+    tier: 2
+    area: altintas
+    lat: 36.85812
+    lon: 30.86799
+    note_ru: "Супермаркет на Лара-джаддеси"
+    note_en: "Supermarket on Lara Caddesi"
+    osm: "node/5258242441"
+  - id: ant-migros-saray
+    name: "Migros Saray"
+    type: supermarket
+    tier: 2
+    area: alanya_center
+    lat: 36.54505
+    lon: 31.98886
+    note_ru: "Супермаркет у Клеопатры"
+    note_en: "Supermarket near Cleopatra"
+    osm: "node/663246950"
+  - id: ant-5m-migros-alanya
+    name: "5M Migros Alanya"
+    type: supermarket
+    tier: 1
+    area: alanya_oba
+    lat: 36.54607
+    lon: 32.02633
+    note_ru: "Гипермаркет"
+    note_en: "Hypermarket"
+    osm: "node/9022452397"
+  - id: ant-mmm-migros-mahmutlar
+    name: "MMM Migros Mahmutlar"
+    type: supermarket
+    tier: 1
+    area: alanya_mahmutlar
+    lat: 36.49396
+    lon: 32.09019
+    note_ru: "Большой супермаркет"
+    note_en: "Large supermarket"
+    osm: "node/4407194189"
+  # --- Antalya and Alanya · market ---
+  - id: ant-liman-pazar
+    name: "Liman Tuesday Market"
+    type: market
+    tier: 1
+    area: konyaalti
+    lat: 36.85261
+    lon: 30.61409
+    note_ru: "Рынок по вторникам"
+    note_en: "Market on Tuesdays"
+    tags: [weekly]
+    osm: "node/6807742785"
+  - id: ant-altinkum-pazar
+    name: "Altınkum Market"
+    type: market
+    tier: 2
+    area: konyaalti
+    lat: 36.86945
+    lon: 30.63158
+    note_ru: "Районный рынок"
+    note_en: "Neighbourhood market"
+    tags: [weekly]
+    osm: "way/431525944"
+  - id: ant-guzeloba-pazar
+    name: "Güzeloba Friday Market"
+    type: market
+    tier: 1
+    area: lara
+    lat: 36.85903
+    lon: 30.7931
+    note_ru: "Рынок по пятницам"
+    note_en: "Market on Fridays"
+    tags: [weekly]
+    osm: "way/431562262"
+  - id: ant-kizilarik-pazar
+    name: "Kızılarık Tuesday Market"
+    type: market
+    tier: 2
+    area: kaleici_center
+    lat: 36.90813
+    lon: 30.72039
+    note_ru: "Рынок по вторникам"
+    note_en: "Market on Tuesdays"
+    tags: [weekly]
+    osm: "way/1165525256"
+  - id: ant-alanya-cuma
+    name: "Alanya Friday Market"
+    type: market
+    tier: 1
+    area: alanya_center
+    lat: 36.54557
+    lon: 31.99781
+    note_ru: "Пятничный рынок в центре"
+    note_en: "Friday market in the centre"
+    tags: [weekly]
+    osm: "node/722000262"
+  - id: ant-mahmutlar-pazar
+    name: "Mahmutlar Saturday Market"
+    type: market
+    tier: 1
+    area: alanya_mahmutlar
+    lat: 36.48845
+    lon: 32.09791
+    note_ru: "Рынок по субботам"
+    note_en: "Market on Saturdays"
+    tags: [weekly]
+    osm: "way/103196010"
+  # --- Antalya and Alanya · hospital ---
+  - id: ant-eah
+    name: "Antalya Training Hospital"
+    type: hospital
+    tier: 1
+    area: kaleici_center
+    lat: 36.88981
+    lon: 30.67824
+    note_ru: "Государственная, в центре"
+    note_en: "Public, central"
+    tags: [24h, public]
+    osm: "way/321804048"
+  - id: ant-akdeniz-uni
+    name: "Akdeniz University Hospital"
+    type: hospital
+    tier: 1
+    area: konyaalti
+    lat: 36.89749
+    lon: 30.66262
+    note_ru: "Университетская"
+    note_en: "University hospital"
+    tags: [public]
+    osm: "way/368404977"
+  - id: ant-sehir
+    name: "Antalya City Hospital"
+    type: hospital
+    tier: 1
+    area: kepez
+    lat: 36.95339
+    lon: 30.66668
+    note_ru: "Новая городская больница"
+    note_en: "New city hospital"
+    tags: [24h, public]
+    osm: "way/1302089690"
+  - id: ant-memorial
+    name: "Memorial Antalya"
+    type: hospital
+    tier: 1
+    area: kepez
+    lat: 36.91766
+    lon: 30.6935
+    note_ru: "Частная многопрофильная"
+    note_en: "Private multi-specialty"
+    tags: [24h, international]
+    osm: "way/651590513"
+  - id: ant-medical-park
+    name: "Medical Park Antalya"
+    type: hospital
+    tier: 2
+    area: lara
+    lat: 36.8566
+    lon: 30.74683
+    note_ru: "Частная в Ларе"
+    note_en: "Private, in Lara"
+    tags: [24h]
+    osm: "node/1304981007"
+  - id: ant-lara-anadolu
+    name: "Lara Anadolu Hospital"
+    type: hospital
+    tier: 2
+    area: lara
+    lat: 36.85886
+    lon: 30.79397
+    note_ru: "Частная у аэропорта"
+    note_en: "Private, near the airport"
+    tags: [24h, international]
+    osm: "way/657811575"
+  - id: ant-olimpos
+    name: "Olimpos Hospital"
+    type: hospital
+    tier: 2
+    area: konyaalti
+    lat: 36.87096
+    lon: 30.63427
+    note_ru: "Частная в Коньяалты"
+    note_en: "Private, in Konyaaltı"
+    osm: "way/368408060"
+  - id: ant-alanya-anadolu
+    name: "Alanya Anadolu Hospital"
+    type: hospital
+    tier: 1
+    area: alanya_center
+    lat: 36.55553
+    lon: 31.99068
+    note_ru: "Частная, работают с туристами"
+    note_en: "Private, used to tourists"
+    tags: [24h, international]
+    osm: "way/314811573"
+  - id: ant-alanya-yasam
+    name: "Yaşam Hospital Alanya"
+    type: hospital
+    tier: 2
+    area: alanya_center
+    lat: 36.54768
+    lon: 32.0017
+    note_ru: "Частная в центре"
+    note_en: "Private, central"
+    tags: [24h]
+    osm: "way/367597704"
+  # --- Antalya and Alanya · pharmacy ---
+  - id: ant-selmin-eczane
+    name: "Eczane Selmin"
+    type: pharmacy
+    tier: 3
+    area: konyaalti
+    lat: 36.86935
+    lon: 30.6286
+    note_ru: "Аптека в Гюрсу"
+    note_en: "Pharmacy in Gürsu"
+    osm: "node/10763730987"
+  - id: ant-gul-eczane
+    name: "Gül Eczanesi"
+    type: pharmacy
+    tier: 3
+    area: alanya_center
+    lat: 36.54207
+    lon: 31.99649
+    note_ru: "Аптека в центре Аланьи"
+    note_en: "Pharmacy in central Alanya"
+    osm: "node/4958333921"
+  # --- Antalya and Alanya · food ---
+  - id: ant-7mehmet
+    name: "7 Mehmet"
+    type: food
+    tier: 1
+    area: kaleici_center
+    lat: 36.88098
+    lon: 30.6634
+    note_ru: "Знаменитая анталийская кухня"
+    note_en: "Famous Antalya kitchen"
+    osm: "node/3569129293"
+  - id: ant-kumrucu
+    name: "Kaleiçi Kumrucusu"
+    type: food
+    tier: 2
+    area: kaleici_center
+    lat: 36.88395
+    lon: 30.70588
+    note_ru: "Быстрые тёплые сэндвичи"
+    note_en: "Quick warm sandwiches"
+    osm: "node/10220058997"
+  # --- Antalya and Alanya · daytrip ---
+  - id: ant-old-harbour
+    name: "Old Harbour"
+    type: daytrip
+    tier: 1
+    area: kaleici_center
+    lat: 36.88436
+    lon: 30.70215
+    note_ru: "Лодки и вид на бухту"
+    note_en: "Boats and the bay view"
+    osm: "node/1420290795"
+  - id: ant-museum
+    name: "Antalya Museum"
+    type: daytrip
+    tier: 2
+    area: kaleici_center
+    lat: 36.88577
+    lon: 30.67976
+    note_ru: "Античные статуи"
+    note_en: "Ancient sculpture"
+    osm: "way/435948613"
+  - id: ant-phaselis
+    name: "Phaselis"
+    type: daytrip
+    tier: 1
+    area: trip
+    lat: 36.52281
+    lon: 30.55274
+    note_ru: "Руины и три бухты"
+    note_en: "Ruins and three bays"
+    osm: "relation/9978345"
+  - id: ant-termessos
+    name: "Termessos (Güllük Dağı)"
+    type: daytrip
+    tier: 1
+    area: trip
+    lat: 36.98563
+    lon: 30.47945
+    note_ru: "Город в горах"
+    note_en: "City in the mountains"
+    osm: "way/126616427"
+  - id: ant-olympos-teleferik
+    name: "Olympos Cable Car"
+    type: daytrip
+    tier: 2
+    area: trip
+    lat: 36.54088
+    lon: 30.48687
+    note_ru: "Канатка на Тахталы"
+    note_en: "Cable car to Tahtalı"
+    osm: "node/432009306"
+  - id: ant-perge
+    name: "Perge"
+    type: daytrip
+    tier: 2
+    area: trip
+    lat: 36.96447
+    lon: 30.85487
+    note_ru: "Античный город рядом"
+    note_en: "Ancient city nearby"
+    osm: "way/131469283"
+  - id: ant-aspendos
+    name: "Aspendos"
+    type: daytrip
+    tier: 1
+    area: trip
+    lat: 36.9404
+    lon: 31.16969
+    note_ru: "Римский театр"
+    note_en: "Roman theatre"
+    osm: "way/131469472"
+  - id: ant-side
+    name: "Side Old Town"
+    type: daytrip
+    tier: 1
+    area: trip
+    lat: 36.76801
+    lon: 31.39049
+    note_ru: "Театр и храм у моря"
+    note_en: "Theatre and temple by the sea"
+    osm: "way/476981098"
+  - id: ant-kursunlu
+    name: "Kurşunlu Waterfall"
+    type: daytrip
+    tier: 2
+    area: trip
+    lat: 37.00235
+    lon: 30.82015
+    note_ru: "Лес и водопад"
+    note_en: "Forest and waterfall"
+    osm: "way/131469378"
+  - id: ant-koprulu
+    name: "Köprülü Canyon"
+    type: daytrip
+    tier: 1
+    area: trip
+    lat: 37.18769
+    lon: 31.18045
+    note_ru: "Рафтинг"
+    note_en: "Rafting"
+    osm: "node/311043250"
+  - id: ant-geyikbayiri
+    name: "Geyikbayırı"
+    type: daytrip
+    tier: 2
+    area: trip
+    lat: 36.87605
+    lon: 30.45887
+    note_ru: "Скалолазание и прохлада"
+    note_en: "Climbing and cooler air"
+    osm: "node/1411384101"
+  - id: ant-alanya-castle
+    name: "Alanya Castle"
+    type: daytrip
+    tier: 1
+    area: alanya_center
+    lat: 36.53311
+    lon: 31.99056
+    note_ru: "Крепость и закат"
+    note_en: "Castle and sunset"
+    tags: [sunset]
+    osm: "node/475024457"
+  - id: ant-sapadere
+    name: "Sapadere Canyon"
+    type: daytrip
+    tier: 1
+    area: trip
+    lat: 36.53021
+    lon: 32.31448
+    note_ru: "Каньон с холодной водой"
+    note_en: "Canyon with cold water"
+    osm: "way/1120762474"
+  - id: ant-dim-cave
+    name: "Dim Cave"
+    type: daytrip
+    tier: 2
+    area: trip
+    lat: 36.53916
+    lon: 32.10979
+    note_ru: "Пещера над долиной Дим"
+    note_en: "Cave above the Dim valley"
+    osm: "node/715290197"

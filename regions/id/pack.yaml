@@ -1,0 +1,141 @@
+# Indonesia without Bali (Bali is its own pack: regions/bali). Indonesia-wide law is the same; it is repeated and rechecked in rules.md.
+# First city: Jakarta with the BSD and Alam Sutera suburbs. Desk research of 25.11.2026, no first-hand search here yet.
+id: id
+name: {en: Indonesia, ru: Индонезия, id: Indonesia}
+country: {code: ID, name: {en: Indonesia, ru: Индонезия}}
+currency: IDR
+drive: car                  # how people get around: scooter (default) | car
+homes: apartments           # what people usually look at (the project line)
+currency_notes:
+  - "Prices are quoted in millions: 12 jt = 12 juta = 12M = 12 000 000 IDR. About 18,200 IDR per USD on 25.11.2026 (expat.or.id widget)"
+  - "Always ask per bulan or per tahun: more than half of apartment ads and nine of ten house ads quote a YEAR (99.co, 25.11.2026)"
+  - "USD prices exist at the top end; by law payment inside Indonesia is in rupiah, fix the rate in the contract"
+languages:                 # languages to write to landlords/agents, in order of usefulness
+  - {code: id, note: "owners, kost keepers and most agents on rumah123, 99.co and Mamikos; short and polite, Pak/Bu"}
+  - {code: en, note: "agents of expensive apartments, serviced apartments, coliving operators"}
+  - {code: ru, note: "rare in Jakarta; for a Russian-speaking owner or for people in the chat"}
+timezone: Asia/Jakarta      # WIB, UTC+7, no DST
+owner_docs: {en: "the unit's title (SHMSRS or PPJB, for a house SHM or HGB) and the owner's KTP", ru: "документ на квартиру (SHMSRS или PPJB, на дом SHM или HGB) и KTP хозяина"}
+units: {area: m2, price_period: month}
+price_period_aliases:
+  month: [bulanan, per bulan, /bln, monthly, в месяц]
+  quarter: [per 3 bulan, triwulan, quarterly]
+  year: [tahunan, per tahun, /thn, yearly, annual, в год]
+
+listing_fields:            # added to every listing card
+  home_type: {type: enum, values: [apartment, house, townhouse, kost_room, coliving_room, serviced_apartment], ask: true, note: "kost = a room in a boarding house; apartemen = a flat in a managed tower; rumah = a house"}
+  price_quoted_per: {type: enum, values: [month, quarter, year], ask: true, note: "normalise to a month before comparing"}
+  payment_terms: {type: enum, values: [monthly, 3m_upfront, 6m_upfront, yearly_upfront, 2y_upfront], ask: true}
+  ipl_included: {type: enum, values: ["yes", "no", unknown], ask: true, note: "service charge / iuran pengelolaan lingkungan"}
+  flood_history: {type: enum, values: [dry, street_floods, building_flooded, unknown], ask: true, note: "street, lobby, basement; ask for the year"}
+  station_walk_min: {type: int, note: "minutes on foot to MRT, LRT or KRL; none = car life"}
+  tower_floor: {type: string, note: "tower and floor, e.g. Tower B / 18"}
+  furnished: {type: enum, values: [full, semi, none], note: "full = furniture and appliances; semi = AC and kitchen set"}
+  electricity: {type: enum, values: [token_pln, postpaid_pln, building_bill, included], ask: true}
+  power_capacity_va: {type: int, note: "1300-2200 VA studios, 3500-7700 VA bigger flats"}
+  water: {type: enum, values: [pam, building, well, mixed], note: "towers bill per m3 at their own rate"}
+  hot_water: {type: bool, note: "missing in many cheap units"}
+  internet: {type: string, note: "the building may allow one or two providers only"}
+  min_term: {type: string}
+  deposit: {type: string, note: "amount, return term"}
+  building_rules: {type: string, note: "guests, overnight guests, couples' papers, pets, moving hours, fit-out deposit"}
+  couple_ok: {type: enum, values: ["yes", "papers_asked", "no", unknown], note: "kost and some towers ask for a marriage certificate"}
+  apoa_by_owner: {type: enum, values: ["yes", "no", unknown], ask: true, note: "the owner or manager reports foreign tenants"}
+  parking: {type: enum, values: [car_included, car_paid, motorbike, none]}
+  available_from: {type: date}
+  sublease: {type: bool, note: "a tenant re-renting; owner consent needed"}
+  pets_allowed: {type: enum, values: ["yes", "no", ask]}
+
+brief_questions:           # extra questions for the search brief
+  - id: home_type
+    text: {en: "Apartment in a tower, whole house, or a room in a kost / coliving?", ru: "Квартира в башне, целый дом или комната в кост / коливинге?"}
+    options: [apartment, house, room, any]
+  - id: commute
+    text: {en: "Where will you go most days, and how: metro, car or motorbike taxi?", ru: "Куда будете ездить чаще всего и на чём: метро, машина, байк-такси?"}
+  - id: near_station
+    text: {en: "Must it be within 10 minutes on foot of MRT, LRT or KRL?", ru: "Нужно, чтобы до метро, LRT или электрички было до 10 минут пешком?"}
+    options: [required, nice, "no"]
+  - id: payment_upfront
+    text: {en: "Can you pay a year upfront, 3-6 months, or monthly only?", ru: "Готовы платить за год вперёд, за 3-6 месяцев или только помесячно?"}
+    options: [monthly_only, 3m_ok, 6m_ok, yearly_ok]
+  - id: budget_all_in
+    text: {en: "Is the budget with service charge, power and water or without?", ru: "Бюджет вместе с сервисным сбором, светом и водой или без?"}
+    options: [all_in, rent_only]
+  - id: who_lives
+    text: {en: "Who will live there: a couple, friends, a family? Some buildings and kost have rules for guests and couples", ru: "Кто будет жить: пара, друзья, семья? У некоторых домов и кост есть правила про гостей и пары"}
+  - id: furnished
+    text: {en: "Fully furnished, or will you buy furniture?", ru: "С мебелью или купите свою?"}
+    options: [full, semi, none]
+  - id: permits
+    text: {en: "Which stay permit will you be on and until when (a visit visa or a KITAS)? Only the type and the date", ru: "На каком разрешении будете жить и до какой даты (туристическая или гостевая виза, KITAS)? Только тип и дату"}
+    options: [visit, kitas, not_yet]
+  - id: pets
+    text: {en: "Any pets?", ru: "Животные будут?"}
+    options: ["yes", "no"]
+
+typical_terms:
+  min_term: "Apartments usually 12 months, 3-6 months for more money; houses 1-2 years; kost and coliving by the month. In Jakarta towers one-month lets are banned by the model building rules (rules.md, section 9)"
+  deposit: "Apartments 1-2 months' rent, kost up to 1 month, Travelio a bond; no legal cap and no legal return term. Operators can take up to 60 working days to return it (Travelio FAQ), so write a date"
+  advance: "The old norm is a year upfront (houses 1-2 years, expat.or.id 2026-05-15); apartments are softer in 2026, 3-6 months is negotiable and monthly exists through operators and flexible owners"
+  agent_fee: "Normally paid by the owner, about a month of a yearly lease; some expat agents ask the tenant for half a month (Asia Lifestyle, 2026-01-24). Ask before the first viewing"
+  utilities: "Tenant: electricity (PLN token or the building's bill), water, internet. Service charge (IPL) should be the owner's, check every ad. Kost: often all included except an AC meter"
+  payment_methods: [bank_transfer_local, cash_idr, wise, card_operator_only]
+  payment_notes: "Transfer to the owner's or the company's account (BCA, Mandiri, BNI); the name must match. A signed kwitansi for cash, Rp10,000 meterai above Rp5M"
+
+red_flags:                 # phrases or situations that mean "skip" or "careful"
+  - {pattern: "per tahun|/thn|tahunan|bayar 1 tahun|yearly", why: "the figure is for a year or the year is paid at once; divide by 12 and ask about 3-month payment"}
+  - {pattern: "harian|daily|per malam|transit|3 jam", why: "daily lets are against the Jakarta tower rules; noise, police checks, and you can lose the deal"}
+  - {pattern: "DP dulu|booking fee|transfer untuk keep|bayar dulu baru survei", why: "money before a viewing is the main scam"}
+  - {pattern: "khusus karyawan|khusus putri|khusus putra|muslim only|syariah", why: "a kost for one group only; move on politely"}
+  - {pattern: "bebas banjir", why: "'flood-free' is in every second ad; check the street on the flood map and ask the guard"}
+  - {pattern: "exclude IPL|belum IPL|di luar service charge|\\+\\+", why: "add the service charge before comparing"}
+  - {pattern: "oper kontrak|over kontrak|sublease|пересдаю", why: "a tenant re-renting: owner consent, dates, deposit holder"}
+  - {pattern: "pemilik di luar negeri|owner abroad|admin yang urus", why: "nobody can be checked on site; see scam.md"}
+  - {pattern: "harga nego murah|di bawah pasaran|below market", why: "stolen photos are likely; a 2BR in the centre for 2-3M does not exist"}
+  - {pattern: "wajib surat nikah", why: "the building or kost asks couples for a marriage certificate"}
+  - {pattern: "unfurnished|kosongan", why: "no furniture, often no AC and no hot water"}
+  - {pattern: "renovasi|proyek|pembangunan", why: "fit-out or construction noise around; ask for how long"}
+
+scams:                     # common scams with how to avoid
+  - name: "Fake unit or kost with stolen photos, deposit before viewing"
+    how_to_avoid: "No money before a viewing or a live video; reverse image search; call the building management and ask if the unit and the owner exist"
+  - name: "Agent or 'admin' renting a unit that is not theirs"
+    how_to_avoid: "Owner's KTP and SHMSRS / PPJB (names match), a letter of authority for an agent, a check with the management office (P3SRS or badan pengelola)"
+  - name: "Letting beyond the right to let (a tenant or an ex-agent)"
+    how_to_avoid: "See the owner's contract and its end date; owner's written consent to a sublet"
+  - name: "Deposit kept for 'cleaning' and 'damage'"
+    how_to_avoid: "Move-in video, signed inventory, a return date and a price list of deductions in the contract"
+  - name: "Unpaid service charge: the building cuts power or the access card"
+    how_to_avoid: "Ask the owner for a paid IPL statement; a clause that you may pay it and deduct"
+  - name: "Marked-up electricity and water"
+    how_to_avoid: "PLN token or the building's printed rate; last month's invoice before signing"
+  - name: "Fake verification code or link 'from the portal'"
+    how_to_avoid: "Portals never ask for OTP codes; keep the talk in the portal chat until the viewing"
+
+legal_flags:               # things the agent must check or warn about; details in rules.md
+  - {id: written_agreement, text: "A written lease (bilingual EN/ID ideal), both sign, Rp10,000 meterai. In Jakarta towers a written lease is also the proof of lawful occupancy (Pergub 132/2018 as amended, art. 23).", when: "before paying"}
+  - {id: right_to_rent, text: "Owner's KTP matches SHMSRS / PPJB (flat) or SHM / HGB (house); an agent has a letter of authority; the account name matches.", when: "before paying"}
+  - {id: building_rules, text: "Model tower rules in Jakarta: letting only in 3-month blocks, no daily, weekly or one-month lets, the owner registers the tenant with the association, and a clause against unmarried couples in let units. Ask the management office how it is applied.", when: "before signing"}
+  - {id: apoa_reporting, text: "Lodging owners and managers report foreign guests in APOA (Immigration, 2025; South Jakarta Immigration names apartment owners too). The 24-hour term and whether kost are included: unverified. Get the owner's yes in writing.", when: "before signing"}
+  - {id: sktt, text: "KITAS holders: report the address to Immigration and get the SKTT from the civil registry of that city; the lease and the owner's KTP are asked for.", when: "after move-in"}
+  - {id: rt_report, text: "Newcomers to Jakarta report to the RT / RW within 24 hours (SE/14/2026); whether it is enforced for foreigners is unverified, the guard or the manager usually does it.", when: "after move-in"}
+  - {id: sublease_consent, text: "Re-letting only with the owner's consent (KUHPerdata art. 1559).", when: "before paying"}
+  - {id: no_public_roommate_ads, text: "No public posts for a roommate or a room by foreign tenants; privately among people the members know. A whole flat for the rest of the lease only with the owner's consent and as a normal rental (housing_ads).", when: "always"}
+  - {id: no_income_on_visit_visa, text: "Visit visa holders (B1, C1, D) must not earn in Indonesia, including subletting.", when: "always"}
+  - {id: rupiah_only, text: "Payments inside Indonesia are in IDR; crypto is not a means of payment.", when: "before paying"}
+  - {id: landlord_pays_rental_tax, text: "Final rental tax 10% (PP 34/2017) is the owner's when the tenant is a private person; do not accept it on top.", when: "negotiation"}
+  - {id: flood_clause, text: "Ask for the flood history and write an exit right if the unit, the lobby or the only road floods.", when: "before signing"}
+  - {id: cohabitation, text: "Since 2 January 2026 living together outside marriage is an offence only on a complaint of a spouse, parents or children (UU 1/2023); owners may still ask for papers.", when: "brief, couples"}
+
+seasons:
+  high: ["Jun-Aug (company moves, students)", "Jan-Feb after the holidays (unverified)"]
+  low: ["Ramadan and the Lebaran weeks (Feb-Mar 2027)", "mid-December to New Year"]
+  rain: "Nov-Apr, the 2026/27 peak is December-February with the extreme days in Jakarta expected in February 2027 (BMKG): view streets in the rain"
+  dry: "May-Sep: hot and the dirtiest air of the year"
+season_months: {high: [6, 7, 8], low: [3, 12], wet: [11, 12, 1, 2, 3, 4]}   # wet from BMKG; demand months from students and company moves (market.md), unverified as measured
+location: {rings: [10, 20, 40], weights: [1.0, 0.7, 0.3]}   # location score: free-flow travel-time rings (minutes) and their weights; rush hour is a note via travel.rush_factor
+
+verified: 2026-11
+housing_ads: {mode: friends_only, relet: plain_with_consent, note: {en: "The same caution as in Bali: foreigners offering rooms or looking for a flatmate in public attract the owner, the building management or immigration (subletting needs the owner's consent, income on a visit visa is illegal). Only privately, among people the members know. A whole flat for the rest of the lease is fine once the owner agrees: post it as a normal rental", ru: "Та же осторожность, что на Бали: иностранец, который публично сдаёт комнату или ищет соседа, привлекает хозяина, управляющую или иммиграцию (пересдача только с согласия хозяина, доход на гостевой визе запрещён). Только среди знакомых. Квартиру целиком на остаток срока можно, если хозяин согласен: как обычную сдачу"}}
+power: {prepaid: true, tokens: {en: "PLN token meter: buy in PLN Mobile, a bank app, Tokopedia or Indomaret / Alfamart by the meter number. Many towers have no token: the building bills power and water once a month together", ru: "Токены PLN: приложение PLN Mobile, банк, Tokopedia или Indomaret / Alfamart по номеру счётчика. Во многих башнях токенов нет: дом раз в месяц присылает общий счёт за свет и воду"}, tariff_kwh: 1700, currency: IDR, outage_phone: "123", note: {en: "Tariff in November 2026: Rp1,444.70/kWh for 1,300-2,200 VA, Rp1,699.53 from 3,500 VA (Kompas, 2026-11-02); street lighting tax on top. Building rates can be higher, ask for an invoice", ru: "Тариф в ноябре 2026: 1 444,70 IDR за кВт·ч для 1300-2200 VA и 1 699,53 от 3500 VA (Kompas, 02.11.2026), сверху налог на уличное освещение. У дома ставка может быть выше, просите счёт"}}
+visa: {extend_lead_days: 14, remind_days_before: 7, note: {en: "VOA/e-VOA 30+30 days, C1 60 days + 2x60. The application opens 14 days before expiry, then one visit for a photo and an interview at the office of your address (Jakarta Selatan, Pusat, Barat, Utara or Tangerang). Paid before expiry = no overstay. Overstay IDR 1M per day, over 60 days deportation", ru: "VOA/e-VOA 30+30 дней, C1 60 дней + 2 раза по 60. Подача открывается за 14 дней до конца, потом один визит на фото и интервью в офис по адресу (Джакарта Южная, Центральная, Западная, Северная или Тангеранг). Оплачено до конца срока = просрочки нет. Просрочка 1 млн IDR в день, больше 60 дней депортация"}}

@@ -1,0 +1,9 @@
+avatars:
+  - {slug: street_dog, name: {en: Street dog, ru: Уличный пёс}, bg_light: "#F8E7CB", bg_dark: "#3D2C14"}
+  - {slug: tur, name: {en: Tur, ru: Тур}, bg_light: "#E9DDD0", bg_dark: "#33261B"}
+  - {slug: pheasant, name: {en: Pheasant, ru: Фазан}, bg_light: "#CFE9E0", bg_dark: "#0F332A"}
+  - {slug: trout, name: {en: Trout, ru: Форель}, bg_light: "#D3E4F0", bg_dark: "#15293A"}
+  - {slug: sheep, name: {en: Tushetian sheep, ru: Тушинская овца}, bg_light: "#DFC6A9", bg_dark: "#382E26"}
+  - {slug: hoopoe, name: {en: Hoopoe, ru: Удод}, bg_light: "#FBDCC8", bg_dark: "#43200F"}
+  - {slug: cow, name: {en: Cow, ru: Корова}, bg_light: "#F5D6CC", bg_dark: "#401A12"}
+  - {slug: bee, name: {en: Bee, ru: Пчела}, bg_light: "#FBEDB4", bg_dark: "#3A2F08"}

@@ -1,0 +1,40 @@
+# Афиша (wave 7) for Turkey: effect overrides and event sources that are not chats. Telegram event sources are the items flagged `events: true` in sources.yaml.
+# sources: LINKS WITH ATTRIBUTION ONLY. Open the venue's own page one at a time and cite it as source_url + source_name; never copy a catalogue.
+# Checked 2026-11-25 with one HEAD or GET per site ("hunt-packs"): "answered" = the page is up (200). Schedules marked (unverified) are to be confirmed from the venue's own recent post.
+# Strict YAML subset (crm/scripts/copy-art.mjs): one-line flow items, free text in double quotes.
+effects:
+  bosphorus: {shader: caustics, mix: 0.35}
+  ferry: {shader: caustics, mix: 0.35}
+  sema: rays
+  hamam: steam
+  tea: steam
+sources:
+  # Istanbul
+  - {id: ist-bomonti-market, name: "Bomonti (Feriköy) markets", url: "https://www.openstreetmap.org/way/1206977438", kind: place, city: istanbul, area: sisli, topics: [market, food], recurring: "organic market Saturdays, antique market Sundays (timeout.com, frommers.com); hours differ between guides", name_ru: "Рынки Бомонти: органик и антиквариат", recurring_ru: "сб органик, вс антиквариат", lang: none, note: "verified only from older guides, confirm the hours"}
+  - {id: ist-sali-pazari, name: "Kadıköy Tuesday Market (Salı Pazarı)", url: "https://www.openstreetmap.org/way/286318732", kind: place, city: istanbul, area: kadikoy_moda, topics: [market], note: "(unverified) the name says Tuesday; other days are smaller"}
+  - {id: ist-hodjapasha, name: "HodjaPasha, whirling dervishes", url: "https://www.hodjapasha.com", kind: venue, city: istanbul, area: fatih, topics: [sema, ceremony], read: og, note: "(unverified) evening sema in an old hamam, sources disagree on the hour and on Tuesdays; site answered 2026-11-25, take the date from its own page"}
+  - {id: ist-kultur, name: "kultur.istanbul, city events", url: "https://kultur.istanbul", kind: web, city: istanbul, topics: [music, dance, kids, festival], events_url: "https://kultur.istanbul/etkinlikler", read: list, note: "municipal culture calendar, answered on 2026-11-25; Turkish, dates only from each page"}
+  - {id: ist-zorlu-psm, name: "Zorlu PSM", url: "https://www.zorlupsm.com", kind: venue, city: istanbul, area: bebek_etiler, topics: [music, dance, festival], events_url: "https://www.zorlupsm.com/etkinlikler", read: list, note: "big concert hall, answered 2026-11-25, dates only from each page"}
+  - {id: ist-babylon, name: "Babylon Bomonti", url: "https://www.babylon.com.tr", kind: venue, city: istanbul, area: sisli, topics: [live_music, dj], read: list, note: "live club in bomontiada, site answered 2026-11-25; the guessed events path was 404, find the programme from the home page"}
+  - {id: ist-modern, name: "Istanbul Modern", url: "https://www.istanbulmodern.org", kind: venue, city: istanbul, area: beyoglu, topics: [workshop, cinema], read: og, note: "museum with cinema and workshops, answered on 2026-11-25"}
+  - {id: ist-film-fest, name: "Istanbul Film Festival", url: "https://film.iksv.org", kind: web, city: istanbul, topics: [cinema, festival], note: "8-18 April 2027 (evrensel.net 30.10.2026); the IKSV site did not answer scripts on 2026-11-25"}
+  - {id: ist-meetup, name: "Meetup Istanbul", url: "https://www.meetup.com/find/tr--istanbul/", kind: web, city: istanbul, topics: [meetup, quiz], read: list, note: "answered on 2026-11-25, English-speaking meetups"}
+  - {id: ist-biletinial, name: "Biletinial", url: "https://www.biletinial.com/tr-tr", kind: ticket, topics: [cinema, music], read: list, note: "Turkish ticketing, answered on 2026-11-25; open event pages one by one"}
+  - {id: ist-biletix, name: "Biletix", url: "https://www.biletix.com", kind: ticket, topics: [music, festival], read: list, note: "ticketing (Ticketmaster), answered on 2026-11-25; link to the event page, never a catalogue"}
+  - {id: ist-ra, name: "Resident Advisor Istanbul", url: "https://ra.co/events/tr/istanbul", kind: ticket, city: istanbul, topics: [club, dj], read: list, note: "403 to scripts on 2026-11-25: open by hand only"}
+  # Antalya and Alanya
+  - {id: ant-aspendos, name: "Aspendos ancient theatre", url: "https://www.openstreetmap.org/way/131469472", kind: place, city: antalya, topics: [music, festival, dance], note: "(unverified for 2027) summer opera and ballet festival dates only from operabale.gov.tr"}
+  - {id: ant-devlet-opera, name: "Antalya State Opera and Ballet", url: "https://www.operabale.gov.tr", kind: venue, city: antalya, area: kaleici_center, topics: [dance, music], read: list, note: "national opera site answered on 2026-11-25; the season list path was 404, find it from the home page"}
+  - {id: ant-kent-etkinlik, name: "Antalya municipality events", url: "https://www.antalya.bel.tr", kind: web, city: antalya, topics: [festival, kids, music], events_url: "https://www.antalya.bel.tr/tr/etkinlikler", read: list, note: "answered on 2026-11-25, Turkish"}
+  - {id: ant-alanya-etkinlik, name: "Alanya municipality events", url: "https://www.alanya.bel.tr", kind: web, city: antalya, topics: [festival, sport, kids], events_url: "https://www.alanya.bel.tr/Etkinlikler", read: list, note: "answered on 2026-11-25, Turkish"}
+  - {id: ant-biletix, name: "Biletix Antalya", url: "https://www.biletix.com/anasayfa/ANTALYA/tr", kind: ticket, city: antalya, topics: [music, festival], read: list, note: "answered on 2026-11-25"}
+  - {id: ant-runtalya, name: "Runtalya Marathon", url: "https://www.runtalya.com", kind: web, city: antalya, topics: [sport, festival], note: "spring race in Antalya, 04.04.2027 named by race calendars as not confirmed; take the date from its own site"}
+  - {id: ant-eventbrite, name: "Eventbrite Antalya", url: "https://www.eventbrite.com/d/turkey/antalya/", kind: ticket, city: antalya, topics: [meetup, workshop], read: jsonld, note: "answered on 2026-11-25"}
+party:
+  quiet_after: "23:00"
+  hint_ru: "После 23:00 потише: общего ночного запрета нет, но в правилах домов часто есть тихие часы, а соседи вызывают полицию. Предупредите хозяина и соседей заранее, музыку в дом"
+  hint_en: "Keep it down after 23:00: there is no single national quiet hour, but building rules often set one and neighbours call the police. Warn the owner and neighbours early, music indoors"
+  notice_owner: true
+  notice_neighbours: true
+  fines_ru: "За шум полиция может выписать штраф по закону о проступках, а правила дома могут добавить своё; суммы уточняйте у хозяина"
+  fines_en: "Police can fine noise under the misdemeanours law and building rules may add more; ask the owner about the amounts"

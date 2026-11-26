@@ -1,0 +1,117 @@
+id: ge
+name: {en: Georgia, ru: Грузия, ka: საქართველო}
+currency: USD
+drive: car                  # how people get around: scooter (default) | car
+currency_note: "Long-term rents are quoted in US dollars almost everywhere and usually paid in lari at the day's National Bank rate, so the pack keeps rents in USD. Utilities, taxes and fines are in GEL. About 2.6 GEL per USD in Nov 2026 (implied by Numbeo city pages of 20-24.11.2026, check the day's rate at nbg.gov.ge)."
+languages:
+  - {code: ru, note: "most owners over 35, many agents and all Telegram rental channels; write in Russian when the listing or the profile is in Russian"}
+  - {code: en, note: "younger owners and agencies in Vake, Vera, Saburtalo, Old Batumi; safe default when you are not sure, some owners would rather not speak Russian"}
+  - {code: ka, note: "owners without an agent, older owners outside the centre; a first line in Georgian is always welcome, then switch to what they answer in"}
+timezone: Asia/Tbilisi
+owner_docs: {en: "a fresh public registry extract (NAPR) with the cadastral code and the owner's ID", ru: "свежую выписку из публичного реестра (NAPR) с кадастровым кодом и ID хозяина"}
+units: {area: m2, price_period: month}
+
+listing_fields:
+  bedrooms_total: {type: int, note: "Portals count both: a Georgian '2-room' (2-ოთახიანი) flat is a living room plus 1 bedroom, '3-room' is 2 bedrooms. We count bedrooms"}
+  heating: {type: enum, values: [gas_boiler_radiators, floor_heating, karma, ac_only, electric, building_boiler, none], note: "ask which one. 'Central heating' in a Georgian ad almost always means the flat's own gas boiler with radiators. Karma is a gas wall heater for one room"}
+  hot_water: {type: enum, values: [boiler, gas_heater, electric_tank, building], note: "electric tanks are normal in Batumi studios, check the volume"}
+  ac: {type: bool, note: "a must in Batumi and in upper floors in Tbilisi, 35+ in July"}
+  humidity: {type: enum, values: [dry, some_damp, mould, unknown], note: "Batumi first: ground floors, north side, behind furniture"}
+  building: {type: enum, values: [new, soviet, old_italian_yard, house], note: "new build after 2000 / Soviet block / old house with a yard / private house"}
+  build_year: {type: int, note: "whole country is seismic; ask the year"}
+  floor_of_total: {type: string, note: "e.g. 5/12; old blocks may have a coin or card lift"}
+  season_terms: {type: enum, values: [full_year, winter_only, price_changes_in_summer], note: "Batumi: must be known before a viewing"}
+  utilities_billing: {type: enum, values: [by_meters, fixed, included], note: "gas, electricity, water, cleaning fee, building fee, internet"}
+  owner_or_agent: {type: enum, values: [owner, agent, agent_says_owner], note: "the same flat is often posted by 5-10 agents"}
+  agent_fee: {type: string, note: "mostly paid by the owner ('0% commission for tenants'); ask in the first message"}
+  deposit: {type: string, note: "amount and return terms; legal cap is 3 months of rent"}
+  payment_upfront: {type: enum, values: [first_only, first_last, first_deposit, first_last_deposit, several_months], note: "first + last or first + deposit are the norms"}
+  registry_lease: {type: bool, note: "owner agrees to sign a written lease, and to register it at NAPR or give consent for address registration if you need a residence permit"}
+  pets: {type: enum, values: [allowed, ask, no]}
+  kids: {type: enum, values: [allowed, ask, no]}
+  parking: {type: enum, values: [none, yard, underground_included, underground_extra]}
+
+brief_questions:
+  - id: heating_need
+    text:
+      en: "Is proper heating in every room a must (own gas boiler), or is one wall heater or an AC fine?"
+      ru: "Отопление во всех комнатах обязательно (свой газовый котёл) или хватит кармы либо кондиционера?"
+    options: [boiler_only, ac_ok, anything]
+  - id: summer_stay
+    text:
+      en: "Batumi: do you stay through June to September? Many cheap deals end in May"
+      ru: "Батуми: остаётесь на июнь–сентябрь? Многие дешёвые варианты только до мая"
+    options: [yes, no, not_sure]
+  - id: citizenship_stay
+    text:
+      en: "Which passports will you be on, and will anyone work for a Georgian company or as a local sole trader? (new work permit rules since 1 March 2026)"
+      ru: "По каким паспортам будете жить, и будет ли кто-то работать на грузинскую компанию или как местный ИП? С 1 марта 2026 нужны разрешения на работу"
+  - id: building_type
+    text:
+      en: "New building only, or is a Soviet block or an old house with a yard fine?"
+      ru: "Только новостройка или подойдёт советский дом либо старый тбилисский двор?"
+    options: [new_only, any, old_ok]
+  - id: hills_ok
+    text: {en: "Tbilisi: are steep streets without a lift OK (Sololaki, Vera, Mtatsminda)?", ru: "Тбилиси: крутые улицы и дом без лифта ок (Сололаки, Вера, Мтацминда)?"}
+    options: [ok, no]
+  - id: pets_kids
+    text: {en: "Pets or kids moving in with you?", ru: "Будут дети или животные?"}
+  - id: car_parking
+    text: {en: "Do you need parking?", ru: "Нужна парковка?"}
+    options: [no, yard_ok, underground]
+
+typical_terms:
+  min_term: "Long-term is 6 or 12 months. In a sample of 230 posts of one large Tbilisi agency channel (10-25 Nov 2026) 12 months was offered 166 times and 6 months 125 times; 1-5 months is mid-term at a higher price. Batumi: many winter leases only run October to May"
+  deposit: "One month is the norm (about 8 of 10 posts in the same sample). Legal cap: 3 months of rent, payable in three monthly parts, with interest (Civil Code art 552). 'First + last month' is the usual alternative"
+  advance: "First month at signing, then monthly in advance. By law rent is due at the end of the period unless the contract says otherwise, so every contract says otherwise"
+  agent_fee: "Usually paid by the owner; big channels write '0% commission' for tenants (167 of 230 posts). Some agents ask the tenant for up to half a month or a month, mostly on cheap flats (unverified as a measured norm). Agents are not licensed"
+  utilities: "Extra, by meters: gas, electricity, water, garbage and cleaning, building fee in new blocks, internet. Winter gas is the biggest line"
+  payment_methods: [bank_transfer, cash]
+  payment_note: "Transfer in lari or dollars between Georgian accounts (TBC, Bank of Georgia) to the owner named in the registry extract, or cash with a signed receipt. Write the exchange rule into the lease: National Bank rate of the day, or a fixed rate"
+
+red_flags:
+  - {pattern: "предоплата до просмотра|бронь онлайн|переведите, чтобы не ушла", why: "Prepayment before a viewing or a video call is the main rental scam in Georgia"}
+  - {pattern: "цена сильно ниже рынка (30%+)", why: "Too cheap with perfect photos: the flat does not exist or is already let"}
+  - {pattern: "хозяин за границей|ключи передаст курьер|код от двери после оплаты", why: "Remote owner scheme, money first, no viewing"}
+  - {pattern: "выписку не покажу|собственник мой родственник", why: "No registry extract means nobody knows who you are paying; ask for the extract or a notarised power of attorney"}
+  - {pattern: "без договора|договор не нужен", why: "An oral lease is legal but you cannot prove the price, the term or the deposit. In Batumi that means leaving in June"}
+  - {pattern: "до мая|летом по сезонной цене|летом освободить", why: "Batumi winter-only deal; fine if you know it, a trap if you planned a year"}
+  - {pattern: "деньги на карту другого человека|крипта", why: "Pay only the person in the extract, or their written representative"}
+  - {pattern: "депозит не возвращается", why: "Against Civil Code art 552: the security is returned with interest, a worse clause is void"}
+  - {pattern: "карма в ванной|газовая колонка без вытяжки", why: "Carbon monoxide: gas appliances without a flue or ventilation kill people every winter"}
+  - {pattern: "комиссия с жильца 100%|платный просмотр|платная база", why: "Agents are normally paid by the owner; paid databases and paid viewings are not worth it"}
+  - {pattern: "только славянам|без русских|иностранцам нет", why: "Discriminatory filter; skip and do not argue"}
+
+scams:
+  - name: "Fake listing with a booking payment"
+    how_to_avoid: "No money before a viewing or a live video call from the flat. Reverse image search, then look for the same flat on ss.ge, myhome.ge and Telegram"
+  - name: "Not the owner"
+    how_to_avoid: "Order the public registry extract yourself on napr.gov.ge (13 GEL online, one working day) by the cadastral code, match the name with the ID and the contract"
+  - name: "Double renting"
+    how_to_avoid: "Pay only at signing, with keys in hand; change the lock cylinder with the owner's consent"
+  - name: "Deposit kept on move-out"
+    how_to_avoid: "Move-in video, signed inventory, a return date and the list of deductions in the lease; remind the owner of Civil Code art 552"
+  - name: "Summer eviction or price jump in Batumi"
+    how_to_avoid: "Written lease for the full 12 months with one price, no 'season' clause, notice period for both sides"
+  - name: "Invented utility debts"
+    how_to_avoid: "Check the balance by the customer number of each service in the bank app before signing and on the move-out day; photo every meter"
+
+legal_flags:
+  - {id: written_lease, text: "Law does not demand writing for a residential lease, but termination must be in writing (Civil Code art 563) and without paper you prove nothing. Always sign one, Georgian plus Russian or English", when: "before paying"}
+  - {id: ownership_check, text: "Order the NAPR extract: owner, mortgage, seizure, registered leases", when: "before paying"}
+  - {id: deposit_cap, text: "Security is capped at 3 months of rent, can be paid in 3 monthly parts, returned with interest; worse clauses are void (art 552)", when: "contract review"}
+  - {id: tenant_exit, text: "Tenant early exit: one month's notice plus a solvent replacement tenant acceptable to the owner (art 555). Contracts usually add: lose the deposit. Agree a cleaner clause", when: "contract review"}
+  - {id: furnished_exit, text: "In a furnished flat the owner may always end the lease with the notice period, 3 months by law unless agreed otherwise (arts 561, 562.3). Put the owner's notice and compensation in the lease", when: "contract review"}
+  - {id: season_clause, text: "Batumi: the lease must say one price for all 12 months and no move-out in summer", when: "before viewing and contract review"}
+  - {id: gas_safety, text: "Gas boiler, karma or water heater: flue, ventilation, date of the last check, CO detector", when: "viewing and move-in"}
+  - {id: stay_limit, text: "About 90 nationalities incl. Russia, Belarus, Ukraine, Kazakhstan, EU, UK, US: one full year visa-free per entry stamp. Overstay: 1,000-3,000 GEL and an entry ban of 6 months to 3 years", when: "brief"}
+  - {id: insurance, text: "Health and accident insurance from 30,000 GEL for the whole stay is required from visitors since 1 January 2026", when: "brief, before entry"}
+  - {id: work_permit, text: "Since 1 March 2026 foreigners need a work right to work for a Georgian employer or as a local sole trader; remote work for a company abroad is disputed (local guides: outside the rule; UK FCDO, read 2026-11-26: a permit is needed), so anyone working remotely asks a lawyer (unverified)", when: "brief"}
+  - {id: address_registration, text: "Visa-free visitors do not register an address. Residence permit holders do, within a month, with the owner's consent or proof of the lease", when: "if anyone applies for a residence permit"}
+  - {id: noise_hours, text: "Noise above the norm: 150 GEL for a person, 500 and then 1,000 when repeated, night is 23:00-08:00 (Administrative Offences Code art 77-1)", when: "after move-in, parties"}
+
+season_months: {high: [6, 7, 8, 9], low: [11, 12, 1, 2, 3], wet: [9, 10, 11, 12]}   # high = Batumi summer plus the Tbilisi August-September students and moves (market.md); wet = Adjara autumn rains, Tbilisi is dry
+location: {rings: [10, 20, 40], weights: [1.0, 0.7, 0.3]}
+verified: 2026-11
+power: {prepaid: false, tokens: {en: "Monthly bill by meter: pay by the customer number in the TBC or Bank of Georgia app, on my.telmico.ge (Tbilisi), or at a pay box; Telasi and Telmico serve Tbilisi, Energo-Pro and EP Georgia Supply serve Batumi", ru: "Ежемесячный счёт по счётчику: оплата по номеру абонента в приложении TBC или Bank of Georgia, на my.telmico.ge (Тбилиси) или в терминале; Тбилиси: Telasi и Telmico, Батуми: Energo-Pro и EP Georgia Supply"}, tariff_kwh: 0.24, currency: GEL, outage_phone: "+995 32 277 99 99", note: {en: "Since 2026-04-01 with VAT, Tbilisi and Batumi alike: 0.200 GEL up to 101 kWh a month, 0.241 up to 301, 0.285 above. The phone is Telasi, Tbilisi; in Batumi the Energo-Pro number is on the bill. Electric heating in winter moves you to the top step", ru: "С 01.04.2026 с НДС, в Тбилиси и Батуми одинаково: 0,200 лари до 101 кВт·ч в месяц, 0,241 до 301, 0,285 выше. Телефон: Telasi, Тбилиси; в Батуми номер Energo-Pro указан в счёте. Электрическое отопление зимой выводит на верхнюю ступень"}}
+visa: {extend_lead_days: 45, remind_days_before: 14, note: {en: "Visa-free year runs from the entry stamp and is not extended inside Georgia: leave before it ends, or file for a residence permit in good time (at least 40 days of legal stay left). A quick exit and return usually starts a new year, but the border officer decides each time", ru: "Безвизовый год идёт со штампа о въезде и внутри Грузии не продлевается: выехать до конца или заранее подать на ВНЖ (минимум 40 дней легального срока в запасе). Выезд с возвращением обычно даёт новый год, но решает пограничник каждый раз"}}

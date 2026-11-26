@@ -1,0 +1,8 @@
+# City "Полезное" (wave 6): shown on top of the country useful.yaml for searches in this city. Checked 2026-11-20 on the public
+# t.me preview pages (title, member count; read-only, nothing joined). Same strict YAML subset as the country file.
+verified: 2026-11-25
+items:
+  - {id: tg-astana-baraholka, name: "Астана барахолка", url: "https://t.me/astana_baraholka", kind: telegram, category: flea, about: {ru: "мебель и вещи для дома", en: "furniture and household things"}, lang: ru, last_checked: "2026-11-20", activity: {members: 4070, at: "2026-11-20"}}
+  # Added 2026-11-25: public t.me page (last post 17 November) and a site that answered that day.
+  - {id: tg-sxodim-astana, name: "Давай Сходим! Астана", url: "https://t.me/sxodim_astana", kind: telegram, category: other, about: {ru: "афиша столицы: концерты, квизы, выставки", en: "what's on: concerts, quizzes, shows"}, lang: ru, last_checked: "2026-11-25", activity: {members: 17157, at: "2026-11-25"}, events: true}
+  - {id: web-cts, name: "CTS", url: "https://cts.gov.kz", kind: web, category: apps, icon: map, about: {ru: "городской транспорт Астаны", en: "Astana public transport"}, lang: multi, last_checked: "2026-11-25"}

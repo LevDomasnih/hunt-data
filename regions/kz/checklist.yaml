@@ -1,0 +1,43 @@
+# On-site viewing checklist for Kazakhstan: members tick ok / not ok and add a short note in the Mini App.
+# icon = lucide icon name from the allowed list in core/PACK_FORMAT.md.
+items:
+  - id: heating_windows
+    icon: thermometer
+    label: {en: "Heating and window drafts", ru: "Отопление и сквозняки из окон"}
+    hint: {en: "Touch the radiators · run a hand along window frames and seals", ru: "Потрогай батареи · проведи рукой по рамам и уплотнителям"}
+  - id: water_pressure
+    icon: droplets
+    label: {en: "Water pressure and hot water", ru: "Напор и горячая вода"}
+    hint: {en: "Open the shower and the kitchen tap for a minute", ru: "Включи душ и кран на кухне на минуту"}
+  - id: mould
+    icon: cloud-rain
+    label: {en: "Mould and damp", ru: "Плесень и сырость"}
+    hint: {en: "Check corners · the bathroom and behind furniture", ru: "Проверь углы · ванную и за мебелью"}
+  - id: entrance_smell
+    icon: wind
+    label: {en: "Smell in entrance and stairwell", ru: "Запах в подъезде и от соседей"}
+    hint: {en: "Walk the stairwell · smoke · sewage or basement damp", ru: "Пройди по подъезду · табак · канализация или сырость подвала"}
+  - id: noise
+    icon: volume-2
+    label: {en: "Noise through walls and road", ru: "Шум за стенами и с дороги"}
+    hint: {en: "Stay quiet a minute in the bedroom · windows shut then open", ru: "Помолчи минуту в спальне · окна закрыты и открыты"}
+  - id: internet
+    icon: wifi
+    label: {en: "Internet and mobile signal", ru: "Интернет и мобильная связь"}
+    hint: {en: "Ask the provider · run a speed test · check signal in each room", ru: "Спроси провайдера · сделай спидтест · связь в каждой комнате"}
+  - id: appliances
+    icon: washing-machine
+    label: {en: "Appliances work", ru: "Техника работает"}
+    hint: {en: "Run the washer · fridge · AC and TV for a minute", ru: "Включи стиралку · холодильник · кондиционер и ТВ"}
+  - id: gas_boiler
+    icon: flame
+    label: {en: "Gas stove or boiler", ru: "Газовая плита или колонка"}
+    hint: {en: "Light each burner · check the boiler · no smell of gas", ru: "Зажги все конфорки · проверь колонку · нет запаха газа"}
+  - id: meters
+    icon: plug
+    label: {en: "Meters and readings", ru: "Счётчики и показания"}
+    hint: {en: "Photo every meter with readings · check seals and dates", ru: "Сфоткай все счётчики с показаниями · пломбы и даты поверки"}
+  - id: lift_parking
+    icon: building
+    label: {en: "Lift · entrance · parking", ru: "Лифт · подъезд · парковка"}
+    hint: {en: "Ride the lift · try the door code · ask where to park", ru: "Прокатись на лифте · проверь домофон · где парковаться"}

@@ -1,0 +1,43 @@
+# On-site viewing checklist for Georgia: members tick ok / not ok and add a short note in the Mini App.
+# icon = lucide icon name from the allowed list in core/PACK_FORMAT.md.
+items:
+  - id: heating
+    icon: thermometer
+    label: {en: "Heating in every room", ru: "Отопление в каждой комнате"}
+    hint: {en: "Turn the boiler on and touch every radiator · karma heats one room only", ru: "Включи котёл и потрогай все батареи · карма греет одну комнату"}
+  - id: gas_safety
+    icon: flame
+    label: {en: "Gas: flue and ventilation", ru: "Газ: вытяжка и вентиляция"}
+    hint: {en: "The flue goes outside · no smell · ask for the last service and a CO detector", ru: "Труба выходит на улицу · нет запаха · спроси про проверку и датчик угарного газа"}
+  - id: mould
+    icon: cloud-rain
+    label: {en: "Damp and mould", ru: "Сырость и плесень"}
+    hint: {en: "Smell the closets · look behind furniture · fresh paint in corners", ru: "Понюхай шкафы · загляни за мебель · свежая краска в углах"}
+  - id: water_pressure
+    icon: droplets
+    label: {en: "Hot water and pressure", ru: "Горячая вода и напор"}
+    hint: {en: "Run the shower for two minutes · size of the electric tank", ru: "Душ на две минуты · объём бойлера"}
+  - id: ac
+    icon: air-vent
+    label: {en: "Air conditioner", ru: "Кондиционер"}
+    hint: {en: "Cold and warm mode · which rooms it reaches", ru: "Холод и тепло · до каких комнат достаёт"}
+  - id: windows_noise
+    icon: volume-2
+    label: {en: "Windows and noise", ru: "Окна и шум"}
+    hint: {en: "Drafts · street and bars at night · a building site next door", ru: "Сквозняк · улица и бары ночью · стройка рядом"}
+  - id: building
+    icon: building
+    label: {en: "Building and lift", ru: "Дом и лифт"}
+    hint: {en: "Cracks and added floors · does the lift work without a card or coins · stairs on the hill", ru: "Трещины и надстройки · лифт без карты и монет · лестницы в гору"}
+  - id: internet
+    icon: wifi
+    label: {en: "Internet and signal", ru: "Интернет и связь"}
+    hint: {en: "Magti or Silknet · speed test in the far room", ru: "Magti или Silknet · спидтест в дальней комнате"}
+  - id: meters
+    icon: plug
+    label: {en: "Meters and debts", ru: "Счётчики и долги"}
+    hint: {en: "Photo every meter · customer numbers · balance in the bank app", ru: "Сфоткай счётчики · номера абонента · баланс в приложении банка"}
+  - id: season
+    icon: sun
+    label: {en: "Summer terms said aloud", ru: "Условия на лето проговорены"}
+    hint: {en: "Batumi: one price all year and no move-out in June · put it in the lease", ru: "Батуми: одна цена на год и без выселения в июне · сразу в договор"}

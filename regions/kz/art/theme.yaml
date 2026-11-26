@@ -1,0 +1,6 @@
+# Region colours (rules and checks: skills/hunt-art).
+# screen  the one solid colour of the main screens, light theme (ink #151413 on it; the night theme is shared by all regions)
+# accent  maps and motifs only (light / dark)
+screen: "#9ED0F2"
+accent: {light: "#1C73A8", dark: "#5DB6E8"}
+detail: {light: "#C7951A", dark: "#E8B83A"}  # small highlights only (sun, ornament dots)

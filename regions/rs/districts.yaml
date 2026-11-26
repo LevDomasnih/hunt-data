@@ -1,0 +1,316 @@
+# Areas for the Mini App "Districts" map mode and for the agent (Belgrade 14, Novi Sad 8). Outlines: districts.geojson (properties.id = area id),
+# unions of OSM municipalities, local communities (mesna zajednica) and quarters via Nominatim lookup (2026-11-25), lightly simplified.
+# price: monthly EUR without utilities, keys = BEDROOMS (Serbian 1.5-2.0 rooms = 1 bedroom, 2.5-3.0 = 2, 3.5-4.0 = 3).
+# Base: our 4zida.rs sample of 2026-11-25 (1579 listings in both cities), p25-p75 per area rounded and toned down where the first pages were
+# promoted premium ads. Thin samples (n < 10 for the main size): mirijevo, rakovica, novi_beograd_blokovi, dedinje_senjak 1 bedroom (unverified).
+# airport_min: our off-peak taxi estimate to Belgrade Nikola Tesla airport (unverified). No sea, so ocean_min is omitted; surf = 1 everywhere.
+verified: 2026-11
+areas:
+  stari_grad:
+    name: {en: "Stari Grad (Dorćol)", ru: "Стари-Град (Дорчол)"}
+    group: {en: "Belgrade · old centre above the rivers", ru: "Белград · старый центр над реками"}
+    city: belgrade
+    districts: [stari_grad]
+    center: [44.8200, 20.4620]
+    tags: {en: ["centre", "cafes", "walkable"], ru: ["центр", "кафе", "пешком"]}
+    vibe: {en: "Dorćol and the streets around Knez Mihailova: coffee on every corner, Kalemegdan for the evening walk, concerts and bars. You can live here without a car or even a bus. It is loud at weekends, many flats are in old houses, and parking is paid and scarce.", ru: "Дорчол и улицы вокруг Князя Михаила: кофейня на каждом углу, Калемегдан для вечерней прогулки, концерты и бары. Можно жить без машины и даже без автобуса. По выходным шумно, много квартир в старых домах, парковка платная и её мало."}
+    scores: {surf: 1, quiet: 2, no_traffic: 2, food: 5, coworking: 5, nightlife: 5}
+    airport_min: 30
+    price: {"1": [700, 1000], "2": [1000, 1600], "3": [1300, 2200]}
+    pros: {en: ["Everything on foot", "Best cafes", "Kalemegdan nearby"], ru: ["Всё пешком", "Лучшие кафе", "Калемегдан рядом"]}
+    cons: {en: ["Noisy weekends", "Old buildings", "Hard parking"], ru: ["Шум по выходным", "Старые дома", "Плохо с парковкой"]}
+    osm: ["Градска општина Стари град R2027114"]
+  savamala_bw:
+    name: {en: "Savamala and Belgrade Waterfront", ru: "Савамала и Белград на воде"}
+    group: {en: "Belgrade · Sava riverside", ru: "Белград · берег Савы"}
+    city: belgrade
+    districts: [savamala_bw]
+    center: [44.8055, 20.4500]
+    tags: {en: ["new towers", "riverside", "nightlife"], ru: ["новые башни", "набережная", "клубы"]}
+    vibe: {en: "Two worlds next door: the glass towers of Belgrade Waterfront with a mall and promenade, and Savamala with clubs, bars and worn facades. New flats, concierges and river views cost the most in the city. Traffic at the Sava bridges is heavy and summer nights are loud.", ru: "Два мира рядом: стеклянные башни Белграда на воде с моллом и променадом и Савамала с клубами, барами и облезлыми фасадами. Новые квартиры с консьержем и видом на реку самые дорогие в городе. У мостов пробки, летом ночью шумно."}
+    scores: {surf: 1, quiet: 2, no_traffic: 1, food: 4, coworking: 4, nightlife: 5}
+    airport_min: 25
+    price: {"1": [1000, 1500], "2": [1100, 2300], "3": [1800, 3000]}
+    pros: {en: ["New buildings", "River promenade", "Mall downstairs"], ru: ["Новые дома", "Променад у реки", "Молл внизу"]}
+    cons: {en: ["Most expensive", "Bridge traffic", "Summer night noise"], ru: ["Дороже всего", "Пробки у мостов", "Летом шумно"]}
+    osm: ["МЗ Зелени венац R11518290", "МЗ Слободан Пенезић-Крцун R11519717", "МЗ Гаврило Принцип R11519716", "МЗ Западни Врачар R11519729", "МЗ НХ Стеван Филиповић R11517170"]
+  dedinje_senjak:
+    name: {en: "Dedinje and Senjak", ru: "Дединье и Сеняк"}
+    group: {en: "Belgrade · green hills", ru: "Белград · зелёные холмы"}
+    city: belgrade
+    districts: [dedinje_senjak]
+    center: [44.7800, 20.4520]
+    tags: {en: ["villas", "embassies", "quiet"], ru: ["виллы", "посольства", "тишина"]}
+    vibe: {en: "Villas, embassies and old trees on the hills between the centre and Košutnjak. Quiet, green, houses with gardens and big flats, good clinics nearby. Few shops and cafes on foot, so a car or taxi is part of life, and the prices are for families with a budget.", ru: "Виллы, посольства и старые деревья на холмах между центром и Кошутняком. Тихо, зелено, дома с садом и большие квартиры, рядом хорошие клиники. Магазинов и кафе пешком мало, без машины или такси неудобно, а цены для семей с бюджетом."}
+    scores: {surf: 1, quiet: 5, no_traffic: 3, food: 2, coworking: 1, nightlife: 1}
+    airport_min: 25
+    price: {"1": [800, 1300], "2": [1000, 2200], "3": [1800, 2500]}
+    pros: {en: ["Quiet and green", "Houses with gardens", "Near the forest"], ru: ["Тихо и зелено", "Дома с садом", "Лес рядом"]}
+    cons: {en: ["Car needed", "Few cafes", "Expensive"], ru: ["Нужна машина", "Мало кафе", "Дорого"]}
+    osm: ["МЗ Топчидерско брдо-Сењак R11517171", "МЗ Дедиње R11517172", "МЗ Четврти Јули R11517169", "МЗ Војвода Мишић (Савски венац) R11517173", "МЗ Кошутњак R11517264"]
+  vracar:
+    name: {en: "Vračar", ru: "Врачар"}
+    group: {en: "Belgrade · centre, around the temple", ru: "Белград · центр, у храма"}
+    city: belgrade
+    districts: [vracar]
+    center: [44.7995, 20.4755]
+    tags: {en: ["families", "market", "cafes"], ru: ["семьи", "рынок", "кафе"]}
+    vibe: {en: "The favourite of those who want the centre but with trees: Kalenić market, small parks, Saint Sava temple, bakeries and playgrounds. Many Russian speakers, good schools and clinics. Dense, expensive for its size, and parking is a daily quest.", ru: "Любимый район тех, кто хочет центр, но с деревьями: рынок Каленич, скверы, храм Святого Саввы, пекарни и детские площадки. Много русскоязычных, хорошие школы и клиники. Тесно, недёшево, парковка каждый день как квест."}
+    scores: {surf: 1, quiet: 3, no_traffic: 2, food: 5, coworking: 4, nightlife: 3}
+    airport_min: 30
+    price: {"1": [650, 1000], "2": [1000, 1700], "3": [1700, 3000]}
+    pros: {en: ["Kalenić market", "Walkable", "Family friendly"], ru: ["Рынок Каленич", "Всё пешком", "Удобно с детьми"]}
+    cons: {en: ["Pricey", "No parking", "Dense streets"], ru: ["Недёшево", "Негде парковаться", "Тесная застройка"]}
+    osm: ["Градска општина Врачар R5731335"]
+  palilula:
+    name: {en: "Palilula", ru: "Палилула"}
+    group: {en: "Belgrade · centre, towards the Danube", ru: "Белград · центр, к Дунаю"}
+    city: belgrade
+    districts: [palilula]
+    center: [44.8120, 20.4790]
+    tags: {en: ["centre", "students", "mixed"], ru: ["центр", "студенты", "разный"]}
+    vibe: {en: "The centre one notch cheaper: Tašmajdan park with a pool, the covered market, theatres and the streets down to the Danube. Near the clubs on Viline vode it gets industrial. Mixed houses, so look at the exact building and the yard.", ru: "Центр на ступеньку дешевле: парк Ташмайдан с бассейном, крытый рынок, театры и улицы, уходящие к Дунаю. У клубов на Вилиных водах уже промзона. Дома разные, смотрите конкретный подъезд и двор."}
+    scores: {surf: 1, quiet: 2, no_traffic: 2, food: 4, coworking: 3, nightlife: 4}
+    airport_min: 30
+    price: {"1": [550, 800], "2": [650, 900], "3": [900, 1500]}
+    pros: {en: ["Central yet cheaper", "Tašmajdan and pool", "Good transport"], ru: ["Центр, но дешевле", "Ташмайдан и бассейн", "Удобный транспорт"]}
+    cons: {en: ["Busy boulevards", "Mixed buildings", "Industrial edge"], ru: ["Шумные бульвары", "Разные дома", "Промзона на краю"]}
+    osm: ["МЗ Стара Палилула R11514607", "МЗ Ташмајдан R11514608", "МЗ Јован Цвијић R11514606", "МЗ Хаџипоповац R11514609", "МЗ Старина Новак R11514605", "МЗ Надежда Петровић R11514610"]
+  zvezdara:
+    name: {en: "Zvezdara", ru: "Звездара"}
+    group: {en: "Belgrade · east, along the Bulevar", ru: "Белград · восток, вдоль Бульвара"}
+    city: belgrade
+    districts: [zvezdara]
+    center: [44.7975, 20.4990]
+    tags: {en: ["forest", "value", "families"], ru: ["лес", "цена", "семьи"]}
+    vibe: {en: "A long district along Bulevar kralja Aleksandra: busy and shop-filled below, calm near Zvezdara forest above. New houses appear next to small old yards, trams run to the centre. Good price for the distance, but the Bulevar itself is noisy.", ru: "Длинный район вдоль Бульвара короля Александра: внизу шумно и много магазинов, наверху тихо у Звездарского леса. Новые дома рядом со старыми двориками, трамваи в центр. Хорошая цена за расстояние, но сам Бульвар шумный."}
+    scores: {surf: 1, quiet: 3, no_traffic: 2, food: 4, coworking: 3, nightlife: 2}
+    airport_min: 35
+    price: {"1": [550, 800], "2": [750, 1100], "3": [900, 1400]}
+    pros: {en: ["Forest nearby", "Fair prices", "Trams to centre"], ru: ["Лес рядом", "Честные цены", "Трамваи в центр"]}
+    cons: {en: ["Noisy Bulevar", "Hilly", "Slow at rush hour"], ru: ["Шумный Бульвар", "Горки", "Пробки вечером"]}
+    osm: ["МЗ Вуков споменик R11514201", "МЗ Булбулдер R11514199", "МЗ Северни булевар R11514200", "МЗ Липов лад R11514304", "МЗ Смедеревски Ђерам R11514305", "МЗ Славујев поток R11514306", "МЗ Звездара R11514197", "МЗ Филип Вишњић R11514198", "МЗ Ћирило и Методије R11519693", "МЗ Врачарско поље R11519694", "МЗ Зелено брдо R11519697", "МЗ Војвода Мишић (Звездара) R10397076", "МЗ Војвода Путник R11519695", "МЗ Стеван Синђелић R11519696"]
+  mirijevo:
+    name: {en: "Mirijevo", ru: "Мириево"}
+    group: {en: "Belgrade · eastern edge", ru: "Белград · восточный край"}
+    city: belgrade
+    districts: [mirijevo]
+    center: [44.7905, 20.5385]
+    tags: {en: ["cheap", "quiet", "families"], ru: ["недорого", "тихо", "семьи"]}
+    vibe: {en: "Apartment blocks and private houses on the eastern hills: cheaper, calmer, with markets, schools and green yards. The part with blocks is easy to live in, the upper part depends on one bus. The centre takes 30 to 45 minutes.", ru: "Многоэтажки и частные дома на восточных холмах: дешевле, спокойнее, рынки, школы, зелень. В части с многоэтажками жить удобно, верхняя часть зависит от одного автобуса. До центра 30–45 минут."}
+    scores: {surf: 1, quiet: 4, no_traffic: 3, food: 2, coworking: 1, nightlife: 1}
+    airport_min: 40
+    price: {"1": [400, 550], "2": [500, 800], "3": [600, 900]}
+    pros: {en: ["Cheaper", "Quiet", "Schools nearby"], ru: ["Дешевле", "Тихо", "Школы рядом"]}
+    cons: {en: ["Far from centre", "Bus dependent", "Few cafes"], ru: ["Далеко от центра", "Нужен автобус", "Мало кафе"]}
+    osm: ["Ново Миријево R10399261", "Миријево R10399262"]
+  vozdovac:
+    name: {en: "Voždovac and Banjica", ru: "Вождовац и Баница"}
+    group: {en: "Belgrade · south, Autokomanda to Banjica", ru: "Белград · юг, от Автокоманды до Баницы"}
+    city: belgrade
+    districts: [vozdovac]
+    center: [44.7740, 20.4830]
+    tags: {en: ["families", "value", "green"], ru: ["семьи", "цена", "зелень"]}
+    vibe: {en: "A practical middle: from Autokomanda and Vojvode Stepe with trams to Banjica and Medaković with forests and markets. Students, families, many normal furnished flats at normal prices. Not a nightlife place, and the highway splits it in two.", ru: "Практичная середина: от Автокоманды и Войводе Степе с трамваями до Баницы и Медаковича с лесом и рынками. Студенты, семьи, много обычных квартир с мебелью за обычные деньги. Вечером особо некуда, трасса делит район пополам."}
+    scores: {surf: 1, quiet: 3, no_traffic: 2, food: 3, coworking: 2, nightlife: 2}
+    airport_min: 30
+    price: {"1": [550, 750], "2": [700, 1000], "3": [1000, 1400]}
+    pros: {en: ["Normal prices", "Parks and forest", "Trams"], ru: ["Нормальные цены", "Парки и лес", "Трамваи"]}
+    cons: {en: ["Little nightlife", "Highway noise", "Rush-hour jams"], ru: ["Тихо вечером", "Шум трассы", "Пробки"]}
+    osm: ["МЗ Аутокоманда R11518233", "МЗ Тешића купатило R11518231", "МЗ Душановац R11518232", "МЗ Виногради R11518282", "МЗ Шумице R11518283", "МЗ Пашино брдо R11518284", "МЗ Чиновничка колонија R11518181", "МЗ Доњи Вождовац R11518182", "МЗ Милунка Савић R11518183", "МЗ Горњи Вождовац R11518184", "МЗ Браћа Јерковић R11518185", "МЗ Милорад Медаковић R11518186", "МЗ Медаковић 3 R11518119", "МЗ Митрово брдо R11518118", "Бањица R11517532"]
+  banovo_brdo:
+    name: {en: "Banovo brdo and Žarkovo", ru: "Баново Брдо и Жарково"}
+    group: {en: "Belgrade · south-west, by Ada", ru: "Белград · юго-запад, у Ады"}
+    city: belgrade
+    districts: [banovo_brdo]
+    center: [44.7760, 20.4150]
+    tags: {en: ["Ada beach", "forest", "value"], ru: ["пляж Ада", "лес", "цена"]}
+    vibe: {en: "The best outdoors for the money: Ada lake and Košutnjak forest are both a walk away, and Požeška street has everything. Families and runners love it. Žarkovo and Cerak further out are cheaper and sleepier. Bridges and Radnička jam at rush hour.", ru: "Лучшая природа за эти деньги: и озеро Ада, и лес Кошутняк пешком, а на Пожешкой есть всё. Любят семьи и бегуны. Жарково и Церак дальше, дешевле и сонно. Мосты и Радничка стоят в час пик."}
+    scores: {surf: 1, quiet: 4, no_traffic: 2, food: 3, coworking: 2, nightlife: 2}
+    airport_min: 25
+    price: {"1": [400, 700], "2": [650, 900], "3": [800, 1400]}
+    pros: {en: ["Ada lake", "Forest nearby", "Good prices"], ru: ["Озеро Ада", "Лес рядом", "Хорошие цены"]}
+    cons: {en: ["Bridge traffic", "Hilly", "Far from bars"], ru: ["Пробки на мостах", "Горки", "Далеко от баров"]}
+    osm: ["Чукаричка падина R10466526", "Баново брдо R10466527", "Михајловац R10466528", "Церак R10466529", "Жарково R10466204"]
+  rakovica:
+    name: {en: "Rakovica", ru: "Раковица"}
+    group: {en: "Belgrade · far south", ru: "Белград · дальний юг"}
+    city: belgrade
+    districts: [rakovica]
+    center: [44.7380, 20.4240]
+    tags: {en: ["cheap", "blocks", "green"], ru: ["недорого", "панельки", "зелень"]}
+    vibe: {en: "Vidikovac, Miljakovac and Petlovo brdo: seventies blocks, big yards, woods around, the lowest rents inside the city. Simple, local, few foreigners. Plan 35 to 50 minutes to the centre by bus.", ru: "Видиковац, Миляковац и Петлово-Брдо: дома семидесятых, большие дворы, вокруг леса, самая низкая аренда в черте города. Просто, по-местному, иностранцев мало. До центра 35–50 минут на автобусе."}
+    scores: {surf: 1, quiet: 4, no_traffic: 3, food: 2, coworking: 1, nightlife: 1}
+    airport_min: 30
+    price: {"1": [350, 500], "2": [550, 800], "3": [700, 1000]}
+    pros: {en: ["Cheapest", "Green yards", "Calm"], ru: ["Дешевле всего", "Зелёные дворы", "Спокойно"]}
+    cons: {en: ["Far from centre", "Old blocks", "Few cafes"], ru: ["Далеко от центра", "Старые дома", "Мало кафе"]}
+    osm: ["Градска општина Раковица R7728561"]
+  novi_beograd:
+    name: {en: "New Belgrade centre", ru: "Новый Белград, центр"}
+    group: {en: "Belgrade · left bank of the Sava", ru: "Белград · левый берег Савы"}
+    city: belgrade
+    districts: [novi_beograd]
+    center: [44.8150, 20.4190]
+    tags: {en: ["offices", "malls", "flat"], ru: ["офисы", "моллы", "ровно"]}
+    vibe: {en: "Wide streets, offices, malls, bike paths and the Ušće riverside, plus new complexes like A Blok and West 65. Comfortable and flat, many IT people and Russian speakers, the airport is close. It has no old-town charm, and the bridges jam in the morning.", ru: "Широкие улицы, офисы, моллы, велодорожки и набережная Ушче, плюс новые комплексы вроде А Блока и West 65. Удобно и ровно, много айтишников и русскоязычных, аэропорт близко. Уюта старого города нет, утром стоят мосты."}
+    scores: {surf: 1, quiet: 3, no_traffic: 3, food: 4, coworking: 5, nightlife: 3}
+    airport_min: 18
+    price: {"1": [700, 1200], "2": [850, 1500], "3": [1300, 2500]}
+    pros: {en: ["New complexes", "Bike paths", "Near airport"], ru: ["Новые комплексы", "Велодорожки", "Аэропорт близко"]}
+    cons: {en: ["Bridge traffic", "No old charm", "A Blok pricey"], ru: ["Пробки на мостах", "Нет уюта центра", "А Блок дорогой"]}
+    osm: ["МЗ Дунавски кеј R9426446", "МЗ Савски кеј R9426448", "МЗ Газела R9426449", "МЗ Академија R9426451", "МЗ Стари аеродром R9426452", "МЗ Икарус R9426453", "МЗ Ушће R9426454", "МЗ Париска комуна R9426455", "МЗ Фонтана R9426456", "МЗ Старо Сајмиште R9426457", "МЗ Студентски град R9426458", "МЗ Павиљони R9426459"]
+  novi_beograd_blokovi:
+    name: {en: "New Belgrade Sava blocks", ru: "Новый Белград, блоки у Савы"}
+    group: {en: "Belgrade · Sava quay, blocks 44 to 72", ru: "Белград · набережная Савы, блоки 44–72"}
+    city: belgrade
+    districts: [novi_beograd_blokovi]
+    center: [44.7955, 20.3800]
+    tags: {en: ["riverside", "blocks", "value"], ru: ["набережная", "блоки", "цена"]}
+    vibe: {en: "Yugoslav blocks with pine trees, courts and a long green quay with rafts and fish restaurants. Calm days, dogs, kids on bikes, a big Chinese market. Houses are from the seventies, lifts and facades vary, the centre is 30 to 40 minutes by tram or bus.", ru: "Югославские блоки с соснами, площадками и длинной зелёной набережной с баржами и рыбными ресторанами. Спокойно, собаки, дети на великах, большой китайский рынок. Дома семидесятых, лифты и фасады разные, до центра 30–40 минут на трамвае или автобусе."}
+    scores: {surf: 1, quiet: 4, no_traffic: 3, food: 3, coworking: 2, nightlife: 2}
+    airport_min: 20
+    price: {"1": [500, 650], "2": [700, 900], "3": [900, 1300]}
+    pros: {en: ["Green river quay", "Cheaper", "Good for kids"], ru: ["Зелёная набережная", "Дешевле", "Хорошо с детьми"]}
+    cons: {en: ["Old blocks", "Far from centre", "Mosquitoes in summer"], ru: ["Старые дома", "Далеко от центра", "Комары летом"]}
+    osm: ["МЗ Др Иван Рибар R9426444", "МЗ Сава R9426450"]
+  bezanija:
+    name: {en: "Bežanija and Bežanijska kosa", ru: "Бежания и Бежанийска-Коса"}
+    group: {en: "Belgrade · New Belgrade west", ru: "Белград · запад Нового Белграда"}
+    city: belgrade
+    districts: [bezanija]
+    center: [44.8220, 20.3750]
+    tags: {en: ["families", "new houses", "airport"], ru: ["семьи", "новые дома", "аэропорт"]}
+    vibe: {en: "Bežanijska kosa on the hill and the new houses around it: schools, shops, parking, 15 minutes to the airport. Practical for families and remote workers. Evenings are quiet, and the centre means a bus or the highway.", ru: "Бежанийская-Коса на холме и новые дома вокруг: школы, магазины, парковка, 15 минут до аэропорта. Практично для семей и удалёнщиков. Вечером тихо, в центр автобусом или по трассе."}
+    scores: {surf: 1, quiet: 4, no_traffic: 3, food: 3, coworking: 2, nightlife: 1}
+    airport_min: 15
+    price: {"1": [550, 850], "2": [700, 1100], "3": [1000, 1400]}
+    pros: {en: ["Near airport", "Parking", "Family friendly"], ru: ["Аэропорт близко", "Есть парковка", "Удобно с детьми"]}
+    cons: {en: ["Far from centre", "Few bars", "Highway noise"], ru: ["Далеко от центра", "Мало баров", "Шум трассы"]}
+    osm: ["МЗ Бежанијска коса R9426441", "МЗ Бежанија R9426443", "МЗ Младост R9426445", "МЗ Бежанијски блокови R9426447"]
+  zemun:
+    name: {en: "Zemun", ru: "Земун"}
+    group: {en: "Belgrade · old town on the Danube", ru: "Белград · старый город на Дунае"}
+    city: belgrade
+    districts: [zemun]
+    center: [44.8430, 20.4050]
+    tags: {en: ["Danube", "old town", "calm"], ru: ["Дунай", "старый город", "спокойно"]}
+    vibe: {en: "A town of its own: the Danube quay, Gardoš hill, the market, low houses and slow evenings with fish and wine. Many choose it on purpose and stay. Old buildings need a careful look at heating and damp, and the way to the centre jams.", ru: "Отдельный город: набережная Дуная, холм Гардош, рынок, низкие дома и медленные вечера с рыбой и вином. Многие выбирают нарочно и остаются. В старых домах внимательно смотрите отопление и сырость, дорога в центр стоит в пробках."}
+    scores: {surf: 1, quiet: 4, no_traffic: 2, food: 4, coworking: 2, nightlife: 3}
+    airport_min: 20
+    price: {"1": [450, 700], "2": [600, 850], "3": [800, 1250]}
+    pros: {en: ["Danube quay", "Own character", "Fair prices"], ru: ["Набережная Дуная", "Свой характер", "Честные цены"]}
+    cons: {en: ["Old houses", "Traffic to centre", "Damp risk"], ru: ["Старые дома", "Пробки в центр", "Бывает сырость"]}
+    osm: ["Београд (Земун) R10476357"]
+  ns_stari_grad:
+    name: {en: "Novi Sad centre", ru: "Нови-Сад, центр"}
+    group: {en: "Novi Sad · centre", ru: "Нови-Сад · центр"}
+    city: novi_sad
+    districts: [ns_stari_grad]
+    center: [45.2550, 19.8450]
+    tags: {en: ["centre", "cafes", "walkable"], ru: ["центр", "кафе", "пешком"]}
+    vibe: {en: "The pedestrian heart: Liberty Square, Dunavska street, Danube park, bars on Laze Telečkog and three markets. Everything is ten minutes on foot and the river is right there. Bars are loud on Friday, and nice new flats cost close to Belgrade.", ru: "Пешеходное сердце: площадь Свободы, Дунайская улица, Дунайский парк, бары на Лазе Телечког и три рынка. Всё в десяти минутах пешком, река рядом. В пятницу бары шумят, а хорошие новые квартиры почти по белградским ценам."}
+    scores: {surf: 1, quiet: 2, no_traffic: 4, food: 5, coworking: 4, nightlife: 4}
+    airport_min: 70
+    price: {"1": [490, 700], "2": [700, 1100], "3": [900, 1400]}
+    pros: {en: ["Everything on foot", "Cafes and bars", "Danube nearby"], ru: ["Всё пешком", "Кафе и бары", "Дунай рядом"]}
+    cons: {en: ["Friday noise", "Pricier", "Paid parking"], ru: ["Шум в пятницу", "Дороже", "Платная парковка"]}
+    osm: ["Стари град R11607351", "Роткварија R11607348"]
+  ns_podbara:
+    name: {en: "Podbara and Salajka", ru: "Подбара и Салайка"}
+    group: {en: "Novi Sad · north of the centre", ru: "Нови-Сад · север центра"}
+    city: novi_sad
+    districts: [ns_podbara]
+    center: [45.2620, 19.8500]
+    tags: {en: ["old quarter", "centre", "mixed"], ru: ["старый квартал", "центр", "разный"]}
+    vibe: {en: "Almaški kraj with old streets and churches and Salajka with new infill houses, all within a 15 minute walk of the square. Quieter than the centre, a little cheaper, the Danube quay on the side. Check the age of the house and the heating.", ru: "Алмашский край со старыми улочками и церквями и Салайка с новыми домами, до площади 15 минут пешком. Тише центра, чуть дешевле, рядом набережная. Проверьте возраст дома и отопление."}
+    scores: {surf: 1, quiet: 3, no_traffic: 4, food: 4, coworking: 3, nightlife: 3}
+    airport_min: 70
+    price: {"1": [420, 550], "2": [600, 800], "3": [800, 1100]}
+    pros: {en: ["Walk to centre", "Quieter", "Danube quay"], ru: ["Центр пешком", "Тише центра", "Набережная рядом"]}
+    cons: {en: ["Mixed houses", "Little green", "Narrow parking"], ru: ["Разные дома", "Мало зелени", "Тесно с парковкой"]}
+    osm: ["Подбара R11607352", "Салајка R11607353"]
+  ns_grbavica:
+    name: {en: "Grbavica", ru: "Грбавица"}
+    group: {en: "Novi Sad · south of the centre", ru: "Нови-Сад · юг центра"}
+    city: novi_sad
+    districts: [ns_grbavica]
+    center: [45.2470, 19.8350]
+    tags: {en: ["students", "new houses", "central"], ru: ["студенты", "новые дома", "рядом центр"]}
+    vibe: {en: "Dense streets of new and old houses between the Bulevar, the university and the market. Students, young couples, bakeries, ten minutes to anything. There is little green and cars stand on every metre of the kerb.", ru: "Плотные улицы новых и старых домов между Бульваром, университетом и рынком. Студенты, молодые пары, пекарни, до всего десять минут. Зелени мало, машины стоят на каждом метре."}
+    scores: {surf: 1, quiet: 3, no_traffic: 3, food: 4, coworking: 3, nightlife: 3}
+    airport_min: 70
+    price: {"1": [450, 600], "2": [600, 800], "3": [850, 1200]}
+    pros: {en: ["Central", "Many flats", "Near university"], ru: ["Рядом с центром", "Много квартир", "Рядом вуз"]}
+    cons: {en: ["Little green", "No parking", "Dense"], ru: ["Мало зелени", "Негде парковаться", "Тесно"]}
+    osm: ["Грбавица R11607349", "Адамовићево насеље R11607350"]
+  ns_liman:
+    name: {en: "Liman", ru: "Лиман"}
+    group: {en: "Novi Sad · by the Danube and Štrand", ru: "Нови-Сад · у Дуная и Штранда"}
+    city: novi_sad
+    districts: [ns_liman]
+    center: [45.2390, 19.8395]
+    tags: {en: ["beach", "park", "families"], ru: ["пляж", "парк", "семьи"]}
+    vibe: {en: "The greenest part: Štrand beach, the quay, Liman park and the campus, with the Creative District for evenings. Seventies blocks with good heating and yards. Loved by families and students, so good flats go in a day before September.", ru: "Самая зелёная часть: пляж Штранд, набережная, Лиманский парк и кампус, вечером Креативный район. Дома семидесятых с хорошим отоплением и дворами. Любят семьи и студенты, перед сентябрём хорошие квартиры уходят за день."}
+    scores: {surf: 1, quiet: 4, no_traffic: 4, food: 4, coworking: 4, nightlife: 3}
+    airport_min: 70
+    price: {"1": [500, 650], "2": [550, 850], "3": [800, 1000]}
+    pros: {en: ["Štrand beach", "Parks and quay", "Good heating"], ru: ["Пляж Штранд", "Парки и набережная", "Тёплые дома"]}
+    cons: {en: ["Old blocks", "September rush", "Student noise"], ru: ["Старые дома", "Ажиотаж в сентябре", "Студенты шумят"]}
+    osm: ["Лиман 3 R11607225", "Лиман 4 R11607226", "Лиман 2 R11607227", "Лиман 1 R11607228"]
+  ns_detelinara:
+    name: {en: "Detelinara and Sajmište", ru: "Детелинара и Саймиште"}
+    group: {en: "Novi Sad · west, by the fair and station", ru: "Нови-Сад · запад, у выставки и вокзала"}
+    city: novi_sad
+    districts: [ns_detelinara]
+    center: [45.2590, 19.8180]
+    tags: {en: ["new houses", "value", "station"], ru: ["новые дома", "цена", "вокзал"]}
+    vibe: {en: "New Detelinara is a forest of new houses with small flats, Sajmište and Banatić are calmer and closer to the centre. The station with Soko trains to Belgrade is nearby, the clinical centre too. Not the prettiest, but a lot of flat for the money.", ru: "Новая Детелинара густо застроена новыми домами с небольшими квартирами, Саймиште и Банатич спокойнее и ближе к центру. Рядом вокзал с поездами Соко в Белград и клинический центр. Не самое красивое место, зато за деньги много квартиры."}
+    scores: {surf: 1, quiet: 3, no_traffic: 3, food: 3, coworking: 2, nightlife: 2}
+    airport_min: 65
+    price: {"1": [400, 520], "2": [550, 850], "3": [700, 1200]}
+    pros: {en: ["New houses", "Station nearby", "Good value"], ru: ["Новые дома", "Вокзал рядом", "Цена и качество"]}
+    cons: {en: ["Dense building", "Little green", "Plain streets"], ru: ["Плотная застройка", "Мало зелени", "Скучные улицы"]}
+    osm: ["Детелинара R11607345", "Сајмиште R11607344", "Банатић R11607347"]
+  ns_novo_naselje:
+    name: {en: "Novo Naselje", ru: "Ново-Населье"}
+    group: {en: "Novi Sad · western estates", ru: "Нови-Сад · западные микрорайоны"}
+    city: novi_sad
+    districts: [ns_novo_naselje]
+    center: [45.2520, 19.8000]
+    tags: {en: ["families", "cheap", "green yards"], ru: ["семьи", "недорого", "зелёные дворы"]}
+    vibe: {en: "Bistrica and Satelit: seventies and eighties estates with big yards, schools, a market and the new streets along Bulevar Evrope. Cheap and calm, good for families. The centre is 15 minutes by bus or bike.", ru: "Бистрица и Сателит: районы семидесятых и восьмидесятых с большими дворами, школами, рынком и новыми улицами вдоль бульвара Европы. Недорого и спокойно, удобно семьям. До центра 15 минут на автобусе или велосипеде."}
+    scores: {surf: 1, quiet: 4, no_traffic: 4, food: 3, coworking: 1, nightlife: 1}
+    airport_min: 65
+    price: {"1": [350, 500], "2": [500, 700], "3": [600, 900]}
+    pros: {en: ["Cheap", "Green yards", "Schools and market"], ru: ["Недорого", "Зелёные дворы", "Школы и рынок"]}
+    cons: {en: ["Far from river", "Few bars", "Older blocks"], ru: ["Далеко от реки", "Мало баров", "Старые дома"]}
+    osm: ["Бистрица R11607343", "Сателит R11607342", "Југовићево R11607398"]
+  ns_telep:
+    name: {en: "Telep and Adice", ru: "Телеп и Адице"}
+    group: {en: "Novi Sad · south-west, towards the Danube", ru: "Нови-Сад · юго-запад, к Дунаю"}
+    city: novi_sad
+    districts: [ns_telep]
+    center: [45.2400, 19.8100]
+    tags: {en: ["new houses", "quiet", "bike"], ru: ["новые дома", "тихо", "велосипед"]}
+    vibe: {en: "Former village streets filled with new low houses: balconies, parking, quiet evenings, the Danube embankment for running. A bike or car helps, buses run less often in the far part. Some streets are a building site.", ru: "Бывшие деревенские улицы с новыми невысокими домами: балконы, парковка, тихие вечера, дамба у Дуная для бега. Велосипед или машина пригодятся, в дальней части автобусы реже. На части улиц идёт стройка."}
+    scores: {surf: 1, quiet: 4, no_traffic: 4, food: 3, coworking: 1, nightlife: 1}
+    airport_min: 70
+    price: {"1": [420, 600], "2": [550, 750], "3": [800, 1200]}
+    pros: {en: ["New low houses", "Quiet", "Parking"], ru: ["Новые дома", "Тихо", "Есть парковка"]}
+    cons: {en: ["Bike or car", "Building sites", "Rare buses"], ru: ["Нужен транспорт", "Стройки", "Редкие автобусы"]}
+    osm: ["Телеп R11607340", "Адице R11607341"]
+  ns_petrovaradin:
+    name: {en: "Petrovaradin and Sremska Kamenica", ru: "Петроварадин и Сремска-Каменица"}
+    group: {en: "Novi Sad · right bank, under Fruška gora", ru: "Нови-Сад · правый берег, под Фрушка-Горой"}
+    city: novi_sad
+    districts: [ns_petrovaradin]
+    center: [45.2430, 19.8800]
+    tags: {en: ["fortress", "houses", "nature"], ru: ["крепость", "дома", "природа"]}
+    vibe: {en: "The right bank: the fortress and old Podgrađe, houses with gardens in Petrovaradin and Sremska Kamenica, Fruška gora trails behind. More house for the money, cleaner air on the hills. Two bridges to the city jam in the morning, and far houses heat with gas, wood or electricity.", ru: "Правый берег: крепость и старое Подградье, дома с садом в Петроварадине и Сремской Каменице, сразу за ними тропы Фрушка-Горы. За те же деньги больше дома, на холмах чище воздух. Утром стоят мосты, а дальние дома топят газом, дровами или электричеством."}
+    scores: {surf: 1, quiet: 5, no_traffic: 3, food: 2, coworking: 1, nightlife: 1}
+    airport_min: 75
+    price: {"1": [380, 550], "2": [450, 700], "3": [700, 1200]}
+    pros: {en: ["Houses with gardens", "Fruška gora", "Cleaner air"], ru: ["Дома с садом", "Фрушка-Гора", "Чище воздух"]}
+    cons: {en: ["Bridge traffic", "Car needed", "Heating costs"], ru: ["Пробки на мостах", "Нужна машина", "Дорогое отопление"]}
+    osm: ["Петроварадин R9274232", "Сремска Каменица R9274163"]

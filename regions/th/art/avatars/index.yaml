@@ -1,0 +1,35 @@
+# Animal avatars for this search region. One is picked at random per member,
+# unique within a search. bg_* is the soft circle drawn behind the SVG.
+avatars:
+  - slug: elephant
+    name: {en: Elephant, ru: Слон}
+    bg_light: "#E3E8EE"
+    bg_dark: "#262E36"
+  - slug: gibbon
+    name: {en: Gibbon, ru: Гиббон}
+    bg_light: "#EDE6D6"
+    bg_dark: "#33291E"
+  - slug: hornbill
+    name: {en: Hornbill, ru: Птица-носорог}
+    bg_light: "#FBE6BE"
+    bg_dark: "#54451F"
+  - slug: siamese_cat
+    name: {en: Siamese cat, ru: Сиамская кошка}
+    bg_light: "#D9E9F6"
+    bg_dark: "#1F3445"
+  - slug: buffalo
+    name: {en: Water buffalo, ru: Буйвол}
+    bg_light: "#E1EBDD"
+    bg_dark: "#26332A"
+  - slug: dolphin
+    name: {en: Irrawaddy dolphin, ru: Иравадийский дельфин}
+    bg_light: "#E6EEF4"
+    bg_dark: "#1F2C38"
+  - slug: tokay
+    name: {en: Tokay gecko, ru: Геккон токи}
+    bg_light: "#FBE0CF"
+    bg_dark: "#3F2618"
+  - slug: fishing_cat
+    name: {en: Fishing cat, ru: Кошка-рыболов}
+    bg_light: "#E8EBD9"
+    bg_dark: "#2D3124"

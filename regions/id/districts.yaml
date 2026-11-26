@@ -1,0 +1,216 @@
+# Areas for the Mini App "Districts" map mode and for the agent. Boundaries: districts.geojson (properties.id = area id): OSM kelurahan / kecamatan polygons (admin_level 6-7) via Overpass on 2026-11-25, unioned per area, simplified, 5 decimals.
+# price: monthly IDR, furnished; keys = bedrooms ("0" = studio). Middle half of live 99.co ads read on 2026-11-25 (904 apartments, 188 houses, yearly asks divided by 12); "4" in Kemang, Cilandak, Pondok Indah, Kelapa Gading, PIK, BSD and Alam Sutera is mostly houses. Cells with fewer than 8 ads (Cilandak 1br/3br, Menteng 2br/3br, Kelapa Gading 1br/3br, Alam Sutera 3br flats) are rough. Blok M 1br-3br: n=12/12/8, rounded down for older stock.
+# airport_min: OSRM free-flow drive to Soekarno-Hatta (CGK) on 2026-11-25 x 1.5, rounded to 5 (estimate; add an hour in rush hour or heavy rain). City coast is not for swimming, so ocean_min is omitted and surf = 1 everywhere.
+# flood: BPBD DKI list of 25 flood-prone kelurahan (metrotvnews.com, 2026-11-02, 19 named) where cited; the rest is local reputation and marked unverified.
+verified: 2026-11
+areas:
+  menteng:
+    name: {en: "Menteng and Cikini", ru: "Ментенг и Чикини"}
+    group: {en: "Central Jakarta · old garden city", ru: "Центр · старый город-сад"}
+    city: jakarta
+    districts: [menteng]
+    center: [-6.197, 106.833]
+    tags: {en: ["embassies", "parks", "art centre"], ru: ["посольства", "парки", "арт-центр"]}
+    vibe: {en: "Leafy streets with embassies, old villas and the rare thing in Jakarta: parks you walk to. Cikini adds theatres, commuter trains and student food, the Bundaran HI side has MRT and the biggest malls. Houses cost a fortune, apartments are few and vary from tired to diplomatic.", ru: "Зелёные улицы с посольствами, старые виллы и редкость для Джакарты: парки пешком. В Чикини театры, электричка и студенческая еда, у площади HI метро и главные ТЦ. Дома стоят целое состояние, квартир мало, от уставших до дипломатических."}
+    scores: {surf: 1, quiet: 4, no_traffic: 2, food: 4, coworking: 3, nightlife: 3}
+    airport_min: 40
+    price: {"1": [8000000, 23000000], "2": [10000000, 50000000], "3": [21000000, 46000000]}
+    pros: {en: ["Parks on foot", "MRT and KRL", "Central and green"], ru: ["Парки пешком", "Метро и электричка", "Центр и зелень"]}
+    cons: {en: ["Few apartments", "Houses very expensive", "Jams on main roads"], ru: ["Мало квартир", "Дома очень дорогие", "Пробки на проспектах"]}
+    osm: ["Menteng (kelurahan) R7212530", "Gondangdia (kelurahan) R5802325", "Kebon Sirih (kelurahan) R5802159", "Cikini (kelurahan) R7212839", "Pegangsaan (kelurahan) R7212612"]
+    flood: {level: medium, note: {en: "Mostly dry, but the Ciliwung side (Pegangsaan, Manggarai) and old drains can fill; ask about the exact street (unverified)", ru: "В основном сухо, но у Чиливунга (Пегангсаан, Манггараи) и на старых стоках бывает вода; спросите про свою улицу (не проверено)"}}
+  sudirman_thamrin:
+    name: {en: "Sudirman, Thamrin and Benhil", ru: "Судирман, Тамрин и Бенхил"}
+    group: {en: "Central Jakarta · business spine", ru: "Центр · деловая ось"}
+    city: jakarta
+    districts: [sudirman_thamrin]
+    center: [-6.208, 106.814]
+    tags: {en: ["MRT", "offices", "GBK park"], ru: ["метро", "офисы", "парк GBK"]}
+    vibe: {en: "The business spine: towers, MRT every few minutes, the airport train at BNI City and running laps in the GBK sports park. Behind the towers Benhil and Karet are old lanes with cheap food and kost. You can live here without a car, but not without noise.", ru: "Деловая ось: башни, метро каждые несколько минут, поезд в аэропорт у BNI City и пробежки в спортпарке GBK. За башнями Бенхил и Карет: старые переулки с дешёвой едой и кост. Здесь можно жить без машины, но не без шума."}
+    scores: {surf: 1, quiet: 2, no_traffic: 2, food: 5, coworking: 5, nightlife: 4}
+    airport_min: 40
+    price: {"1": [7500000, 16000000], "2": [12000000, 20000000], "3": [17000000, 30000000]}
+    pros: {en: ["MRT and airport train", "Walk to work", "GBK for running"], ru: ["Метро и аэроэкспресс", "До офиса пешком", "Бег в GBK"]}
+    cons: {en: ["Noise and concrete", "Protest and event closures", "Old blocks mixed in"], ru: ["Шум и бетон", "Перекрытия из-за акций", "Есть уставшие дома"]}
+    osm: ["Kebon Kacang (kelurahan) R5802202", "Kebon Melati (kelurahan) R5802290", "Karet Tengsin (kelurahan) R5802190", "Bendungan Hilir (kelurahan) R5802169", "Gelora (kelurahan) R5802334"]
+    flood: {level: medium, note: {en: "Towers are dry, low lanes of Benhil, Karet Tengsin and Petamburan near the canal fill in heavy rain (unverified)", ru: "В башнях сухо, низкие переулки Бенхила, Карет Тенгсин и Петамбурана у канала топит в ливни (не проверено)"}}
+  kuningan:
+    name: {en: "Kuningan and Setiabudi", ru: "Кунинган и Сетиабуди"}
+    group: {en: "South Jakarta · golden triangle", ru: "Юг · золотой треугольник"}
+    city: jakarta
+    districts: [kuningan]
+    center: [-6.2205, 106.829]
+    tags: {en: ["offices", "LRT", "new towers"], ru: ["офисы", "LRT", "новые башни"]}
+    vibe: {en: "Embassies and offices along Rasuna Said, Satrio with its malls, and dozens of towers from Taman Rasuna to brand new. LRT runs down the middle, MRT touches the west edge. Kost for office people sits in the lanes between the towers. Little green, a lot of concrete.", ru: "Посольства и офисы вдоль Расуна Саид, Сатрио с торговыми центрами и десятки башен от Таман Расуны до совсем новых. Посередине LRT, метро по западному краю. Между башнями кост для офисных. Зелени мало, бетона много."}
+    scores: {surf: 1, quiet: 3, no_traffic: 2, food: 4, coworking: 5, nightlife: 3}
+    airport_min: 40
+    price: {"1": [13000000, 18000000], "2": [16000000, 34000000], "3": [33000000, 64000000]}
+    pros: {en: ["Huge apartment choice", "LRT and MRT", "Hospitals nearby"], ru: ["Большой выбор квартир", "LRT и метро", "Больницы рядом"]}
+    cons: {en: ["Hard to walk", "Odd-even on Rasuna Said", "Little green"], ru: ["Неудобно пешком", "Чёт-нечет на Расуна Саид", "Мало зелени"]}
+    osm: ["Karet (kelurahan) R5802257", "Karet Kuningan (kelurahan) R5802361", "Karet Semanggi (kelurahan) R5802301", "Kuningan Timur (kelurahan) R5802131", "Setiabudi (kelurahan) R5802348", "Guntur (kelurahan) R5802296", "Pasar Manggis (kelurahan) R5802356", "Menteng Atas (kelurahan) R5802382"]
+    flood: {level: low, note: {en: "Main avenues and towers are mostly dry; low kampung lanes behind Setiabudi and Menteng Atas are worse (unverified)", ru: "Проспекты и башни в основном сухие; хуже низкие переулки за Сетиабуди и Ментенг-Атас (не проверено)"}}
+  senopati_scbd:
+    name: {en: "SCBD, Senopati and Senayan", ru: "SCBD, Сенопати и Сенаян"}
+    group: {en: "South Jakarta · the expensive square", ru: "Юг · самый дорогой квадрат"}
+    city: jakarta
+    districts: [senopati_scbd]
+    center: [-6.23, 106.809]
+    tags: {en: ["restaurants", "SCBD", "nightlife"], ru: ["рестораны", "SCBD", "ночная жизнь"]}
+    vibe: {en: "The fanciest square: SCBD towers, Ashta and Pacific Place, and Senopati where every second house is a restaurant or a bar. Loud on weekends, stuck at dinner time, loved by people who work nearby. Apartments here are the most expensive in the city.", ru: "Самый нарядный квадрат: башни SCBD, Ashta и Pacific Place, и Сенопати, где каждый второй дом ресторан или бар. По выходным шумно, к ужину всё стоит, любят те, кто работает рядом. Квартиры здесь самые дорогие в городе."}
+    scores: {surf: 1, quiet: 2, no_traffic: 1, food: 5, coworking: 5, nightlife: 5}
+    airport_min: 40
+    price: {"1": [20000000, 31000000], "2": [30000000, 50000000], "3": [40000000, 60000000]}
+    pros: {en: ["Best food in town", "MRT at Istora", "New serious towers"], ru: ["Лучшая еда города", "Метро у Истора", "Новые хорошие башни"]}
+    cons: {en: ["Top prices", "Dinner traffic", "Weekend noise"], ru: ["Самые высокие цены", "Пробки к ужину", "Шум по выходным"]}
+    osm: ["Senayan (kelurahan) R5802299", "Rawa Barat (kelurahan) R5802323", "Selong (kelurahan) R5802275", "Petogogan (kelurahan) R5802198"]
+    flood: {level: medium, note: {en: "SCBD is built dry; Petogogan and the Krukut river side flood in strong rains, ask for the last time (unverified)", ru: "SCBD построен сухо; Петогоган и берег Крукута топит в сильные дожди, спросите, когда в последний раз (не проверено)"}}
+  blok_m:
+    name: {en: "Blok M, Melawai and Gandaria", ru: "Блок М, Мелаваи и Гандария"}
+    group: {en: "South Jakarta · Kebayoran Baru", ru: "Юг · Кебайоран-Бару"}
+    city: jakarta
+    districts: [blok_m]
+    center: [-6.246, 106.798]
+    tags: {en: ["MRT", "parks", "street food"], ru: ["метро", "парки", "уличная еда"]}
+    vibe: {en: "Kebayoran Baru was planned with trees and little parks, and it still shows. Blok M came back with MRT: a park with a library, Japanese lanes, gigs at M Bloc, queues for coffee. Between it and Gandaria are quiet houses, kost and a few very good apartment towers.", ru: "Кебайоран-Бару строили с деревьями и сквериками, и это до сих пор видно. Блок М ожил с метро: парк с библиотекой, японские переулки, концерты в M Bloc, очереди за кофе. Между ним и Гандарией тихие дома, кост и несколько очень хороших башен."}
+    scores: {surf: 1, quiet: 3, no_traffic: 2, food: 5, coworking: 4, nightlife: 4}
+    airport_min: 40
+    price: {"1": [18000000, 28000000], "2": [25000000, 48000000], "3": [35000000, 65000000]}
+    pros: {en: ["MRT and buses", "Trees and parks", "Street food"], ru: ["Метро и автобусы", "Деревья и скверы", "Уличная еда"]}
+    cons: {en: ["Few cheap apartments", "Weekend crowds", "Odd-even on Panglima Polim"], ru: ["Мало дешёвых квартир", "Толпы по выходным", "Чёт-нечет на Панглима Полим"]}
+    osm: ["Gunung (kelurahan) R5802265", "Kramat Pela (kelurahan) R5802371", "Melawai (kelurahan) R5802162", "Pulo (kelurahan) R5802302", "Gandaria Utara (kelurahan) R5802238", "Cipete Utara (kelurahan) R5802209"]
+    flood: {level: low, note: {en: "Higher than most of the city; puddles at Melawai and along Grogol river in downpours (unverified)", ru: "Выше большей части города; лужи у Мелаваи и вдоль реки Грогол в ливень (не проверено)"}}
+  kemang:
+    name: {en: "Kemang and Bangka", ru: "Кеманг и Бангка"}
+    group: {en: "South Jakarta · expat classic", ru: "Юг · классика экспатов"}
+    city: jakarta
+    districts: [kemang]
+    center: [-6.26, 106.8145]
+    tags: {en: ["houses", "bars", "galleries"], ru: ["дома", "бары", "галереи"]}
+    vibe: {en: "The old expat village: houses with gardens behind walls, cafes, galleries, bars and one big mall. Relaxed and human, but there is no train at all and the single main road crawls. Parts of it sit by the Krukut river, so ask about floods first.", ru: "Старая деревня экспатов: дома с садами за заборами, кафе, галереи, бары и один большой ТЦ. Спокойно и по-человечески, но поездов нет совсем, а единственная главная дорога ползёт. Часть района у реки Крукут, поэтому сначала спросите про воду."}
+    scores: {surf: 1, quiet: 3, no_traffic: 1, food: 5, coworking: 4, nightlife: 4}
+    airport_min: 45
+    price: {"1": [9000000, 17000000], "2": [18000000, 25000000], "3": [25000000, 39000000], "4": [45000000, 67000000]}
+    pros: {en: ["Houses with gardens", "Cafes and galleries", "Easy-going crowd"], ru: ["Дома с садом", "Кафе и галереи", "Лёгкая публика"]}
+    cons: {en: ["No train", "One jammed road", "Floods by Krukut"], ru: ["Нет поездов", "Одна дорога в пробке", "Топит у Крукута"]}
+    osm: ["Bangka (kelurahan) R5802200", "Pela Mampang (kelurahan) R5802294"]
+    flood: {level: high, note: {en: "Krukut and Mampang rivers cross the area and low pockets have flooded badly in past years; check the exact house and the basement (unverified)", ru: "Через район текут Крукут и Мампанг, низины в прошлые годы топило сильно; проверяйте сам дом и паркинг (не проверено)"}}
+  cilandak:
+    name: {en: "Cipete, Cilandak and TB Simatupang", ru: "Чипете, Чиландак и ТБ Симатупанг"}
+    group: {en: "South Jakarta · MRT south", ru: "Юг · южное метро"}
+    city: jakarta
+    districts: [cilandak]
+    center: [-6.285, 106.7975]
+    tags: {en: ["MRT", "schools", "coffee"], ru: ["метро", "школы", "кофейни"]}
+    vibe: {en: "The calm south along the MRT: Cipete with coffee on every corner, Cilandak with family streets and international schools, offices on TB Simatupang. A bit cooler and greener, more houses than towers. Twenty minutes to Sudirman by train, an hour by car.", ru: "Спокойный юг вдоль метро: Чипете с кофейнями на каждом углу, Чиландак с семейными улицами и международными школами, офисы на ТБ Симатупанг. Чуть прохладнее и зеленее, домов больше, чем башен. До Судирмана минут двадцать на метро и час на машине."}
+    scores: {surf: 1, quiet: 4, no_traffic: 2, food: 4, coworking: 4, nightlife: 2}
+    airport_min: 50
+    price: {"1": [8000000, 19000000], "2": [6500000, 26000000], "3": [15000000, 45000000], "4": [40000000, 60000000]}
+    pros: {en: ["MRT to the centre", "International schools", "Cafe streets"], ru: ["Метро в центр", "Международные школы", "Улицы кофеен"]}
+    cons: {en: ["Far from airport", "Fatmawati jams", "Few new towers"], ru: ["Далеко до аэропорта", "Пробки на Фатмавати", "Мало новых башен"]}
+    osm: ["Cipete Selatan (kelurahan) R5802369", "Gandaria Selatan (kelurahan) R5802184", "Cilandak Barat (kelurahan) R5802320", "Cilandak Timur (kelurahan) R5802229", "Lebak Bulus (kelurahan) R5802338"]
+    flood: {level: medium, note: {en: "Streets by the Krukut, Grogol and Pesanggrahan rivers flood, Pondok Labu next door is on the BPBD list of November 2026", ru: "Улицы у Крукута, Грогола и Песанграхана топит, соседний Пондок Лабу в списке BPBD за ноябрь 2026"}}
+  pondok_indah:
+    name: {en: "Pondok Indah and Permata Hijau", ru: "Пондок-Индах и Пермата-Хиджау"}
+    group: {en: "South Jakarta · west side", ru: "Юг · западная сторона"}
+    city: jakarta
+    districts: [pondok_indah]
+    center: [-6.269, 106.783]
+    tags: {en: ["families", "malls", "golf"], ru: ["семьи", "ТЦ", "гольф"]}
+    vibe: {en: "Wide boulevards, big houses, three linked malls, a golf course and one of the best hospitals: the family Jakarta. Permata Hijau to the north is the same idea with older and cheaper apartments. No metro in the middle, so your life goes around the school run.", ru: "Широкие бульвары, большие дома, три соединённых ТЦ, гольф и одна из лучших больниц: семейная Джакарта. Пермата-Хиджау севернее то же самое, но с квартирами постарше и подешевле. Метро в середине нет, поэтому жизнь крутится вокруг дороги в школу."}
+    scores: {surf: 1, quiet: 4, no_traffic: 2, food: 4, coworking: 3, nightlife: 2}
+    airport_min: 40
+    price: {"1": [9500000, 24000000], "2": [16000000, 34000000], "3": [17000000, 50000000], "4": [29000000, 55000000]}
+    pros: {en: ["Wide calm streets", "Top hospital", "Malls and schools"], ru: ["Широкие тихие улицы", "Сильная больница", "ТЦ и школы"]}
+    cons: {en: ["Car needed", "Expensive houses", "Arteri jams"], ru: ["Нужна машина", "Дорогие дома", "Пробки на Артери"]}
+    osm: ["Pondok Pinang (kelurahan) R5802300", "Kebayoran Lama Selatan (kelurahan) R5802311", "Kebayoran Lama Utara (kelurahan) R5802242", "Grogol Utara (kelurahan) R5802167", "Grogol Selatan (kelurahan) R5802132"]
+    flood: {level: medium, note: {en: "Main estates hold, streets by the Pesanggrahan and Grogol rivers do not; Cipulir and Ulujami next door are on the BPBD list of November 2026", ru: "Основные кварталы держатся, улицы у Песанграхана и Грогола нет; соседние Чипулир и Улуджами в списке BPBD за ноябрь 2026"}}
+  tebet_pancoran:
+    name: {en: "Tebet, Pancoran and Kalibata", ru: "Тебет, Панчоран и Калибата"}
+    group: {en: "South Jakarta · value belt", ru: "Юг · за разумные деньги"}
+    city: jakarta
+    districts: [tebet_pancoran]
+    center: [-6.238, 106.85]
+    tags: {en: ["KRL and LRT", "eco park", "budget"], ru: ["KRL и LRT", "эко-парк", "бюджетно"]}
+    vibe: {en: "The sensible choice: commuter trains and LRT, Tebet Eco Park, endless cafes and prices several times below Kuningan across the road. Kalibata City and Green Palace are huge, busy and cheap. Near the Ciliwung it floods every wet season, so the street matters more than the district.", ru: "Разумный выбор: электрички и LRT, эко-парк Тебет, бесконечные кафе и цены в разы ниже Кунингана через дорогу. Калибата Сити и Грин Палас огромные, шумные и дешёвые. У Чиливунга топит каждый сезон дождей, поэтому улица важнее района."}
+    scores: {surf: 1, quiet: 2, no_traffic: 2, food: 4, coworking: 3, nightlife: 3}
+    airport_min: 40
+    price: {"0": [3300000, 4500000], "1": [4400000, 6000000], "2": [3900000, 6400000], "3": [6000000, 18000000]}
+    pros: {en: ["Cheap apartments", "KRL and LRT", "Tebet Eco Park"], ru: ["Дешёвые квартиры", "KRL и LRT", "Эко-парк Тебет"]}
+    cons: {en: ["Ciliwung floods", "Crowded giant blocks", "Noise near tracks"], ru: ["Паводки Чиливунга", "Переполненные гиганты", "Шум у путей"]}
+    osm: ["Tebet (kecamatan) R5802418", "Pancoran (kecamatan) R5802403"]
+    flood: {level: high, note: {en: "Bukit Duri, Manggarai, Kebon Baru and Rawajati lie along the Ciliwung; Kampung Melayu across the river is on the BPBD list of November 2026", ru: "Букит-Дури, Манггараи, Кебон-Бару и Раваджати стоят вдоль Чиливунга; Кампунг-Мелаю через реку в списке BPBD за ноябрь 2026"}}
+  tanjung_duren:
+    name: {en: "Tanjung Duren, Grogol and Slipi", ru: "Танджунг-Дурен, Грогол и Слипи"}
+    group: {en: "West Jakarta · Central Park", ru: "Запад · Central Park"}
+    city: jakarta
+    districts: [tanjung_duren]
+    center: [-6.1765, 106.79]
+    tags: {en: ["malls", "students", "value"], ru: ["ТЦ", "студенты", "недорого"]}
+    vibe: {en: "Central Park, Neo Soho and Taman Anggrek make one long indoor city, and around them are student streets full of food. Apartments are much cheaper than in the south and the airport road is close. Chinese-Indonesian kitchens, night snacks, wide toll roads and not a single metro line.", ru: "Central Park, Neo Soho и Таман Анггрек складываются в один длинный город под крышей, вокруг студенческие улицы с едой. Квартиры заметно дешевле юга, дорога в аэропорт рядом. Китайско-индонезийская кухня, ночные перекусы, широкие шоссе и ни одной линии метро."}
+    scores: {surf: 1, quiet: 2, no_traffic: 2, food: 5, coworking: 3, nightlife: 3}
+    airport_min: 30
+    price: {"1": [4000000, 7500000], "2": [5000000, 8000000], "3": [7500000, 16000000]}
+    pros: {en: ["Cheap new units", "Close to airport", "Food until late"], ru: ["Недорогие новые квартиры", "Близко к аэропорту", "Еда допоздна"]}
+    cons: {en: ["No metro", "Toll-road noise", "Student crowds"], ru: ["Нет метро", "Шум шоссе", "Толпы студентов"]}
+    osm: ["Tanjung Duren Utara (kelurahan) R5802231", "Tanjung Duren Selatan (kelurahan) R5802170", "Tomang (kelurahan) R5802248", "Grogol (kelurahan) R5802156", "Slipi (kelurahan) R5802137", "Kemanggisan (kelurahan) R5802279"]
+    flood: {level: medium, note: {en: "Grogol and the streets by the Grogol river and West Flood Canal fill in heavy rain; towers have pumps, ask about the basement (unverified)", ru: "Грогол и улицы у реки Грогол и Западного канала топит в ливни; в башнях насосы, спросите про паркинг (не проверено)"}}
+  kelapa_gading:
+    name: {en: "Kelapa Gading", ru: "Келапа-Гадинг"}
+    group: {en: "North Jakarta · self-sufficient", ru: "Север · город в городе"}
+    city: jakarta
+    districts: [kelapa_gading]
+    center: [-6.159, 106.906]
+    tags: {en: ["families", "food", "LRT"], ru: ["семьи", "еда", "LRT"]}
+    vibe: {en: "A complete town of its own: a mall at each end, schools, hospitals, a boulevard of restaurants and families who rarely leave. Apartments and row houses are good value. The LRT reached Manggarai in September 2026, but by car the centre is far, and low streets know what floods are.", ru: "Самодостаточный город: торговый центр с каждого края, школы, больницы, бульвар ресторанов и семьи, которые редко уезжают. Квартиры и таунхаусы за свои деньги хороши. В сентябре 2026 LRT дошёл до Манггараи, но на машине центр далеко, а низкие улицы знают, что такое вода."}
+    scores: {surf: 1, quiet: 3, no_traffic: 2, food: 5, coworking: 3, nightlife: 2}
+    airport_min: 45
+    price: {"1": [2500000, 6800000], "2": [4600000, 10400000], "3": [7000000, 12400000], "4": [7000000, 14400000]}
+    pros: {en: ["Everything on site", "Good value", "LRT to Manggarai"], ru: ["Всё на месте", "Хорошие цены", "LRT до Манггараи"]}
+    cons: {en: ["Flood history", "Far from south", "Truck traffic"], ru: ["История паводков", "Далеко до юга", "Грузовики"]}
+    osm: ["Kelapa Gading (kecamatan) R5802414"]
+    flood: {level: high, note: {en: "Low and flat, famous for floods in past years; ask which streets and which years, look for raised thresholds (unverified)", ru: "Низко и плоско, в прошлые годы славился паводками; спросите какие улицы и годы, смотрите на высокие пороги (не проверено)"}}
+  pik:
+    name: {en: "Pantai Indah Kapuk (PIK)", ru: "Пантай-Индах-Капук (PIK)"}
+    group: {en: "North Jakarta · the coast", ru: "Север · побережье"}
+    city: jakarta
+    districts: [pik]
+    center: [-6.113, 106.75]
+    tags: {en: ["sea walks", "restaurants", "new city"], ru: ["прогулки у моря", "рестораны", "новый город"]}
+    vibe: {en: "A new city on the coast: canals, joggers, Chinatown food streets, a mangrove park and PIK 2 with a sand beach for sunsets. Clean and easy, with wide roads and new flats. It is its own bubble: the centre is a toll road away, the sea is for looking at, and the land is low.", ru: "Новый город на берегу: каналы, бегуны, улицы чайна-тауна, мангровый парк и PIK 2 с песчаным пляжем для закатов. Чисто и удобно, широкие дороги и новые квартиры. Но это свой пузырь: до центра шоссе, на море только смотрят, а земля низкая."}
+    scores: {surf: 1, quiet: 4, no_traffic: 3, food: 5, coworking: 3, nightlife: 3}
+    airport_min: 20
+    price: {"0": [5000000, 7700000], "1": [4500000, 8300000], "2": [8000000, 14200000], "3": [16000000, 30000000], "4": [14000000, 27000000]}
+    pros: {en: ["New clean streets", "Close to airport", "Food and sea walks"], ru: ["Новые чистые улицы", "Близко к аэропорту", "Еда и набережная"]}
+    cons: {en: ["Far from centre", "No rail", "Low coastal land"], ru: ["Далеко до центра", "Нет поездов", "Низкий берег"]}
+    osm: ["Kapuk Muara (kelurahan) R5802243", "Kamal Muara (kelurahan) R5802192"]
+    flood: {level: medium, note: {en: "The estate is behind dikes and pumps; access roads and Kapuk Muara outside it get tidal water (rob) and rain floods, the toll to the airport too (unverified)", ru: "Сам район за дамбами и насосами; подъезды и Капук-Муара снаружи подтапливает приливом (роб) и дождём, шоссе в аэропорт тоже (не проверено)"}}
+  bsd:
+    name: {en: "BSD City and Serpong", ru: "BSD City и Серпонг"}
+    group: {en: "South Tangerang · suburbs", ru: "Южный Тангеранг · пригород"}
+    city: jakarta
+    districts: [bsd]
+    center: [-6.301, 106.656]
+    tags: {en: ["houses", "trees", "KRL"], ru: ["дома", "зелень", "KRL"]}
+    vibe: {en: "A planned suburb with trees, cycle lanes, gated clusters, AEON and The Breeze, where a whole house costs less than a one-bedroom in Senopati. Quiet and good for kids or remote work. If you need the centre every day, count on the commuter train or an hour and a half of toll road.", ru: "Плановый пригород с деревьями, велодорожками, закрытыми кластерами, AEON и The Breeze, где целый дом стоит дешевле однушки в Сенопати. Тихо, хорошо с детьми и на удалёнке. Если в центр нужно каждый день, рассчитывайте на электричку или полтора часа шоссе."}
+    scores: {surf: 1, quiet: 5, no_traffic: 3, food: 4, coworking: 3, nightlife: 2}
+    airport_min: 45
+    price: {"0": [2800000, 4000000], "1": [3100000, 6500000], "2": [5800000, 13300000], "3": [6000000, 12400000], "4": [11200000, 15000000]}
+    pros: {en: ["House for flat money", "Green and calm", "Commuter train"], ru: ["Дом по цене квартиры", "Зелено и тихо", "Электричка"]}
+    cons: {en: ["Far from centre", "Car or scooter needed", "Quiet evenings"], ru: ["Далеко до центра", "Нужна машина или байк", "Тихие вечера"]}
+    osm: ["Serpong (kecamatan) R10989422", "Sampora (kelurahan) R17572947", "Lengkong Kulon (kelurahan) R17625760", "Pagedangan (kelurahan) R17625763", "Cihuni (kelurahan) R17625759"]
+    flood: {level: low, note: {en: "Planned drainage, mostly dry; low streets by the Cisadane river are the exception (unverified)", ru: "Плановый дренаж, в основном сухо; исключение низкие улицы у реки Чисадане (не проверено)"}}
+  alam_sutera:
+    name: {en: "Alam Sutera and Gading Serpong", ru: "Алам-Сутера и Гадинг-Серпонг"}
+    group: {en: "Tangerang · suburbs", ru: "Тангеранг · пригород"}
+    city: jakarta
+    districts: [alam_sutera]
+    center: [-6.242, 106.65]
+    tags: {en: ["new towers", "campuses", "malls"], ru: ["новые башни", "кампусы", "ТЦ"]}
+    vibe: {en: "Two neighbouring new towns by the Merak toll: campuses, IKEA, malls, gated clusters and cheap new studios for students. Closer to the airport than BSD and livelier in the evenings, especially Gading Serpong. No train inside, rush hour at the toll gate is long.", ru: "Два соседних новых города у шоссе на Мерак: кампусы, IKEA, торговые центры, закрытые кластеры и дешёвые новые студии для студентов. До аэропорта ближе, чем из BSD, и вечером живее, особенно в Гадинг-Серпонге. Внутри нет поезда, у въезда на шоссе в час пик долго."}
+    scores: {surf: 1, quiet: 4, no_traffic: 3, food: 4, coworking: 3, nightlife: 2}
+    airport_min: 35
+    price: {"0": [2900000, 4200000], "1": [3200000, 4600000], "2": [5600000, 11100000], "3": [5000000, 15000000], "4": [7100000, 13800000]}
+    pros: {en: ["Cheap new studios", "IKEA and malls", "Toll to airport"], ru: ["Недорогие новые студии", "IKEA и ТЦ", "Шоссе в аэропорт"]}
+    cons: {en: ["No train inside", "Toll-gate jams", "Student noise"], ru: ["Нет поезда внутри", "Пробки на въезде", "Студенческий шум"]}
+    osm: ["Pakulonan (kelurahan) R10989454", "Pakualam (kelurahan) R10989418", "Pondok Jagung (kelurahan) R10989453", "Pondok Jagung Timur (kelurahan) R10989424", "Jelupang (kelurahan) R10989423", "Lengkong Karya (kelurahan) R10989452", "Pakujaya (kelurahan) R10989419", "Panunggangan Timur (kelurahan) R11220087", "Panunggangan Utara (kelurahan) R11220109", "Pakulonan Barat (kelurahan) R17630380", "Curug Sangereng (kelurahan) R17630382"]
+    flood: {level: low, note: {en: "New drainage, mostly dry; low villages around Pinang and the Angke river are worse (unverified)", ru: "Новый дренаж, в основном сухо; хуже низкие деревни вокруг Пинанга и реки Анке (не проверено)"}}

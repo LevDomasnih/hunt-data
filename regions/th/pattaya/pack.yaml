@@ -1,0 +1,25 @@
+id: pattaya
+name: {en: Pattaya, ru: Паттайя}
+center: [12.9236, 100.8825]
+travel: {mode: baht_bus_scooter, avg_kmh: 25, rush_factor: 1.4, note: "baht buses (songthaews) on Beach Road, Second Road and to Jomtien, 10 THB on the loop; Bolt/Grab, scooter; east of Sukhumvit and south of Jomtien a bike or car"}
+utilities_provider: {electricity: PEA, water: PWA}
+districts:
+  central_pattaya: {name: {en: Central Pattaya, ru: "Центральная Паттайя"}, aliases: [Central Pattaya, Beach Road, Second Road, Walking Street, South Pattaya], center: [12.9300, 100.8780], note: "nightlife, tourist core, noisy"}
+  jomtien: {name: {en: Jomtien, ru: Джомтьен}, aliases: [Jomtien, Jomtien Beach, Thappraya, Dongtan], center: [12.8870, 100.8820], note: "large Russian-speaking community, condos along the beach"}
+  pratumnak: {name: {en: Pratumnak, ru: Пратамнак}, aliases: [Pratumnak, Pratamnak, Cosy Beach, Buddha Hill], center: [12.9130, 100.8650], note: "quiet hill between Pattaya and Jomtien, upscale condos"}
+  wongamat_naklua: {name: {en: "Wongamat / Naklua", ru: "Вонгамат / Наклуа"}, aliases: [Wongamat, Wong Amat, Naklua, Na Kluea, North Pattaya, Terminal 21 Pattaya], center: [12.9620, 100.8890], note: "north, high-rise beachfront condos, calmer"}
+  east_pattaya: {name: {en: "East Pattaya", ru: "Восточная Паттайя"}, aliases: [East Pattaya, Mabprachan, Siam Country Club, Nong Prue, Khao Talo, Khao Noi, Pong, Sukhumvit Road east], center: [12.9250, 100.9400], note: "houses and pool villas in moobaans, international schools, car needed"}
+  huay_yai: {name: {en: "Huay Yai", ru: "Хуай Яй"}, aliases: [Huay Yai, Huai Yai, Chak Nok, "Phoenix Golf"], center: [12.8400, 100.9450], note: "south-east countryside, big pool villas, car only"}
+  na_jomtien: {name: {en: Na Jomtien, ru: "На Джомтьен"}, aliases: [Na Jomtien, Najomtien, Ban Amphoe, Sattahip road], center: [12.8380, 100.9120], note: "south coast, calm sea, resort towers, beach clubs; bike needed"}
+  bang_saray: {name: {en: "Bang Saray", ru: "Бангсарай"}, aliases: [Bang Saray, Bang Sare, Bangsaray, Bang Sarey], center: [12.7680, 100.9050], note: "fishing village with cheap condos, empty beach, 30 min to the city"}
+price_ref:
+  note: "Dot Property sample 2026-11-25, n=205 condos: studio median 13k (n=18), 1BR median 20k (n=93), 2BR median 35k (n=84), 3BR median 87.5k (n=10); agent listings at the start of the season, yearly deals read 10-20% lower. Houses 3BR 39k (n=14), pool villas 3BR 65k (n=16). Details in market.md"
+  studio: "9k-16k"
+  1br: "13k-28k (Jomtien and Pratumnak lower, Wongamat sea view 25k+)"
+  2br: "25k-50k"
+  3br: "45k-110k condo"
+  house: "27k-45k 3BR house, 45k-85k 3BR pool villa (East Pattaya, Huay Yai)"
+seasons: {high: "Nov-Mar", low: "May-Oct"}
+notes:
+  - "Telegram (ru) very active: @pattayarental, @arenda_pattaya (see country sources.yaml)."
+verified: 2026-11

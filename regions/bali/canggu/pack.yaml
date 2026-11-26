@@ -1,0 +1,44 @@
+# Canggu and the south-west coast (North Kuta district of Badung, plus Seminyak and edges of Tabanan).
+# First-hand: two searches in Oct 2026 (1-2BR up to 25M with electricity; brothers 2BR).
+id: canggu
+name: {en: Canggu, ru: Чангу, id: Canggu}
+center: [-8.650, 115.138]
+travel: {mode: scooter, avg_kmh: 18, rush_factor: 1.5, note: "traffic jams on Jl. Raya Canggu, Batu Bolong, Berawa and the Shortcut; scooter is the norm; cars slow, parking scarce; Grab/Gojek work everywhere"}
+admin: {regency: Badung, district: "Kuta Utara (Canggu, Kerobokan, Umalas), Kuta (Seminyak), Mengwi (Cemagi, Seseh, Buduk); Kedungu is in Tabanan", dukcapil: "Badung (Tabanan for Kedungu)"}
+
+districts:
+  canggu:       {name: {en: Canggu (central), ru: Чангу}, aliases: [Чангу, Changgu, Canggu center, Babakan, Jl. Raya Canggu, Shortcut], center: [-8.645, 115.138], note: "the hub: cafes, gyms, coworkings; loud, traffic"}
+  berawa:       {name: {en: Berawa, ru: Берава}, aliases: [Берава, Tibubeneng, Jl. Pantai Berawa, Finns], center: [-8.661, 115.140], note: "busy, upscale, beach clubs; many new complexes"}
+  batu_bolong:  {name: {en: Batu Bolong, ru: Бату Болонг}, aliases: [Бату Болонг, Batubolong, Old Man's, Jl. Pantai Batu Bolong], center: [-8.659, 115.130], note: "nightlife and surf, noisy at night"}
+  echo_beach:   {name: {en: Echo Beach, ru: Эхо Бич}, aliases: [Эхо Бич, Pantai Batu Mejan, Batu Mejan, Pantai Pererenan side], center: [-8.655, 115.124], note: "surf, sunset bars; between Batu Bolong and Pererenan"}
+  pererenan:    {name: {en: Pererenan, ru: Переренан}, aliases: [Переренан, Pererenan beach, Jl. Pantai Pererenan], center: [-8.646, 115.122], note: "calmer than Canggu, fast-growing, popular with couples and families"}
+  seseh:        {name: {en: Seseh, ru: Сесех}, aliases: [Сесех, Pantai Seseh, Munggu], center: [-8.646, 115.105], note: "quiet, black-sand beach, temples; fewer cafes"}
+  cemagi:       {name: {en: Cemagi, ru: Чемаги}, aliases: [Чемаги, Mengening, Pantai Mengening], center: [-8.633, 115.090], note: "quiet, rice fields and ocean, need a scooter for everything"}
+  kedungu:      {name: {en: Kedungu, ru: Кедунгу}, aliases: [Кедунгу, Kedungu beach, Belalang, Nyanyi], center: [-8.607, 115.083], note: "Tabanan, very quiet surf area, far from Canggu"}
+  tumbak_bayuh: {name: {en: Tumbak Bayuh, ru: Тумбак Баюх}, aliases: [Тумбак Баюх, Tumbakbayuh, Pererenan north], center: [-8.629, 115.137], note: "inland from Pererenan, rice fields and villa clusters, cheaper"}
+  buduk:        {name: {en: Buduk, ru: Будук}, aliases: [Будук, Mengwi Buduk], center: [-8.610, 115.162], note: "inland, cheaper, more local, 15-20 min to beach"}
+  padonan:      {name: {en: Padonan, ru: Падонан}, aliases: [Падонан, Jl. Padonan, Tibubeneng Padonan, Kayu Tulang], center: [-8.628, 115.150], note: "between Canggu and Buduk; residential, rice fields fading, construction"}
+  umalas:       {name: {en: Umalas, ru: Умалас}, aliases: [Умалас, Bumbak, Jl. Bumbak, Umalas Kauh, Umalas Kelod], center: [-8.660, 115.160], note: "green, quieter, families and schools; 10-15 min to Canggu or Seminyak"}
+  kerobokan:    {name: {en: Kerobokan, ru: Керобокан}, aliases: [Керобокан, Kerobokan Kelod, Kerobokan Kaja, Kesambi, Petitenget north, Jl. Raya Kerobokan], center: [-8.670, 115.163], note: "between Seminyak and Umalas, mixed local/expat, cheaper than Seminyak"}
+  seminyak:     {name: {en: Seminyak, ru: Семиньяк}, aliases: [Семиньяк, Petitenget, Oberoi, Laksmana, Jl. Kayu Aya, Basangkasa], center: [-8.690, 115.165], note: "established resort area, shops, older villas, pricier, flat and walkable in parts"}
+
+price_ref:                 # monthly IDR, decent whole villa (Oct 2026)
+  1br: "12M-20M"
+  2br: "20M-35M"
+  3br: "35M-60M"
+  note: "2BR under 25M exists in Pererenan, Tumbak Bayuh, Buduk, Padonan, Umalas, Kerobokan, Cemagi but goes in 1-3 days. Agency catalogues: 2BR from 27-45M. Seminyak and Berawa top end; Buduk/Padonan/Tumbak Bayuh bottom. Electricity usually extra (~1.5M for 2BR)."
+
+overrides:
+  typical_terms:
+    min_term: "Monthly offers common (1-3 months min), but agencies often min 6 months or yearly only"
+  red_flags:               # appended to country red_flags
+    - {pattern: "Shortcut|Jl\\. Raya Canggu|main road", why: "traffic noise; ask distance from the road"}
+    - {pattern: "rice field view", why: "often a plot that will be built on soon; ask about construction"}
+
+sources:
+  telegram: ["@seminyak_land", "@canggufindahome", "@canggu_villy", "@cangguvillahap"]
+  facebook_groups: ["CANGGU HOUSE (159972917747253)", "Canggu Villa for Rent (Umalas/Canggu/Pererenan/Seseh) (272394256277691)"]
+  whatsapp: ["Livuma Homes Market (South-West)", "Bali Real Estate Hub: Kuta Utara / Mengwi Rental Properties", "Canggu Rentals (housinggroupsbali)"]
+  see: ../sources.yaml
+
+verified: 2026-11

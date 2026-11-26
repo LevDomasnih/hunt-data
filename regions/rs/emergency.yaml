@@ -1,0 +1,35 @@
+# Emergency numbers and 24/7 places for the Mini App "Important" screen (nearest to the home).
+# Sources: Belgrade duty roster of health institutions, September 2026, City Institute of Public Health (static.beograd.rs Binary/11902): UKCS, VMA and ambulance phones;
+# UKCV switchboard from kcv.rs (2026-11-25); power line from elektrodistribucija.rs (2026-11-25). Coordinates and 24/7 hours from OpenStreetMap (2026-11-25):
+# 112 is answered by the police line 192 (Wikipedia list of emergency numbers, read 2026-11-26; not confirmed on mup.gov.rs), so for an ambulance or fire call 194 / 193 directly;
+# pharmacy hours are OSM only, and the city network Apoteka Beograd closed many branches in 2026, so call or check before a night walk. No phone = not verified.
+verified: 2026-11
+numbers:
+  - {id: emergency, phone: "112", label: {en: "Emergency, goes to the police 192", ru: "Единый номер, отвечает полиция 192"}}
+  - {id: ambulance, phone: "194", label: {en: "Ambulance", ru: "Скорая"}}
+  - {id: police, phone: "192", label: {en: "Police", ru: "Полиция"}}
+  - {id: fire, phone: "193", label: {en: "Fire", ru: "Пожарные"}}
+power: {name: "Elektrodistribucija Srbije", phone: "0800360300", label: {en: "Power cut", ru: "Отключили свет"}, note: {en: "Free line for all Serbia, faults and planned cuts; planned cuts are also on elektrodistribucija.rs and in its app", ru: "Бесплатная линия на всю Сербию, аварии и плановые отключения; плановые есть и на elektrodistribucija.rs и в приложении"}}
+places:
+  # belgrade
+  - {id: bg_ukcs_emergency, kind: hospital, name: "UKCS, Urgentni centar, Pasterova 2", city: belgrade, lat: 44.79819, lng: 20.45647, phone: "+381 11 3618444", hours: "24/7", note: {en: "The main emergency centre, every day around the clock", ru: "Главный экстренный центр, каждый день круглосуточно"}}
+  - {id: bg_kbc_zvezdara, kind: hospital, name: "KBC Zvezdara", city: belgrade, lat: 44.80059, lng: 20.49967, note: {en: "Big city hospital in the east; emergency by the city roster", ru: "Большая больница на востоке; дежурства по городскому графику"}}
+  - {id: bg_kbc_zemun, kind: hospital, name: "KBC Zemun, Vukova 9", city: belgrade, lat: 44.84186, lng: 20.40681, note: {en: "City hospital for Zemun and New Belgrade; by the city roster", ru: "Больница Земуна и Нового Белграда; дежурства по графику"}}
+  - {id: bg_kbc_bezanijska, kind: hospital, name: "KBC Bežanijska kosa", city: belgrade, lat: 44.83131, lng: 20.38317, note: {en: "City hospital on the left bank of the Sava; by the city roster", ru: "Больница на левом берегу Савы; дежурства по графику"}}
+  - {id: bg_vma, kind: hospital, name: "Military Medical Academy (VMA), Crnotravska", city: belgrade, lat: 44.76403, lng: 20.46839, phone: "+381 11 2662755", note: {en: "Poisoning and toxicology every day", ru: "Отравления и токсикология каждый день"}}
+  - {id: bg_tirsova, kind: hospital, name: "University Children's Hospital, Tiršova 10", city: belgrade, lat: 44.79934, lng: 20.46364, note: {en: "Children", ru: "Дети"}}
+  - {id: bg_bel_medic, kind: hospital, name: "Bel Medic, private hospital", city: belgrade, lat: 44.77849, lng: 20.47025, hours: "24/7", note: {en: "Private, paid, 24/7 per OSM", ru: "Частная, платно, по OSM круглосуточно"}}
+  - {id: bg_ph_prvi_maj, kind: pharmacy, name: "Prvi maj, Kralja Milana", city: belgrade, lat: 44.80860, lng: 20.46351, hours: "24/7"}
+  - {id: bg_ph_prima_resavska, kind: pharmacy, name: "Prima, Resavska", city: belgrade, lat: 44.80191, lng: 20.45840, hours: "24/7"}
+  - {id: bg_ph_prima_bulevar, kind: pharmacy, name: "Prima, Bulevar kralja Aleksandra", city: belgrade, lat: 44.80589, lng: 20.47386, hours: "24/7"}
+  - {id: bg_ph_benu_nbgd, kind: pharmacy, name: "Benu, New Belgrade", city: belgrade, lat: 44.81282, lng: 20.42516, hours: "24/7"}
+  - {id: bg_ph_zemun, kind: pharmacy, name: "Bella, Glavna, Zemun", city: belgrade, lat: 44.84632, lng: 20.40937, hours: "24/7"}
+  - {id: bg_ph_brdo, kind: pharmacy, name: "Prima, Požeška, Banovo brdo", city: belgrade, lat: 44.77502, lng: 20.41381, hours: "24/7"}
+  - {id: bg_ph_ustanicka, kind: pharmacy, name: "Oaza zdravlja, Ustanička", city: belgrade, lat: 44.78307, lng: 20.50105, hours: "24/7"}
+  - {id: bg_ph_vidikovac, kind: pharmacy, name: "Prima, Ratka Mitrovića, Cerak", city: belgrade, lat: 44.75309, lng: 20.42532, hours: "24/7"}
+  # novi_sad
+  - {id: ns_ukcv, kind: hospital, name: "University Clinical Centre of Vojvodina, Hajduk Veljkova 1", city: novi_sad, lat: 45.25163, lng: 19.82206, phone: "+381 21 4843484", hours: "24/7", note: {en: "The emergency centre of the city and the region", ru: "Экстренный центр города и края"}}
+  - {id: ns_children, kind: hospital, name: "Institute for Child and Youth Health Care of Vojvodina", city: novi_sad, lat: 45.25049, lng: 19.82533, note: {en: "Children, next to the clinical centre", ru: "Дети, рядом с клиническим центром"}}
+  - {id: ns_dom_zdravlja_liman, kind: clinic, name: "Dom zdravlja Novi Sad, Liman", city: novi_sad, lat: 45.24101, lng: 19.83095, note: {en: "Public clinic", ru: "Государственная поликлиника"}}
+  - {id: ns_ph_benu_pupina, kind: pharmacy, name: "Benu, Bulevar Mihajla Pupina 9", city: novi_sad, lat: 45.25403, lng: 19.84840, hours: "24/7", note: {en: "24/7 per OSM", ru: "Круглосуточно по OSM"}}
+  - {id: ns_ph_benu_liman, kind: pharmacy, name: "Benu, Narodnog fronta 10", city: novi_sad, lat: 45.24200, lng: 19.84313, note: {en: "Daytime, until evening", ru: "Днём и вечером"}}

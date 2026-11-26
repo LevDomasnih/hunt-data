@@ -1,0 +1,1499 @@
+# Kazakhstan points of interest for location scoring (Hunt region pack): Almaty and Astana.
+#
+# Same schema as bali/places.yaml (see core/PACK_FORMAT.md). area = an id from districts.yaml (point in polygon), or `trip`
+# (outside the living areas). metro (Almaty metro, Astana LRT stops) and park are local types.
+# Coordinates come from the OpenStreetMap object named in `osm` (Nominatim, 25-26.11.2026), none is guessed.
+# Opening hours and prices are not checked here, the 24h tags of hospitals are (unverified). Malls count as supermarkets (tag mall); sauna and ice rinks count as gyms.
+# Data: (c) OpenStreetMap contributors, ODbL 1.0.
+version: 1
+types:
+  park: {weight_default: 0.9, emoji: "🌳"}
+  metro: {weight_default: 0.9, emoji: "🚇"}
+  coworking: {weight_default: 0.8, emoji: "💻"}
+  gym: {weight_default: 0.8, emoji: "🏋"}
+  yoga: {weight_default: 0.6, emoji: "🧘"}
+  supermarket: {weight_default: 1.0, emoji: "🛒"}
+  market: {weight_default: 0.5, emoji: "🧺"}
+  hospital: {weight_default: 0.9, emoji: "🏥"}
+  pharmacy: {weight_default: 0.4, emoji: "💊"}
+  coffee: {weight_default: 0.6, emoji: "☕"}
+  food: {weight_default: 0.6, emoji: "🍽"}
+  daytrip: {emoji: "🗺", scored: false}
+places:
+  # --- almaty: park ---
+  - id: park-terrenkur
+    name: "Terrenkur health path"
+    type: park
+    tier: 1
+    area: medeu
+    lat: 43.23431
+    lon: 76.96101
+    note_ru: "Прогулка вдоль речки в горы"
+    note_en: "Riverside walk towards the mountains"
+    tags: [walk, run]
+    osm: "relation/18087281"
+  - id: park-botanical-almaty
+    name: "Almaty Botanical Garden"
+    type: park
+    tier: 1
+    area: bostandyk
+    lat: 43.21937
+    lon: 76.91448
+    note_ru: "Бег и тишина, вход платный"
+    note_en: "Runs and quiet, paid entry"
+    tags: [run]
+    osm: "relation/3048271"
+  - id: park-south-almaty
+    name: "South Park"
+    type: park
+    tier: 2
+    area: bostandyk
+    lat: 43.21349
+    lon: 76.90494
+    note_ru: "Небольшой парк у Ботанического"
+    note_en: "Small park by the Botanical Garden"
+    osm: "way/771261811"
+  - id: park-gandhi
+    name: "Gandhi Park"
+    type: park
+    tier: 2
+    area: almaly
+    lat: 43.24375
+    lon: 76.89643
+    note_ru: "Дорожки и площадки в Тастаке"
+    note_en: "Paths and playgrounds in Tastak"
+    osm: "way/38566721"
+  - id: park-central-almaty
+    name: "Central Park of Culture"
+    type: park
+    tier: 2
+    area: medeu
+    lat: 43.26165
+    lon: 76.96927
+    note_ru: "Бывший Горького: аттракционы, озеро"
+    note_en: "Old Gorky park: rides and a lake"
+    osm: "way/232715414"
+  - id: park-baum
+    name: "Baum Grove"
+    type: park
+    tier: 2
+    area: turksib
+    lat: 43.30859
+    lon: 76.95138
+    note_ru: "Старая роща на севере города"
+    note_en: "Old grove in the north of the city"
+    osm: "way/210871483"
+  - id: park-sayran
+    name: "Sayran Lake"
+    type: park
+    tier: 2
+    area: auezov
+    lat: 43.24175
+    lon: 76.86565
+    note_ru: "Набережная озера, бег и закат"
+    note_en: "Lakeside path, runs and sunsets"
+    osm: "way/208488825"
+  - id: park-atakent
+    name: "Atakent"
+    type: park
+    tier: 3
+    area: bostandyk
+    lat: 43.22184
+    lon: 76.90789
+    note_ru: "Аллеи и выставки у КазНУ"
+    note_en: "Alleys and fairs near KazNU"
+    osm: "way/380359994"
+  - id: park-panfilov
+    name: "Park of the 28 Guardsmen"
+    type: park
+    tier: 1
+    area: medeu
+    lat: 43.25883
+    lon: 76.95314
+    note_ru: "Собор и аллеи у Зелёного базара"
+    note_en: "Cathedral and alleys by the bazaar"
+    osm: "way/208493040"
+  - id: park-first-president
+    name: "First President Park"
+    type: park
+    tier: 1
+    area: bostandyk
+    lat: 43.18642
+    lon: 76.8868
+    note_ru: "Фонтаны и вид на горы"
+    note_en: "Fountains and mountain views"
+    tags: [run]
+    osm: "way/213918548"
+  - id: park-esentai
+    name: "Esentai Park"
+    type: park
+    tier: 2
+    area: bostandyk
+    lat: 43.22064
+    lon: 76.93041
+    note_ru: "Зелень у Есентая"
+    note_en: "Green spot by Esentai"
+    osm: "way/239666312"
+  # --- almaty: metro ---
+  - id: metro-zhibek-zholy
+    name: "Metro Zhibek Zholy"
+    type: metro
+    tier: 1
+    area: almaly
+    lat: 43.2605
+    lon: 76.94603
+    note_ru: "Старый центр, Арбат"
+    note_en: "Old centre, Arbat street"
+    osm: "node/2522351053"
+  - id: metro-almaly
+    name: "Metro Almaly"
+    type: metro
+    tier: 1
+    area: almaly
+    lat: 43.25204
+    lon: 76.94709
+    note_ru: "Золотой квадрат"
+    note_en: "Golden Square"
+    osm: "node/11496660771"
+  - id: metro-abay
+    name: "Metro Abay"
+    type: metro
+    tier: 1
+    area: medeu
+    lat: 43.24255
+    lon: 76.94845
+    note_ru: "Абая и Назарбаева"
+    note_en: "Abay and Nazarbayev"
+    osm: "node/2522351049"
+  - id: metro-baikonur
+    name: "Metro Baikonur"
+    type: metro
+    tier: 1
+    area: almaly
+    lat: 43.24124
+    lon: 76.92882
+    note_ru: "Абая и Байтурсынова"
+    note_en: "Abay and Baitursynuly"
+    osm: "node/2522351052"
+  - id: metro-alatau
+    name: "Metro Alatau"
+    type: metro
+    tier: 2
+    area: bostandyk
+    lat: 43.23845
+    lon: 76.89755
+    note_ru: "Абая и Жарокова"
+    note_en: "Abay and Zharokov"
+    osm: "node/2522351050"
+  - id: metro-sayran
+    name: "Metro Sayran"
+    type: metro
+    tier: 2
+    area: almaly
+    lat: 43.23662
+    lon: 76.87688
+    note_ru: "У озера и автовокзала"
+    note_en: "By the lake and the bus station"
+    osm: "node/3464799079"
+  - id: metro-moskva
+    name: "Metro Moskva"
+    type: metro
+    tier: 2
+    area: auezov
+    lat: 43.23049
+    lon: 76.8673
+    note_ru: "Запад, торговый центр Moskva"
+    note_en: "West, by the Moskva mall"
+    osm: "node/3464799078"
+  - id: metro-raiymbek
+    name: "Metro Raiymbek Batyr"
+    type: metro
+    tier: 3
+    area: zhetysu
+    lat: 43.27111
+    lon: 76.94466
+    note_ru: "Северный конец линии"
+    note_en: "North end of the line"
+    osm: "node/9346636498"
+  # --- almaty: coworking ---
+  - id: cw-smartpoint
+    name: "SmArt.Point"
+    type: coworking
+    tier: 1
+    area: bostandyk
+    lat: 43.23682
+    lon: 76.91517
+    note_ru: "Большой коворкинг на Байзакова"
+    note_en: "Big coworking on Baizakov"
+    osm: "node/5689209440"
+  # --- almaty: gym ---
+  - id: gym-fitnation-almaty
+    name: "Fitnation"
+    type: gym
+    tier: 1
+    area: bostandyk
+    lat: 43.20153
+    lon: 76.89381
+    note_ru: "Большой клуб у Меги"
+    note_en: "Big club near Mega"
+    osm: "way/250274802"
+  - id: gym-invictus-dostyk
+    name: "Invictus Fitness Dostyk"
+    type: gym
+    tier: 1
+    area: medeu
+    lat: 43.23498
+    lon: 76.95562
+    note_ru: "Клуб у Dostyk Plaza"
+    note_en: "Club by Dostyk Plaza"
+    osm: "node/5235750571"
+  - id: gym-krida
+    name: "KRIDA Fitness Club"
+    type: gym
+    tier: 2
+    area: almaly
+    lat: 43.24815
+    lon: 76.93653
+    note_ru: "Зал в Золотом квадрате"
+    note_en: "Gym in the Golden Square"
+    osm: "node/4357598493"
+  - id: banya-arasan
+    name: "Arasan Baths"
+    type: gym
+    tier: 1
+    area: medeu
+    lat: 43.25916
+    lon: 76.94859
+    note_ru: "Баня, хаммам и бассейн в центре"
+    note_en: "Banya, hammam and pool in the centre"
+    tags: [sauna]
+    osm: "way/50568028"
+  - id: sport-sunkar
+    name: "Sunkar ski jump complex"
+    type: gym
+    tier: 3
+    area: bostandyk
+    lat: 43.21175
+    lon: 76.93306
+    note_ru: "Трамплины, пробежка с видом"
+    note_en: "Ski jumps, runs with a view"
+    osm: "way/465717321"
+  - id: gym-rakhat
+    name: "Rakhat Fitness"
+    type: gym
+    tier: 1
+    area: bostandyk
+    lat: 43.23965
+    lon: 76.92223
+    note_ru: "Клуб с бассейном на Абая"
+    note_en: "Club with a pool on Abay"
+    osm: "way/51275837"
+  - id: gym-d-fitness
+    name: "D-fitness"
+    type: gym
+    tier: 2
+    area: auezov
+    lat: 43.2203
+    lon: 76.86679
+    note_ru: "Бассейн на западе"
+    note_en: "Pool in the west"
+    osm: "way/27480100"
+  - id: gym-fitnessblitz-dostyk
+    name: "FitnessBlitz Zholdasbekov"
+    type: gym
+    tier: 2
+    area: medeu
+    lat: 43.23514
+    lon: 76.95531
+    note_ru: "Недорогой зал в Самале"
+    note_en: "Affordable gym in Samal"
+    osm: "node/10867320700"
+  - id: gym-fitnessblitz-ulugbek
+    name: "FitnessBlitz Ulugbek"
+    type: gym
+    tier: 2
+    area: auezov
+    lat: 43.2303
+    lon: 76.85266
+    note_ru: "Зал на западе"
+    note_en: "Gym in the west"
+    osm: "node/4313783999"
+  - id: gym-urban
+    name: "Urban Gym"
+    type: gym
+    tier: 2
+    area: bostandyk
+    lat: 43.23248
+    lon: 76.94868
+    note_ru: "Зал на Назарбаева"
+    note_en: "Gym on Nazarbayev"
+    osm: "node/13779812555"
+  # --- almaty: yoga ---
+  - id: yoga-chintamani
+    name: "Chintamani"
+    type: yoga
+    tier: 2
+    area: medeu
+    lat: 43.25581
+    lon: 76.95157
+    note_ru: "Йога-студия в центре"
+    note_en: "Yoga studio in the centre"
+    osm: "node/4358663191"
+  # --- almaty: supermarket ---
+  - id: sm-galmart-dostyk
+    name: "Galmart Dostyk Plaza"
+    type: supermarket
+    tier: 1
+    area: medeu
+    lat: 43.23333
+    lon: 76.95552
+    note_ru: "Импорт и готовая еда"
+    note_en: "Imports and ready food"
+    osm: "node/10315314009"
+  - id: sm-galmart-mega
+    name: "Galmart Orbita"
+    type: supermarket
+    tier: 1
+    area: bostandyk
+    lat: 43.20326
+    lon: 76.89208
+    note_ru: "У Меги, импорт"
+    note_en: "By Mega, imports"
+    osm: "node/12056642169"
+  - id: sm-interfood-abay
+    name: "Interfood Abay"
+    type: supermarket
+    tier: 2
+    area: bostandyk
+    lat: 43.24015
+    lon: 76.92539
+    note_ru: "Центр, работает допоздна"
+    note_en: "Centre, open late"
+    osm: "node/4357598896"
+  - id: sm-interfood-tolebi
+    name: "Interfood Tole Bi"
+    type: supermarket
+    tier: 2
+    area: almaly
+    lat: 43.25205
+    lon: 76.91262
+    note_ru: "Алмалинский, у дома"
+    note_en: "Almaly, neighbourhood shop"
+    osm: "node/2151899713"
+  - id: sm-interfood-abdullin
+    name: "InterFood Abdullin"
+    type: supermarket
+    tier: 2
+    area: medeu
+    lat: 43.26119
+    lon: 76.95861
+    note_ru: "У Зелёного базара"
+    note_en: "By the Green Bazaar"
+    osm: "node/1643834487"
+  - id: sm-magnum-alatau
+    name: "Magnum Alatau"
+    type: supermarket
+    tier: 2
+    area: alatau
+    lat: 43.2496
+    lon: 76.82333
+    note_ru: "Большой закуп в Алатау"
+    note_en: "Big shop in Alatau"
+    osm: "way/254160521"
+  - id: sm-magnum-jetysu
+    name: "Magnum Zhetysu"
+    type: supermarket
+    tier: 2
+    area: zhetysu
+    lat: 43.28017
+    lon: 76.88866
+    note_ru: "Сетевой, север города"
+    note_en: "Chain, north side"
+    osm: "node/4582098973"
+  - id: sm-small-tastak
+    name: "Small Tastak"
+    type: supermarket
+    tier: 3
+    area: almaly
+    lat: 43.25445
+    lon: 76.886
+    note_ru: "Сетевой у дома"
+    note_en: "Local chain"
+    osm: "node/9504445839"
+  - id: sm-small-turksib
+    name: "Small Turksib"
+    type: supermarket
+    tier: 3
+    area: turksib
+    lat: 43.33696
+    lon: 76.95511
+    note_ru: "В ТРЦ Mart Village"
+    note_en: "In the Mart Village mall"
+    osm: "node/9504445873"
+  - id: mall-mega
+    name: "MEGA Alma-Ata"
+    type: supermarket
+    tier: 1
+    area: bostandyk
+    lat: 43.20165
+    lon: 76.89232
+    note_ru: "Молл, кино, продукты"
+    note_en: "Mall, cinema, groceries"
+    tags: [mall]
+    osm: "way/207798752"
+  - id: mall-dostyk-plaza
+    name: "Dostyk Plaza"
+    type: supermarket
+    tier: 1
+    area: medeu
+    lat: 43.23341
+    lon: 76.95678
+    note_ru: "Молл в Самале"
+    note_en: "Mall in Samal"
+    tags: [mall]
+    osm: "relation/10060166"
+  - id: mall-mega-park
+    name: "MEGA Park"
+    type: supermarket
+    tier: 2
+    area: almaly
+    lat: 43.26409
+    lon: 76.9286
+    note_ru: "Молл у парка Горького и Арбата"
+    note_en: "Mall in the lower centre"
+    tags: [mall]
+    osm: "way/247006982"
+  - id: mall-almaty-mall
+    name: "Almaty Mall"
+    type: supermarket
+    tier: 2
+    area: auezov
+    lat: 43.20777
+    lon: 76.85856
+    note_ru: "Молл на западе, Жандосова"
+    note_en: "Mall in the west, Zhandosov"
+    tags: [mall]
+    osm: "way/250450518"
+  - id: mall-grand-park
+    name: "Grand Park"
+    type: supermarket
+    tier: 2
+    area: auezov
+    lat: 43.23904
+    lon: 76.85576
+    note_ru: "Молл и кино, Аксай"
+    note_en: "Mall and cinema, Aksai"
+    tags: [mall]
+    osm: "way/386983315"
+  - id: mall-moskva
+    name: "MOSKVA Metropolitan"
+    type: supermarket
+    tier: 2
+    area: auezov
+    lat: 43.22753
+    lon: 76.86423
+    note_ru: "Молл у метро, запад"
+    note_en: "Mall by the metro, west"
+    tags: [mall]
+    osm: "way/313843694"
+  - id: mall-aport
+    name: "Aport Mall"
+    type: supermarket
+    tier: 2
+    area: nauryzbay
+    lat: 43.23475
+    lon: 76.77824
+    note_ru: "Огромный молл у въезда с запада"
+    note_en: "Huge mall at the west entrance"
+    tags: [mall]
+    osm: "relation/17023570"
+  # --- almaty: market ---
+  - id: mkt-green-bazaar
+    name: "Green Bazaar"
+    type: market
+    tier: 1
+    area: medeu
+    lat: 43.26368
+    lon: 76.9552
+    note_ru: "Фрукты, мясо, корейские салаты"
+    note_en: "Fruit, meat, Korean salads"
+    osm: "relation/20040804"
+  - id: mkt-altyn-orda
+    name: "Altyn Orda"
+    type: market
+    tier: 2
+    area: nauryzbay
+    lat: 43.23191
+    lon: 76.77092
+    note_ru: "Оптовый рынок, дёшево"
+    note_en: "Wholesale market, cheap"
+    osm: "way/1475467788"
+  - id: mkt-barakholka
+    name: "Barakholka"
+    type: market
+    tier: 2
+    area: alatau
+    lat: 43.32154
+    lon: 76.90119
+    note_ru: "Одежда и всё для дома"
+    note_en: "Clothes and things for the home"
+    osm: "node/9948714322"
+  # --- almaty: hospital ---
+  - id: hosp-gkb7
+    name: "City Clinical Hospital No. 7"
+    type: hospital
+    tier: 1
+    area: nauryzbay
+    lat: 43.23219
+    lon: 76.79984
+    note_ru: "Большая городская, запад"
+    note_en: "Big city hospital, west"
+    tags: [public, 24h]
+    osm: "way/277666586"
+  - id: hosp-gkb4
+    name: "City Clinical Hospital No. 4"
+    type: hospital
+    tier: 2
+    area: turksib
+    lat: 43.31931
+    lon: 76.96277
+    note_ru: "Городская, север"
+    note_en: "City hospital, north"
+    tags: [public]
+    osm: "way/249722903"
+  - id: hosp-central
+    name: "Central City Clinical Hospital"
+    type: hospital
+    tier: 1
+    area: bostandyk
+    lat: 43.23461
+    lon: 76.91142
+    note_ru: "Городская на Жандосова"
+    note_en: "City hospital on Zhandosov"
+    tags: [public]
+    osm: "relation/17032170"
+  - id: clin-interteach
+    name: "Interteach"
+    type: hospital
+    tier: 2
+    area: almaly
+    lat: 43.25621
+    lon: 76.94627
+    note_ru: "Частная клиника по страховкам"
+    note_en: "Private clinic, insurance"
+    tags: [clinic]
+    osm: "node/4590223290"
+  # --- almaty: pharmacy ---
+  - id: ph-europharma-alatau
+    name: "Europharma Alatau"
+    type: pharmacy
+    tier: 2
+    area: alatau
+    lat: 43.24981
+    lon: 76.82369
+    note_ru: "Сетевая аптека"
+    note_en: "Chain pharmacy"
+    osm: "node/7887242169"
+  - id: ph-europharma-turksib
+    name: "Europharma Turksib"
+    type: pharmacy
+    tier: 2
+    area: turksib
+    lat: 43.33663
+    lon: 76.94645
+    note_ru: "Сетевая аптека, север"
+    note_en: "Chain pharmacy, north"
+    osm: "node/7887242182"
+  - id: ph-plus-abay
+    name: "Apteka Plus Abay"
+    type: pharmacy
+    tier: 2
+    area: almaly
+    lat: 43.23871
+    lon: 76.8854
+    note_ru: "Аптека на Абая"
+    note_en: "Pharmacy on Abay"
+    osm: "node/10183683618"
+  # --- almaty: coffee ---
+  - id: cf-nedelka
+    name: "Nedelka"
+    type: coffee
+    tier: 1
+    area: medeu
+    lat: 43.24336
+    lon: 76.9534
+    note_ru: "Завтраки и десерты на Абая"
+    note_en: "Breakfasts and cakes on Abay"
+    osm: "way/1121670957"
+  - id: cf-marrone
+    name: "Marrone Rosso"
+    type: coffee
+    tier: 2
+    area: bostandyk
+    lat: 43.24065
+    lon: 76.92799
+    note_ru: "Кофе с 2000-х, розетки"
+    note_en: "Old coffee chain, plugs"
+    osm: "node/3525031948"
+  - id: cf-coffee-boom
+    name: "Coffee Boom Dostyk"
+    type: coffee
+    tier: 2
+    area: medeu
+    lat: 43.2335
+    lon: 76.95841
+    note_ru: "Кофе у Dostyk Plaza"
+    note_en: "Coffee by Dostyk Plaza"
+    osm: "node/6688361885"
+  # --- almaty: food ---
+  - id: fd-navat
+    name: "Navat"
+    type: food
+    tier: 1
+    area: medeu
+    lat: 43.24637
+    lon: 76.95705
+    note_ru: "Плов, манты, большая компания"
+    note_en: "Plov, manty, big groups"
+    osm: "node/13185742048"
+  - id: fd-line-brew
+    name: "Line Brew"
+    type: food
+    tier: 2
+    area: bostandyk
+    lat: 43.24111
+    lon: 76.94817
+    note_ru: "Мясо и пиво"
+    note_en: "Steaks and beer"
+    osm: "node/4885213021"
+  # --- almaty: daytrip ---
+  - id: trip-medeu
+    name: "Medeu skating rink"
+    type: daytrip
+    tier: 1
+    area: medeu
+    lat: 43.15718
+    lon: 77.05941
+    note_ru: "Каток в горах, лестница к плотине"
+    note_en: "Mountain rink and the dam stairs"
+    osm: "way/171504564"
+  - id: trip-shymbulak
+    name: "Shymbulak"
+    type: daytrip
+    tier: 1
+    area: medeu
+    lat: 43.123
+    lon: 77.09267
+    note_ru: "Лыжи зимой, треки летом"
+    note_en: "Skiing in winter, trails in summer"
+    osm: "way/1254871130"
+  - id: trip-bao
+    name: "Big Almaty Lake"
+    type: daytrip
+    tier: 1
+    area: bostandyk
+    lat: 43.05103
+    lon: 76.98539
+    note_ru: "Бирюзовое озеро, дорога с ограничениями"
+    note_en: "Turquoise lake, limited road access"
+    osm: "relation/3427772"
+  - id: trip-kok-tobe
+    name: "Kok-Tobe"
+    type: daytrip
+    tier: 2
+    area: medeu
+    lat: 43.23287
+    lon: 76.97607
+    note_ru: "Вид на весь город"
+    note_en: "View over the whole city"
+    osm: "node/12985379969"
+  - id: trip-butakovka
+    name: "Butakovka waterfall"
+    type: daytrip
+    tier: 2
+    area: medeu
+    lat: 43.17231
+    lon: 77.11401
+    note_ru: "Лёгкий поход к водопаду"
+    note_en: "Easy walk to a waterfall"
+    osm: "node/1843570839"
+  - id: trip-kasteyev
+    name: "Kasteyev Museum of Arts"
+    type: daytrip
+    tier: 2
+    area: bostandyk
+    lat: 43.23564
+    lon: 76.91949
+    note_ru: "Главный музей искусства"
+    note_en: "The main art museum"
+    osm: "relation/418680"
+  - id: trip-almaty-museum
+    name: "Almaty Museum of Arts"
+    type: daytrip
+    tier: 2
+    area: medeu
+    lat: 43.22718
+    lon: 76.94903
+    note_ru: "Новый музей на Аль-Фараби"
+    note_en: "New museum on Al-Farabi"
+    osm: "way/1348663141"
+  - id: trip-cathedral
+    name: "Ascension Cathedral"
+    type: daytrip
+    tier: 2
+    area: medeu
+    lat: 43.25879
+    lon: 76.95311
+    note_ru: "Деревянный собор в парке"
+    note_en: "Wooden cathedral in the park"
+    osm: "way/50648292"
+  - id: trip-central-museum
+    name: "Central State Museum"
+    type: daytrip
+    tier: 2
+    area: medeu
+    lat: 43.23591
+    lon: 76.95072
+    note_ru: "История и Золотой человек"
+    note_en: "History and the Golden Man"
+    osm: "way/444574821"
+  - id: trip-kok-zhailau
+    name: "Kok Zhailau"
+    type: daytrip
+    tier: 1
+    area: medeu
+    lat: 43.14244
+    lon: 77.00405
+    note_ru: "Поход на полдня над городом"
+    note_en: "Half-day hike above the city"
+    osm: "node/13131338317"
+  # --- astana: park ---
+  - id: park-presidential
+    name: "Presidential Park"
+    type: park
+    tier: 1
+    area: sarayshyk
+    lat: 51.1249
+    lon: 71.4603
+    note_ru: "Огромный парк за рекой, велодорожки"
+    note_en: "Huge park over the river, bike paths"
+    tags: [run, bike]
+    osm: "way/112177946"
+  - id: park-botanical-astana
+    name: "Astana Botanical Garden"
+    type: park
+    tier: 1
+    area: yesil
+    lat: 51.10755
+    lon: 71.41709
+    note_ru: "Прогулки и бег на левом берегу"
+    note_en: "Walks and runs on the left bank"
+    tags: [run]
+    osm: "way/1196402246"
+  - id: park-lovers
+    name: "Lovers Park"
+    type: park
+    tier: 2
+    area: nura
+    lat: 51.13149
+    lon: 71.40921
+    note_ru: "Аллеи между Хан Шатыром и Байтереком"
+    note_en: "Alleys by Khan Shatyr"
+    osm: "way/37884583"
+  - id: park-linear
+    name: "Linear Park"
+    type: park
+    tier: 2
+    area: yesil
+    lat: 51.11855
+    lon: 71.42664
+    note_ru: "Длинная зелёная аллея у домов"
+    note_en: "Long green walk between the blocks"
+    osm: "way/734514013"
+  - id: park-zheruyik
+    name: "Zheruyik Park"
+    type: park
+    tier: 2
+    area: almaty_district
+    lat: 51.14646
+    lon: 71.4886
+    note_ru: "Большой парк правого берега"
+    note_en: "Big park on the right bank"
+    osm: "relation/16002498"
+  - id: park-triathlon
+    name: "Triathlon Park"
+    type: park
+    tier: 2
+    area: almaty_district
+    lat: 51.13604
+    lon: 71.45
+    note_ru: "Набережная, бег и велодорожки"
+    note_en: "Embankment, runs and bike paths"
+    tags: [run, bike]
+    osm: "way/1363058986"
+  - id: park-zhetysu
+    name: "Zhetysu Park"
+    type: park
+    tier: 3
+    area: yesil
+    lat: 51.13599
+    lon: 71.43864
+    note_ru: "Тихий парк у реки"
+    note_en: "Quiet park by the river"
+    osm: "way/69232075"
+  # --- astana: metro ---
+  - id: lrt-baiterek
+    name: "LRT Baiterek"
+    type: metro
+    tier: 2
+    area: yesil
+    lat: 51.12321
+    lon: 71.42879
+    note_ru: "Станция LRT в центре левого берега"
+    note_en: "LRT stop in the left-bank centre"
+    osm: "node/13612447987"
+  - id: lrt-national-museum
+    name: "LRT National Museum"
+    type: metro
+    tier: 2
+    area: sarayshyk
+    lat: 51.11701
+    lon: 71.46838
+    note_ru: "Станция LRT у музея"
+    note_en: "LRT stop by the museum"
+    osm: "node/13612447948"
+  - id: lrt-nurly-zhol
+    name: "LRT Nurly Zhol"
+    type: metro
+    tier: 2
+    area: sarayshyk
+    lat: 51.11198
+    lon: 71.52885
+    note_ru: "Станция LRT у нового вокзала"
+    note_en: "LRT stop by the new rail station"
+    osm: "node/13612447905"
+  - id: lrt-syganak
+    name: "LRT Syganak"
+    type: metro
+    tier: 2
+    area: yesil
+    lat: 51.12198
+    lon: 71.41312
+    note_ru: "Станция LRT, левый берег"
+    note_en: "LRT stop, left bank"
+    osm: "way/1547354201"
+  - id: lrt-ministries
+    name: "LRT House of Ministries"
+    type: metro
+    tier: 2
+    area: yesil
+    lat: 51.12213
+    lon: 71.43747
+    note_ru: "Станция LRT у министерств"
+    note_en: "LRT stop by the ministries"
+    osm: "node/13612447971"
+  - id: lrt-martial-arts
+    name: "LRT Martial Arts Palace"
+    type: metro
+    tier: 3
+    area: yesil
+    lat: 51.11456
+    lon: 71.4116
+    note_ru: "Станция LRT на Кабанбай батыра"
+    note_en: "LRT stop on Kabanbay Batyr"
+    osm: "node/13609204280"
+  - id: lrt-astana-arena
+    name: "LRT Astana Arena"
+    type: metro
+    tier: 2
+    area: yesil
+    lat: 51.10615
+    lon: 71.40903
+    note_ru: "Станция LRT у стадиона"
+    note_en: "LRT stop by the stadium"
+    osm: "node/13609204293"
+  - id: lrt-uly-dala
+    name: "LRT Uly Dala"
+    type: metro
+    tier: 2
+    area: yesil
+    lat: 51.09995
+    lon: 71.40682
+    note_ru: "Станция LRT, новые ЖК"
+    note_en: "LRT stop, new blocks"
+    osm: "node/13609204300"
+  - id: lrt-nura
+    name: "LRT Nura"
+    type: metro
+    tier: 2
+    area: yesil
+    lat: 51.08109
+    lon: 71.40004
+    note_ru: "Станция LRT, юг города"
+    note_en: "LRT stop, south side"
+    osm: "node/13081694254"
+  - id: lrt-myngzhyldyk
+    name: "LRT Myngzhyldyk Alley"
+    type: metro
+    tier: 3
+    area: sarayshyk
+    lat: 51.11234
+    lon: 71.4983
+    note_ru: "Станция LRT, Сарайшык"
+    note_en: "LRT stop, Sarayshyk"
+    osm: "node/13612447929"
+  - id: lrt-airport
+    name: "LRT Airport"
+    type: metro
+    tier: 2
+    area: yesil
+    lat: 51.028
+    lon: 71.45878
+    note_ru: "До аэропорта без пробок"
+    note_en: "To the airport, no traffic"
+    osm: "node/13081694249"
+  # --- astana: coworking ---
+  - id: hub-astana
+    name: "Astana Hub"
+    type: coworking
+    tier: 1
+    area: yesil
+    lat: 51.08835
+    lon: 71.41459
+    note_ru: "IT-хаб на ЭКСПО, события"
+    note_en: "IT hub at EXPO, events"
+    osm: "node/6696646086"
+  # --- astana: gym ---
+  - id: gym-world-class-astana
+    name: "World Class Astana"
+    type: gym
+    tier: 1
+    area: yesil
+    lat: 51.10873
+    lon: 71.4231
+    note_ru: "Клуб с бассейном, левый берег"
+    note_en: "Club with a pool, left bank"
+    osm: "way/608123345"
+  - id: gym-invictus-go-esil
+    name: "Invictus Go Yesil"
+    type: gym
+    tier: 1
+    area: yesil
+    lat: 51.0985
+    lon: 71.4357
+    note_ru: "Недорогой большой зал"
+    note_en: "Big affordable gym"
+    osm: "way/1424562152"
+  - id: gym-invictus-go-turan
+    name: "Invictus Go Turan"
+    type: gym
+    tier: 2
+    area: nura
+    lat: 51.12812
+    lon: 71.40424
+    note_ru: "У Хан Шатыра"
+    note_en: "By Khan Shatyr"
+    osm: "node/12686463901"
+  - id: gym-fitnation-astana
+    name: "Fitnation"
+    type: gym
+    tier: 2
+    area: nura
+    lat: 51.1536
+    lon: 71.41798
+    note_ru: "Клуб у реки"
+    note_en: "Club by the river"
+    osm: "node/10242167716"
+  - id: sport-alau
+    name: "Alau Ice Palace"
+    type: gym
+    tier: 1
+    area: nura
+    lat: 51.10471
+    lon: 71.40515
+    note_ru: "Каток для всех"
+    note_en: "Public ice rink"
+    tags: [skating]
+    osm: "way/166267459"
+  - id: sport-velodrome
+    name: "Saryarka Velodrome"
+    type: gym
+    tier: 2
+    area: nura
+    lat: 51.11003
+    lon: 71.40733
+    note_ru: "Велотрек и спортзалы"
+    note_en: "Velodrome and sport halls"
+    osm: "way/166265821"
+  - id: sport-barys
+    name: "Barys Arena"
+    type: gym
+    tier: 3
+    area: nura
+    lat: 51.10922
+    lon: 71.39463
+    note_ru: "Хоккей и концерты"
+    note_en: "Hockey and concerts"
+    osm: "way/663143306"
+  # --- astana: supermarket ---
+  - id: sm-galmart-astana
+    name: "Galmart"
+    type: supermarket
+    tier: 1
+    area: yesil
+    lat: 51.12177
+    lon: 71.42897
+    note_ru: "Импорт и готовая еда"
+    note_en: "Imports and ready food"
+    osm: "node/10170946743"
+  - id: sm-keruen
+    name: "Galmart Keruen"
+    type: supermarket
+    tier: 1
+    area: yesil
+    lat: 51.12768
+    lon: 71.42524
+    note_ru: "Продукты в ТРЦ у Байтерека"
+    note_en: "Groceries in the mall by Baiterek"
+    osm: "node/4506673731"
+  - id: sm-magnum-turan
+    name: "Magnum Turan"
+    type: supermarket
+    tier: 1
+    area: nura
+    lat: 51.11478
+    lon: 71.39803
+    note_ru: "Большой закуп в Нуре"
+    note_en: "Big shop in Nura"
+    osm: "way/763945101"
+  - id: sm-magnum-valikhanov
+    name: "Magnum Valikhanov"
+    type: supermarket
+    tier: 2
+    area: baikonur
+    lat: 51.17222
+    lon: 71.43994
+    note_ru: "Правый берег"
+    note_en: "Right bank"
+    osm: "way/39361955"
+  - id: sm-magnum-saryarka
+    name: "Magnum Birzhan Sal"
+    type: supermarket
+    tier: 2
+    area: saryarka
+    lat: 51.19394
+    lon: 71.40795
+    note_ru: "Сарыарка, у старого вокзала"
+    note_en: "Saryarka, by the old station"
+    osm: "node/5484376323"
+  - id: sm-small-ulydala
+    name: "Small Uly Dala"
+    type: supermarket
+    tier: 2
+    area: yesil
+    lat: 51.09071
+    lon: 71.45622
+    note_ru: "Сетевой, новые ЖК"
+    note_en: "Chain, new blocks"
+    osm: "way/1062344472"
+  - id: sm-small-dostyk
+    name: "Small Dostyk"
+    type: supermarket
+    tier: 2
+    area: yesil
+    lat: 51.12456
+    lon: 71.4344
+    note_ru: "Рядом с Байтереком"
+    note_en: "Near Baiterek"
+    osm: "node/9504445848"
+  - id: sm-small-manas
+    name: "Small Manas"
+    type: supermarket
+    tier: 3
+    area: almaty_district
+    lat: 51.1578
+    lon: 71.48786
+    note_ru: "Район Алматы"
+    note_en: "Almaty district"
+    osm: "node/3269479771"
+  - id: sm-anvar-almaty
+    name: "Anvar Almaty street"
+    type: supermarket
+    tier: 2
+    area: yesil
+    lat: 51.11799
+    lon: 71.41792
+    note_ru: "Местная сеть, выпечка"
+    note_en: "Local chain, bakery"
+    osm: "way/230412491"
+  - id: sm-anvar-momyshuly
+    name: "Anvar Momyshuly"
+    type: supermarket
+    tier: 2
+    area: almaty_district
+    lat: 51.13849
+    lon: 71.4746
+    note_ru: "Местная сеть, правый берег"
+    note_en: "Local chain, right bank"
+    osm: "node/5341154822"
+  - id: mall-khan-shatyr
+    name: "Khan Shatyr"
+    type: supermarket
+    tier: 1
+    area: nura
+    lat: 51.1325
+    lon: 71.40386
+    note_ru: "Молл-шатёр с пляжем зимой"
+    note_en: "Tent mall with a beach in winter"
+    tags: [mall]
+    osm: "way/460703779"
+  - id: mall-mega-silkway
+    name: "Mega Silk Way"
+    type: supermarket
+    tier: 1
+    area: yesil
+    lat: 51.08909
+    lon: 71.40729
+    note_ru: "Молл у ЭКСПО"
+    note_en: "Mall at EXPO"
+    tags: [mall]
+    osm: "way/499328514"
+  - id: mall-asia-park
+    name: "Asia Park"
+    type: supermarket
+    tier: 2
+    area: nura
+    lat: 51.12806
+    lon: 71.41163
+    note_ru: "Молл на Кабанбай батыра"
+    note_en: "Mall on Kabanbay Batyr"
+    tags: [mall]
+    osm: "way/239713764"
+  - id: mall-abu-dhabi
+    name: "Abu Dhabi Plaza"
+    type: supermarket
+    tier: 2
+    area: yesil
+    lat: 51.12205
+    lon: 71.42796
+    note_ru: "Молл под самой высокой башней"
+    note_en: "Mall under the tallest tower"
+    tags: [mall]
+    osm: "way/762780007"
+  - id: mall-eurasia
+    name: "Eurasia"
+    type: supermarket
+    tier: 2
+    area: almaty_district
+    lat: 51.14868
+    lon: 71.47284
+    note_ru: "Молл правого берега"
+    note_en: "Right-bank mall"
+    tags: [mall]
+    osm: "way/1089059381"
+  - id: mall-saryarka
+    name: "Saryarka mall"
+    type: supermarket
+    tier: 2
+    area: nura
+    lat: 51.13838
+    lon: 71.41083
+    note_ru: "Молл и кино у реки"
+    note_en: "Mall and cinema by the river"
+    tags: [mall]
+    osm: "way/240909210"
+  - id: sm-metro
+    name: "METRO"
+    type: supermarket
+    tier: 2
+    area: sarayshyk
+    lat: 51.13108
+    lon: 71.54555
+    note_ru: "Опт, правый берег"
+    note_en: "Wholesale, right bank"
+    osm: "node/3277965312"
+  - id: sm-spar-museum
+    name: "Spar"
+    type: supermarket
+    tier: 2
+    area: sarayshyk
+    lat: 51.11902
+    lon: 71.45789
+    note_ru: "У Национального музея"
+    note_en: "By the National Museum"
+    osm: "node/11379389792"
+  - id: sm-interfood-highvill
+    name: "Interfood"
+    type: supermarket
+    tier: 1
+    area: sarayshyk
+    lat: 51.12738
+    lon: 71.46721
+    note_ru: "Продукты у Highvill"
+    note_en: "Groceries by Highvill"
+    osm: "node/5918174788"
+  - id: sm-small-kaldayakov
+    name: "Small Kaldayakov"
+    type: supermarket
+    tier: 2
+    area: sarayshyk
+    lat: 51.11719
+    lon: 71.47551
+    note_ru: "Сарайшык, у дома"
+    note_en: "Sarayshyk, neighbourhood shop"
+    osm: "node/9504445838"
+  - id: mall-jibek-joly
+    name: "Jibek Joly"
+    type: supermarket
+    tier: 2
+    area: sarayshyk
+    lat: 51.1148
+    lon: 71.52689
+    note_ru: "Молл у вокзала Нурлы Жол"
+    note_en: "Mall by Nurly Zhol station"
+    tags: [mall]
+    osm: "way/1390487360"
+  - id: mall-damu
+    name: "Damu Mall"
+    type: supermarket
+    tier: 3
+    area: sarayshyk
+    lat: 51.11556
+    lon: 71.49223
+    note_ru: "Небольшой молл, Сарайшык"
+    note_en: "Small mall, Sarayshyk"
+    tags: [mall]
+    osm: "way/1390487910"
+  # --- astana: market ---
+  - id: mkt-artem
+    name: "Artem market"
+    type: market
+    tier: 1
+    area: baikonur
+    lat: 51.17314
+    lon: 71.43682
+    note_ru: "Вещи и техника, старый центр"
+    note_en: "Clothes and tech, old centre"
+    osm: "way/240376713"
+  - id: mkt-shapagat
+    name: "Shapagat market"
+    type: market
+    tier: 1
+    area: saryarka
+    lat: 51.17883
+    lon: 71.43421
+    note_ru: "Мясо, овощи, казы"
+    note_en: "Meat, vegetables, kazy"
+    osm: "way/691854675"
+  - id: mkt-central-astana
+    name: "Central market"
+    type: market
+    tier: 3
+    area: baikonur
+    lat: 51.197
+    lon: 71.46542
+    note_ru: "Рынок на севере"
+    note_en: "Market in the north"
+    osm: "way/256948787"
+  # --- astana: hospital ---
+  - id: hosp-presidential
+    name: "Medical Centre Hospital"
+    type: hospital
+    tier: 1
+    area: yesil
+    lat: 51.07628
+    lon: 71.42933
+    note_ru: "Больница УДП, платно и сильно"
+    note_en: "Top state hospital, paid care"
+    tags: [international]
+    osm: "way/1455976036"
+  - id: hosp-city1
+    name: "City Hospital No. 1"
+    type: hospital
+    tier: 1
+    area: almaty_district
+    lat: 51.14259
+    lon: 71.52953
+    note_ru: "Городская, правый берег"
+    note_en: "City hospital, right bank"
+    tags: [public, 24h]
+    osm: "relation/20682807"
+  - id: hosp-city2
+    name: "City Hospital No. 2"
+    type: hospital
+    tier: 1
+    area: yesil
+    lat: 51.08413
+    lon: 71.40915
+    note_ru: "Городская, левый берег"
+    note_en: "City hospital, left bank"
+    tags: [public, 24h]
+    osm: "way/424894649"
+  - id: hosp-child2
+    name: "Children's Hospital No. 2"
+    type: hospital
+    tier: 2
+    area: almaty_district
+    lat: 51.14064
+    lon: 71.5282
+    note_ru: "Детская городская"
+    note_en: "City children's hospital"
+    tags: [public]
+    osm: "way/1513435694"
+  - id: hosp-nnmc
+    name: "National Scientific Medical Centre"
+    type: hospital
+    tier: 2
+    area: almaty_district
+    lat: 51.14802
+    lon: 71.49524
+    note_ru: "Научный центр, по направлению"
+    note_en: "Scientific centre, by referral"
+    tags: [public]
+    osm: "way/113104589"
+  - id: clin-rdc
+    name: "Republican Diagnostic Centre"
+    type: hospital
+    tier: 2
+    area: nura
+    lat: 51.12583
+    lon: 71.40794
+    note_ru: "МРТ и анализы"
+    note_en: "MRI and lab tests"
+    tags: [clinic]
+    osm: "way/108292460"
+  - id: clin-green
+    name: "Green Clinic"
+    type: hospital
+    tier: 2
+    area: yesil
+    lat: 51.08284
+    lon: 71.40726
+    note_ru: "Частная клиника у ЭКСПО"
+    note_en: "Private clinic at EXPO"
+    tags: [clinic]
+    osm: "way/734478941"
+  # --- astana: pharmacy ---
+  - id: ph-europharma-esil
+    name: "Europharma Mangilik El"
+    type: pharmacy
+    tier: 2
+    area: yesil
+    lat: 51.0938
+    lon: 71.4255
+    note_ru: "Левый берег"
+    note_en: "Left bank"
+    osm: "node/7887246443"
+  - id: ph-europharma-kenesary
+    name: "Europharma Kenesary"
+    type: pharmacy
+    tier: 2
+    area: baikonur
+    lat: 51.16617
+    lon: 71.43036
+    note_ru: "Старый центр"
+    note_en: "Old centre"
+    osm: "node/7887234282"
+  - id: ph-europharma-momyshuly
+    name: "Europharma Momyshuly"
+    type: pharmacy
+    tier: 2
+    area: almaty_district
+    lat: 51.14129
+    lon: 71.48413
+    note_ru: "Правый берег"
+    note_en: "Right bank"
+    osm: "node/5974548587"
+  - id: ph-europharma-turan
+    name: "Europharma Baglanova"
+    type: pharmacy
+    tier: 2
+    area: nura
+    lat: 51.11484
+    lon: 71.39804
+    note_ru: "Нура"
+    note_en: "Nura"
+    osm: "node/7887246445"
+  # --- astana: coffee ---
+  - id: cf-coffeeboom-green
+    name: "Coffee Boom Tole Bi"
+    type: coffee
+    tier: 2
+    area: nura
+    lat: 51.13269
+    lon: 71.39917
+    note_ru: "Завтраки и ноутбук"
+    note_en: "Breakfast and laptop"
+    osm: "node/13333371893"
+  - id: cf-coffeeboom-respublika
+    name: "Coffee Boom Respublika"
+    type: coffee
+    tier: 2
+    area: baikonur
+    lat: 51.15984
+    lon: 71.42981
+    note_ru: "Старый центр"
+    note_en: "Old centre"
+    osm: "node/12809042306"
+  # --- astana: food ---
+  - id: fd-line-brew-kenesary
+    name: "Line Brew Kenesary"
+    type: food
+    tier: 2
+    area: saryarka
+    lat: 51.16361
+    lon: 71.41601
+    note_ru: "Мясо и пиво в замке"
+    note_en: "Steaks and beer in a castle"
+    osm: "node/4290625693"
+  - id: fd-line-brew-expo
+    name: "Line Brew EXPO"
+    type: food
+    tier: 2
+    area: yesil
+    lat: 51.08887
+    lon: 71.41502
+    note_ru: "Мясо и пиво у ЭКСПО"
+    note_en: "Steaks and beer at EXPO"
+    osm: "node/11993865901"
+  # --- astana: daytrip ---
+  - id: trip-baiterek
+    name: "Baiterek"
+    type: daytrip
+    tier: 1
+    area: yesil
+    lat: 51.12829
+    lon: 71.43046
+    note_ru: "Смотровая, символ города"
+    note_en: "Viewing ball, the city symbol"
+    osm: "way/230401645"
+  - id: trip-hazret-sultan
+    name: "Hazrat Sultan Mosque"
+    type: daytrip
+    tier: 2
+    area: sarayshyk
+    lat: 51.12545
+    lon: 71.47214
+    note_ru: "Белая мечеть, вечером подсветка"
+    note_en: "White mosque, lit at night"
+    osm: "way/240860325"
+  - id: trip-national-museum
+    name: "National Museum"
+    type: daytrip
+    tier: 1
+    area: sarayshyk
+    lat: 51.11823
+    lon: 71.46938
+    note_ru: "Полдня, золото скифов"
+    note_en: "Half a day, Saka gold"
+    osm: "node/4894937300"
+  - id: trip-astana-opera
+    name: "Astana Opera"
+    type: daytrip
+    tier: 2
+    area: nura
+    lat: 51.13546
+    lon: 71.41066
+    note_ru: "Опера и балет"
+    note_en: "Opera and ballet"
+    osm: "way/917478479"

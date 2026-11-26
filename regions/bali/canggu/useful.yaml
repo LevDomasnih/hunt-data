@@ -1,0 +1,5 @@
+# City "Полезное" (wave 6): shown on top of the country useful.yaml for searches in this city. Checked 2026-11-20 on the public
+# t.me preview pages (title, member count; read-only, nothing joined). Same strict YAML subset as the country file.
+verified: 2026-11-20
+items:
+  - {id: tg-balichat-canggu, name: "Бали Чат · Чангу и Берава", url: "https://t.me/balichat_canggu", kind: telegram, category: news, about: {ru: "чат жителей Чангу и Беравы", en: "Canggu and Berawa residents"}, lang: ru, last_checked: "2026-11-20", activity: {members: 7956, at: "2026-11-20"}, events: true}

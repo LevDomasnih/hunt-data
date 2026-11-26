@@ -1,0 +1,9 @@
+avatars:
+  - {slug: long_eared_owl, name: {en: Long-eared owl, ru: Ушастая сова}, bg_light: "#F7DFB8", bg_dark: "#3B2710"}
+  - {slug: donkey, name: {en: Donkey, ru: Осёл}, bg_light: "#E6D6CB", bg_dark: "#33261F"}
+  - {slug: mangalitsa, name: {en: Mangalitsa pig, ru: Мангалица}, bg_light: "#F7D2C6", bg_dark: "#431D17"}
+  - {slug: wolf, name: {en: Wolf, ru: Волк}, bg_light: "#CBD8E6", bg_dark: "#1B2836"}
+  - {slug: stork, name: {en: Stork, ru: Аист}, bg_light: "#F9CDB9", bg_dark: "#471A0E"}
+  - {slug: catfish, name: {en: Catfish, ru: Сом}, bg_light: "#CFE6D2", bg_dark: "#12301F"}
+  - {slug: squirrel, name: {en: Red squirrel, ru: Белка}, bg_light: "#FADCC0", bg_dark: "#43220D"}
+  - {slug: ladybird, name: {en: Ladybird, ru: Божья коровка}, bg_light: "#F8C9C6", bg_dark: "#450F12"}

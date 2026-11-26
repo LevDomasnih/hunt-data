@@ -1,0 +1,35 @@
+# Animal avatars for this search region. One is picked at random per member,
+# unique within a search. bg_* is the soft circle drawn behind the SVG.
+avatars:
+  - slug: gecko
+    name: {en: Gecko, ru: Геккон}
+    bg_light: "#DDEFC9"
+    bg_dark: "#22361C"
+  - slug: macaque
+    name: {en: Long-tailed macaque, ru: Макака}
+    bg_light: "#F1E3CF"
+    bg_dark: "#3A2F22"
+  - slug: sea_turtle
+    name: {en: Sea turtle, ru: Морская черепаха}
+    bg_light: "#CDEBEA"
+    bg_dark: "#123B3A"
+  - slug: manta
+    name: {en: Manta ray, ru: Скат манта}
+    bg_light: "#CFE6F3"
+    bg_dark: "#10262F"
+  - slug: kingfisher
+    name: {en: Kingfisher, ru: Зимородок}
+    bg_light: "#FBE3CC"
+    bg_dark: "#3D2A18"
+  - slug: myna
+    name: {en: Bali myna, ru: Балийский скворец}
+    bg_light: "#D3E6F6"
+    bg_dark: "#1C344A"
+  - slug: civet
+    name: {en: Civet (luwak), ru: Лювак}
+    bg_light: "#EDE3D3"
+    bg_dark: "#352E27"
+  - slug: frog
+    name: {en: Frog, ru: Лягушка}
+    bg_light: "#E3F1C8"
+    bg_dark: "#25381D"

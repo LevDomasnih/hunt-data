@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="currentColor">
+  <mask id="rs-mark-m" maskUnits="userSpaceOnUse" x="0" y="0" width="64" height="64">
+    <rect width="64" height="64" fill="#fff"/>
+    <ellipse cx="18.500" cy="30.500" rx="10.500" ry="3.4" fill="#000"/>
+    <g fill="none" stroke="#000" stroke-width="2.4" stroke-linecap="round">
+      <path d="M0 48 H34 C44 48 51 45 55.500 40"/>
+      <path d="M31 43 L36 35"/><path d="M38 43 L43 36"/><path d="M45 41 L49.500 34"/>
+    </g>
+  </mask>
+  <g mask="url(#rs-mark-m)">
+    <path d="M3 33 C3 26 10 24 18.500 24 C27 24 31 28 36 30.500 C42 33 48 32 50 26 C51.500 21 50 18 46.500 17 C42 15 44 8 50 8 C58 8 63 17 62 28 C60 43 50 54 35 54 H12 C5 54 2 50 2 45 Z"/>
+  </g>
+</svg>

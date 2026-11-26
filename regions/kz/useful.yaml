@@ -1,0 +1,12 @@
+# "Полезное" for Kazakhstan (wave 6): a short starter list; the agent and members add more (D1 useful_links).
+# Checked 2026-11-20: web links answered (Kaspi, 2GIS, Yandex Go, Krisha, eGov), the Telegram channel on its public t.me page.
+# Links only, nothing copied. Strict YAML subset (crm/scripts/copy-art.mjs).
+verified: 2026-11-20
+items:
+  - {id: tg-nomands-kz, name: "Переезд в Казахстан", url: "https://t.me/nomands_kz", kind: telegram, category: visas, about: {ru: "канал: РВП, ВНЖ, визы, ИИН", en: "channel: residence permits, visas, IIN"}, lang: ru, last_checked: "2026-11-20", activity: {members: 11917, at: "2026-11-20"}}
+  - {id: app-kaspi, name: "Kaspi.kz", url: "https://kaspi.kz", kind: app, category: apps, icon: wallet, about: {ru: "переводы, оплата коммуналки, объявления", en: "transfers, utility bills, classifieds"}, lang: multi, last_checked: "2026-11-20"}
+  - {id: app-krisha, name: "Krisha.kz", url: "https://krisha.kz", kind: app, category: apps, icon: house, about: {ru: "главный сайт аренды квартир", en: "the main flat rental portal"}, lang: ru, last_checked: "2026-11-20"}
+  - {id: app-2gis, name: "2ГИС", url: "https://2gis.kz", kind: app, category: apps, icon: map-pin, about: {ru: "карта с входами, этажами и организациями", en: "map with entrances, floors and businesses"}, lang: multi, last_checked: "2026-11-20"}
+  - {id: app-yandex-go, name: "Yandex Go", url: "https://go.yandex/", kind: app, category: apps, icon: car, about: {ru: "такси и доставка", en: "taxi and delivery"}, lang: multi, last_checked: "2026-11-20"}
+  - {id: web-egov, name: "eGov.kz", url: "https://egov.kz", kind: web, category: guides, icon: file-text, about: {ru: "госуслуги: ИИН, регистрация, справки", en: "government services: IIN, registration"}, lang: multi, attribution: "Government of Kazakhstan", last_checked: "2026-11-20"}
+  - {id: hunt-places, name: "Наша подборка мест", url: "hunt:spots", kind: hunt, category: maps, icon: map, about: {ru: "места Hunt + ваши списки из Google", en: "Hunt places + your Google lists"}, lang: multi}

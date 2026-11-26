@@ -1,0 +1,146 @@
+id: antalya
+name: {en: Antalya and Alanya, ru: Анталья и Аланья, tr: Antalya}
+center: [36.8969, 30.7133]
+travel: {mode: car_bus, avg_kmh: 35, rush_factor: 1.4, note: "AntRay tram in the city, buses and dolmuş to Lara, Konyaaltı and Alanya; a car helps outside the centre. Alanya is about two hours from Antalya airport, Gazipaşa 40 minutes"}
+
+districts:
+  kaleici:
+    name: {en: "Kaleiçi", ru: "Калеичи"}
+    aliases: ["Kaleiçi", "Old Town", "Selçuk", "Barbaros", "Kılınçarslan", "Tuzcular"]
+    center: [36.8841, 30.7054]
+    note: "old town, tourists, restored houses, no parking"
+  muratpasa_center:
+    name: {en: "Muratpaşa centre", ru: "Центр Муратпаши"}
+    aliases: ["Muratpaşa", "Işıklar", "Yüksekalan", "Kızılsaray", "Zerdalilik", "Haşimişcan", "Sinan", "Güllük"]
+    center: [36.8928, 30.7115]
+    note: "tram, markets, city life"
+  meltem_bahcelievler:
+    name: {en: "Meltem & Bahçelievler", ru: "Мелтем и Бахчелиевлер"}
+    aliases: ["Meltem", "Bahçelievler", "Deniz", "Altındağ", "Varyant", "Soğuksu"]
+    center: [36.887, 30.6722]
+    note: "university side, trees, beach walk"
+  liman:
+    name: {en: "Liman", ru: "Лиман"}
+    aliases: ["Liman Mahallesi", "Konyaaltı Liman", "Akdeniz Bulvarı", "Atatürk Bulvarı"]
+    center: [36.8515, 30.6163]
+    note: "furnished complexes, promenade, Russian cafes; was closed 2022-2026"
+  gursu_altinkum:
+    name: {en: "Gürsu & Altınkum", ru: "Гюрсу и Алтынкум"}
+    aliases: ["Gürsu", "Altınkum", "Öğretmenevleri", "Toros", "Kuşkavağı", "Akkuyu"]
+    center: [36.8638, 30.6282]
+    note: "middle of Konyaaltı, cafes, AntRay, close to the beach"
+  hurma_sarisu:
+    name: {en: "Hurma & Sarısu", ru: "Хурма и Сарысу"}
+    aliases: ["Hurma", "Sarısu", "Boğaçay", "Siteler"]
+    center: [36.8596, 30.6044]
+    note: "new blocks, mountains, quieter; were closed 2022-2026"
+  uncali_arapsuyu:
+    name: {en: "Uncalı & Arapsuyu", ru: "Унджалы и Арапсуйу"}
+    aliases: ["Uncalı", "Arapsuyu", "Molla Yusuf", "Pınarbaşı", "Uluç"]
+    center: [36.8821, 30.6251]
+    note: "cheaper than the beach, near the university"
+  guzeloba:
+    name: {en: "Güzeloba", ru: "Гюзелоба"}
+    aliases: ["Güzeloba", "Lara Plajı", "Kundu yolu"]
+    center: [36.8588, 30.7925]
+    note: "sandy beach, planes, new houses"
+  fener_caglayan:
+    name: {en: "Fener & Çağlayan", ru: "Фенер и Чаглаян"}
+    aliases: ["Fener", "Çağlayan", "Yeşilbahçe", "TerraCity", "Örnekköy"]
+    center: [36.8549, 30.7651]
+    note: "cliffs, restaurants, hospitals, calm"
+  sirinyali:
+    name: {en: "Şirinyalı", ru: "Ширинъялы"}
+    aliases: ["Şirinyalı", "Ermenek", "Lara Caddesi", "Barınaklar"]
+    center: [36.8606, 30.7369]
+    note: "cliffs, young, close to the centre"
+  kepez_center:
+    name: {en: "Kepez centre", ru: "Центр Кепеза"}
+    aliases: ["Yenidoğan", "Gülveren", "Kepez merkez", "Erenköy Kepez", "Sütçüler", "Fabrikalar"]
+    center: [36.932, 30.7168]
+    note: "families, tram, city hospital"
+  varsak:
+    name: {en: "Varsak", ru: "Варсак"}
+    aliases: ["Varsak", "Varsak Karşıyaka", "Altıayak"]
+    center: [36.9659, 30.7074]
+    note: "cheap, hot, far from the sea"
+  sinan_mall:
+    name: {en: "Sinan & malls", ru: "Синан и моллы"}
+    aliases: ["Sinan", "Agora", "Mall of Antalya", "Yeşilyurt Kepez", "Altınova"]
+    center: [36.9278, 30.7829]
+    note: "malls by the airport road"
+  altintas_merkez:
+    name: {en: "Altıntaş", ru: "Алтынташ"}
+    aliases: ["Altıntaş", "Güzelyurt", "Aksu yeni siteler"]
+    center: [36.8941, 30.8262]
+    note: "new complexes, airport, foreigners"
+  kundu_kemeragzi:
+    name: {en: "Kundu & Kemerağzı", ru: "Кунду и Кемерагзы"}
+    aliases: ["Kundu", "Kemerağzı", "Lara Turizm"]
+    center: [36.8772, 30.8936]
+    note: "hotel strip, beach, few homes"
+  cleopatra_saray:
+    name: {en: "Cleopatra & Saray", ru: "Клеопатра и Сарай"}
+    aliases: ["Kleopatra", "Cleopatra", "Saray Mahallesi", "Alanya Saray"]
+    center: [36.5477, 31.9888]
+    note: "beach, tourists, walkable"
+  alanya_carsi:
+    name: {en: "Alanya Çarşı & harbour", ru: "Чаршы и гавань"}
+    aliases: ["Çarşı", "Hisariçi", "Tophane", "Damlataş", "İskele"]
+    center: [36.5392, 31.9938]
+    note: "castle, harbour, nightlife"
+  kizlarpinari_gullerpinari:
+    name: {en: "Kızlarpınarı & Güllerpınarı", ru: "Кызларпынары и Гюллерпынары"}
+    aliases: ["Kızlarpınarı", "Güllerpınarı", "Şekerhane", "Hacet", "Kadıpaşa", "Cumhuriyet Alanya"]
+    center: [36.5467, 32.0069]
+    note: "residential centre, bus station, Friday market"
+  oba:
+    name: {en: "Oba", ru: "Оба"}
+    aliases: ["Oba", "Obagöl", "Stadyum"]
+    center: [36.5485, 32.0548]
+    note: "complexes, hospital, beach"
+  cikcilli:
+    name: {en: "Cikcilli", ru: "Джикджилли"}
+    aliases: ["Cikcilli", "5M Migros", "Alanyum side"]
+    center: [36.5517, 32.0303]
+    note: "malls, hills, families"
+  tosmur:
+    name: {en: "Tosmur", ru: "Тосмур"}
+    aliases: ["Tosmur", "Dim Çayı", "Çevre Yolu"]
+    center: [36.53, 32.0559]
+    note: "river, calm, cheaper"
+  mahmutlar:
+    name: {en: "Mahmutlar", ru: "Махмутлар"}
+    aliases: ["Mahmutlar", "Barbaros Caddesi", "Atatürk Caddesi Mahmutlar"]
+    center: [36.4902, 32.099]
+    note: "the Russian-speaking side; was closed 2022-2026"
+  kestel:
+    name: {en: "Kestel", ru: "Кестель"}
+    aliases: ["Kestel"]
+    center: [36.5073, 32.0784]
+    note: "quiet, gardens; was closed 2022-2026"
+  kargicak:
+    name: {en: "Kargıcak", ru: "Каргыджак"}
+    aliases: ["Kargıcak"]
+    center: [36.461, 32.1253]
+    note: "views, hills, few shops; was closed 2022-2026"
+
+price_ref:   # monthly TRY, decent flat, Nov 2026; basis = bedrooms (1+1 = 1). emlakjet averages Sep-Nov 2026 and expat guides (n per area in market.md)
+  note: "emlakjet averages: Muratpaşa 31,257 (569 ads, 11.11.2026), Konyaaltı 36,869 (360 ads, Nov 2026), Alanya 24,651 (580 ads, 24.09.2026); ads without one median per bedrooms"
+  studio: "15k–25k (1+0)"
+  1br: "18k–35k (Alanya 17k–30k)"
+  2br: "24k–48k (Alanya 22k–38k)"
+  3br: "28k–70k"
+  furnished_mid_term: "Flatio Antalya 725–3915 EUR a month in Nov 2026 (n=7); turk.estate Alanya 1+1 500–950 EUR (n=3)"
+
+overrides:
+  typical_terms:
+    advance: "Owners may ask foreigners for 3-6 months upfront; a furnished 4-11 month lease is common in winter"
+    utilities: "AC is the heating and the cooling: ask the last summer and winter bills"
+
+local_notes:
+  - "Ikamet: Liman, Hurma, Sarısu (Konyaaltı) and Mahmutlar, Kestel, Kargıcak, Avsallar (Alanya) were closed 2022-2026; check the mahalle"
+  - "Two seasons: summer full and loud, winter cheap and quiet; Mahmutlar is almost empty from December"
+  - "Heat: north-facing rooms and good AC matter more than a gas boiler"
+  - "Street floods and underground parking in Altıntaş and Aksu after big storms; ask"
+  - "Airports: AYT for Antalya, GZP for Alanya"

@@ -1,0 +1,13 @@
+# City "Полезное" (wave 6): shown on top of the country useful.yaml for searches in this city. Checked 2026-11-20 on the public
+# t.me preview pages (title, member count; read-only, nothing joined). Same strict YAML subset as the country file.
+verified: 2026-11-25
+items:
+  - {id: tg-kvartira-v-almaty, name: "Квартиры Алматы", url: "https://t.me/kvartira_v_almaty", kind: telegram, category: chats_rent, about: {ru: "канал аренды и поиска соседей", en: "rentals and flatmates channel"}, lang: ru, last_checked: "2026-11-20", activity: {members: 17145, at: "2026-11-20"}}
+  - {id: tg-rent-almaty, name: "Релокация Алматы", url: "https://t.me/rent_almaty", kind: telegram, category: chats_rent, about: {ru: "пишут #сниму и #сдам", en: "posts tagged #сниму (want) and #сдам (offer)"}, lang: ru, last_checked: "2026-11-20", activity: {members: 2396, at: "2026-11-20"}}
+  - {id: tg-relocation-almaty, name: "Релокация в Алматы · помощь", url: "https://t.me/relocation_almaty", kind: telegram, category: visas, about: {ru: "ИИН, регистрация, карты, жильё", en: "IIN, registration, bank cards, housing"}, lang: ru, last_checked: "2026-11-20", activity: {members: 1946, at: "2026-11-20"}}
+  - {id: tg-expats-almaty, name: "Expats chat", url: "https://t.me/expats_almaty", kind: telegram, category: news, about: {ru: "англоязычные экспаты", en: "English-speaking expats"}, lang: en, last_checked: "2026-11-20", activity: {members: 203, at: "2026-11-20"}}
+  # Added 2026-11-25: public t.me pages (last posts 21 and 24 November) and sites that answered that day.
+  - {id: tg-sxodim, name: "Давай Сходим! Алматы", url: "https://t.me/sxodim", kind: telegram, category: other, about: {ru: "афиша города: концерты, стендап, выставки", en: "what's on: concerts, stand-up, shows"}, lang: ru, last_checked: "2026-11-25", activity: {members: 24869, at: "2026-11-25"}, events: true}
+  - {id: tg-almaty-afisha, name: "Афиша Алматы", url: "https://t.me/almaty_afisha", kind: telegram, category: other, about: {ru: "билеты со скидкой и бесплатное, постит редко", en: "discount tickets and free events, posts rarely"}, lang: ru, last_checked: "2026-11-25", activity: {members: 3361, at: "2026-11-25"}, events: true}
+  - {id: web-onay, name: "ONAY", url: "https://onay.kz", kind: app, category: apps, icon: wallet, about: {ru: "карта для автобусов и метро", en: "card for buses and the metro"}, lang: multi, last_checked: "2026-11-25"}
+  - {id: web-airkaz, name: "AirKaz", url: "https://airkaz.org", kind: web, category: medicine, about: {ru: "воздух и смог по датчикам", en: "air quality by sensors"}, lang: multi, last_checked: "2026-11-25"}

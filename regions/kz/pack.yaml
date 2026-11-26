@@ -1,0 +1,124 @@
+id: kz
+name: {en: Kazakhstan, ru: Казахстан, kk: Қазақстан}
+currency: KZT
+drive: car                  # how people get around: scooter (default) | car
+rooms: total                # flats are counted by rooms ("2-комн."), not by bedrooms
+currency_note: "Tenge (₸). About 470–475 KZT per USD in Nov 2026 (unverified, check the day's rate). Prices are quoted in tenge; dollar quotes appear only at the top end."
+languages:
+  - {code: ru, note: "default for owners, agents and chats in Almaty and Astana; write in Russian unless the other side starts in Kazakh"}
+  - {code: kk, note: "some owners prefer it, but almost all also read Russian; reply in Kazakh only if they write in Kazakh"}
+  - {code: en, note: "a minority of agents serving expats and diplomats, mostly premium flats in Medeu/Bostandyk (Almaty) and Yesil (Astana)"}
+timezone: Asia/Almaty   # whole country on UTC+5 since 1 March 2024
+owner_docs: {en: "a fresh certificate of registered rights and the owner's ID", ru: "свежую справку о зарегистрированных правах и удостоверение хозяина"}
+units: {area: m2, price_period: month}
+
+listing_fields:
+  rooms_kz: {type: int, note: "Kazakh room count: 1-комн = one room + kitchen (studio-like), 2-комн = living + 1 bedroom, 3-комн = living + 2 bedrooms"}
+  furnished: {type: enum, values: [full, partial, none], note: "most long-term flats come fully furnished with appliances"}
+  renovation: {type: enum, values: [euro, good, cosmetic, needs_repair, rough], note: "евроремонт / хороший / косметический / требует ремонта / черновая отделка"}
+  building: {type: enum, values: [monolith, brick, panel, other], note: "монолит / кирпич / панель; matters in seismic Almaty and windy, cold Astana"}
+  build_year: {type: int, note: "new ЖК (2010+) vs Soviet stock; Almaty is a seismic zone"}
+  floor_of_total: {type: string, note: "e.g. 5/12; first and last floors are cheaper and colder or leakier"}
+  utilities_billing: {type: enum, values: [by_meters, fixed, included], note: "коммуналка по счётчикам / фикс / включена"}
+  heating: {type: enum, values: [central, autonomous, gas, electric], note: "central with building heat meter is cheapest; autonomous mostly in houses and some ЖК"}
+  ac: {type: bool, note: "important in Almaty summer"}
+  parking: {type: enum, values: [none, yard, underground_included, underground_extra]}
+  owner_or_agent: {type: enum, values: [owner, agent, agent_says_owner], note: "Krisha marks 'хозяин'/'специалист'; verify against the справка"}
+  agent_fee: {type: string, note: "e.g. '50% of first month from tenant', 'no fee', 'paid by owner'"}
+  deposit: {type: string, note: "amount and return terms"}
+  registration_ok: {type: bool, note: "owner agrees to confirm the tenant's registration (foreigners by day 30, citizens if over a month)"}
+  contract_written: {type: bool, note: "owner agrees to sign a written lease"}
+  pets: {type: enum, values: [allowed, ask, no]}
+  kids: {type: enum, values: [allowed, ask, no]}
+
+brief_questions:
+  - id: citizenship_stay
+    text:
+      en: "Which passport will you be on, and how long do you plan to stay in Kazakhstan in total? (Russians and other EAEU citizens get 90 days in any 180 without a residence permit)"
+      ru: "По какому паспорту будете жить и сколько всего планируете пробыть в Казахстане? Для граждан РФ и ЕАЭС лимит 90 дней из 180 без РВП"
+  - id: registration_need
+    text:
+      en: "Will you need the landlord to confirm your registration at the address (needed if you stay more than 30 days)?"
+      ru: "Нужна ли будет регистрация по адресу? Если живёте больше 30 дней, хозяин должен её подтвердить"
+    options: [yes, no, not_sure]
+  - id: rooms
+    text:
+      en: "How many rooms in Kazakh terms: 1-room (studio-like), 2-room (living + bedroom), 3-room?"
+      ru: "Сколько комнат: однушка, двушка, трёшка?"
+    options: [studio, 1k, 2k, 3k, 4k_plus, room_in_flat]
+  - id: new_or_old
+    text:
+      en: "New residential complex (ЖК) or older Soviet building is fine?"
+      ru: "Только новый ЖК или старый фонд тоже ок?"
+    options: [new_only, any, old_ok]
+  - id: furnished
+    text: {en: "Fully furnished, or do you have your own furniture?", ru: "С мебелью и техникой или у вас своя?"}
+    options: [full, partial, none]
+  - id: agent_fee_ok
+    text:
+      en: "Are you OK paying an agent fee (usually half of one month's rent), or owners only?"
+      ru: "Готовы платить комиссию агенту (обычно половина месячной оплаты) или только от хозяев?"
+    options: [ok, owners_only, depends]
+  - id: pets_kids
+    text: {en: "Pets or kids moving in with you?", ru: "Будут дети или животные?"}
+  - id: car_parking
+    text: {en: "Do you need parking?", ru: "Нужна парковка?"}
+    options: [no, yard_ok, underground]
+
+typical_terms:
+  min_term: "Long-term contracts are usually 11 months (to avoid state registration of 12+ month leases); 6 months is often negotiable; 1–3 months is treated as mid-term at a higher price or as daily rental"
+  deposit: "50–100% of one month's rent, by agreement; no legal cap; sometimes first + last month instead (unverified as a measured norm)"
+  advance: "First month paid at signing; monthly in advance after that, usually on the move-in day"
+  agent_fee: "Commonly 50% of one month's rent paid by the tenant, up to 100% for premium flats; some agents charge only the owner. Realtors are unlicensed. Pay only after the contract is signed and keys are handed over"
+  utilities: "Usually extra, paid by the tenant per meters and bills (electricity, water, gas, heating in season, ОСИ/maintenance, garbage, internet); owner keeps property tax and capital repairs"
+  payment_methods: [kaspi_transfer, bank_transfer, cash]
+  payment_note: "Kaspi transfer is the norm. Pay only to the owner's own account (name matches the ownership справка) and record payments in the contract or by receipt"
+
+red_flags:
+  - {pattern: "предоплата за бронь|переведите, чтобы забронировать|за просмотр", why: "Prepayment to 'hold' or to view is the main rental scam on Krisha/OLX/Telegram"}
+  - {pattern: "хозяин за границей|ключи передаст курьер|сейчас в другом городе", why: "Classic remote-owner scam; no viewing, money first"}
+  - {pattern: "цена сильно ниже рынка (20–30%+)", why: "Krisha and prosecutors name below-market price as the top sign of fake listings"}
+  - {pattern: "оплата на Kaspi по счёту ИП|на карту другого человека", why: "Drop accounts and invoices from unrelated sole proprietors are used to launder scam payments"}
+  - {pattern: "без договора|договор не нужен, мы же люди", why: "Written form is mandatory for housing; no contract means no deposit protection and no registration"}
+  - {pattern: "прописку не делаем|регистрацию не дам", why: "Foreigners staying 30+ days must be registered with the host's confirmation; landlord also risks fines"}
+  - {pattern: "собственник (но в справке другое имя)|я агент-собственник", why: "Agent posing as owner; check the eGov ownership справка"}
+  - {pattern: "комиссия 100% + депозит + 2 месяца вперёд", why: "Front-loaded costs beyond market norm; negotiate or skip"}
+  - {pattern: "только для славян|только казахской семье|без иностранцев", why: "Discriminatory filter; skip and do not argue"}
+  - {pattern: "коммуналка фиксом, но счётчики не показываем", why: "Hidden utility markup; ask for last winter's receipts"}
+  - {pattern: "депозит не возвращается", why: "Non-refundable deposit is a fee in disguise"}
+
+scams:
+  - name: "Prepayment for booking or viewing"
+    how_to_avoid: "Never pay before seeing the flat in person (or via a trusted friend) and signing the contract. Pressure like 'others are waiting, transfer now' means stop"
+  - name: "Fake listing with stolen photos"
+    how_to_avoid: "Reverse-image search photos, ask for a live video call from the flat with today's date or the street view from the window, check the same photos on other portals"
+  - name: "Agent posing as owner (агент-собственник)"
+    how_to_avoid: "Ask the owner to send the eGov Form-2 справка (free, minutes) and show ID; if an agent, agree the fee in writing before viewing"
+  - name: "Double renting / subletting without consent"
+    how_to_avoid: "If renting from a tenant, demand the master lease and the owner's written consent; sublease ends with the master lease"
+  - name: "Drop-account Kaspi invoices"
+    how_to_avoid: "Pay only to the person in the ownership справка, never to 'my cousin' or an ИП invoice"
+  - name: "Deposit kept on move-out"
+    how_to_avoid: "Move-in video and inventory signed by both sides; deposit return deadline and allowed deductions written in the contract"
+  - name: "Fake 'agency' for daily rentals"
+    how_to_avoid: "Prosecutors and OLX blocked hundreds of fake daily-rental ads in 2025–2026; the same rules apply"
+
+legal_flags:
+  - {id: written_lease, text: "Residential lease must be in writing (Civil Code art 601.2). Push for a signed contract before any payment", when: "before paying"}
+  - {id: ownership_check, text: "Get the eGov Form-2 справка of registered rights from the owner and match the name with the ID", when: "before paying"}
+  - {id: registration_foreigner, text: "Foreigners on the 90-day regime (incl. Russians) must be registered by day 30 after entry; the host confirms in the MIA system; new address within 5 working days. Agree with the landlord before signing", when: "before signing; act by day 30 after entry"}
+  - {id: stay_90_180, text: "Russians/EAEU: 90 days in any 180 without a residence permit. Lease term beyond that needs RVP/ВНЖ or planned exits; overstay fines and expulsion", when: "brief"}
+  - {id: registration_citizen, text: "Kazakhstan citizens living over a month away from their permanent address need temporary registration within 10 days; owner consents on eGov", when: "after move-in"}
+  - {id: lease_12m_registration, text: "Leases of 1 year or more must be registered as an encumbrance; most contracts are 11 months", when: "contract review"}
+  - {id: notice_periods, text: "Landlord, no-term contract: 3 months' notice; tenant early exit: 1 month's notice or pay that month (Housing Law art 24). Room in owner's flat: owner 1 month, tenant any time", when: "contract review"}
+  - {id: rent_increase, text: "Rent change at most once a year unless the contract allows more (Civil Code art 546.3)", when: "contract review"}
+  - {id: deposit_terms, text: "No legal cap or return deadline; the contract must set the return deadline and deductions", when: "contract review"}
+  - {id: sale_keeps_lease, text: "Sale of the flat does not end the lease unless the lease itself says so (Housing Law art 24.8)", when: "if the owner says they are selling"}
+  - {id: eta_2027, text: "Electronic entry permit (free, 72 hours before entry) phases in from 2026-11 and is mandatory from 2027-07-01, EAEU citizens included (informburo.kz, 2026-10-14)", when: "brief, for long stays crossing 2027"}
+  - {id: realtor_unlicensed, text: "Realtors are unlicensed; agree the fee and the service in writing, pay after keys", when: "before working with an agent"}
+
+season_months: {high: [8, 9, 10], low: [12, 1, 2]}   # rental demand, Almaty/Astana (market.md "Seasons": students and families Aug-Oct, calm late Nov-Feb); no wet season
+location: {rings: [10, 20, 40], weights: [1.0, 0.7, 0.3]}   # location score: free-flow travel-time rings (minutes) and their weights; rush hour is a note via travel.rush_factor
+verified: 2026-11
+power: {prepaid: false, tokens: {en: "Monthly bill by meter: pay in the Kaspi or Halyk app (utilities) or with the supplier, AlmatyEnergoSbyt in Almaty; usually the owner pays and you reimburse, or it is in the rent", ru: "Ежемесячная квитанция по счётчику: оплата в Kaspi или Halyk (коммуналка) или у поставщика, в Алматы АлматыЭнергоСбыт; обычно платит хозяин, а вы возмещаете, или включено в аренду"}, tariff_kwh: 34, currency: KZT, outage_phone: "109", note: {en: "Almaty first tier 34.28 KZT/kWh with VAT from 2026-09-12 (three tiers by volume, depends on registered residents); Astana similar. Outages: 109 city line, 24/7", ru: "Алматы, первый уровень 34,28 тг за кВт·ч с НДС с 12.09.2026 (три уровня по объёму, зависит от числа прописанных); в Астане похоже. Отключения: городская служба 109, круглосуточно"}}
+visa: {extend_lead_days: 7, remind_days_before: 14, note: {en: "Visa-free stays cannot be extended inside Kazakhstan: be out (or hold an RVP) before the last legal day. Russians/EAEU 90 days in any 180, EU/UK/US 30 days per entry. The apply-by date is the exit date, 7 days before the limit; registration by day 30 is a separate reminder", ru: "Безвиз внутри Казахстана не продлевается: выехать (или иметь РВП) до последнего законного дня. Россия/ЕАЭС 90 дней из 180, ЕС/Великобритания/США 30 дней за въезд. Крайний срок = дата выезда, за 7 дней до лимита; регистрация до 30-го дня отдельным напоминанием"}}
