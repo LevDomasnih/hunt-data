@@ -1,5 +1,21 @@
 # The 3D city map (skills/hunt-art/scripts/citymap.py). Coordinates are lon, lat. Landmark kinds: skills/hunt-art/scripts/citymap/houses.js.
 bukit:
   country: indonesia
+  lvd: 35
+  landmarks:
+    - [statue, Гаруда Вишну Кенчана, 115.1667, -8.8142]
+    - [pura, Улувату, 115.0843, -8.8294]
 canggu:
   country: indonesia
+  lvd: 35
+  names_en: {umalas: Umalas, kuta_legian: Kuta}
+  landmarks:
+    - [pura, Петитенгет, 115.1527, -8.6821]
+ubud:
+  country: indonesia
+  lvd: 25
+  landmarks:
+    - [pura, Таман Сарасвати, 115.2615, -8.5059]
+sanur:
+  country: indonesia
+  lvd: 35

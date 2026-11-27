@@ -1,5 +1,9 @@
 # The 3D city map (skills/hunt-art/scripts/citymap.py). Coordinates are lon, lat. Landmark kinds: skills/hunt-art/scripts/citymap/houses.js.
 jakarta:
   country: indonesia
+  names: {cilandak: Чиландак, pik: PIK}
+  names_en: {cilandak: Cilandak, pik: PIK}
   landmarks:
     - [monument, Монас, 106.8272, -6.1754]
+    - [mosque, Истикляль, 106.8310, -6.1702]
+    - [arena, Гелора Бунг Карно, 106.8026, -6.2186]
